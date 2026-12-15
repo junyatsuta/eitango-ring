@@ -1,0 +1,157 @@
+{
+  "levelId": "genre",
+  "ring": 1,
+  "title": "野菜",
+  "words": [
+    {
+      "id": "genre:eggplant",
+      "headword": "eggplant",
+      "kind": "word",
+      "ipa": "/ˈeɡplænt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ナス",
+          "example": "I grilled some eggplant and served it with soy sauce.",
+          "exampleJa": "ナスを焼いて、しょうゆをかけて出した。"
+        }
+      ],
+      "note": "イギリス英語では aubergine"
+    },
+    {
+      "id": "genre:cucumber",
+      "headword": "cucumber",
+      "kind": "word",
+      "ipa": "/ˈkjuːkʌmbər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "キュウリ",
+          "example": "She added thin slices of cucumber to the sandwich.",
+          "exampleJa": "彼女はサンドイッチにキュウリの薄切りを加えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:spinach",
+      "headword": "spinach",
+      "kind": "word",
+      "ipa": "/ˈspɪnɪtʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ホウレンソウ",
+          "example": "Fresh spinach cooks down to almost nothing in the pan.",
+          "exampleJa": "生のホウレンソウは、フライパンで火を通すとほとんどかさがなくなる。"
+        }
+      ],
+      "note": "数えられない名詞"
+    },
+    {
+      "id": "genre:cabbage",
+      "headword": "cabbage",
+      "kind": "word",
+      "ipa": "/ˈkæbɪdʒ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "キャベツ",
+          "example": "He cut the cabbage into thin strips for the salad.",
+          "exampleJa": "彼はサラダ用にキャベツを千切りにした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:lettuce",
+      "headword": "lettuce",
+      "kind": "word",
+      "ipa": "/ˈletɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "レタス",
+          "example": "Wash the lettuce well and dry it before making the salad.",
+          "exampleJa": "サラダを作る前に、レタスをよく洗って水気を切ってください。"
+        }
+      ],
+      "note": "1玉は a head of lettuce"
+    },
+    {
+      "id": "genre:pumpkin",
+      "headword": "pumpkin",
+      "kind": "word",
+      "ipa": "/ˈpʌmpkɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カボチャ",
+          "example": "My grandmother makes a delicious pumpkin soup every autumn.",
+          "exampleJa": "祖母は毎年秋においしいカボチャのスープを作る。"
+        }
+      ],
+      "note": "日本の緑色のカボチャは squash と呼ぶことも多い"
+    },
+    {
+      "id": "genre:garlic",
+      "headword": "garlic",
+      "kind": "word",
+      "ipa": "/ˈɡɑːrlɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ニンニク",
+          "example": "Fry the garlic slowly so that it doesn't burn.",
+          "exampleJa": "ニンニクは焦がさないようにゆっくり炒めてください。"
+        }
+      ],
+      "note": "1かけは a clove of garlic"
+    },
+    {
+      "id": "genre:green-onion",
+      "headword": "green onion",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "長ネギ、青ネギ",
+          "example": "Sprinkle some chopped green onion on top of the noodles.",
+          "exampleJa": "刻んだネギを麺の上に散らしてください。"
+        }
+      ],
+      "note": "scallion とも言う"
+    },
+    {
+      "id": "genre:radish",
+      "headword": "radish",
+      "kind": "word",
+      "ipa": "/ˈrædɪʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ラディッシュ、ハツカダイコン",
+          "example": "She sliced a few radishes to add color to the salad.",
+          "exampleJa": "彼女はサラダに彩りを加えるためにラディッシュを数個薄切りにした。"
+        }
+      ],
+      "note": "日本の大根は daikon または Japanese radish"
+    },
+    {
+      "id": "genre:bell-pepper",
+      "headword": "bell pepper",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ピーマン、パプリカ",
+          "example": "I filled each bell pepper with rice and ground meat.",
+          "exampleJa": "ピーマン1つ1つに米とひき肉を詰めた。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}

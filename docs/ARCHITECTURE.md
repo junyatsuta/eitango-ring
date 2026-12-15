@@ -56,7 +56,7 @@ eitango-ring/
 └─ docs/
 ```
 
-`public/data/` を生成物としてコミットするか、ビルド時に生成するかは Phase 1 で決める（推奨: ビルド時に生成し、`public/data/` は `.gitignore`。Amplify のビルド設定で `npm run build` が `data:build` を含むようにする）。
+`public/data/` は **ビルド時に生成し、コミットしない**（`.gitignore` 済み。Phase 1 で決定）。`npm run dev` と `npm run build` が最初に `data:build` を実行する。スキーマ（zod）は `src/lib/schema.ts`、検証・検索・出力の本体は `scripts/lib/data.ts` にある。
 
 ## 3. 学習状態の保存（ProgressStore）
 

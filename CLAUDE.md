@@ -54,10 +54,11 @@
 npm run dev          # 開発サーバー（ローカル保存モード、AWS不要）
 npm run build        # 本番ビルド（単語データのビルドも含む）
 npm run test         # 単体テスト（Vitest）
-npm run lint         # ESLint
+npm run lint         # ESLint + Prettier のチェック
+npm run format       # Prettier で整形
 npm run data:build   # data/words → public/data へ検証しつつ出力
 npm run data:check   # 単語データの検証のみ（スキーマ・重複・リングサイズ）
-npm run data:find -- "<headword>"  # 既存データにその見出し語があるか検索
+npm run data:find -- "<headword>"  # 既存データにその見出し語があるか検索（複数指定可、--partial で部分一致）
 ```
 
 新しいスクリプトを追加したら、この一覧を更新する。

@@ -34,6 +34,9 @@ npm run dev        # http://localhost:5173 を開く
 | `npm run test` | 単体テスト（Vitest） |
 | `npm run lint` | ESLint と Prettier のチェック |
 | `npm run format` | Prettier で整形 |
+| `npm run data:check` | 単語データの検証（スキーマ・id・重複・リングサイズ） |
+| `npm run data:build` | 単語データを検証して `public/data/` に出力（`dev` / `build` が自動で実行） |
+| `npm run data:find -- "<見出し語>"` | 既存データにその見出し語があるか検索 |
 
 ## 開発の始め方（Windows + WSL + VSCode + Claude Code）
 

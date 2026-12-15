@@ -14,13 +14,13 @@ Claude Code は上から順に、最初の未完了 `[ ]` から作業する。�
 - [x] `git init` と最初のコミット（push はしない）
 
 ## Phase 1: 単語データの仕組み
-- [ ] `data/levels.json`（19レベル、ジャンル一覧、目標語数）を DATA_SPEC.md どおりに作る
-- [ ] 型定義（`src/types.ts`）と JSON スキーマ検証（zod 等）
-- [ ] `scripts/data-check.ts`: スキーマ、id 一意性、id 形式、リングサイズ、レベル間の重複（見出し語＋語義の近さ）を検証
-- [ ] `scripts/data-find.ts`: 見出し語で全レベルを検索して、レベル・語義を表示
-- [ ] `scripts/data-build.ts`: 検証して `public/data/index.json` と各リングJSONを出力。`npm run build` から呼ばれるようにする
-- [ ] 動作確認用サンプルデータ: `hs1` ring-001 を10語程度、`genre` の「野菜」を10語程度（本番データ生成は Phase 5）
-- [ ] スクリプトのテスト
+- [x] `data/levels.json`（19レベル、ジャンル一覧、目標語数）を DATA_SPEC.md どおりに作る
+- [x] 型定義（`src/types.ts`）と JSON スキーマ検証（zod 等）
+- [x] `scripts/data-check.ts`: スキーマ、id 一意性、id 形式、リングサイズ、レベル間の重複（見出し語＋語義の近さ）を検証
+- [x] `scripts/data-find.ts`: 見出し語で全レベルを検索して、レベル・語義を表示
+- [x] `scripts/data-build.ts`: 検証して `public/data/index.json` と各リングJSONを出力。`npm run build` から呼ばれるようにする
+- [x] 動作確認用サンプルデータ: `hs1` ring-001 を10語程度、`genre` の「野菜」を10語程度（本番データ生成は Phase 5）
+- [x] スクリプトのテスト
 
 ## Phase 2: 画面（ローカル保存モード、AWS不要）
 - [ ] `ProgressStore` インターフェース（外す・戻す・抜き打ちチェック・あやしい印）と `LocalProgressStore`（localStorage）、チェック間隔の `schedule.ts`、端末ローカル状態の `session.ts`
