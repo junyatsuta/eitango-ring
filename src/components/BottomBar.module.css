@@ -1,0 +1,44 @@
+.bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+  padding-left: calc(16px + env(safe-area-inset-left));
+  padding-right: calc(16px + env(safe-area-inset-right));
+  background: var(--paper);
+  border-top: 1px solid var(--line);
+}
+
+.inner {
+  max-width: calc(var(--content) - 32px);
+  margin: 0 auto;
+}
+
+.primary {
+  display: block;
+  width: 100%;
+  height: var(--bar-height);
+  padding: 0;
+  background: var(--accent);
+  color: var(--accent-ink);
+  border: 0;
+  border-radius: 12px;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  /* ラベルが変わっても大きさが変わらないようにする */
+  white-space: nowrap;
+  overflow: hidden;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.primary:hover {
+  background: var(--accent-dark);
+}
+
+.primary:active {
+  background: var(--accent-dark);
+}

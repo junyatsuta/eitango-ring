@@ -1,0 +1,14 @@
+.saveError {
+  position: sticky;
+  top: 0;
+  z-index: 15;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 16px;
+  background: #fbe3e0;
+  border-bottom: 1px solid var(--danger);
+  color: var(--danger);
+  font-size: 14px;
+}

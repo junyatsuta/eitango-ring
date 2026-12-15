@@ -1,0 +1,16 @@
+.mode {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 8px;
+  background: var(--flag-bg);
+  border: 1px solid var(--flag);
+  border-radius: 999px;
+  color: var(--flag);
+  font-size: 12px;
+  vertical-align: 2px;
+  white-space: nowrap;
+}
+
+.restart {
+  margin-top: 20px;
+}

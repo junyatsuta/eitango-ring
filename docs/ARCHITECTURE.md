@@ -92,6 +92,15 @@ type FlaggedEntry = WordRef & { flaggedAt: string };
 - 外す・戻すは **楽観的更新**（先に画面へ反映し、失敗したら戻してエラー表示）。
 - 起動時に `listRemoved()` を1回取得してメモリに持ち、「残り数」は「リングの総語数 − 外した数」で計算する。
 
+### 画面まわりの実装メモ（Phase 2）
+
+- ルーティング: `/`（レベル選択）、`/levels/:levelId`（リング選択）、`/levels/:levelId/rings/:ring`（学習。`?mode=flagged` で「あやしいだけで回す」）、`/check`（抜き打ちチェック）、`/removed`、`/flagged`。
+- 学習状態は `src/lib/progress/ProgressContext.tsx` がメモリに持ち、更新ロジックは純粋関数（`logic.ts`）として保存先の実装と共有する。
+- 「周」の状態（順番・現在位置・この周で外した数など）は `src/lib/lap.ts`、端末への保存は `src/lib/session.ts`。
+- 学習画面と抜き打ちチェック画面は共通の枠 `src/components/StudyFrame.tsx` を使う。画面下部の主ボタンは `BottomBar.tsx` の **1つの button 要素** で、ラベルだけを切り替える（位置を動かさないため、ここにボタンを追加しない）。
+- スクロールバーの有無でボタン幅が変わらないよう、`html { overflow-y: scroll }` にしている。
+- 単語データは `src/lib/words.ts` が取得・キャッシュし、画面は `useLoaded()` + Suspense で待つ。
+
 ## 4. Amplify Gen 2 の要点
 
 ### 認証（amplify/auth/resource.ts, backend.ts）

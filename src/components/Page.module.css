@@ -1,0 +1,60 @@
+.page {
+  min-height: 100dvh;
+}
+
+.header {
+  padding: 0 12px;
+  padding-top: env(safe-area-inset-top);
+}
+
+.headerInner {
+  max-width: var(--content);
+  margin: 0 auto;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  padding: 0 8px 0 4px;
+  margin-left: -4px;
+  color: var(--ink-soft);
+  text-decoration: none;
+  font-size: 15px;
+  border-radius: 8px;
+}
+
+.back:hover {
+  color: var(--ink);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.main {
+  max-width: var(--content);
+  margin: 0 auto;
+  padding: 0 16px 48px;
+}
+
+.withBar {
+  /* 固定ボタン＋通知の分だけ余白を取り、答えがボタンの下に隠れないようにする */
+  padding-bottom: calc(var(--bar-height) + 112px + env(safe-area-inset-bottom));
+}
+
+.title {
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 700;
+  margin-bottom: 12px;
+  text-wrap: balance;
+}

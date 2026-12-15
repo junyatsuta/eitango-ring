@@ -1,0 +1,131 @@
+// 学習状態をメモリに持ち、画面へ配る。外す・戻すは楽観的更新（先に画面へ反映し、失敗したら読み直す）。
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useState,
+  type ReactNode,
+} from 'react';
+import type { WordRef } from '../../types';
+import {
+  EMPTY_PROGRESS,
+  applyRecordCheck,
+  applyRemove,
+  applyRestore,
+  applySetFlag,
+  type ProgressData,
+} from './logic';
+import type { Clock, FlaggedEntry, ProgressStore, RemovedEntry } from './ProgressStore';
+
+export type ProgressContextValue = {
+  status: 'loading' | 'ready' | 'error';
+  removed: RemovedEntry[];
+  flagged: FlaggedEntry[];
+  removedIds: ReadonlySet<string>;
+  flaggedIds: ReadonlySet<string>;
+  /** 保存に失敗したときのメッセージ */
+  saveError: string | null;
+  clearSaveError: () => void;
+  remove: (ref: WordRef) => void;
+  restore: (wordId: string) => void;
+  recordCheck: (wordId: string, remembered: boolean) => void;
+  setFlag: (ref: WordRef, flagged: boolean) => void;
+  reload: () => void;
+  /** 現在時刻（テストで日付を操作できるようにする） */
+  now: Clock;
+};
+
+const ProgressContext = createContext<ProgressContextValue | null>(null);
+
+const systemClock: Clock = () => new Date();
+
+export function ProgressProvider({
+  store,
+  clock = systemClock,
+  children,
+}: {
+  store: ProgressStore;
+  clock?: Clock;
+  children: ReactNode;
+}) {
+  const [status, setStatus] = useState<ProgressContextValue['status']>('loading');
+  const [data, setData] = useState<ProgressData>(EMPTY_PROGRESS);
+  const [saveError, setSaveError] = useState<string | null>(null);
+
+  const load = useCallback(async () => {
+    try {
+      const [removed, flagged] = await Promise.all([store.listRemoved(), store.listFlagged()]);
+      setData({ removed, flagged });
+      setStatus('ready');
+    } catch {
+      setStatus((prev) => (prev === 'ready' ? prev : 'error'));
+    }
+  }, [store]);
+
+  useEffect(() => {
+    // load は非同期で、setState は取得後に呼ばれる（effect 内で同期的には呼ばない）
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    void load();
+    return store.subscribe?.(() => void load());
+  }, [store, load]);
+
+  const run = useCallback(
+    (apply: (d: ProgressData) => ProgressData, save: () => Promise<void>) => {
+      setData(apply);
+      save().catch(() => {
+        setSaveError('保存に失敗しました。通信状態を確認して、もう一度お試しください。');
+        void load();
+      });
+    },
+    [load],
+  );
+
+  const value = useMemo<ProgressContextValue>(
+    () => ({
+      status,
+      removed: data.removed,
+      flagged: data.flagged,
+      removedIds: new Set(data.removed.map((e) => e.wordId)),
+      flaggedIds: new Set(data.flagged.map((e) => e.wordId)),
+      saveError,
+      clearSaveError: () => setSaveError(null),
+      remove: (ref) =>
+        run(
+          (d) => applyRemove(d, ref, clock()),
+          () => store.remove(ref),
+        ),
+      restore: (wordId) =>
+        run(
+          (d) => applyRestore(d, wordId),
+          () => store.restore(wordId),
+        ),
+      recordCheck: (wordId, remembered) =>
+        run(
+          (d) => applyRecordCheck(d, wordId, remembered, clock()),
+          () => store.recordCheck(wordId, remembered),
+        ),
+      setFlag: (ref, flagged) =>
+        run(
+          (d) => applySetFlag(d, ref, flagged, clock()),
+          () => store.setFlag(ref, flagged),
+        ),
+      reload: () => {
+        setStatus('loading');
+        void load();
+      },
+      now: clock,
+    }),
+    [status, data, saveError, run, store, clock, load],
+  );
+
+  return <ProgressContext.Provider value={value}>{children}</ProgressContext.Provider>;
+}
+
+// eslint-disable-next-line react-refresh/only-export-components
+export function useProgress(): ProgressContextValue {
+  const value = useContext(ProgressContext);
+  if (!value) throw new Error('ProgressProvider の中で使ってください');
+  return value;
+}

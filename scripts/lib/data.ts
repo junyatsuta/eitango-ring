@@ -330,16 +330,35 @@ export function buildIndex(data: ValidationResult): DataIndex {
   };
 }
 
-/** 検証済みデータを outDir（public/data）へ出力する。outDir は作り直す。 */
+/**
+ * 検証済みデータを outDir（public/data）へ出力する。
+ * 開発サーバーの起動中でも配信が途切れないよう、フォルダは消さずに上書きし、不要になったファイルだけを消す。
+ */
 export function writeOutput(data: ValidationResult, outDir: string): void {
-  rmSync(outDir, { recursive: true, force: true });
-  mkdirSync(outDir, { recursive: true });
-  writeFileSync(path.join(outDir, 'index.json'), JSON.stringify(buildIndex(data)));
+  const written = new Set<string>();
+  const write = (rel: string, json: unknown) => {
+    const file = path.join(outDir, rel);
+    mkdirSync(path.dirname(file), { recursive: true });
+    writeFileSync(file, JSON.stringify(json));
+    written.add(file);
+  };
+  write('index.json', buildIndex(data));
   for (const { data: ring } of data.rings) {
-    const dir = path.join(outDir, ring.levelId);
-    mkdirSync(dir, { recursive: true });
-    writeFileSync(path.join(dir, ringFileName(ring.ring)), JSON.stringify(ring));
+    write(path.join(ring.levelId, ringFileName(ring.ring)), ring);
   }
+  const prune = (dir: string): boolean => {
+    let empty = true;
+    for (const entry of readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory() ? prune(full) : !written.has(full)) {
+        rmSync(full, { recursive: true, force: true });
+      } else {
+        empty = false;
+      }
+    }
+    return empty;
+  };
+  prune(outDir);
 }
 
 /** 検証結果を表示する。エラーがあれば false を返す。 */

@@ -246,10 +246,14 @@ describe('buildIndex / writeOutput', () => {
   it('index.json と各リングの JSON を出力し、読み込み直せる', () => {
     const root = mkdtempSync(path.join(os.tmpdir(), 'eitango-'));
     const out = path.join(root, 'public/data');
-    mkdirSync(out, { recursive: true });
+    mkdirSync(path.join(out, 'old-level'), { recursive: true });
     writeFileSync(path.join(out, 'stale.json'), '{}');
+    writeFileSync(path.join(out, 'old-level/ring-001.json'), '{}');
     writeOutput(data, out);
+    // 不要になったファイル・フォルダだけが消える
     expect(existsSync(path.join(out, 'stale.json'))).toBe(false);
+    expect(existsSync(path.join(out, 'old-level'))).toBe(false);
+    writeOutput(data, out); // 2回目（上書き）も同じ結果になる
     const index = JSON.parse(readFileSync(path.join(out, 'index.json'), 'utf-8'));
     expect(index.levels).toHaveLength(3);
     const ringJson = JSON.parse(readFileSync(path.join(out, 'genre/ring-001.json'), 'utf-8'));

@@ -51,6 +51,7 @@ Claude Code は上から順に、最初の未完了 `[ ]` から作業する。�
 - [ ] `/pre-push-check`（publish-safety-reviewer）で公開前チェック
 - [ ] GitHub に public リポジトリを作成して push（ユーザーが行うか、許可を得て `gh` で実行）。Secret scanning / Push protection を有効化するよう案内
 - [ ] `/deploy-guide` に沿って Amplify Hosting と GitHub を連携し、main を自動デプロイ
+- [ ] Amplify Hosting に SPA 用のリライト（存在しないパスを `/index.html` に 200 で返す）を設定する（React Router の BrowserRouter を使っているため、`/levels/hs1` などを直接開いたり再読み込みしたときに必要）
 - [ ] 本番の Cognito にユーザー本人を作成、ログイン確認
 - [ ] AWS Budgets の予算アラート設定を案内
 - [ ] README に「clone して自分用にデプロイする手順」を完成させる

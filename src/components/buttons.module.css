@@ -1,0 +1,53 @@
+/* 画面内で共通に使う小さめのボタン */
+.ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 16px;
+  background: var(--card);
+  border: 1px solid var(--ink-soft);
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.ghost:hover {
+  background: var(--paper-deep);
+}
+
+/* 外す / 忘れてた: 取り返しがつく操作だが、目立たせすぎない */
+.away {
+  composes: ghost;
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  border: 0;
+  border-radius: 50%;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.icon:hover {
+  background: var(--paper-deep);
+  color: var(--ink);
+}
+
+/* タッチ端末ではキーボード操作の案内を出さない */
+@media (hover: none) {
+  .desktopOnly {
+    display: none;
+  }
+}

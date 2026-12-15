@@ -1,0 +1,93 @@
+:root {
+  --paper: #f4efe4;
+  --paper-deep: #e9e1d0;
+  --card: #fffdf7;
+  --ink: #26231e;
+  --ink-soft: #655f54;
+  --line: #d9d0bd;
+  --accent: #b0401a;
+  --accent-dark: #8f3113;
+  --accent-ink: #ffffff;
+  --flag: #a86a00;
+  --flag-bg: #fbeecb;
+  --done: #2c6a4b;
+  --done-bg: #dcefe3;
+  --danger: #a12a2a;
+  --radius: 14px;
+  --content: 640px;
+  --bar-height: 56px;
+  --font-body:
+    system-ui, -apple-system, 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  --font-word: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  /* スクロールバーの有無で画面下部の固定ボタンの幅・位置が変わらないよう、常に領域を確保する */
+  overflow-y: scroll;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+select,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button:disabled {
+  cursor: default;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

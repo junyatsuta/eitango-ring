@@ -1,0 +1,51 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgb(38 35 30 / 45%);
+}
+
+.dialog {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+  background: var(--card);
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+.title {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.list {
+  display: grid;
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+
+.kbd {
+  display: inline-block;
+  min-width: 28px;
+  padding: 1px 7px;
+  border: 1px solid var(--ink-soft);
+  border-bottom-width: 2px;
+  border-radius: 6px;
+  background: var(--paper);
+  font-family: ui-monospace, 'Cascadia Mono', Menlo, monospace;
+  font-size: 13px;
+  text-align: center;
+}

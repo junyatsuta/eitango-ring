@@ -1,0 +1,8 @@
+.status {
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+  padding: 64px 16px;
+  text-align: center;
+  color: var(--ink-soft);
+}
