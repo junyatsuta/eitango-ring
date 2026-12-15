@@ -1,0 +1,27 @@
+# dependencies / build
+node_modules/
+dist/
+coverage/
+public/data/
+
+# environment-specific (never commit)
+.env
+.env.*
+!.env.example
+amplify_outputs.json
+.amplify/
+cdk.out/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Windows からコピーしたときに付くメタデータ
+*:Zone.Identifier
+
+# TypeScript
+*.tsbuildinfo

@@ -1,0 +1,66 @@
+# ROADMAP（作業フェーズとチェックリスト）
+
+Claude Code は上から順に、最初の未完了 `[ ]` から作業する。完了したら `[x]` にする。
+フェーズの区切りではユーザーに報告し、次へ進む許可をもらう。
+
+## Phase 0: プロジェクト初期化
+- [x] 前提ツールの確認（`node -v` が LTS、`npm -v`、`git --version`）。足りなければ README の手順をユーザーに案内する
+- [x] Vite + React + TypeScript でプロジェクトを作成（既存の docs/、.claude/、CLAUDE.md は消さない）
+- [x] ESLint / Prettier / Vitest / React Testing Library を設定し、`npm run lint` `npm run test` が通る
+- [x] React Router を導入し、6画面（レベル選択 / リング選択 / 学習 / 抜き打ちチェック / 外れた単語一覧 / あやしい単語一覧）の空ページとルーティングを作る
+- [x] `.gitignore` を確認（node_modules, dist, .env*, amplify_outputs.json, .amplify など）
+- [x] LICENSE（MIT）を作る。著作権者名をユーザーに確認する
+- [x] README.md をプロジェクトの説明・セットアップ手順に更新
+- [x] `git init` と最初のコミット（push はしない）
+
+## Phase 1: 単語データの仕組み
+- [ ] `data/levels.json`（19レベル、ジャンル一覧、目標語数）を DATA_SPEC.md どおりに作る
+- [ ] 型定義（`src/types.ts`）と JSON スキーマ検証（zod 等）
+- [ ] `scripts/data-check.ts`: スキーマ、id 一意性、id 形式、リングサイズ、レベル間の重複（見出し語＋語義の近さ）を検証
+- [ ] `scripts/data-find.ts`: 見出し語で全レベルを検索して、レベル・語義を表示
+- [ ] `scripts/data-build.ts`: 検証して `public/data/index.json` と各リングJSONを出力。`npm run build` から呼ばれるようにする
+- [ ] 動作確認用サンプルデータ: `hs1` ring-001 を10語程度、`genre` の「野菜」を10語程度（本番データ生成は Phase 5）
+- [ ] スクリプトのテスト
+
+## Phase 2: 画面（ローカル保存モード、AWS不要）
+- [ ] `ProgressStore` インターフェース（外す・戻す・抜き打ちチェック・あやしい印）と `LocalProgressStore`（localStorage）、チェック間隔の `schedule.ts`、端末ローカル状態の `session.ts`
+- [ ] レベル選択画面: 19レベル＋「残り / 全部」＋進捗バー＋外れた単語一覧・あやしい単語一覧へのリンク
+- [ ] リング選択画面: リングごとの「残り / 全部」「あやしい n語」、ジャンル名表示、完了表示、シャッフル ON/OFF、「あやしいだけで回す」
+- [ ] 学習画面: 見出し語のみ表示 → 答え（IPA、品詞、最大3語義、例文と和訳）
+- [ ] 「答え」⇔「次へ」を **同じ位置の同じボタン** で切り替え（画面下部固定）
+- [ ] 「外す」（答え表示中のみ、離れた位置）＋「取り消す」通知
+- [ ] **一周したら終了**: 終了画面（この周で外した数など）→「次へ」でリング選択に戻る。途中位置の保存と「続きから / 最初から」。全部外したときの完了表示
+- [ ] シャッフル（周の開始時に並べ替え、周の間は順番を固定・保存）
+- [ ] 「あやしい」印のトグルと表示、外したら印を解除、あやしい単語一覧
+- [ ] 「発音」ボタン（Web Speech API、非対応時は非表示）
+- [ ] キーボード操作（Space/Enter, X, M, P, R, Esc、ショートカット一覧の表示）
+- [ ] 外れた単語一覧: 新しい順、レベル・リング絞り込み、答え表示、次回チェック日の表示、「戻す」
+- [ ] 抜き打ちチェック: トップに期限到来数を表示、チェック画面（答え →「覚えてた」は同じ位置 /「忘れてた（戻す）」は離れた位置）、最大20語、終了画面。日付を操作できるテストで 7日 / 30日 / 90日 の進み方を検証
+- [ ] レスポンシブ確認（スマホ縦 375px / PC 1280px）。`ui-reviewer` エージェントで点検
+- [ ] 主要コンポーネントのテスト（ボタン位置が状態で変わらないこと、一周で終了すること、シャッフルの順番が周の間保たれること、キーボード操作を含む）
+
+## Phase 3: AWS バックエンド（Amplify Gen 2）※AWS操作はユーザー確認必須
+- [ ] ユーザーの AWS 準備状況を確認（AWS CLI v2、`aws configure sso` 等の認証、リージョン。推奨: ap-northeast-1）
+- [ ] `amplify/` に auth（メールログイン、自己サインアップ無効）と data（RemovedWord, FlaggedWord, owner 認可）を定義
+- [ ] `AmplifyProgressStore` を実装し、`VITE_PROGRESS_STORE` で切り替え
+- [ ] `Authenticator`（`hideSignUp`）でログイン画面、ログアウトボタン
+- [ ] ユーザーの許可を得て `npx ampx sandbox` を起動し、テストユーザーを作成して動作確認
+- [ ] 動作確認後、sandbox の削除方法をユーザーに案内（`npx ampx sandbox delete`）
+
+## Phase 4: 公開とデプロイ ※push・AWS操作はユーザー確認必須
+- [ ] `/pre-push-check`（publish-safety-reviewer）で公開前チェック
+- [ ] GitHub に public リポジトリを作成して push（ユーザーが行うか、許可を得て `gh` で実行）。Secret scanning / Push protection を有効化するよう案内
+- [ ] `/deploy-guide` に沿って Amplify Hosting と GitHub を連携し、main を自動デプロイ
+- [ ] 本番の Cognito にユーザー本人を作成、ログイン確認
+- [ ] AWS Budgets の予算アラート設定を案内
+- [ ] README に「clone して自分用にデプロイする手順」を完成させる
+
+## Phase 5: 単語データの本生成（長期・複数セッション）
+- [ ] レベル順（order 1 → 19）に `/generate-ring` で1リングずつ生成。進捗は `/data-status` で確認
+- [ ] 各レベル完了時に `word-data-reviewer` でレベル全体を点検（重複・難易度の妥当性）
+- [ ] 生成したデータはこまめにコミット
+
+> Phase 5 は Phase 1 完了後ならいつでも並行して始めてよい（ユーザーの指示があれば）。
+
+## Phase 6: 追加機能（IDEAS.md からユーザーが承認したもの）
+- [ ] （承認された項目をここに追加する）

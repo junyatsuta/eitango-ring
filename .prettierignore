@@ -1,0 +1,11 @@
+node_modules
+dist
+coverage
+public/data
+data/words
+package-lock.json
+.amplify
+amplify_outputs.json
+.claude
+docs
+*.md
