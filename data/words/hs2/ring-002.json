@@ -1,0 +1,1801 @@
+{
+  "levelId": "hs2",
+  "ring": 2,
+  "title": null,
+  "words": [
+    {
+      "id": "hs2:control",
+      "headword": "control",
+      "kind": "word",
+      "ipa": "/kənˈtroʊl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を管理する、制御する",
+          "example": "This computer controls the temperature of every room in the building.",
+          "exampleJa": "このコンピューターが建物のすべての部屋の温度を管理している。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（感情など）を抑える",
+          "example": "He took a deep breath and tried to control his anger.",
+          "exampleJa": "彼は深呼吸をして、怒りを抑えようとした。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "支配、管理、制御",
+          "example": "The driver lost control of the car on the icy road.",
+          "exampleJa": "運転手は凍った道路で車を制御できなくなった。"
+        }
+      ],
+      "note": "under control（制御されて）、out of control（手に負えない）の形も重要。"
+    },
+    {
+      "id": "hs2:behave",
+      "headword": "behave",
+      "kind": "word",
+      "ipa": "/bɪˈheɪv/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "ふるまう",
+          "example": "She behaved as if nothing had happened the day before.",
+          "exampleJa": "彼女は前の日に何もなかったかのようにふるまった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "行儀よくする",
+          "example": "The children behaved well during the long train ride.",
+          "exampleJa": "子どもたちは長い電車の旅の間、行儀よくしていた。"
+        }
+      ],
+      "note": "名詞は behavior（ふるまい、行動）。behave oneself で「行儀よくする」。"
+    },
+    {
+      "id": "hs2:afford",
+      "headword": "afford",
+      "kind": "word",
+      "ipa": "/əˈfɔːrd/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を買う（する）余裕がある",
+          "example": "We can't afford to buy a new car right now.",
+          "exampleJa": "私たちには今、新しい車を買う余裕がない。"
+        }
+      ],
+      "note": "ふつう can / cannot afford 〜、can afford to do の形で使う。"
+    },
+    {
+      "id": "hs2:be-busy-doing",
+      "headword": "be busy doing",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜するのに忙しい",
+          "example": "My mother was busy preparing dinner when I came home.",
+          "exampleJa": "私が帰宅したとき、母は夕食の準備で忙しかった。"
+        }
+      ],
+      "note": "be busy with ＋名詞（〜で忙しい）の形もある。"
+    },
+    {
+      "id": "hs2:employ",
+      "headword": "employ",
+      "kind": "word",
+      "ipa": "/ɪmˈplɔɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を雇う",
+          "example": "The factory employs more than five hundred people from the local area.",
+          "exampleJa": "その工場は地元の人を500人以上雇っている。"
+        }
+      ],
+      "note": "employer（雇い主）、employee（従業員）、employment（雇用）。"
+    },
+    {
+      "id": "hs2:hire",
+      "headword": "hire",
+      "kind": "word",
+      "ipa": "/ˈhaɪər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を雇う",
+          "example": "The restaurant hired two new cooks to prepare for the busy season.",
+          "exampleJa": "そのレストランは忙しい時期に備えて、新しい料理人を2人雇った。"
+        }
+      ],
+      "note": "employ より口語的で、一時的に人を雇う場合にもよく使う。"
+    },
+    {
+      "id": "hs2:announce",
+      "headword": "announce",
+      "kind": "word",
+      "ipa": "/əˈnaʊns/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を発表する、知らせる",
+          "example": "The school announced that the sports festival would be held in October.",
+          "exampleJa": "学校は体育祭が10月に行われると発表した。"
+        }
+      ],
+      "note": "名詞は announcement（発表）。"
+    },
+    {
+      "id": "hs2:be-sure-to-do",
+      "headword": "be sure to do",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "必ず〜する",
+          "example": "Be sure to lock the door when you leave the house.",
+          "exampleJa": "家を出るときは必ずドアにかぎをかけてね。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "きっと〜する",
+          "example": "She has practiced so hard that she is sure to win the contest.",
+          "exampleJa": "彼女はとても熱心に練習してきたので、きっとコンテストで優勝する。"
+        }
+      ],
+      "note": "命令文の Be sure to do は「必ず〜しなさい」という念押しになる。"
+    },
+    {
+      "id": "hs2:active",
+      "headword": "active",
+      "kind": "word",
+      "ipa": "/ˈæktɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "活発な、活動的な",
+          "example": "My grandfather is over eighty, but he is still very active.",
+          "exampleJa": "祖父は80歳を超えているが、今でもとても活動的だ。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "積極的な",
+          "example": "She takes an active part in class discussions.",
+          "exampleJa": "彼女は授業の話し合いに積極的に参加している。"
+        }
+      ],
+      "note": "名詞は activity（活動）。"
+    },
+    {
+      "id": "hs2:pleased",
+      "headword": "pleased",
+      "kind": "word",
+      "ipa": "/pliːzd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "喜んで、満足して",
+          "example": "I was very pleased to hear that you passed the exam.",
+          "exampleJa": "あなたが試験に合格したと聞いて、とてもうれしかった。"
+        }
+      ],
+      "note": "be pleased to do（〜してうれしい）の形でもよく使う。"
+    },
+    {
+      "id": "hs2:deserve",
+      "headword": "deserve",
+      "kind": "word",
+      "ipa": "/dɪˈzɜːrv/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜に値する、〜を受けて当然だ",
+          "example": "You worked so hard this year that you deserve a long vacation.",
+          "exampleJa": "あなたは今年とてもよく働いたのだから、長い休暇をもらって当然だ。"
+        }
+      ],
+      "note": "進行形にはしない。deserve to do（〜して当然だ）の形もある。"
+    },
+    {
+      "id": "hs2:be-poor-at",
+      "headword": "be poor at",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜が苦手だ、下手だ",
+          "example": "I am poor at remembering people's names and faces.",
+          "exampleJa": "私は人の名前と顔を覚えるのが苦手だ。"
+        }
+      ],
+      "note": "反対は be good at（〜が得意だ）。"
+    },
+    {
+      "id": "hs2:eventually",
+      "headword": "eventually",
+      "kind": "word",
+      "ipa": "/ɪˈventʃuəli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "結局、最終的に",
+          "example": "We got lost several times, but we eventually found the hotel.",
+          "exampleJa": "私たちは何度か道に迷ったが、最終的にはホテルを見つけた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:nowadays",
+      "headword": "nowadays",
+      "kind": "word",
+      "ipa": "/ˈnaʊədeɪz/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "近ごろは、今日では",
+          "example": "Nowadays, most students use the internet to do their homework.",
+          "exampleJa": "近ごろは、ほとんどの生徒が宿題をするのにインターネットを使う。"
+        }
+      ],
+      "note": "過去と比べて言うときに使い、ふつう現在形の文で用いる。"
+    },
+    {
+      "id": "hs2:charge",
+      "headword": "charge",
+      "kind": "word",
+      "ipa": "/tʃɑːrdʒ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "料金",
+          "example": "There is no charge for children under six at this museum.",
+          "exampleJa": "この博物館では6歳未満の子どもは料金がかからない。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（料金）を請求する",
+          "example": "The hotel charged us ten dollars for parking.",
+          "exampleJa": "そのホテルは私たちに駐車料金として10ドルを請求した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を充電する",
+          "example": "I forgot to charge my phone last night, so the battery is low.",
+          "exampleJa": "昨夜スマホを充電し忘れたので、電池が残り少ない。"
+        }
+      ],
+      "note": "free of charge（無料で）、in charge of 〜（〜を担当して）も重要。"
+    },
+    {
+      "id": "hs2:be-fond-of",
+      "headword": "be fond of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜が好きだ",
+          "example": "My grandmother is fond of growing flowers in her garden.",
+          "exampleJa": "祖母は庭で花を育てるのが好きだ。"
+        }
+      ],
+      "note": "like よりやや改まった言い方。of の後ろは名詞か動名詞。"
+    },
+    {
+      "id": "hs2:concern",
+      "headword": "concern",
+      "kind": "word",
+      "ipa": "/kənˈsɜːrn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "心配、懸念",
+          "example": "There is growing concern about the effects of plastic waste on the sea.",
+          "exampleJa": "プラスチックごみが海に与える影響についての懸念が高まっている。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を心配させる",
+          "example": "What concerns me most is my grandfather's health.",
+          "exampleJa": "私が一番心配しているのは祖父の健康だ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜に関係する",
+          "example": "This problem concerns everyone who lives in this town.",
+          "exampleJa": "この問題はこの町に住むすべての人に関係している。"
+        }
+      ],
+      "note": "be concerned about 〜（〜を心配している）の形でよく使う。"
+    },
+    {
+      "id": "hs2:argue",
+      "headword": "argue",
+      "kind": "word",
+      "ipa": "/ˈɑːrɡjuː/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "口論する、言い争う",
+          "example": "My brothers often argue about which TV program to watch.",
+          "exampleJa": "兄たちはどのテレビ番組を見るかでよく言い争う。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜だと主張する",
+          "example": "Some scientists argue that the plan will not reduce pollution.",
+          "exampleJa": "その計画では汚染は減らないと主張する科学者もいる。"
+        }
+      ],
+      "note": "名詞は argument（口論、主張）。"
+    },
+    {
+      "id": "hs2:ignore",
+      "headword": "ignore",
+      "kind": "word",
+      "ipa": "/ɪɡˈnɔːr/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を無視する",
+          "example": "He ignored the warning sign and went into the dangerous area.",
+          "exampleJa": "彼は警告の標識を無視して、危険な区域に入っていった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:be-pleased-with",
+      "headword": "be pleased with",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜に満足している、〜が気に入っている",
+          "example": "The coach was pleased with the way the team played today.",
+          "exampleJa": "監督は今日のチームのプレーぶりに満足していた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:demand",
+      "headword": "demand",
+      "kind": "word",
+      "ipa": "/dɪˈmænd/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を要求する",
+          "example": "The customer demanded an explanation for the long delay.",
+          "exampleJa": "その客は長い遅れについて説明を要求した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "需要",
+          "example": "There is a great demand for electric cars these days.",
+          "exampleJa": "最近は電気自動車の需要が大きい。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "要求",
+          "example": "The company finally accepted the workers' demand for higher pay.",
+          "exampleJa": "会社はついに、賃上げを求める労働者の要求を受け入れた。"
+        }
+      ],
+      "note": "demand that S (should) do の形をとる。supply and demand（需要と供給）。"
+    },
+    {
+      "id": "hs2:concentrate",
+      "headword": "concentrate",
+      "kind": "word",
+      "ipa": "/ˈkɑːnsntreɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "集中する",
+          "example": "I can't concentrate on my homework with the TV on.",
+          "exampleJa": "テレビがついていると宿題に集中できない。"
+        }
+      ],
+      "note": "concentrate on 〜（〜に集中する）の形でよく使う。名詞は concentration。"
+    },
+    {
+      "id": "hs2:admit",
+      "headword": "admit",
+      "kind": "word",
+      "ipa": "/ədˈmɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を（事実だと）認める",
+          "example": "He finally admitted that he had broken the window.",
+          "exampleJa": "彼はついに、自分が窓を割ったことを認めた。"
+        }
+      ],
+      "note": "admit doing（〜したことを認める）。過去形・過去分詞は admitted。"
+    },
+    {
+      "id": "hs2:be-known-as",
+      "headword": "be known as",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜として知られている",
+          "example": "This town is known as the home of delicious green tea.",
+          "exampleJa": "この町はおいしい緑茶の産地として知られている。"
+        }
+      ],
+      "note": "be known for 〜（〜で知られている）、be known to 〜（〜に知られている）と区別する。"
+    },
+    {
+      "id": "hs2:apologize",
+      "headword": "apologize",
+      "kind": "word",
+      "ipa": "/əˈpɑːlədʒaɪz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "謝る、わびる",
+          "example": "She apologized to her teacher for being late for class.",
+          "exampleJa": "彼女は授業に遅れたことを先生に謝った。"
+        }
+      ],
+      "note": "apologize to ＋人 for ＋事柄 の形。名詞は apology（謝罪）。"
+    },
+    {
+      "id": "hs2:aim",
+      "headword": "aim",
+      "kind": "word",
+      "ipa": "/eɪm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "目的、目標",
+          "example": "The aim of this lesson is to improve your speaking skills.",
+          "exampleJa": "この授業の目的は、話す力を伸ばすことだ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "目指す、ねらう",
+          "example": "Our team is aiming to win the national tournament this year.",
+          "exampleJa": "私たちのチームは今年、全国大会での優勝を目指している。"
+        }
+      ],
+      "note": "aim to do（〜することを目指す）、aim at 〜（〜をねらう）。"
+    },
+    {
+      "id": "hs2:approach",
+      "headword": "approach",
+      "kind": "word",
+      "ipa": "/əˈproʊtʃ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜に近づく、近づく",
+          "example": "The train slowed down as it approached the station.",
+          "exampleJa": "列車は駅に近づくにつれて速度を落とした。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "取り組み方、方法",
+          "example": "We need a new approach to teaching English to young children.",
+          "exampleJa": "幼い子どもに英語を教えるための新しい方法が必要だ。"
+        }
+      ],
+      "note": "動詞「〜に近づく」は他動詞で、approach to the station とはしない。"
+    },
+    {
+      "id": "hs2:be-crowded-with",
+      "headword": "be crowded with",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜で混雑している",
+          "example": "The beach was crowded with families enjoying the summer holiday.",
+          "exampleJa": "その浜辺は夏休みを楽しむ家族連れで混雑していた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:display",
+      "headword": "display",
+      "kind": "word",
+      "ipa": "/dɪˈspleɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を展示する、陳列する",
+          "example": "The students' paintings are displayed on the wall of the hall.",
+          "exampleJa": "生徒たちの絵が講堂の壁に展示されている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "展示、陳列、飾り付け",
+          "example": "There is a beautiful display of flowers at the entrance.",
+          "exampleJa": "入口には美しい花の飾り付けがある。"
+        }
+      ],
+      "note": "on display（展示されて）の形も覚えておきたい。"
+    },
+    {
+      "id": "hs2:handle",
+      "headword": "handle",
+      "kind": "word",
+      "ipa": "/ˈhændl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を扱う、処理する",
+          "example": "She handled the difficult situation calmly and quickly.",
+          "exampleJa": "彼女はその難しい状況に落ち着いてすばやく対処した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜に手を触れる、〜を手で扱う",
+          "example": "Please handle these glasses carefully because they break easily.",
+          "exampleJa": "このグラスは割れやすいので、ていねいに扱ってください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "取っ手、柄",
+          "example": "The handle of this cup is too small for my fingers.",
+          "exampleJa": "このカップの取っ手は私の指には小さすぎる。"
+        }
+      ],
+      "note": "車の「ハンドル」は steering wheel と言う。"
+    },
+    {
+      "id": "hs2:donate",
+      "headword": "donate",
+      "kind": "word",
+      "ipa": "/ˈdoʊneɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を寄付する",
+          "example": "He donated his old books to the school library.",
+          "exampleJa": "彼は古い本を学校の図書館に寄付した。"
+        }
+      ],
+      "note": "名詞は donation（寄付）。"
+    },
+    {
+      "id": "hs2:be-married-to",
+      "headword": "be married to",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜と結婚している",
+          "example": "My aunt is married to a doctor who works in a small village.",
+          "exampleJa": "おばは小さな村で働く医者と結婚している。"
+        }
+      ],
+      "note": "前置詞は with ではなく to を使う。get married to 〜 は「〜と結婚する」。"
+    },
+    {
+      "id": "hs2:delay",
+      "headword": "delay",
+      "kind": "word",
+      "ipa": "/dɪˈleɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を遅らせる、延期する",
+          "example": "Our flight was delayed for two hours because of heavy snow.",
+          "exampleJa": "大雪のため、私たちの便は2時間遅れた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "遅れ、遅延",
+          "example": "We are sorry for the delay in answering your question.",
+          "exampleJa": "ご質問への回答が遅れて申し訳ありません。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:defend",
+      "headword": "defend",
+      "kind": "word",
+      "ipa": "/dɪˈfend/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を守る、防御する",
+          "example": "The soldiers fought bravely to defend their country against the enemy.",
+          "exampleJa": "兵士たちは敵から国を守るために勇敢に戦った。"
+        }
+      ],
+      "note": "名詞は defense（防御、守備）。defend A against / from B の形で使う。"
+    },
+    {
+      "id": "hs2:deaf",
+      "headword": "deaf",
+      "kind": "word",
+      "ipa": "/def/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "耳が聞こえない、耳が不自由な",
+          "example": "She learned sign language to talk with her deaf classmate.",
+          "exampleJa": "彼女は耳が聞こえないクラスメートと話すために手話を学んだ。"
+        }
+      ],
+      "note": "ea の発音は /e/。「ディーフ」ではなく「デフ」。"
+    },
+    {
+      "id": "hs2:lose-weight",
+      "headword": "lose weight",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "体重が減る、やせる",
+          "example": "My father started jogging every morning to lose weight.",
+          "exampleJa": "父はやせるために毎朝ジョギングを始めた。"
+        }
+      ],
+      "note": "反対は gain weight / put on weight（体重が増える）。"
+    },
+    {
+      "id": "hs2:bitter",
+      "headword": "bitter",
+      "kind": "word",
+      "ipa": "/ˈbɪtər/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "苦い",
+          "example": "This medicine tastes bitter, so I take it with a lot of water.",
+          "exampleJa": "この薬は苦いので、たくさんの水で飲む。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "つらい、苦々しい",
+          "example": "Losing the final game was a bitter experience for the whole team.",
+          "exampleJa": "決勝戦で負けたことは、チーム全員にとってつらい経験だった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:advertise",
+      "headword": "advertise",
+      "kind": "word",
+      "ipa": "/ˈædvərtaɪz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を宣伝する、広告する",
+          "example": "The company advertises its new products on TV and online.",
+          "exampleJa": "その会社は新製品をテレビとインターネットで宣伝している。"
+        }
+      ],
+      "note": "名詞は advertisement（広告）。"
+    },
+    {
+      "id": "hs2:recent",
+      "headword": "recent",
+      "kind": "word",
+      "ipa": "/ˈriːsnt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "最近の",
+          "example": "The number of foreign visitors has increased in recent years.",
+          "exampleJa": "近年、外国人訪問者の数が増えている。"
+        }
+      ],
+      "note": "副詞は recently（最近）。in recent years（近年）。"
+    },
+    {
+      "id": "hs2:make-a-noise",
+      "headword": "make a noise",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "音を立てる、騒ぐ",
+          "example": "Don't make a noise, or you will wake the baby.",
+          "exampleJa": "音を立てないで。さもないと赤ちゃんが起きてしまうよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:ugly",
+      "headword": "ugly",
+      "kind": "word",
+      "ipa": "/ˈʌɡli/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "醜い、見苦しい",
+          "example": "Many people think the new building is ugly, but I like it.",
+          "exampleJa": "多くの人はその新しい建物を見苦しいと思っているが、私は好きだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:silly",
+      "headword": "silly",
+      "kind": "word",
+      "ipa": "/ˈsɪli/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ばかげた、愚かな",
+          "example": "It was silly of me to go out without an umbrella.",
+          "exampleJa": "傘を持たずに出かけるなんて、私はばかだった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:admire",
+      "headword": "admire",
+      "kind": "word",
+      "ipa": "/ədˈmaɪər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を尊敬する、〜に感心する",
+          "example": "I admire her for never giving up even in difficult times.",
+          "exampleJa": "苦しいときでも決してあきらめない彼女を、私は尊敬している。"
+        }
+      ],
+      "note": "admire A for B（BのことでAを尊敬する）。"
+    },
+    {
+      "id": "hs2:make-a-decision",
+      "headword": "make a decision",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "決定する、決心する",
+          "example": "You should talk with your parents before you make a decision.",
+          "exampleJa": "決める前に両親と話したほうがいい。"
+        }
+      ],
+      "note": "decide とほぼ同じ意味。"
+    },
+    {
+      "id": "hs2:desire",
+      "headword": "desire",
+      "kind": "word",
+      "ipa": "/dɪˈzaɪər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "願望、欲求",
+          "example": "She has a strong desire to study medicine abroad.",
+          "exampleJa": "彼女には海外で医学を学びたいという強い願望がある。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を強く望む",
+          "example": "Everyone desires to live a happy and peaceful life.",
+          "exampleJa": "だれもが幸せで平和な生活を送ることを望んでいる。"
+        }
+      ],
+      "note": "動詞は want より改まった語。"
+    },
+    {
+      "id": "hs2:hardly",
+      "headword": "hardly",
+      "kind": "word",
+      "ipa": "/ˈhɑːrdli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "ほとんど〜ない",
+          "example": "I was so tired that I could hardly keep my eyes open.",
+          "exampleJa": "とても疲れていて、目を開けているのがやっとだった。"
+        }
+      ],
+      "note": "それ自体が否定の意味なので not と一緒には使わない。hard（熱心に）と混同しない。"
+    },
+    {
+      "id": "hs2:lately",
+      "headword": "lately",
+      "kind": "word",
+      "ipa": "/ˈleɪtli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "最近、このごろ",
+          "example": "I haven't seen him lately. Do you know how he is?",
+          "exampleJa": "最近彼に会っていない。彼がどうしているか知っている？"
+        }
+      ],
+      "note": "ふつう現在完了形の文で使う。late（遅く）と混同しない。"
+    },
+    {
+      "id": "hs2:take-away",
+      "headword": "take away",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜を持ち去る、片付ける",
+          "example": "The waiter took away our plates as soon as we finished eating.",
+          "exampleJa": "私たちが食べ終わるとすぐに、ウェイターが皿を下げた。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "〜を取り上げる、奪う",
+          "example": "The teacher took away the boy's comic book during class.",
+          "exampleJa": "先生は授業中にその男の子のマンガを取り上げた。"
+        }
+      ],
+      "note": "目的語が代名詞のときは take it away の語順になる。"
+    },
+    {
+      "id": "hs2:comment",
+      "headword": "comment",
+      "kind": "word",
+      "ipa": "/ˈkɑːment/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "意見、論評、コメント",
+          "example": "The teacher wrote some helpful comments on my essay.",
+          "exampleJa": "先生は私の作文に役立つコメントをいくつか書いてくれた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "意見を述べる、論評する",
+          "example": "The mayor refused to comment on the accident.",
+          "exampleJa": "市長はその事故について意見を述べるのを拒んだ。"
+        }
+      ],
+      "note": "comment on 〜（〜について意見を述べる）。"
+    },
+    {
+      "id": "hs2:lively",
+      "headword": "lively",
+      "kind": "word",
+      "ipa": "/ˈlaɪvli/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "元気な、活発な、にぎやかな",
+          "example": "We had a lively discussion about the future of our town.",
+          "exampleJa": "私たちは町の将来について活発な話し合いをした。"
+        }
+      ],
+      "note": "-ly で終わるが形容詞。発音は「ライヴリ」。"
+    },
+    {
+      "id": "hs2:appeal",
+      "headword": "appeal",
+      "kind": "word",
+      "ipa": "/əˈpiːl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（人の心に）訴える、魅力がある",
+          "example": "This kind of music appeals to young people around the world.",
+          "exampleJa": "この種の音楽は世界中の若者の心をつかんでいる。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（助けなどを）求める、訴える",
+          "example": "The city appealed to the public for help after the flood.",
+          "exampleJa": "洪水の後、市は市民に支援を求めた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "魅力",
+          "example": "Old towns like this have a special appeal for tourists.",
+          "exampleJa": "このような古い町には、観光客を引きつける特別な魅力がある。"
+        }
+      ],
+      "note": "appeal to ＋人（人の心に訴える）、appeal for 〜（〜を求める）。"
+    },
+    {
+      "id": "hs2:take-turns",
+      "headword": "take turns",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "交代でする",
+          "example": "We took turns driving during the long trip to the mountains.",
+          "exampleJa": "山までの長い旅の間、私たちは交代で運転した。"
+        }
+      ],
+      "note": "take turns doing / take turns to do（交代で〜する）。"
+    },
+    {
+      "id": "hs2:contact",
+      "headword": "contact",
+      "kind": "word",
+      "ipa": "/ˈkɑːntækt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜に連絡する",
+          "example": "Please contact me by email if you have any questions.",
+          "exampleJa": "何か質問があれば、メールで私に連絡してください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "連絡、接触",
+          "example": "I still keep in contact with my friends from elementary school.",
+          "exampleJa": "私は今でも小学校のときの友達と連絡を取り合っている。"
+        }
+      ],
+      "note": "動詞は他動詞で、contact with / to 人 とはしない。"
+    },
+    {
+      "id": "hs2:mostly",
+      "headword": "mostly",
+      "kind": "word",
+      "ipa": "/ˈmoʊstli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "主に、たいてい",
+          "example": "The people who come to this cafe are mostly college students.",
+          "exampleJa": "このカフェに来る人は主に大学生だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:bother",
+      "headword": "bother",
+      "kind": "word",
+      "ipa": "/ˈbɑːðər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を悩ませる、〜に迷惑をかける",
+          "example": "I'm sorry to bother you, but could you help me with this?",
+          "exampleJa": "おじゃましてすみませんが、これを手伝っていただけますか。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "わざわざ〜する",
+          "example": "He didn't even bother to tell me that he would be late.",
+          "exampleJa": "彼は遅れることを私に知らせようとさえしなかった。"
+        }
+      ],
+      "note": "bother to do は主に否定文で使う。"
+    },
+    {
+      "id": "hs2:turn-around",
+      "headword": "turn around",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "振り向く、向きを変える",
+          "example": "I turned around when I heard someone calling my name.",
+          "exampleJa": "だれかが私の名前を呼ぶのが聞こえて、私は振り向いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:unfortunately",
+      "headword": "unfortunately",
+      "kind": "word",
+      "ipa": "/ʌnˈfɔːrtʃənətli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "残念ながら、不運にも",
+          "example": "Unfortunately, the concert was canceled because of the typhoon.",
+          "exampleJa": "残念ながら、そのコンサートは台風のために中止になった。"
+        }
+      ],
+      "note": "反対は fortunately（幸運にも）。"
+    },
+    {
+      "id": "hs2:debate",
+      "headword": "debate",
+      "kind": "word",
+      "ipa": "/dɪˈbeɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "討論、議論",
+          "example": "There was a heated debate about whether to build a new stadium.",
+          "exampleJa": "新しいスタジアムを建設するかどうかについて、激しい議論があった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を討論する",
+          "example": "The students debated the question of school uniforms in class.",
+          "exampleJa": "生徒たちは授業で制服の問題について討論した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:insist",
+      "headword": "insist",
+      "kind": "word",
+      "ipa": "/ɪnˈsɪst/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "強く主張する、言い張る",
+          "example": "He insisted that he had never seen the man before.",
+          "exampleJa": "彼はその男に以前会ったことは一度もないと言い張った。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "強く要求する",
+          "example": "The doctor insisted that I stay in bed for a few more days.",
+          "exampleJa": "医者は私に、あと数日は寝ているようにと強く求めた。"
+        }
+      ],
+      "note": "insist on doing（〜すると言ってきかない）、insist that S (should) do（〜するよう強く求める）。"
+    },
+    {
+      "id": "hs2:go-ahead",
+      "headword": "go ahead",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（話・行動を）進める、どうぞ",
+          "example": "\"May I ask you a question?\" \"Sure, go ahead.\"",
+          "exampleJa": "「質問してもいいですか」「もちろん、どうぞ」"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "先に行く",
+          "example": "You can go ahead, and I will catch up with you later.",
+          "exampleJa": "先に行っていいよ。後で追いつくから。"
+        }
+      ],
+      "note": "go ahead with 〜（〜を進める）。"
+    },
+    {
+      "id": "hs2:blame",
+      "headword": "blame",
+      "kind": "word",
+      "ipa": "/bleɪm/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を責める、〜のせいにする",
+          "example": "You should not blame other people for your own mistakes.",
+          "exampleJa": "自分のミスを他人のせいにするべきではない。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "責任、非難",
+          "example": "The captain took the blame for losing the game.",
+          "exampleJa": "キャプテンは試合に負けた責任を引き受けた。"
+        }
+      ],
+      "note": "blame A for B（BをAのせいにする）。be to blame（責任がある）。"
+    },
+    {
+      "id": "hs2:stupid",
+      "headword": "stupid",
+      "kind": "word",
+      "ipa": "/ˈstuːpɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ばかな、愚かな",
+          "example": "It was stupid of me to believe such an unlikely story.",
+          "exampleJa": "そんなありそうもない話を信じるなんて、私はばかだった。"
+        }
+      ],
+      "note": "人に向かって使うと強い悪口になるので注意。"
+    },
+    {
+      "id": "hs2:blind",
+      "headword": "blind",
+      "kind": "word",
+      "ipa": "/blaɪnd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "目が見えない、目の不自由な",
+          "example": "This dog is trained to help blind people walk safely.",
+          "exampleJa": "この犬は、目の見えない人が安全に歩くのを助けるように訓練されている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:graduate-from",
+      "headword": "graduate from",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜を卒業する",
+          "example": "My sister graduated from high school three years ago.",
+          "exampleJa": "姉は3年前に高校を卒業した。"
+        }
+      ],
+      "note": "graduate の発音は /ˈɡrædʒueɪt/。from を落とさないこと。"
+    },
+    {
+      "id": "hs2:connect",
+      "headword": "connect",
+      "kind": "word",
+      "ipa": "/kəˈnekt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をつなぐ、接続する",
+          "example": "A long bridge connects the island with the mainland.",
+          "exampleJa": "長い橋がその島と本土をつないでいる。"
+        }
+      ],
+      "note": "connect A with / to B（AをBとつなぐ）。名詞は connection。"
+    },
+    {
+      "id": "hs2:indeed",
+      "headword": "indeed",
+      "kind": "word",
+      "ipa": "/ɪnˈdiːd/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "実に、本当に",
+          "example": "Thank you very much indeed for all your help.",
+          "exampleJa": "いろいろと助けていただき、本当にありがとうございます。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "確かに、実際",
+          "example": "It is indeed a difficult problem, but we can solve it together.",
+          "exampleJa": "確かに難しい問題だが、私たちは協力して解決できる。"
+        }
+      ],
+      "note": "very ＋形容詞・副詞の後ろに置いて、さらに意味を強めることもある。"
+    },
+    {
+      "id": "hs2:pale",
+      "headword": "pale",
+      "kind": "word",
+      "ipa": "/peɪl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（顔色が）青白い",
+          "example": "You look pale. Are you feeling all right?",
+          "exampleJa": "顔色が悪いよ。気分は大丈夫？"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（色が）薄い、淡い",
+          "example": "She was wearing a pale blue dress at the party.",
+          "exampleJa": "彼女はパーティーで淡い青のドレスを着ていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:believe-in",
+      "headword": "believe in",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜の存在を信じる",
+          "example": "Do you believe in life on other planets?",
+          "exampleJa": "あなたはほかの惑星に生命が存在すると信じますか。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "〜を信頼する、〜の価値を信じる",
+          "example": "My coach always believed in me, even when I kept losing.",
+          "exampleJa": "私が負け続けていたときでさえ、コーチはいつも私を信じてくれた。"
+        }
+      ],
+      "note": "believe 〜 は「〜（の言うこと）を信じる」で、believe in とは意味が違う。"
+    },
+    {
+      "id": "hs2:confuse",
+      "headword": "confuse",
+      "kind": "word",
+      "ipa": "/kənˈfjuːz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を混乱させる、困惑させる",
+          "example": "His long and complicated explanation confused the students.",
+          "exampleJa": "彼の長くて複雑な説明は生徒たちを混乱させた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を混同する",
+          "example": "People often confuse me with my twin sister.",
+          "exampleJa": "人はよく私をふたごの姉と間違える。"
+        }
+      ],
+      "note": "confuse A with B（AをBと混同する）。名詞は confusion。"
+    },
+    {
+      "id": "hs2:inform",
+      "headword": "inform",
+      "kind": "word",
+      "ipa": "/ɪnˈfɔːrm/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜に知らせる",
+          "example": "Please inform us of any change in your address.",
+          "exampleJa": "住所に変更があれば、私たちにお知らせください。"
+        }
+      ],
+      "note": "inform A of B / inform A that 〜（AにBを知らせる）。tell より改まった語。"
+    },
+    {
+      "id": "hs2:expand",
+      "headword": "expand",
+      "kind": "word",
+      "ipa": "/ɪkˈspænd/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "広がる、拡大する",
+          "example": "The city has expanded rapidly over the last twenty years.",
+          "exampleJa": "その都市はこの20年で急速に拡大した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を広げる、拡大する",
+          "example": "The company plans to expand its business into Asia.",
+          "exampleJa": "その会社はアジアに事業を拡大する計画だ。"
+        }
+      ],
+      "note": "名詞は expansion（拡大）。"
+    },
+    {
+      "id": "hs2:dream-of",
+      "headword": "dream of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜を夢見る",
+          "example": "She has dreamed of becoming a pilot since she was a child.",
+          "exampleJa": "彼女は子どものころからパイロットになることを夢見てきた。"
+        }
+      ],
+      "note": "of の後ろは名詞か動名詞。dream about とも言う。"
+    },
+    {
+      "id": "hs2:deal",
+      "headword": "deal",
+      "kind": "word",
+      "ipa": "/diːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "取引、契約",
+          "example": "The two companies made a deal to work together.",
+          "exampleJa": "その2社は協力するという取引を結んだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（a great deal で）たくさん、多量",
+          "example": "She has spent a great deal of time studying Japanese history.",
+          "exampleJa": "彼女は日本史の勉強にたくさんの時間を費やしてきた。"
+        }
+      ],
+      "note": "動詞としては deal with 〜（〜に対処する）の形でよく使う。過去形・過去分詞は dealt /delt/。"
+    },
+    {
+      "id": "hs2:awful",
+      "headword": "awful",
+      "kind": "word",
+      "ipa": "/ˈɔːfl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ひどい、とても悪い",
+          "example": "The weather was awful during our trip, so we stayed in the hotel.",
+          "exampleJa": "旅行中は天気がひどかったので、私たちはホテルにいた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:deny",
+      "headword": "deny",
+      "kind": "word",
+      "ipa": "/dɪˈnaɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を否定する",
+          "example": "The boy denied breaking the vase in the living room.",
+          "exampleJa": "その男の子は居間の花びんを割ったことを否定した。"
+        }
+      ],
+      "note": "deny doing（〜したことを否定する）。deny to do とはしない。"
+    },
+    {
+      "id": "hs2:at-the-age-of",
+      "headword": "at the age of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "前置詞句",
+          "meaning": "〜歳のときに",
+          "example": "She started learning the violin at the age of five.",
+          "exampleJa": "彼女は5歳のときにバイオリンを習い始めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:focus",
+      "headword": "focus",
+      "kind": "word",
+      "ipa": "/ˈfoʊkəs/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "集中する、焦点を当てる",
+          "example": "Today's lesson will focus on how to write a good essay.",
+          "exampleJa": "今日の授業は、よい作文の書き方に焦点を当てる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "焦点、中心",
+          "example": "The main focus of the meeting was the safety of the students.",
+          "exampleJa": "その会議の主な焦点は生徒の安全だった。"
+        }
+      ],
+      "note": "focus on 〜（〜に集中する、〜に焦点を当てる）。"
+    },
+    {
+      "id": "hs2:complain",
+      "headword": "complain",
+      "kind": "word",
+      "ipa": "/kəmˈpleɪn/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "不満を言う、苦情を言う",
+          "example": "The guests complained about the noise from the next room.",
+          "exampleJa": "客たちは隣の部屋からの騒音について苦情を言った。"
+        }
+      ],
+      "note": "complain about / of 〜（〜について不満を言う）。名詞は complaint。"
+    },
+    {
+      "id": "hs2:direct",
+      "headword": "direct",
+      "kind": "word",
+      "ipa": "/dəˈrekt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "直接の、まっすぐな",
+          "example": "Is there a direct flight from here to London?",
+          "exampleJa": "ここからロンドンへの直行便はありますか。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を監督する、指揮する",
+          "example": "She directed a movie about the lives of young farmers.",
+          "exampleJa": "彼女は若い農家の人たちの生活を描いた映画を監督した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜に道を教える",
+          "example": "Could you direct me to the nearest post office?",
+          "exampleJa": "一番近い郵便局への道を教えていただけますか。"
+        }
+      ],
+      "note": "/daɪˈrekt/ とも発音する。副詞は directly（直接に）。"
+    },
+    {
+      "id": "hs2:at-the-moment",
+      "headword": "at the moment",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "今のところ、ちょうど今",
+          "example": "I'm afraid he is busy at the moment. Can he call you back?",
+          "exampleJa": "あいにく彼は今、手が離せません。折り返し電話させましょうか。"
+        }
+      ],
+      "note": "ふつう現在形・現在進行形の文で使う。"
+    },
+    {
+      "id": "hs2:apply",
+      "headword": "apply",
+      "kind": "word",
+      "ipa": "/əˈplaɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "申し込む、出願する",
+          "example": "I am going to apply for a part-time job at the bookstore.",
+          "exampleJa": "私はその書店のアルバイトに応募するつもりだ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "当てはまる",
+          "example": "This rule applies to all students in the school.",
+          "exampleJa": "この規則は学校の全生徒に当てはまる。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を応用する、適用する",
+          "example": "You can apply what you learned in class to real life.",
+          "exampleJa": "授業で学んだことを実生活に応用することができる。"
+        }
+      ],
+      "note": "apply for 〜（〜に申し込む）、apply to 〜（〜に当てはまる）。名詞は application。"
+    },
+    {
+      "id": "hs2:annoy",
+      "headword": "annoy",
+      "kind": "word",
+      "ipa": "/əˈnɔɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をいらいらさせる、悩ませる",
+          "example": "It annoys me when people talk loudly on the train.",
+          "exampleJa": "電車の中で大声で話す人がいると、私はいらいらする。"
+        }
+      ],
+      "note": "annoying（いらいらさせる）、annoyed（いらいらした）。"
+    },
+    {
+      "id": "hs2:amaze",
+      "headword": "amaze",
+      "kind": "word",
+      "ipa": "/əˈmeɪz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をとても驚かせる",
+          "example": "The magician amazed the children with his card tricks.",
+          "exampleJa": "そのマジシャンはトランプの手品で子どもたちをとても驚かせた。"
+        }
+      ],
+      "note": "amazing（驚くべき）、amazed（驚いた）。"
+    },
+    {
+      "id": "hs2:in-line",
+      "headword": "in line",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "列になって、並んで",
+          "example": "We waited in line for an hour to buy tickets.",
+          "exampleJa": "私たちはチケットを買うために1時間並んで待った。"
+        }
+      ],
+      "note": "stand in line / wait in line（列に並ぶ、並んで待つ）。"
+    },
+    {
+      "id": "hs2:arrange",
+      "headword": "arrange",
+      "kind": "word",
+      "ipa": "/əˈreɪndʒ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を手配する、取り決める",
+          "example": "I arranged a meeting with my teacher to talk about my future.",
+          "exampleJa": "私は進路について話すために、先生との面談を取り決めた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を並べる、配置する",
+          "example": "She arranged the books on the shelf by size.",
+          "exampleJa": "彼女は棚の本を大きさ順に並べた。"
+        }
+      ],
+      "note": "名詞は arrangement（手配、配置）。"
+    },
+    {
+      "id": "hs2:harm",
+      "headword": "harm",
+      "kind": "word",
+      "ipa": "/hɑːrm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "害、損害",
+          "example": "Too much sunlight can do harm to your skin.",
+          "exampleJa": "日光を浴びすぎると肌に害を与えることがある。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を害する、傷つける",
+          "example": "These chemicals may harm the fish living in the river.",
+          "exampleJa": "これらの化学物質は川にすむ魚に害を与えるかもしれない。"
+        }
+      ],
+      "note": "do harm to 〜（〜に害を与える）。形容詞は harmful（有害な）。"
+    },
+    {
+      "id": "hs2:decorate",
+      "headword": "decorate",
+      "kind": "word",
+      "ipa": "/ˈdekəreɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を飾る",
+          "example": "We decorated the classroom with paper flowers for the school festival.",
+          "exampleJa": "私たちは文化祭のために教室を紙の花で飾った。"
+        }
+      ],
+      "note": "decorate A with B（AをBで飾る）。名詞は decoration。"
+    },
+    {
+      "id": "hs2:once-upon-a-time",
+      "headword": "once upon a time",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "昔々",
+          "example": "Once upon a time, there lived a kind old man in a small village.",
+          "exampleJa": "昔々、ある小さな村に親切なおじいさんが住んでいました。"
+        }
+      ],
+      "note": "昔話の始まりの決まり文句。"
+    },
+    {
+      "id": "hs2:gain",
+      "headword": "gain",
+      "kind": "word",
+      "ipa": "/ɡeɪn/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を得る、手に入れる",
+          "example": "You can gain a lot of experience by working as a volunteer.",
+          "exampleJa": "ボランティアとして働くことで、多くの経験を得ることができる。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を増す、増やす",
+          "example": "The train gained speed as it left the station.",
+          "exampleJa": "列車は駅を出ると速度を上げた。"
+        }
+      ],
+      "note": "gain weight（体重が増える）。"
+    },
+    {
+      "id": "hs2:explore",
+      "headword": "explore",
+      "kind": "word",
+      "ipa": "/ɪkˈsplɔːr/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を探検する、見て回る",
+          "example": "We spent the whole day exploring the old part of the city.",
+          "exampleJa": "私たちは一日中、その都市の旧市街を見て回った。"
+        }
+      ],
+      "note": "名詞は exploration（探検）、explorer（探検家）。"
+    },
+    {
+      "id": "hs2:examine",
+      "headword": "examine",
+      "kind": "word",
+      "ipa": "/ɪɡˈzæmɪn/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を調べる、検査する",
+          "example": "The police examined the room carefully for evidence.",
+          "exampleJa": "警察は証拠を求めてその部屋を注意深く調べた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を診察する",
+          "example": "The doctor examined my throat and gave me some medicine.",
+          "exampleJa": "医者は私ののどを診察して、薬を出してくれた。"
+        }
+      ],
+      "note": "名詞は examination（検査、試験）。"
+    },
+    {
+      "id": "hs2:upside-down",
+      "headword": "upside down",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "逆さまに、ひっくり返って",
+          "example": "He hung the picture upside down by mistake.",
+          "exampleJa": "彼は間違えてその絵を逆さまに掛けてしまった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:breathe",
+      "headword": "breathe",
+      "kind": "word",
+      "ipa": "/briːð/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "呼吸する、息をする",
+          "example": "It is hard to breathe at the top of such a high mountain.",
+          "exampleJa": "そんなに高い山の頂上では、呼吸をするのが苦しい。"
+        }
+      ],
+      "note": "名詞は breath /breθ/（息）。つづりと発音の違いに注意。"
+    },
+    {
+      "id": "hs2:cancel",
+      "headword": "cancel",
+      "kind": "word",
+      "ipa": "/ˈkænsl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を中止する、取り消す",
+          "example": "We had to cancel the picnic because it rained all day.",
+          "exampleJa": "一日中雨が降ったので、私たちはピクニックを中止しなければならなかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:divide",
+      "headword": "divide",
+      "kind": "word",
+      "ipa": "/dɪˈvaɪd/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を分ける、分割する",
+          "example": "The teacher divided the class into four groups for the activity.",
+          "exampleJa": "先生はその活動のために、クラスを4つのグループに分けた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（数）を割る",
+          "example": "If you divide twenty by four, you get five.",
+          "exampleJa": "20を4で割ると5になる。"
+        }
+      ],
+      "note": "divide A into B（AをBに分ける）。名詞は division。"
+    },
+    {
+      "id": "hs2:side-by-side",
+      "headword": "side by side",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "並んで、隣り合って",
+          "example": "The two old friends walked side by side along the river.",
+          "exampleJa": "2人の旧友は川沿いを並んで歩いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs2:attempt",
+      "headword": "attempt",
+      "kind": "word",
+      "ipa": "/əˈtempt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "試み、企て",
+          "example": "She passed the driving test on her second attempt.",
+          "exampleJa": "彼女は2回目の挑戦で運転免許の試験に合格した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を試みる",
+          "example": "The climbers attempted to reach the top before sunset.",
+          "exampleJa": "登山者たちは日没前に頂上に着こうと試みた。"
+        }
+      ],
+      "note": "attempt to do（〜しようと試みる）。try より改まった語。"
+    },
+    {
+      "id": "hs2:appreciate",
+      "headword": "appreciate",
+      "kind": "word",
+      "ipa": "/əˈpriːʃieɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜に感謝する、〜をありがたく思う",
+          "example": "I really appreciate your kindness during my stay here.",
+          "exampleJa": "滞在中のご親切に心から感謝しています。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜の良さが分かる、〜を正しく評価する",
+          "example": "You need some knowledge of history to appreciate this painting.",
+          "exampleJa": "この絵の良さを理解するには、歴史の知識がいくらか必要だ。"
+        }
+      ],
+      "note": "「感謝する」の目的語は人ではなく、行為や物事。"
+    },
+    {
+      "id": "hs2:claim",
+      "headword": "claim",
+      "kind": "word",
+      "ipa": "/kleɪm/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜だと主張する",
+          "example": "He claims that he saw a strange light in the sky last night.",
+          "exampleJa": "彼は昨夜、空に奇妙な光を見たと主張している。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "主張",
+          "example": "Nobody believed her claim that she had finished the work alone.",
+          "exampleJa": "1人でその仕事を終えたという彼女の主張を、だれも信じなかった。"
+        }
+      ],
+      "note": "日本語の「クレーム（苦情）」は complaint と言う。"
+    },
+    {
+      "id": "hs2:not-always",
+      "headword": "not always",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "いつも〜とは限らない",
+          "example": "Expensive things are not always better than cheap ones.",
+          "exampleJa": "高い物が安い物よりいつも良いとは限らない。"
+        }
+      ],
+      "note": "部分否定を表す。not と always が離れることもある。"
+    }
+  ]
+}
