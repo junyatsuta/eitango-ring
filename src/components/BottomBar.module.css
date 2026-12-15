@@ -1,8 +1,7 @@
 .bar {
-  position: fixed;
-  left: 0;
-  right: 0;
-  bottom: 0;
+  /* 画面全体はスクロールしない構成（Page の footer）なので、常に画面の一番下に留まる */
+  flex: none;
+  position: relative;
   z-index: 10;
   padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
   padding-left: calc(16px + env(safe-area-inset-left));
@@ -35,10 +34,12 @@
   -webkit-tap-highlight-color: transparent;
 }
 
-.primary:hover {
-  background: var(--accent-dark);
+@media (hover: hover) {
+  .primary:hover {
+    background: var(--accent-dark);
+  }
 }
 
 .primary:active {
-  background: var(--accent-dark);
+  background: #732609;
 }

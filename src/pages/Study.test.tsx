@@ -1,7 +1,7 @@
 import { act, screen, waitFor, within } from '@testing-library/react';
 import { vi } from 'vitest';
 import { LOCAL_PROGRESS_KEY } from '../lib/progress/LocalProgressStore';
-import { loadLap, setShuffle } from '../lib/session';
+import { loadLap, saveLap, setShuffle } from '../lib/session';
 import { installData, makeRing, renderApp } from '../test/helpers';
 import { UNDO_MS } from './Study';
 
@@ -216,6 +216,31 @@ describe('学習画面: 途中から再開', () => {
   });
 });
 
+describe('学習画面: あやしいだけで回す（途中再開）', () => {
+  it('途中で抜けたあとに印を外した単語は、続きから再開しても出ない', async () => {
+    localStorage.setItem(
+      LOCAL_PROGRESS_KEY,
+      JSON.stringify({
+        removed: [],
+        flagged: [
+          { wordId: 'hs1:cat', levelId: 'hs1', ring: 1, flaggedAt: '2026-01-01T00:00:00Z' },
+        ],
+      }),
+    );
+    // apple → book → cat の順で回していて、book まで進んだところで抜け、その後 book の印を外した状態
+    saveLap('hs1', 1, 'flagged', {
+      order: ['hs1:apple', 'hs1:book', 'hs1:cat'],
+      index: 1,
+      removed: [],
+      flagged: [],
+    });
+    const { user } = await openRing(`${RING1}?mode=flagged`);
+    expect(primary()).toHaveTextContent('続きから');
+    await user.click(primary());
+    expect(headword()).toBe('cat');
+  });
+});
+
 describe('学習画面: シャッフル', () => {
   const big = makeRing(
     'hs1',
@@ -250,6 +275,21 @@ describe('学習画面: シャッフル', () => {
     const byId = new Map(big.words.map((w) => [w.id, w.headword]));
     expect(seen).toEqual(order.map((id) => byId.get(id)));
     expect(screen.getByText('一周しました')).toBeInTheDocument();
+  });
+
+  it('1語目のまま抜けても、開き直したときに順番が変わらない', async () => {
+    installData([big]);
+    setShuffle(true);
+    const first = await openRing();
+    const order = loadLap('hs1', 1, 'all')!.order;
+    const head = headword();
+    first.unmount();
+    for (let i = 0; i < 3; i++) {
+      const again = await openRing();
+      expect(headword()).toBe(head);
+      expect(loadLap('hs1', 1, 'all')!.order).toEqual(order);
+      again.unmount();
+    }
   });
 
   it('OFF ならデータの並び順', async () => {
@@ -346,6 +386,30 @@ describe('学習画面: キーボード操作', () => {
     expect(screen.queryByTestId('answer')).not.toBeInTheDocument();
   });
 
+  it('マウスで「あやしい」を押した直後でも、Space は主ボタン（答え）として働く', async () => {
+    const { user } = await openRing();
+    const toggle = screen.getByRole('button', { name: /あやしい/ });
+    await user.click(toggle); // フォーカスが「あやしい」に残る
+    expect(toggle).toHaveFocus();
+    await user.keyboard(' ');
+    expect(screen.getByTestId('answer')).toBeInTheDocument();
+    expect(toggle).toHaveAttribute('aria-pressed', 'true'); // 印は切り替わらない
+    await user.keyboard('{Enter}');
+    expect(headword()).toBe('book');
+  });
+
+  it('Tab キーで移動したボタンでは、Space はそのボタンを押す（キーボードだけでも全操作できる）', async () => {
+    const { user } = await openRing();
+    await user.tab();
+    await user.tab();
+    await user.tab();
+    const toggle = screen.getByRole('button', { name: /あやしい/ });
+    expect(toggle).toHaveFocus();
+    await user.keyboard(' ');
+    expect(toggle).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.queryByTestId('answer')).not.toBeInTheDocument();
+  });
+
   it('終了画面でも Space は「次へ」（リング選択に戻る）', async () => {
     const { user } = await openRing();
     await user.keyboard('      '); // 3語 × (答え → 次へ)
@@ -369,6 +433,8 @@ describe('学習画面: キーボード操作', () => {
     vi.stubGlobal('speechSynthesis', {
       speak: speakMock,
       cancel: cancelMock,
+      speaking: true,
+      pending: false,
       getVoices: () => [],
     });
     vi.stubGlobal(

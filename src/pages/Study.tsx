@@ -10,7 +10,7 @@ import { remaining } from '../lib/counts';
 import { isFinished, seekIndex, startLap, type LapMode, type LapState } from '../lib/lap';
 import { useProgress } from '../lib/progress/ProgressContext';
 import { clearLap, getShuffle, loadLap, saveLap } from '../lib/session';
-import { canSpeak, speak } from '../lib/speech';
+import { canSpeak, speak, stopSpeaking } from '../lib/speech';
 import { loadIndex, loadRing, ringLabel, useLoaded } from '../lib/words';
 import type { LevelIndex, RingIndex, WordRef } from '../types';
 import styles from './Study.module.css';
@@ -77,17 +77,24 @@ function StudySession({
       shuffle: getShuffle(),
     });
 
+  // 途中から再開するときに出せる単語。「あやしいだけ」では、その後に印を外した単語は出さない
+  const isResumable = (id: string) => isAvailable(id) && (mode !== 'flagged' || flaggedIds.has(id));
+
   const [session, setSession] = useState<Session>(() => {
     const saved = loadLap(levelId, ringNo, mode);
-    // 途中まで進んでいて、まだ出せる単語が残っていれば「続きから / 最初から」を選ぶ
-    if (
-      saved &&
-      saved.index > 0 &&
-      seekIndex(saved, saved.index, isAvailable) < saved.order.length
-    ) {
-      return { lap: saved, phase: 'prompt' };
+    const fresh = freshLap();
+    if (saved) {
+      // 途中まで進んでいて、まだ出せる単語が残っていれば「続きから / 最初から」を選ぶ
+      if (saved.index > 0 && seekIndex(saved, saved.index, isResumable) < saved.order.length) {
+        return { lap: saved, phase: 'prompt' };
+      }
+      // 1語目のまま抜けた場合は、同じ周として同じ順番（シャッフル後の順番）を保つ
+      const sameWords =
+        saved.order.length === fresh.order.length &&
+        new Set([...saved.order, ...fresh.order]).size === fresh.order.length;
+      if (saved.index === 0 && sameWords) return { lap: saved, phase: 'question' };
     }
-    return { lap: freshLap(), phase: 'question' };
+    return { lap: fresh, phase: 'question' };
   });
   const [undo, setUndo] = useState<Undo | null>(null);
   const { lap, phase } = session;
@@ -105,6 +112,10 @@ function StudySession({
   }, [undo]);
 
   const word = phase === 'prompt' ? undefined : wordsById.get(lap.order[lap.index] ?? '');
+  const wordId = word?.id;
+
+  // 次の単語へ進んだとき・画面を離れたときは読み上げを止める
+  useEffect(() => stopSpeaking, [wordId]);
   const finished = phase !== 'prompt' && !word;
   const total = lap.order.length;
   const removedInRing = progress.removed.filter(
@@ -117,10 +128,11 @@ function StudySession({
 
   const primary = () => {
     if (phase === 'prompt') {
-      const index = seekIndex(lap, lap.index, isAvailable);
+      const index = seekIndex(lap, lap.index, isResumable);
       setSession({ lap: { ...lap, index }, phase: 'question' });
     } else if (finished) {
-      navigate(backTo);
+      // 戻るボタンで終了画面に戻って新しい周が始まらないよう、履歴を置き換える
+      navigate(backTo, { replace: true });
     } else if (phase === 'question') {
       setSession({ lap, phase: 'answer' });
     } else {

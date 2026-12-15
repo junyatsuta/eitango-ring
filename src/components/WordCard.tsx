@@ -33,7 +33,9 @@ export default function WordCard({
               ★
             </span>
           )}
-          <span data-testid="headword">{word.headword}</span>
+          <span data-testid="headword" aria-live="polite">
+            {word.headword}
+          </span>
         </p>
         <div className={styles.tools}>
           {onToggleFlag && (

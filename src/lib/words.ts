@@ -64,14 +64,13 @@ export type RingKey = { levelId: string; ring: number };
 export function loadWordMap(keys: readonly RingKey[]): Promise<Map<string, Word>> {
   const paths = [...new Set(keys.map((k) => ringPath(k.levelId, k.ring)))].sort();
   return cached(`map:${paths.join('|')}`, async () => {
-    const map = new Map<string, Word>();
-    // 取得できなかったリングがあっても、取得できた分は表示する
-    const results = await Promise.allSettled(
+    // 1つでも取得できなければ失敗として扱う（ErrorBoundary の「もう一度読み込む」で取り直す）。
+    // 一部だけで続けると、抜き打ちチェックの単語が黙って抜け落ちてしまう
+    const rings = await Promise.all(
       paths.map((path) => cached(path, () => fetchJson<RingData>(path))),
     );
-    for (const r of results) {
-      if (r.status === 'fulfilled') for (const w of r.value.words) map.set(w.id, w);
-    }
+    const map = new Map<string, Word>();
+    for (const ring of rings) for (const w of ring.words) map.set(w.id, w);
     return map;
   });
 }

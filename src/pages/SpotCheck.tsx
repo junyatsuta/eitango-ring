@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import buttons from '../components/buttons.module.css';
 import Notice, { StatList } from '../components/Notice';
@@ -7,7 +7,7 @@ import StudyFrame from '../components/StudyFrame';
 import WordCard from '../components/WordCard';
 import { useProgress } from '../lib/progress/ProgressContext';
 import { MAX_CHECK_BATCH, dueEntries } from '../lib/progress/schedule';
-import { canSpeak, speak } from '../lib/speech';
+import { canSpeak, speak, stopSpeaking } from '../lib/speech';
 import { loadIndex, loadWordMap, ringLabel, useLoaded } from '../lib/words';
 
 const SHORTCUTS: ShortcutItem[] = [
@@ -17,6 +17,9 @@ const SHORTCUTS: ShortcutItem[] = [
   { keys: 'Esc', action: 'トップに戻る' },
   { keys: '?', action: 'この一覧を開く・閉じる' },
 ];
+
+/** 「答え」の二度押しで、答えを見ないまま「覚えてた」が記録されないようにする待ち時間 */
+export const CONFIRM_GUARD_MS = 400;
 
 type State = { index: number; phase: 'question' | 'answer'; remembered: number; forgotten: number };
 
@@ -43,6 +46,10 @@ export default function SpotCheck() {
   const level = entry ? index.levels.find((l) => l.id === entry.levelId) : undefined;
   const ringInfo = entry ? level?.rings.find((r) => r.ring === entry.ring) : undefined;
   const speakable = canSpeak();
+  const answerShownAt = useRef(0);
+  const wordId = word?.id;
+
+  useEffect(() => stopSpeaking, [wordId]);
 
   const answer = (remembered: boolean) => {
     if (!entry || state.phase !== 'answer') return;
@@ -56,9 +63,13 @@ export default function SpotCheck() {
   };
 
   const primary = () => {
-    if (!entry) navigate('/');
-    else if (state.phase === 'question') setState({ ...state, phase: 'answer' });
-    else answer(true);
+    if (!entry) navigate('/', { replace: true });
+    else if (state.phase === 'question') {
+      answerShownAt.current = Date.now();
+      setState({ ...state, phase: 'answer' });
+    } else if (Date.now() - answerShownAt.current >= CONFIRM_GUARD_MS) {
+      answer(true);
+    }
   };
 
   const speakWord = () => {

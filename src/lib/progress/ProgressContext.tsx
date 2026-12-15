@@ -5,6 +5,7 @@ import {
   useContext,
   useEffect,
   useMemo,
+  useRef,
   useState,
   type ReactNode,
 } from 'react';
@@ -54,9 +55,15 @@ export function ProgressProvider({
   const [data, setData] = useState<ProgressData>(EMPTY_PROGRESS);
   const [saveError, setSaveError] = useState<string | null>(null);
 
+  // 保存は1件ずつ順番に行う（外す→すぐ取り消す、のような連続操作が逆順で届かないようにする）
+  const queue = useRef<Promise<void>>(Promise.resolve());
+  const pending = useRef(0);
+
   const load = useCallback(async () => {
     try {
       const [removed, flagged] = await Promise.all([store.listRemoved(), store.listFlagged()]);
+      // 保存待ちがある間に届いた内容は古いので捨てる（保存が終わったら読み直す）
+      if (pending.current > 0) return;
       setData({ removed, flagged });
       setStatus('ready');
     } catch {
@@ -68,15 +75,28 @@ export function ProgressProvider({
     // load は非同期で、setState は取得後に呼ばれる（effect 内で同期的には呼ばない）
     // eslint-disable-next-line react-hooks/set-state-in-effect
     void load();
-    return store.subscribe?.(() => void load());
+    return store.subscribe?.(() => {
+      // 保存待ちが無くなってから読み直す
+      void queue.current.then(load);
+    });
   }, [store, load]);
 
   const run = useCallback(
     (apply: (d: ProgressData) => ProgressData, save: () => Promise<void>) => {
       setData(apply);
-      save().catch(() => {
-        setSaveError('保存に失敗しました。通信状態を確認して、もう一度お試しください。');
-        void load();
+      pending.current++;
+      queue.current = queue.current.then(async () => {
+        let failed = false;
+        try {
+          await save();
+        } catch {
+          failed = true;
+        }
+        pending.current--;
+        if (failed) {
+          setSaveError('保存に失敗しました。通信状態を確認して、もう一度お試しください。');
+          void load();
+        }
       });
     },
     [load],

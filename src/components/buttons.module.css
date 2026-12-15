@@ -15,7 +15,13 @@
   white-space: nowrap;
 }
 
-.ghost:hover {
+@media (hover: hover) {
+  .ghost:hover {
+    background: var(--paper-deep);
+  }
+}
+
+.ghost:active {
   background: var(--paper-deep);
 }
 

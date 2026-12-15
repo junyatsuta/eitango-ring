@@ -1,4 +1,5 @@
 import { screen, waitFor, within } from '@testing-library/react';
+import { vi } from 'vitest';
 import { LOCAL_PROGRESS_KEY } from '../lib/progress/LocalProgressStore';
 import type { RemovedEntry } from '../lib/progress/ProgressStore';
 import { installData, makeClock, makeRing, renderApp } from '../test/helpers';
@@ -9,7 +10,12 @@ const location = () => screen.getByTestId('location').textContent;
 const saved = (): RemovedEntry[] =>
   JSON.parse(localStorage.getItem(LOCAL_PROGRESS_KEY) ?? '{"removed":[]}').removed;
 
-beforeEach(() => installData());
+beforeEach(() => {
+  installData();
+  // 二度押し防止の待ち時間を待たずに済むよう、Date.now() を呼ぶたびに1秒進める
+  let t = 1_000_000;
+  vi.spyOn(Date, 'now').mockImplementation(() => (t += 1000));
+});
 
 /** 学習画面で apple を外す */
 async function removeApple(clock: () => Date) {
@@ -90,6 +96,24 @@ describe('抜き打ちチェック', () => {
     const forgot = screen.getByRole('button', { name: '忘れてた（戻す）' });
     expect(screen.getByTestId('answer')).toContainElement(forgot);
     expect(screen.getByTestId('bottom-bar')).not.toContainElement(forgot);
+  });
+
+  it('「答え」を二度押ししても、答えを見ないまま「覚えてた」は記録されない', async () => {
+    const time = makeClock();
+    await removeApple(time.clock);
+    time.advanceDays(7);
+    vi.spyOn(Date, 'now').mockReturnValue(5_000_000); // 時間が進まない＝間を置かない連打
+    const { user } = renderApp('/check', { clock: time.clock });
+    await user.click(await screen.findByTestId('primary'));
+    await user.click(primary());
+    await user.click(primary());
+    expect(screen.getByTestId('answer')).toBeInTheDocument();
+    expect(headword()).toBe('apple');
+    expect(saved()[0]).toMatchObject({ checkStage: 0 });
+
+    vi.spyOn(Date, 'now').mockReturnValue(5_000_400); // 少し間を置けば押せる
+    await user.click(primary());
+    expect(screen.getByText('チェック終了')).toBeInTheDocument();
   });
 
   it('「忘れてた」を押すと元のリングに戻る（チェック段階はリセット）', async () => {

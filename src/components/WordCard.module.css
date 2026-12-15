@@ -84,15 +84,21 @@
   min-height: 44px;
   padding: 0 14px;
   background: transparent;
-  border: 1px solid var(--line);
+  border: 1px solid #a79f8f;
   border-radius: 999px;
   font-size: 14px;
   color: var(--ink-soft);
 }
 
-.tool:hover {
-  border-color: var(--ink-soft);
-  color: var(--ink);
+@media (hover: hover) {
+  .tool:hover {
+    border-color: var(--ink-soft);
+    color: var(--ink);
+  }
+}
+
+.tool:active {
+  background: var(--paper-deep);
 }
 
 .toolOn {

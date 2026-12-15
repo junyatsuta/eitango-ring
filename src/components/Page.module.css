@@ -2,9 +2,26 @@
   min-height: 100dvh;
 }
 
+.fixed {
+  height: 100dvh;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable both-edges;
+}
+
 .header {
-  padding: 0 12px;
-  padding-top: env(safe-area-inset-top);
+  flex: none;
+  padding: env(safe-area-inset-top) max(12px, env(safe-area-inset-right)) 0
+    max(12px, env(safe-area-inset-left));
 }
 
 .headerInner {
@@ -43,12 +60,12 @@
 .main {
   max-width: var(--content);
   margin: 0 auto;
-  padding: 0 16px 48px;
+  padding: 0 max(16px, env(safe-area-inset-right)) 48px max(16px, env(safe-area-inset-left));
 }
 
 .withBar {
-  /* 固定ボタン＋通知の分だけ余白を取り、答えがボタンの下に隠れないようにする */
-  padding-bottom: calc(var(--bar-height) + 112px + env(safe-area-inset-bottom));
+  /* 通知（取り消す）が答えの末尾に重ならないよう、下に余白を取る */
+  padding-bottom: 96px;
 }
 
 .title {

@@ -8,7 +8,7 @@
   --accent: #b0401a;
   --accent-dark: #8f3113;
   --accent-ink: #ffffff;
-  --flag: #a86a00;
+  --flag: #855200;
   --flag-bg: #fbeecb;
   --done: #2c6a4b;
   --done-bg: #dcefe3;
@@ -29,8 +29,6 @@
 
 html {
   -webkit-text-size-adjust: 100%;
-  /* スクロールバーの有無で画面下部の固定ボタンの幅・位置が変わらないよう、常に領域を確保する */
-  overflow-y: scroll;
 }
 
 body {

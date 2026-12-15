@@ -98,7 +98,9 @@ type FlaggedEntry = WordRef & { flaggedAt: string };
 - 学習状態は `src/lib/progress/ProgressContext.tsx` がメモリに持ち、更新ロジックは純粋関数（`logic.ts`）として保存先の実装と共有する。
 - 「周」の状態（順番・現在位置・この周で外した数など）は `src/lib/lap.ts`、端末への保存は `src/lib/session.ts`。
 - 学習画面と抜き打ちチェック画面は共通の枠 `src/components/StudyFrame.tsx` を使う。画面下部の主ボタンは `BottomBar.tsx` の **1つの button 要素** で、ラベルだけを切り替える（位置を動かさないため、ここにボタンを追加しない）。
-- スクロールバーの有無でボタン幅が変わらないよう、`html { overflow-y: scroll }` にしている。
+- この2画面は **画面全体（document）をスクロールさせない**（`Page` の `footer`: 高さ `100dvh` の縦並びで、カード領域だけがスクロールする）。スマホのアドレスバーの伸縮や、PC のスクロールバーの有無で主ボタンが動かないようにするため。
+- キーボード操作は `src/hooks/useShortcuts.ts`。Space / Enter は、Tab キーで移動してきたボタン以外では常に主ボタンとして働く。
+- 保存（`ProgressStore` の呼び出し）は `ProgressContext` が1件ずつ順番に実行する。
 - 単語データは `src/lib/words.ts` が取得・キャッシュし、画面は `useLoaded()` + Suspense で待つ。
 
 ## 4. Amplify Gen 2 の要点

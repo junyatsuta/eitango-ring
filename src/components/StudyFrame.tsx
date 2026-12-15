@@ -51,7 +51,7 @@ export default function StudyFrame({
     <Page
       title={title}
       back={back}
-      withBottomBar
+      footer={<BottomBar label={primaryLabel} onPress={onPrimary} />}
       actions={
         <button
           type="button"
@@ -74,7 +74,6 @@ export default function StudyFrame({
       </div>
       {children}
       {toast}
-      <BottomBar label={primaryLabel} onPress={onPrimary} />
       <ShortcutHelp open={helpOpen} onClose={closeHelp} items={shortcuts} />
     </Page>
   );

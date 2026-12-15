@@ -14,15 +14,11 @@ function isTyping(target: EventTarget | null): boolean {
   );
 }
 
-/** Tab キーで移動してきたボタン・リンクにフォーカスがあるか（その場合は Space/Enter を本来の動作に任せる） */
-function isKeyboardFocusedControl(target: EventTarget | null): boolean {
-  if (!(target instanceof HTMLElement)) return false;
-  if (!target.closest('button, a[href], summary, [role="button"]')) return false;
-  try {
-    return target.matches(':focus-visible');
-  } catch {
-    return false;
-  }
+function isControl(target: EventTarget | null): boolean {
+  return (
+    target instanceof HTMLElement &&
+    target.closest('button, a[href], summary, [role="button"]') !== null
+  );
 }
 
 export function useShortcuts(map: ShortcutMap, enabled = true): void {
@@ -34,15 +30,25 @@ export function useShortcuts(map: ShortcutMap, enabled = true): void {
   useEffect(() => {
     if (!enabled) return;
     let swallowSpaceUp = false;
+    // Tab キーで移動してきたボタン・リンクにフォーカスがある間だけ、Space/Enter を本来の動作に任せる。
+    // （:focus-visible はマウスでフォーカスした要素にも一致することがあるので、自前で追跡する）
+    let tabFocused = false;
+    const onPointerDown = () => {
+      tabFocused = false;
+    };
 
     const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Tab') {
+        tabFocused = true;
+        return;
+      }
       if (e.ctrlKey || e.metaKey || e.altKey || e.isComposing) return;
       if (isTyping(e.target)) return;
       const key = e.key.toLowerCase();
       const handler = mapRef.current[key];
       if (!handler) return;
       const activates = key === ' ' || key === 'enter';
-      if (activates && isKeyboardFocusedControl(e.target)) return;
+      if (activates && tabFocused && isControl(e.target)) return;
       // Space のページスクロールと、フォーカス中のボタンの二重実行を止める
       e.preventDefault();
       if (key === ' ') swallowSpaceUp = true;
@@ -59,7 +65,9 @@ export function useShortcuts(map: ShortcutMap, enabled = true): void {
 
     window.addEventListener('keydown', onKeyDown);
     window.addEventListener('keyup', onKeyUp);
+    window.addEventListener('pointerdown', onPointerDown, true);
     return () => {
+      window.removeEventListener('pointerdown', onPointerDown, true);
       window.removeEventListener('keydown', onKeyDown);
       window.removeEventListener('keyup', onKeyUp);
     };
