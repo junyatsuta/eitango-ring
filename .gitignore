@@ -28,3 +28,6 @@ Thumbs.db
 
 # Playwright MCP の作業ファイル（スクリーンショット等）
 .playwright-mcp/
+
+# 単語データ生成の作業用ファイル（見出し語リスト・指示書）
+.work/

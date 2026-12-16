@@ -1,0 +1,1879 @@
+{
+  "levelId": "hs3",
+  "ring": 1,
+  "title": null,
+  "words": [
+    {
+      "id": "hs3:tower",
+      "headword": "tower",
+      "kind": "word",
+      "ipa": "/ˈtaʊər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "塔、タワー",
+          "example": "From the top of the tower, we could see the whole city.",
+          "exampleJa": "塔のてっぺんから、町全体を見渡すことができた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（〜より）高くそびえる",
+          "example": "The new office building towers over the old houses around it.",
+          "exampleJa": "新しいオフィスビルは周りの古い家々の上に高くそびえている。"
+        }
+      ],
+      "note": "tower over A（Aよりはるかに高い）の形で動詞として使う。"
+    },
+    {
+      "id": "hs3:explanation",
+      "headword": "explanation",
+      "kind": "word",
+      "ipa": "/ˌekspləˈneɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "説明、弁明",
+          "example": "The teacher's explanation of the grammar rule was clear and easy to follow.",
+          "exampleJa": "その文法規則についての先生の説明は明快でわかりやすかった。"
+        }
+      ],
+      "note": "動詞は explain。give an explanation for A（Aの説明をする）の形でよく使う。"
+    },
+    {
+      "id": "hs3:calendar",
+      "headword": "calendar",
+      "kind": "word",
+      "ipa": "/ˈkæləndər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カレンダー、暦",
+          "example": "I marked the date of the concert on the calendar in the kitchen.",
+          "exampleJa": "私は台所のカレンダーにコンサートの日付の印をつけた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "予定表、行事予定",
+          "example": "The school calendar shows that the festival will be held in October.",
+          "exampleJa": "学校の行事予定表によると、文化祭は10月に開かれる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs3:be-angry-with",
+      "headword": "be angry with",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（人）に腹を立てている",
+          "example": "My mother was angry with me for coming home so late.",
+          "exampleJa": "母は私の帰りがとても遅かったので私に腹を立てていた。"
+        }
+      ],
+      "note": "怒る相手が人のときは with、物事のときは about や at を使うことが多い（be angry about the delay）。"
+    },
+    {
+      "id": "hs3:length",
+      "headword": "length",
+      "kind": "word",
+      "ipa": "/leŋkθ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "長さ",
+          "example": "The length of this bridge is about two kilometers.",
+          "exampleJa": "この橋の長さは約2キロメートルだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（時間・文章などの）長さ、期間",
+          "example": "Please keep the length of your speech under three minutes.",
+          "exampleJa": "スピーチの長さは3分以内にしてください。"
+        }
+      ],
+      "note": "形容詞は long。at length（詳しく、長々と）という表現もある。"
+    },
+    {
+      "id": "hs3:coin",
+      "headword": "coin",
+      "kind": "word",
+      "ipa": "/kɔɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "硬貨、コイン",
+          "example": "He put a few coins into the machine and bought a drink.",
+          "exampleJa": "彼は機械に硬貨を何枚か入れて飲み物を買った。"
+        }
+      ],
+      "note": "紙幣は bill（米）／note（英）。"
+    },
+    {
+      "id": "hs3:importance",
+      "headword": "importance",
+      "kind": "word",
+      "ipa": "/ɪmˈpɔːrtns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "重要性、大切さ",
+          "example": "Our coach often talks about the importance of getting enough sleep.",
+          "exampleJa": "私たちのコーチは十分な睡眠をとることの大切さについてよく話す。"
+        }
+      ],
+      "note": "形容詞は important。of great importance（非常に重要な）の形もある。"
+    },
+    {
+      "id": "hs3:a-couple-of",
+      "headword": "a couple of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "2つの、2〜3の",
+          "example": "I'll be back in a couple of minutes, so please wait here.",
+          "exampleJa": "2、3分で戻るので、ここで待っていてください。"
+        }
+      ],
+      "note": "hs1 の couple（2つ、2〜3）を名詞の前で使う形。口語では「2〜3の、少しの」とあいまいな数を表すことが多い。"
+    },
+    {
+      "id": "hs3:wheel",
+      "headword": "wheel",
+      "kind": "word",
+      "ipa": "/wiːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "車輪",
+          "example": "One of the wheels on my bicycle was bent after the accident.",
+          "exampleJa": "事故のあと、私の自転車の車輪の1つが曲がっていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（車の）ハンドル",
+          "example": "My father always keeps both hands on the wheel when he drives.",
+          "exampleJa": "父は運転するとき、いつも両手でハンドルを握っている。"
+        }
+      ],
+      "note": "車のハンドルは steering wheel とも言う。handle は和製英語的な使い方になるので注意。"
+    },
+    {
+      "id": "hs3:castle",
+      "headword": "castle",
+      "kind": "word",
+      "ipa": "/ˈkæsl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "城",
+          "example": "The old castle on the hill was built more than four hundred years ago.",
+          "exampleJa": "丘の上の古い城は400年以上前に建てられた。"
+        }
+      ],
+      "note": "t は発音しない。"
+    },
+    {
+      "id": "hs3:bell",
+      "headword": "bell",
+      "kind": "word",
+      "ipa": "/bel/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ベル、鐘、鈴",
+          "example": "As soon as the bell rang, the students rushed out of the classroom.",
+          "exampleJa": "ベルが鳴るとすぐに、生徒たちは教室から飛び出した。"
+        }
+      ],
+      "note": "ring a bell は「聞き覚えがある、ピンとくる」という意味でも使う。"
+    },
+    {
+      "id": "hs3:in-the-distance",
+      "headword": "in the distance",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "遠くに、遠くで",
+          "example": "We could see snowy mountains in the distance from our hotel window.",
+          "exampleJa": "ホテルの窓から遠くに雪山が見えた。"
+        }
+      ],
+      "note": "at a distance は「少し離れたところから」の意味。"
+    },
+    {
+      "id": "hs3:tie",
+      "headword": "tie",
+      "kind": "word",
+      "ipa": "/taɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を結ぶ、縛る",
+          "example": "Can you wait a second? I need to tie my shoes.",
+          "exampleJa": "ちょっと待ってくれる？靴ひもを結ばないといけないんだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ネクタイ",
+          "example": "My brother has to wear a suit and tie to his new job.",
+          "exampleJa": "兄は新しい職場にスーツとネクタイで行かなければならない。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（主に複数形で）結びつき、きずな",
+          "example": "The two towns have had close ties for many years.",
+          "exampleJa": "その2つの町は長年にわたって密接な結びつきがある。"
+        }
+      ],
+      "note": "過去形・過去分詞は tied、-ing 形は tying。試合の「引き分け」の意味もある。"
+    },
+    {
+      "id": "hs3:sale",
+      "headword": "sale",
+      "kind": "word",
+      "ipa": "/seɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "販売、売ること",
+          "example": "The sale of tickets for the concert will start next Monday.",
+          "exampleJa": "そのコンサートのチケットの販売は来週の月曜日に始まる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "特売、セール",
+          "example": "I bought this jacket at half price during the winter sale.",
+          "exampleJa": "このジャケットは冬のセールの間に半額で買った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（複数形で）売上高",
+          "example": "Sales of electric cars have grown quickly in recent years.",
+          "exampleJa": "電気自動車の売上は近年急速に伸びている。"
+        }
+      ],
+      "note": "for sale は「売り物の」、on sale は「特売中の」（米）または「発売中の」。動詞は sell。"
+    },
+    {
+      "id": "hs3:sour",
+      "headword": "sour",
+      "kind": "word",
+      "ipa": "/ˈsaʊər/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "すっぱい",
+          "example": "These lemons are too sour to eat without any sugar.",
+          "exampleJa": "このレモンはすっぱすぎて、砂糖なしでは食べられない。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（牛乳などが）腐ってすっぱくなった",
+          "example": "The milk went sour because I left it out of the fridge.",
+          "exampleJa": "冷蔵庫から出しっぱなしにしたので、牛乳がすっぱくなってしまった。"
+        }
+      ],
+      "note": "go sour（すっぱくなる、うまくいかなくなる）の形でもよく使う。"
+    },
+    {
+      "id": "hs3:a-series-of",
+      "headword": "a series of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "一連の、続けざまの",
+          "example": "The scientist carried out a series of experiments to test her idea.",
+          "exampleJa": "その科学者は自分の考えを確かめるために一連の実験を行った。"
+        }
+      ],
+      "note": "hs2 の series（一連、連続）を使った形。後ろには複数名詞が来るが、主語のときは単数扱いが多い。"
+    },
+    {
+      "id": "hs3:evil",
+      "headword": "evil",
+      "kind": "word",
+      "ipa": "/ˈiːvl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "邪悪な、悪い",
+          "example": "In the story, an evil king takes all the food from the poor villagers.",
+          "exampleJa": "その物語では、邪悪な王が貧しい村人たちから食べ物をすべて奪う。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "悪、害悪",
+          "example": "Many old stories teach children about the fight between good and evil.",
+          "exampleJa": "多くの昔話は、善と悪の戦いについて子どもたちに教えてくれる。"
+        }
+      ],
+      "note": "good and evil（善悪）の組み合わせでよく使う。"
+    },
+    {
+      "id": "hs3:tunnel",
+      "headword": "tunnel",
+      "kind": "word",
+      "ipa": "/ˈtʌnl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "トンネル",
+          "example": "The train went through a long tunnel under the mountains.",
+          "exampleJa": "列車は山の下の長いトンネルを通り抜けた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs3:artist",
+      "headword": "artist",
+      "kind": "word",
+      "ipa": "/ˈɑːrtɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "芸術家、画家",
+          "example": "The artist spent three years painting the large picture in the hall.",
+          "exampleJa": "その画家はホールにある大きな絵を描くのに3年を費やした。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（歌手などの）アーティスト",
+          "example": "She is one of the most popular recording artists in the country.",
+          "exampleJa": "彼女はその国で最も人気のあるレコーディングアーティストの一人だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs3:the-rest-of",
+      "headword": "the rest of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "〜の残り、〜のその他",
+          "example": "I spent the rest of the day reading a book at home.",
+          "exampleJa": "その日の残りは家で本を読んで過ごした。"
+        }
+      ],
+      "note": "hs1 の rest（残り）を使った形。後ろが複数名詞なら複数扱い、不可算・単数名詞なら単数扱い。"
+    },
+    {
+      "id": "hs3:ladder",
+      "headword": "ladder",
+      "kind": "word",
+      "ipa": "/ˈlædər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "はしご",
+          "example": "He climbed up the ladder to fix the light on the ceiling.",
+          "exampleJa": "彼は天井の電灯を直すためにはしごを登った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs3:thumb",
+      "headword": "thumb",
+      "kind": "word",
+      "ipa": "/θʌm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "親指",
+          "example": "She hurt her thumb while she was cutting vegetables.",
+          "exampleJa": "彼女は野菜を切っているときに親指をけがした。"
+        }
+      ],
+      "note": "語末の b は発音しない。give A a thumbs-up（Aに賛成の合図をする）という表現もある。"
+    },
+    {
+      "id": "hs3:suggestion",
+      "headword": "suggestion",
+      "kind": "word",
+      "ipa": "/səɡˈdʒestʃən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "提案",
+          "example": "Does anyone have a suggestion for where we should eat tonight?",
+          "exampleJa": "今夜どこで食べるか、誰か提案はありますか。"
+        }
+      ],
+      "note": "動詞は suggest。make a suggestion（提案する）の形でよく使う。"
+    },
+    {
+      "id": "hs3:dozens-of",
+      "headword": "dozens of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "何十もの、多数の",
+          "example": "Dozens of people were waiting in line in front of the new shop.",
+          "exampleJa": "新しい店の前に何十人もの人が並んで待っていた。"
+        }
+      ],
+      "note": "hs2 の dozen にこの意味がある。正確に「12の倍数」ではなく、「たくさんの」の意味で使う。"
+    },
+    {
+      "id": "hs3:film",
+      "headword": "film",
+      "kind": "word",
+      "ipa": "/fɪlm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "映画",
+          "example": "The film is based on a true story about a young doctor.",
+          "exampleJa": "その映画は若い医師についての実話に基づいている。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を撮影する",
+          "example": "They filmed the last scene on a beach in the early morning.",
+          "exampleJa": "彼らは最後の場面を早朝の浜辺で撮影した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（写真の）フィルム、薄い膜",
+          "example": "My grandfather still uses an old camera with film.",
+          "exampleJa": "祖父は今でもフィルムを使う古いカメラを使っている。"
+        }
+      ],
+      "note": "「映画」はアメリカでは movie が一般的だが、film も広く使う。"
+    },
+    {
+      "id": "hs3:pocket",
+      "headword": "pocket",
+      "kind": "word",
+      "ipa": "/ˈpɑːkɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ポケット",
+          "example": "He took his phone out of his pocket and checked the time.",
+          "exampleJa": "彼はポケットから携帯電話を取り出して時間を確かめた。"
+        }
+      ],
+      "note": "pocket money は「小遣い」。"
+    },
+    {
+      "id": "hs3:along-with",
+      "headword": "along with",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "前置詞句",
+          "meaning": "〜と一緒に、〜に加えて",
+          "example": "Please send us your application along with a recent photo.",
+          "exampleJa": "最近の写真と一緒に申込書を送ってください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs3:bold",
+      "headword": "bold",
+      "kind": "word",
+      "ipa": "/boʊld/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "大胆な、思い切った",
+          "example": "It was a bold decision to quit his job and start his own company.",
+          "exampleJa": "仕事を辞めて自分の会社を始めるのは、彼にとって大胆な決断だった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（色・線・文字が）くっきりした、太字の",
+          "example": "The important words in the textbook are printed in bold letters.",
+          "exampleJa": "教科書の重要な語は太字で印刷されている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs3:honey",
+      "headword": "honey",
+      "kind": "word",
+      "ipa": "/ˈhʌni/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "はちみつ",
+          "example": "I like to put a little honey in my tea when I have a cold.",
+          "exampleJa": "風邪をひいたときは、紅茶にはちみつを少し入れるのが好きだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（呼びかけで）あなた、ねえ",
+          "example": "Honey, could you pick up some bread on your way home?",
+          "exampleJa": "ねえ、帰りにパンを買ってきてくれる？"
+        }
+      ],
+      "note": "呼びかけの honey は家族や恋人どうしで使う親しい言い方。"
+    },
+    {
+      "id": "hs3:kid",
+      "headword": "kid",
+      "kind": "word",
+      "ipa": "/kɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "子ども",
+          "example": "The park was full of kids playing in the snow.",
+          "exampleJa": "公園は雪の中で遊ぶ子どもたちでいっぱいだった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "冗談を言う、からかう",
+          "example": "Don't worry, I was just kidding about the test being canceled.",
+          "exampleJa": "心配しないで、テストが中止になったというのはただの冗談だったんだ。"
+        }
+      ],
+      "note": "child よりくだけた語。You're kidding!（冗談でしょう！）は会話の決まり文句。"
+    },
+    {
+      "id": "hs3:apart-from",
+      "headword": "apart from",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "前置詞句",
+          "meaning": "〜を除いて",
+          "example": "Apart from a few small mistakes, your report is very good.",
+          "exampleJa": "いくつかの小さな間違いを除けば、あなたのレポートはとてもよい。"
+        },
+        {
+          "pos": "前置詞句",
+          "meaning": "〜に加えて、〜のほかに",
+          "example": "Apart from English, she can also speak Spanish and Chinese.",
+          "exampleJa": "英語のほかに、彼女はスペイン語と中国語も話せる。"
+        }
+      ],
+      "note": "aside from もほぼ同じ意味で使う。"
+    },
+    {
+      "id": "hs3:grand",
+      "headword": "grand",
+      "kind": "word",
+      "ipa": "/ɡrænd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "壮大な、豪華な",
+          "example": "The wedding party was held in a grand hall with huge windows.",
+          "exampleJa": "結婚披露宴は大きな窓のある豪華なホールで開かれた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（計画・考えなどが）大がかりな、遠大な",
+          "example": "He had a grand plan to travel around the world by bicycle.",
+          "exampleJa": "彼には自転車で世界一周するという壮大な計画があった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs3:circle",
+      "headword": "circle",
+      "kind": "word",
+      "ipa": "/ˈsɜːrkl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "円、輪",
+          "example": "The children sat in a circle and listened to the teacher's story.",
+          "exampleJa": "子どもたちは輪になって座り、先生の話を聞いた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "仲間、（人の）集まり",
+          "example": "She has a small circle of close friends from high school.",
+          "exampleJa": "彼女には高校時代からの親しい友人が数人いる。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を丸で囲む",
+          "example": "Please circle the correct answer for each question on the test.",
+          "exampleJa": "テストの各問題で、正しい答えを丸で囲んでください。"
+        }
+      ],
+      "note": "日本語の「（大学の）サークル」は英語では club が普通。"
+    },
+    {
+      "id": "hs3:ghost",
+      "headword": "ghost",
+      "kind": "word",
+      "ipa": "/ɡoʊst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "幽霊",
+          "example": "Some people say that the old house is visited by a ghost at night.",
+          "exampleJa": "その古い家には夜になると幽霊が出ると言う人もいる。"
+        }
+      ],
+      "note": "h は発音しない。ghost story は「怪談」。"
+    },
+    {
+      "id": "hs3:as-a-whole",
+      "headword": "as a whole",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "全体として",
+          "example": "Some parts were boring, but as a whole the movie was enjoyable.",
+          "exampleJa": "退屈な部分もあったが、全体としてその映画は楽しめた。"
+        }
+      ],
+      "note": "名詞の直後に置いて「〜全体」の意味にもなる（society as a whole＝社会全体）。"
+    },
+    {
+      "id": "hs3:nest",
+      "headword": "nest",
+      "kind": "word",
+      "ipa": "/nest/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "巣",
+          "example": "A pair of birds built a nest in the tree outside my window.",
+          "exampleJa": "つがいの鳥が私の窓の外の木に巣を作った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs3:development",
+      "headword": "development",
+      "kind": "word",
+      "ipa": "/dɪˈveləpmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "発達、発展、成長",
+          "example": "Reading to young children is important for their language development.",
+          "exampleJa": "幼い子どもに読み聞かせをすることは、言葉の発達にとって大切だ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "開発",
+          "example": "The company spent a lot of money on the development of the new game.",
+          "exampleJa": "その会社は新しいゲームの開発に多額のお金を使った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（新しい）出来事、進展",
+          "example": "We will tell you about any new developments as soon as we hear.",
+          "exampleJa": "新しい進展があれば、わかり次第お知らせします。"
+        }
+      ],
+      "note": "動詞は develop。"
+    },
+    {
+      "id": "hs3:toy",
+      "headword": "toy",
+      "kind": "word",
+      "ipa": "/tɔɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "おもちゃ",
+          "example": "My little sister keeps all her toys in a big wooden box.",
+          "exampleJa": "妹はおもちゃを全部大きな木の箱にしまっている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs3:by-the-time",
+      "headword": "by the time",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "接続詞",
+          "meaning": "〜するときまでに（は）",
+          "example": "By the time we got to the station, the last train had already left.",
+          "exampleJa": "私たちが駅に着いたときには、最終電車はもう出てしまっていた。"
+        }
+      ],
+      "note": "未来のことを表すときも、by the time の後ろは現在形にする（by the time you come back）。"
+    },
+    {
+      "id": "hs3:royal",
+      "headword": "royal",
+      "kind": "word",
+      "ipa": "/ˈrɔɪəl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "王の、王室の",
+          "example": "Many tourists gather to watch the royal family appear on the balcony.",
+          "exampleJa": "多くの観光客が、王室の一家がバルコニーに姿を見せるのを見に集まる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs3:thunder",
+      "headword": "thunder",
+      "kind": "word",
+      "ipa": "/ˈθʌndər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "雷、雷鳴",
+          "example": "The dog hid under the bed when it heard the thunder.",
+          "exampleJa": "犬は雷の音を聞いてベッドの下に隠れた。"
+        }
+      ],
+      "note": "thunder は「音」、稲妻（光）は lightning。thunderstorm は「雷雨」。"
+    },
+    {
+      "id": "hs3:tourist",
+      "headword": "tourist",
+      "kind": "word",
+      "ipa": "/ˈtʊrɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "観光客、旅行者",
+          "example": "The small town becomes crowded with tourists every summer.",
+          "exampleJa": "その小さな町は毎年夏になると観光客で混雑する。"
+        }
+      ],
+      "note": "tourist spot / tourist attraction は「観光地、観光名所」。"
+    },
+    {
+      "id": "hs3:every-time",
+      "headword": "every time",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "接続詞",
+          "meaning": "〜するたびに",
+          "example": "Every time I hear this song, I remember my school trip.",
+          "exampleJa": "この歌を聞くたびに、修学旅行のことを思い出す。"
+        }
+      ],
+      "note": "whenever とほぼ同じ意味。副詞的に「毎回」の意味でも使う（It works every time.）。"
+    },
+    {
+      "id": "hs3:trick",
+      "headword": "trick",
+      "kind": "word",
+      "ipa": "/trɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "いたずら、たくらみ",
+          "example": "My brother played a trick on me by hiding my shoes.",
+          "exampleJa": "兄は私の靴を隠して私にいたずらをした。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "手品、芸当、こつ",
+          "example": "He showed us a card trick that none of us could understand.",
+          "exampleJa": "彼は私たちの誰にもわからないトランプの手品を見せてくれた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（人）をだます",
+          "example": "The man tricked the old woman into giving him her money.",
+          "exampleJa": "その男は老婦人をだましてお金を渡させた。"
+        }
+      ],
+      "note": "play a trick on A（Aにいたずらをする）、trick A into doing（Aをだまして〜させる）の形でよく使う。"
+    },
+    {
+      "id": "hs3:ill",
+      "headword": "ill",
+      "kind": "word",
+      "ipa": "/ɪl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "病気の、具合が悪い",
+          "example": "She was ill in bed for a week with a high fever.",
+          "exampleJa": "彼女は高熱で1週間寝込んでいた。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "悪く",
+          "example": "You should not speak ill of people who are not here.",
+          "exampleJa": "ここにいない人の悪口を言うべきではない。"
+        }
+      ],
+      "note": "「病気の」の意味では主に補語として使い、名詞の前では sick が普通（a sick child）。比較級は worse、最上級は worst。名詞は illness。"
+    },
+    {
+      "id": "hs3:cousin",
+      "headword": "cousin",
+      "kind": "word",
+      "ipa": "/ˈkʌzn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "いとこ",
+          "example": "I often play games with my cousin when our families get together.",
+          "exampleJa": "家族が集まるとき、私はよくいとこと一緒にゲームをする。"
+        }
+      ],
+      "note": "男女どちらにも使う。"
+    },
+    {
+      "id": "hs3:even-so",
+      "headword": "even so",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "それでも、たとえそうでも",
+          "example": "The tickets were expensive. Even so, we decided to go to the concert.",
+          "exampleJa": "チケットは高かった。それでも、私たちはコンサートに行くことにした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs3:growth",
+      "headword": "growth",
+      "kind": "word",
+      "ipa": "/ɡroʊθ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "成長、発育",
+          "example": "Plants need sunlight and water for healthy growth.",
+          "exampleJa": "植物が健康に育つには日光と水が必要だ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "増加、拡大",
+          "example": "The rapid growth of the city caused serious traffic problems.",
+          "exampleJa": "その都市の急速な拡大が深刻な交通問題を引き起こした。"
+        }
+      ],
+      "note": "動詞は grow。economic growth（経済成長）の形でよく使う。"
+    },
+    {
+      "id": "hs3:pet",
+      "headword": "pet",
+      "kind": "word",
+      "ipa": "/pet/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ペット",
+          "example": "Pets are not allowed in this apartment building.",
+          "exampleJa": "このマンションではペットは禁止されている。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（動物）をなでる",
+          "example": "The little boy gently petted the cat on the head.",
+          "exampleJa": "その小さな男の子は猫の頭を優しくなでた。"
+        }
+      ],
+      "note": "過去形・過去分詞は petted。"
+    },
+    {
+      "id": "hs3:if-necessary",
+      "headword": "if necessary",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "必要ならば",
+          "example": "If necessary, I can stay late tonight to finish the work.",
+          "exampleJa": "必要ならば、仕事を終わらせるために今夜は遅くまで残れます。"
+        }
+      ],
+      "note": "if it is necessary の省略形。if possible（できれば）と同じ型。"
+    },
+    {
+      "id": "hs3:adventure",
+      "headword": "adventure",
+      "kind": "word",
+      "ipa": "/ədˈventʃər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "冒険、わくわくする体験",
+          "example": "Traveling alone in a foreign country was a great adventure for me.",
+          "exampleJa": "外国を一人で旅することは、私にとって大冒険だった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs3:chase",
+      "headword": "chase",
+      "kind": "word",
+      "ipa": "/tʃeɪs/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を追いかける",
+          "example": "The police officer chased the thief down the street.",
+          "exampleJa": "警官は通りを走って泥棒を追いかけた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "追跡",
+          "example": "The movie ends with an exciting car chase through the city.",
+          "exampleJa": "その映画は街中を駆け抜けるわくわくするカーチェイスで終わる。"
+        }
+      ],
+      "note": "chase one's dream（夢を追いかける）という言い方もある。"
+    },
+    {
+      "id": "hs3:jungle",
+      "headword": "jungle",
+      "kind": "word",
+      "ipa": "/ˈdʒʌŋɡl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ジャングル、密林",
+          "example": "Many kinds of animals that we have never seen live in the jungle.",
+          "exampleJa": "ジャングルには、私たちが見たこともない多くの種類の動物がすんでいる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs3:no-doubt",
+      "headword": "no doubt",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "きっと、おそらく",
+          "example": "No doubt you have heard the news about our new teacher.",
+          "exampleJa": "きっとあなたも新しい先生についての知らせを聞いたでしょう。"
+        }
+      ],
+      "note": "there is no doubt that 〜（〜は疑いない）の形もよく使う。without (a) doubt は「間違いなく」。"
+    },
+    {
+      "id": "hs3:roll",
+      "headword": "roll",
+      "kind": "word",
+      "ipa": "/roʊl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "転がる、〜を転がす",
+          "example": "The ball rolled across the floor and stopped under the table.",
+          "exampleJa": "ボールは床を転がって、テーブルの下で止まった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を巻く、丸める",
+          "example": "She rolled the poster carefully and put it in a tube.",
+          "exampleJa": "彼女はポスターを丁寧に丸めて筒に入れた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（紙などの）ひと巻き、ロールパン",
+          "example": "We need to buy another roll of toilet paper.",
+          "exampleJa": "トイレットペーパーをもう1ロール買う必要がある。"
+        }
+      ],
+      "note": "role（役割）と同じ発音。"
+    },
+    {
+      "id": "hs3:iron",
+      "headword": "iron",
+      "kind": "word",
+      "ipa": "/ˈaɪərn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "鉄",
+          "example": "The old gate is made of iron and is very heavy.",
+          "exampleJa": "その古い門は鉄でできていて、とても重い。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "アイロン",
+          "example": "Be careful not to touch the iron while it is still hot.",
+          "exampleJa": "まだ熱いうちはアイロンに触らないよう気をつけて。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜にアイロンをかける",
+          "example": "I have to iron my shirt before the job interview tomorrow.",
+          "exampleJa": "明日の面接の前にシャツにアイロンをかけなければならない。"
+        }
+      ],
+      "note": "r はつづりの位置と違い、/ˈaɪərn/ と発音する。"
+    },
+    {
+      "id": "hs3:yard",
+      "headword": "yard",
+      "kind": "word",
+      "ipa": "/jɑːrd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "庭、中庭",
+          "example": "The children were playing soccer in the yard behind the house.",
+          "exampleJa": "子どもたちは家の裏庭でサッカーをしていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ヤード（長さの単位、約91cm）",
+          "example": "The ball landed about twenty yards away from the goal.",
+          "exampleJa": "ボールはゴールから約20ヤード離れたところに落ちた。"
+        }
+      ],
+      "note": "backyard は「裏庭」。"
+    },
+    {
+      "id": "hs3:not-necessarily",
+      "headword": "not necessarily",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "必ずしも〜ではない",
+          "example": "Expensive restaurants are not necessarily better than cheap ones.",
+          "exampleJa": "高いレストランが安い店より必ずしもよいとは限らない。"
+        }
+      ],
+      "note": "部分否定の表現。会話では Not necessarily.（必ずしもそうとは限らない）と単独でも使う。"
+    },
+    {
+      "id": "hs3:introduction",
+      "headword": "introduction",
+      "kind": "word",
+      "ipa": "/ˌɪntrəˈdʌkʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "紹介",
+          "example": "After a short introduction, the guest speaker began her talk.",
+          "exampleJa": "短い紹介のあと、ゲストの講演者は話を始めた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "導入",
+          "example": "The introduction of tablets has changed the way students learn.",
+          "exampleJa": "タブレットの導入は生徒の学び方を変えた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（本・論文の）序論、入門",
+          "example": "The introduction of the book explains why the author wrote it.",
+          "exampleJa": "その本の序論では、著者がなぜそれを書いたかが説明されている。"
+        }
+      ],
+      "note": "動詞は introduce。"
+    },
+    {
+      "id": "hs3:heaven",
+      "headword": "heaven",
+      "kind": "word",
+      "ipa": "/ˈhevn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "天国",
+          "example": "In the story, the kind old man went to heaven after he died.",
+          "exampleJa": "その物語では、優しい老人は死んだあと天国へ行った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "楽園、最高の場所",
+          "example": "For people who love books, this huge library is heaven.",
+          "exampleJa": "本好きの人にとって、この巨大な図書館は天国のような場所だ。"
+        }
+      ],
+      "note": "反対語は hell（地獄）。Thank heavens!（ああ、よかった）という表現もある。"
+    },
+    {
+      "id": "hs3:sheet",
+      "headword": "sheet",
+      "kind": "word",
+      "ipa": "/ʃiːt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（紙などの）1枚",
+          "example": "Write your name at the top of the answer sheet.",
+          "exampleJa": "解答用紙のいちばん上に名前を書きなさい。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "シーツ",
+          "example": "I changed the sheets on my bed this morning.",
+          "exampleJa": "今朝、ベッドのシーツを取り替えた。"
+        }
+      ],
+      "note": "a sheet of paper（紙1枚）の形でよく使う。"
+    },
+    {
+      "id": "hs3:what-if",
+      "headword": "what if",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "もし〜したらどうなるだろう",
+          "example": "What if it rains on the day of the school festival?",
+          "exampleJa": "もし文化祭の日に雨が降ったらどうしよう。"
+        },
+        {
+          "pos": "慣用句",
+          "meaning": "〜してみてはどうか",
+          "example": "What if we ask our teacher for some advice?",
+          "exampleJa": "先生に少しアドバイスを求めてみたらどうだろう。"
+        }
+      ],
+      "note": "What would happen if 〜 ? の短縮形と考えるとよい。"
+    },
+    {
+      "id": "hs3:cross",
+      "headword": "cross",
+      "kind": "word",
+      "ipa": "/krɔːs/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を横切る、渡る",
+          "example": "Look both ways carefully before you cross the street.",
+          "exampleJa": "通りを渡る前に、左右をよく確認しなさい。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（腕・脚など）を組む、交差させる",
+          "example": "He sat with his arms crossed and did not say a word.",
+          "exampleJa": "彼は腕を組んで座ったまま、一言も話さなかった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "十字形、バツ印",
+          "example": "Put a cross next to the items you have already finished.",
+          "exampleJa": "すでに終えた項目の横にバツ印をつけなさい。"
+        }
+      ],
+      "note": "cross one's mind（ふと心に浮かぶ）という表現もある。"
+    },
+    {
+      "id": "hs3:movement",
+      "headword": "movement",
+      "kind": "word",
+      "ipa": "/ˈmuːvmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "動き、動作",
+          "example": "The camera can detect the movement of animals at night.",
+          "exampleJa": "そのカメラは夜間の動物の動きを感知できる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（社会的・政治的な）運動",
+          "example": "The movement to protect the forest started with a few local students.",
+          "exampleJa": "その森を守る運動は、地元の数人の学生から始まった。"
+        }
+      ],
+      "note": "動詞は move。"
+    },
+    {
+      "id": "hs3:blanket",
+      "headword": "blanket",
+      "kind": "word",
+      "ipa": "/ˈblæŋkɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "毛布",
+          "example": "It was cold last night, so I slept with an extra blanket.",
+          "exampleJa": "昨夜は寒かったので、毛布を1枚多くかけて寝た。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "一面を覆うもの",
+          "example": "A thick blanket of snow covered the fields.",
+          "exampleJa": "厚く積もった雪が畑一面を覆っていた。"
+        }
+      ],
+      "note": "a blanket of snow / fog（一面の雪／霧）の形で使う。"
+    },
+    {
+      "id": "hs3:how-come",
+      "headword": "how come",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "どうして〜なのか",
+          "example": "How come you didn't tell me about the party?",
+          "exampleJa": "どうしてパーティーのことを教えてくれなかったの？"
+        }
+      ],
+      "note": "口語的な表現。why と違い、後ろは疑問文の語順にせず〈主語＋動詞〉の語順にする。"
+    },
+    {
+      "id": "hs3:service",
+      "headword": "service",
+      "kind": "word",
+      "ipa": "/ˈsɜːrvɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（店などの）サービス、接客",
+          "example": "The food at this restaurant is good, but the service is slow.",
+          "exampleJa": "このレストランの料理はおいしいが、接客が遅い。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（公共の）事業、運行、便",
+          "example": "Bus service to the village stops after eight in the evening.",
+          "exampleJa": "その村へのバスの運行は夜8時以降なくなる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "勤務、奉仕",
+          "example": "He received an award for thirty years of service to the town.",
+          "exampleJa": "彼は町への30年間の奉仕に対して賞を受けた。"
+        }
+      ],
+      "note": "日本語の「サービス（無料のおまけ）」の意味はない。無料なら free や on the house と言う。"
+    },
+    {
+      "id": "hs3:wing",
+      "headword": "wing",
+      "kind": "word",
+      "ipa": "/wɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "翼、羽",
+          "example": "The bird spread its wings and flew away over the lake.",
+          "exampleJa": "その鳥は翼を広げて、湖の上を飛び去った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（建物の）棟、翼部",
+          "example": "The science rooms are in the east wing of the school.",
+          "exampleJa": "理科室は学校の東棟にある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs3:pile",
+      "headword": "pile",
+      "kind": "word",
+      "ipa": "/paɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（積み重なった）山、積み重ね",
+          "example": "There is a pile of dirty clothes on the floor of his room.",
+          "exampleJa": "彼の部屋の床には汚れた服が山積みになっている。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を積み重ねる",
+          "example": "She piled the books on the desk before she started cleaning.",
+          "exampleJa": "彼女は掃除を始める前に、本を机の上に積み重ねた。"
+        }
+      ],
+      "note": "a pile of A / piles of A は口語で「たくさんのA」の意味にもなる。pile up（たまる、積み上がる）もよく使う。"
+    },
+    {
+      "id": "hs3:no-wonder",
+      "headword": "no wonder",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "〜なのも不思議ではない、道理で〜だ",
+          "example": "You stayed up until three? No wonder you look so tired.",
+          "exampleJa": "3時まで起きていたの？道理でとても疲れて見えるわけだ。"
+        }
+      ],
+      "note": "It is no wonder (that) 〜 の省略形。"
+    },
+    {
+      "id": "hs3:flag",
+      "headword": "flag",
+      "kind": "word",
+      "ipa": "/flæɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "旗",
+          "example": "The students waved small flags as the runners passed by.",
+          "exampleJa": "ランナーが通り過ぎるとき、生徒たちは小旗を振った。"
+        }
+      ],
+      "note": "national flag は「国旗」。"
+    },
+    {
+      "id": "hs3:description",
+      "headword": "description",
+      "kind": "word",
+      "ipa": "/dɪˈskrɪpʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "説明、描写",
+          "example": "The writer's description of the small fishing village was very beautiful.",
+          "exampleJa": "その小さな漁村についての作家の描写はとても美しかった。"
+        }
+      ],
+      "note": "動詞は describe。give a description of A（Aの特徴を説明する）の形でよく使う。"
+    },
+    {
+      "id": "hs3:possibility",
+      "headword": "possibility",
+      "kind": "word",
+      "ipa": "/ˌpɑːsəˈbɪləti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "可能性、見込み",
+          "example": "There is a possibility that the game will be canceled because of the rain.",
+          "exampleJa": "雨のせいで試合が中止になる可能性がある。"
+        }
+      ],
+      "note": "形容詞は possible。the possibility of A / that 〜 の形でよく使う。"
+    },
+    {
+      "id": "hs3:take-a-seat",
+      "headword": "take a seat",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "座る、着席する",
+          "example": "Please take a seat. The doctor will see you in a few minutes.",
+          "exampleJa": "どうぞお座りください。数分で先生が診察します。"
+        }
+      ],
+      "note": "sit down より丁寧に着席をすすめるときによく使う。have a seat も同じ意味。"
+    },
+    {
+      "id": "hs3:apartment",
+      "headword": "apartment",
+      "kind": "word",
+      "ipa": "/əˈpɑːrtmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（集合住宅の1世帯分の）部屋、アパート",
+          "example": "My sister lives in a small apartment near her university.",
+          "exampleJa": "姉は大学の近くの小さなアパートに住んでいる。"
+        }
+      ],
+      "note": "建物全体は apartment building と言う。イギリスでは flat が普通。"
+    },
+    {
+      "id": "hs3:dull",
+      "headword": "dull",
+      "kind": "word",
+      "ipa": "/dʌl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "退屈な、つまらない",
+          "example": "The lecture was so dull that some students fell asleep.",
+          "exampleJa": "その講義はとても退屈だったので、何人かの学生は眠ってしまった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（刃物が）切れ味の悪い、（色・音などが）鈍い",
+          "example": "This knife is too dull to cut the tomatoes cleanly.",
+          "exampleJa": "このナイフは切れ味が悪すぎて、トマトをきれいに切れない。"
+        }
+      ],
+      "note": "反対語は「退屈な」の意味では interesting、刃物については sharp。"
+    },
+    {
+      "id": "hs3:take-notes",
+      "headword": "take notes",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "メモをとる、ノートをとる",
+          "example": "It is a good idea to take notes during the lecture.",
+          "exampleJa": "講義中にメモをとるのはよい考えだ。"
+        }
+      ],
+      "note": "take note of A は「Aに注目する、Aに気づく」で別の意味。"
+    },
+    {
+      "id": "hs3:throat",
+      "headword": "throat",
+      "kind": "word",
+      "ipa": "/θroʊt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "のど",
+          "example": "I have a sore throat, so I can't sing in the concert today.",
+          "exampleJa": "のどが痛いので、今日のコンサートでは歌えない。"
+        }
+      ],
+      "note": "have a sore throat（のどが痛い）の形でよく使う。"
+    },
+    {
+      "id": "hs3:difficulty",
+      "headword": "difficulty",
+      "kind": "word",
+      "ipa": "/ˈdɪfɪkəlti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "難しさ、困難",
+          "example": "She had difficulty finding a place to park her car.",
+          "exampleJa": "彼女は車を止める場所を見つけるのに苦労した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（複数形で）苦境、問題",
+          "example": "The company is facing financial difficulties this year.",
+          "exampleJa": "その会社は今年、財政難に直面している。"
+        }
+      ],
+      "note": "have difficulty (in) doing（〜するのに苦労する）の形が重要。形容詞は difficult。"
+    },
+    {
+      "id": "hs3:engine",
+      "headword": "engine",
+      "kind": "word",
+      "ipa": "/ˈendʒɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "エンジン",
+          "example": "He turned off the engine and got out of the car.",
+          "exampleJa": "彼はエンジンを切って車から降りた。"
+        }
+      ],
+      "note": "search engine は「検索エンジン」。"
+    },
+    {
+      "id": "hs3:take-a-nap",
+      "headword": "take a nap",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "昼寝する、うたた寝する",
+          "example": "I usually take a nap for twenty minutes after lunch.",
+          "exampleJa": "私はたいてい昼食後に20分昼寝をする。"
+        }
+      ],
+      "note": "have a nap とも言う。"
+    },
+    {
+      "id": "hs3:protection",
+      "headword": "protection",
+      "kind": "word",
+      "ipa": "/prəˈtekʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "保護、守ること",
+          "example": "Wear a hat and sunglasses for protection from the strong sun.",
+          "exampleJa": "強い日差しから身を守るために、帽子とサングラスを身につけなさい。"
+        }
+      ],
+      "note": "動詞は protect。protection from / against A（Aからの保護）の形でよく使う。"
+    },
+    {
+      "id": "hs3:spell",
+      "headword": "spell",
+      "kind": "word",
+      "ipa": "/spel/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（語）をつづる",
+          "example": "Could you spell your last name for me, please?",
+          "exampleJa": "名字のつづりを教えていただけますか。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "呪文、魔法",
+          "example": "The witch put a spell on the prince and turned him into a frog.",
+          "exampleJa": "魔女は王子に魔法をかけてカエルに変えてしまった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（天候などの）ひと続きの期間",
+          "example": "We had a long dry spell this summer, and the rivers became low.",
+          "exampleJa": "今年の夏は雨の降らない日が長く続き、川の水位が下がった。"
+        }
+      ],
+      "note": "名詞「つづり」は spelling。"
+    },
+    {
+      "id": "hs3:knee",
+      "headword": "knee",
+      "kind": "word",
+      "ipa": "/niː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ひざ",
+          "example": "He fell off his bike and hurt his knee.",
+          "exampleJa": "彼は自転車から落ちてひざをけがした。"
+        }
+      ],
+      "note": "最初の k は発音しない。座ったときの「ひざの上」は lap を使う（sit on one's lap）。"
+    },
+    {
+      "id": "hs3:take-a-deep-breath",
+      "headword": "take a deep breath",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "深呼吸する",
+          "example": "Before going on stage, she took a deep breath to calm down.",
+          "exampleJa": "舞台に上がる前に、彼女は気持ちを落ち着けるために深呼吸した。"
+        }
+      ],
+      "note": "hs1 の breath（息）を使った表現。breath /breθ/（名詞）と breathe /briːð/（動詞）の違いに注意。"
+    },
+    {
+      "id": "hs3:curtain",
+      "headword": "curtain",
+      "kind": "word",
+      "ipa": "/ˈkɜːrtn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カーテン",
+          "example": "She opened the curtains and let the morning light into the room.",
+          "exampleJa": "彼女はカーテンを開けて、部屋に朝の光を入れた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（舞台の）幕",
+          "example": "The audience clapped loudly when the curtain came down.",
+          "exampleJa": "幕が下りると、観客は大きな拍手を送った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs3:lock",
+      "headword": "lock",
+      "kind": "word",
+      "ipa": "/lɑːk/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜に鍵をかける",
+          "example": "Don't forget to lock the door when you leave the house.",
+          "exampleJa": "家を出るときはドアに鍵をかけるのを忘れないで。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "錠、ロック",
+          "example": "Someone broke the lock on my bicycle last night.",
+          "exampleJa": "昨夜、誰かが私の自転車の錠を壊した。"
+        }
+      ],
+      "note": "鍵穴に差し込む「鍵」そのものは key。反対語は unlock。"
+    },
+    {
+      "id": "hs3:shut",
+      "headword": "shut",
+      "kind": "word",
+      "ipa": "/ʃʌt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を閉める、閉じる",
+          "example": "Please shut the window. It's getting cold in here.",
+          "exampleJa": "窓を閉めてください。ここは寒くなってきました。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "閉まった、閉じた",
+          "example": "Keep your eyes shut until I say you can open them.",
+          "exampleJa": "開けていいと言うまで目を閉じたままでいて。"
+        }
+      ],
+      "note": "活用は shut-shut-shut。close とほぼ同じ意味で、ややくだけた語。shut down は「（店・工場などを）閉鎖する、（機械を）停止させる」。"
+    },
+    {
+      "id": "hs3:look-around",
+      "headword": "look around",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（〜を）見て回る",
+          "example": "We have an hour before the bus leaves, so let's look around the market.",
+          "exampleJa": "バスが出るまで1時間あるので、市場を見て回ろう。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "周りを見回す",
+          "example": "When I heard my name, I looked around, but nobody was there.",
+          "exampleJa": "名前を呼ばれて周りを見回したが、誰もいなかった。"
+        }
+      ],
+      "note": "店で「見ているだけです」は I'm just looking (around). と言う。"
+    },
+    {
+      "id": "hs3:bury",
+      "headword": "bury",
+      "kind": "word",
+      "ipa": "/ˈberi/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を埋める",
+          "example": "The dog buried a bone in the garden and dug it up the next day.",
+          "exampleJa": "犬は庭に骨を埋めて、次の日にそれを掘り出した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を埋葬する",
+          "example": "The famous writer was buried in his hometown.",
+          "exampleJa": "その有名な作家は故郷に埋葬された。"
+        }
+      ],
+      "note": "berry（ベリー）と同じ発音。名詞は burial。"
+    },
+    {
+      "id": "hs3:stamp",
+      "headword": "stamp",
+      "kind": "word",
+      "ipa": "/stæmp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "切手",
+          "example": "I need to buy a stamp to send this letter to my friend in Canada.",
+          "exampleJa": "カナダの友達にこの手紙を送るために切手を買う必要がある。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（印として押す）スタンプ、印",
+          "example": "The officer put a stamp in my passport at the airport.",
+          "exampleJa": "空港で係官が私のパスポートに印を押した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（日付・印など）を押す",
+          "example": "The librarian stamped the return date on the card.",
+          "exampleJa": "図書館員はカードに返却日のスタンプを押した。"
+        }
+      ],
+      "note": "stamp one's feet（足を踏み鳴らす）という意味もある。"
+    },
+    {
+      "id": "hs3:chest",
+      "headword": "chest",
+      "kind": "word",
+      "ipa": "/tʃest/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "胸",
+          "example": "He felt a sharp pain in his chest after running up the stairs.",
+          "exampleJa": "彼は階段を駆け上がったあと、胸に鋭い痛みを感じた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（ふた付きの）大きな箱、たんす",
+          "example": "Grandmother keeps old photos in a wooden chest in her room.",
+          "exampleJa": "祖母は自分の部屋の木の箱に古い写真をしまっている。"
+        }
+      ],
+      "note": "胸部全体は chest、女性の胸は breast。chest of drawers は「整理だんす」。"
+    },
+    {
+      "id": "hs3:pass-by",
+      "headword": "pass by",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（〜のそばを）通り過ぎる",
+          "example": "I pass by the old bookstore every day on my way to school.",
+          "exampleJa": "私は毎日通学途中にその古い本屋のそばを通り過ぎる。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（時が）過ぎ去る",
+          "example": "The summer vacation passed by so quickly this year.",
+          "exampleJa": "今年の夏休みはあっという間に過ぎ去った。"
+        }
+      ],
+      "note": "passerby は「通行人」（複数形は passersby）。"
+    },
+    {
+      "id": "hs3:cave",
+      "headword": "cave",
+      "kind": "word",
+      "ipa": "/keɪv/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "洞窟、ほら穴",
+          "example": "Ancient people drew pictures of animals on the walls of the cave.",
+          "exampleJa": "古代の人々は洞窟の壁に動物の絵を描いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "hs3:rope",
+      "headword": "rope",
+      "kind": "word",
+      "ipa": "/roʊp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ロープ、縄",
+          "example": "They tied the boat to the tree with a long rope.",
+          "exampleJa": "彼らは長いロープでボートを木につないだ。"
+        }
+      ],
+      "note": "jump rope は「縄跳び（をする）」。"
+    },
+    {
+      "id": "hs3:ocean",
+      "headword": "ocean",
+      "kind": "word",
+      "ipa": "/ˈoʊʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "海、大洋",
+          "example": "Plastic waste in the ocean is a serious problem for sea animals.",
+          "exampleJa": "海のプラスチックごみは海の生き物にとって深刻な問題だ。"
+        }
+      ],
+      "note": "the Pacific Ocean（太平洋）のように大洋の名前にも使う。アメリカでは「海」全般に ocean をよく使う。"
+    },
+    {
+      "id": "hs3:pay-back",
+      "headword": "pay back",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（人）に（借りたお金）を返す",
+          "example": "I'll pay you back as soon as I get my next paycheck.",
+          "exampleJa": "次の給料をもらったらすぐにお金を返すよ。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（人）に仕返しをする、恩返しをする",
+          "example": "I want to pay my parents back for everything they have done for me.",
+          "exampleJa": "両親がしてくれたすべてのことに恩返しがしたい。"
+        }
+      ],
+      "note": "pay A back / pay back A の両方の語順がある。名詞の payback は「見返り、仕返し」。"
+    },
+    {
+      "id": "hs3:sand",
+      "headword": "sand",
+      "kind": "word",
+      "ipa": "/sænd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "砂",
+          "example": "The children built a castle out of sand on the beach.",
+          "exampleJa": "子どもたちは浜辺で砂の城を作った。"
+        }
+      ],
+      "note": "形容詞は sandy（砂の多い）。"
+    },
+    {
+      "id": "hs3:bowl",
+      "headword": "bowl",
+      "kind": "word",
+      "ipa": "/boʊl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ボウル、鉢、どんぶり",
+          "example": "Mix the eggs and sugar in a large bowl.",
+          "exampleJa": "大きなボウルで卵と砂糖を混ぜてください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ボウル1杯（の量）",
+          "example": "I usually eat a bowl of rice and miso soup for breakfast.",
+          "exampleJa": "私はふだん朝食にご飯1杯とみそ汁を食べる。"
+        }
+      ],
+      "note": "ball /bɔːl/ との発音の違いに注意。"
+    },
+    {
+      "id": "hs3:dress-up",
+      "headword": "dress up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "正装する、着飾る",
+          "example": "Everyone dressed up for the graduation party at the hotel.",
+          "exampleJa": "ホテルでの卒業パーティーのために、みんな着飾った。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（〜の）仮装をする",
+          "example": "My little brother dressed up as a pirate for Halloween.",
+          "exampleJa": "弟はハロウィーンで海賊の仮装をした。"
+        }
+      ],
+      "note": "dress up as A（Aの仮装をする）の形で使う。"
+    }
+  ]
+}
