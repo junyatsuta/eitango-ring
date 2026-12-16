@@ -1,0 +1,1723 @@
+{
+  "levelId": "toeic600",
+  "ring": 2,
+  "title": null,
+  "words": [
+    {
+      "id": "toeic600:platter",
+      "headword": "platter",
+      "kind": "word",
+      "ipa": "/ˈplætər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "大皿",
+          "example": "The waiter placed a large platter of grilled vegetables in the center of the table.",
+          "exampleJa": "ウエーターはテーブルの中央に焼き野菜を盛った大皿を置いた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "盛り合わせ（料理）",
+          "example": "We ordered a cheese platter for the guests at the welcome party.",
+          "exampleJa": "歓迎会のゲスト用にチーズの盛り合わせを注文した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:raise",
+      "headword": "raise",
+      "kind": "word",
+      "ipa": "/reɪz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "昇給",
+          "example": "After two years at the company, she asked her manager for a raise.",
+          "exampleJa": "入社して2年たち、彼女は上司に昇給を求めた。"
+        }
+      ],
+      "note": "基本の意味（〜を上げる、育てる、集める）は高校1年生レベルで既出。get a raise（昇給する）の形でよく使う。"
+    },
+    {
+      "id": "toeic600:entr-e",
+      "headword": "entrée",
+      "kind": "word",
+      "ipa": "/ˈɑːntreɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "メインディッシュ",
+          "example": "For my entrée, I'll have the salmon with rice and a green salad.",
+          "exampleJa": "メインディッシュはサーモンにライスとグリーンサラダを付けたものにします。"
+        }
+      ],
+      "note": "アメリカ英語では主菜を指す。イギリス英語では前菜を指すことがある。entree とも書く。"
+    },
+    {
+      "id": "toeic600:opening",
+      "headword": "opening",
+      "kind": "word",
+      "ipa": "/ˈoʊpənɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（職の）空き、欠員",
+          "example": "We have an opening for a sales assistant in our downtown store.",
+          "exampleJa": "当社の中心街の店舗で販売アシスタントの欠員が1名あります。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "開店、開業",
+          "example": "The opening of the new branch has been moved to next Monday.",
+          "exampleJa": "新しい支店の開業は来週の月曜日に変更された。"
+        }
+      ],
+      "note": "job opening（求人、欠員）の形でよく使う。"
+    },
+    {
+      "id": "toeic600:book",
+      "headword": "book",
+      "kind": "word",
+      "ipa": "/bʊk/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を予約する",
+          "example": "I booked a table for four at the Italian restaurant near the office.",
+          "exampleJa": "会社の近くのイタリア料理店に4人分の席を予約した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "本、書籍",
+          "example": "The bookstore puts its new business books on a table near the entrance.",
+          "exampleJa": "その書店はビジネス書の新刊を入り口近くの台に並べている。"
+        }
+      ],
+      "note": "book a flight / book a room のように使う。reserve とほぼ同じ意味。"
+    },
+    {
+      "id": "toeic600:keep-the-change",
+      "headword": "keep the change",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "おつりはとっておいてください",
+          "example": "The fare was eighteen dollars, so I handed the driver a twenty and said, \"Keep the change.\"",
+          "exampleJa": "運賃が18ドルだったので、運転手に20ドル札を渡して「おつりはとっておいて」と言った。"
+        }
+      ],
+      "note": "タクシーや飲食店でチップ代わりにおつりを渡すときの決まり文句。"
+    },
+    {
+      "id": "toeic600:software",
+      "headword": "software",
+      "kind": "word",
+      "ipa": "/ˈsɔːftwer/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ソフトウェア",
+          "example": "All employees must install the new accounting software by the end of the week.",
+          "exampleJa": "全社員は週末までに新しい会計ソフトをインストールしなければならない。"
+        }
+      ],
+      "note": "数えられない名詞。a software ではなく a piece of software / a software program と言う。"
+    },
+    {
+      "id": "toeic600:cozy",
+      "headword": "cozy",
+      "kind": "word",
+      "ipa": "/ˈkoʊzi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "居心地のよい、こぢんまりした",
+          "example": "The hotel lobby has a cozy corner with sofas and a fireplace.",
+          "exampleJa": "そのホテルのロビーにはソファと暖炉のある居心地のよい一角がある。"
+        }
+      ],
+      "note": "イギリス英語では cosy とつづる。"
+    },
+    {
+      "id": "toeic600:motel",
+      "headword": "motel",
+      "kind": "word",
+      "ipa": "/moʊˈtel/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "モーテル（車で旅行する人向けの宿）",
+          "example": "We stayed at a motel by the highway because it had free parking.",
+          "exampleJa": "無料の駐車場があったので、幹線道路沿いのモーテルに泊まった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:escalator",
+      "headword": "escalator",
+      "kind": "word",
+      "ipa": "/ˈeskəleɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "エスカレーター",
+          "example": "Take the escalator to the second floor to find the electronics section.",
+          "exampleJa": "電化製品売り場へはエスカレーターで2階へお上がりください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:ship",
+      "headword": "ship",
+      "kind": "word",
+      "ipa": "/ʃɪp/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を発送する、出荷する",
+          "example": "Your order will be shipped within two business days.",
+          "exampleJa": "ご注文の品は2営業日以内に発送されます。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "船",
+          "example": "The cargo ship arrived at the port three days later than planned.",
+          "exampleJa": "その貨物船は予定より3日遅れて港に着いた。"
+        }
+      ],
+      "note": "船以外（トラック・航空便など）で送る場合にも使う。名詞 shipping（配送）、shipment（発送品）。"
+    },
+    {
+      "id": "toeic600:be-fully-booked",
+      "headword": "be fully booked",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "予約でいっぱいである、満席・満室である",
+          "example": "I'm sorry, but the hotel is fully booked for the night of the conference.",
+          "exampleJa": "申し訳ありませんが、会議の夜はホテルが満室です。"
+        }
+      ],
+      "note": "be booked up もほぼ同じ意味。"
+    },
+    {
+      "id": "toeic600:fine",
+      "headword": "fine",
+      "kind": "word",
+      "ipa": "/faɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "罰金",
+          "example": "Drivers who park here without a permit will have to pay a fine.",
+          "exampleJa": "許可証なしでここに駐車したドライバーは罰金を払わなければならない。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜に罰金を科す",
+          "example": "The library fines members who return books more than a week late.",
+          "exampleJa": "その図書館は、1週間以上遅れて本を返した会員に罰金を科す。"
+        }
+      ],
+      "note": "基本の意味（元気な、晴れた、すばらしい）は高校1年生レベルで既出。"
+    },
+    {
+      "id": "toeic600:upcoming",
+      "headword": "upcoming",
+      "kind": "word",
+      "ipa": "/ˈʌpkʌmɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "今度の、近づいている",
+          "example": "Please read the report before the upcoming meeting with our clients.",
+          "exampleJa": "今度の顧客との打ち合わせの前に報告書を読んでおいてください。"
+        }
+      ],
+      "note": "名詞の前に置いて使う。"
+    },
+    {
+      "id": "toeic600:online",
+      "headword": "online",
+      "kind": "word",
+      "ipa": "/ˌɑːnˈlaɪn/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "オンラインで、インターネットで",
+          "example": "You can check your order status online at any time.",
+          "exampleJa": "ご注文の状況はいつでもオンラインで確認できます。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "オンラインの、インターネット上の",
+          "example": "The company holds online training sessions for new staff every month.",
+          "exampleJa": "その会社は毎月、新入社員向けのオンライン研修を行っている。"
+        }
+      ],
+      "note": "/ˌɔːnˈlaɪn/ とも発音する。"
+    },
+    {
+      "id": "toeic600:recruiter",
+      "headword": "recruiter",
+      "kind": "word",
+      "ipa": "/rɪˈkruːtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "採用担当者、人材紹介業者",
+          "example": "A recruiter called me about a marketing position at a software company.",
+          "exampleJa": "ソフトウェア会社のマーケティング職について、採用担当者から電話があった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:reserved",
+      "headword": "reserved",
+      "kind": "word",
+      "ipa": "/rɪˈzɜːrvd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "予約済みの、貸し切りの",
+          "example": "Sorry, these seats are reserved for the speakers at today's event.",
+          "exampleJa": "すみません、こちらの席は本日のイベントの講演者用に予約されています。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "控えめな、遠慮がちな",
+          "example": "He seemed reserved at first, but he became more talkative at lunch.",
+          "exampleJa": "彼は初めは控えめに見えたが、昼食の時にはよく話すようになった。"
+        }
+      ],
+      "note": "reserve（〜を予約する）は高校2年生レベルで既出。"
+    },
+    {
+      "id": "toeic600:sign-up",
+      "headword": "sign up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "申し込む、登録する",
+          "example": "More than fifty employees have already signed up for the company picnic.",
+          "exampleJa": "すでに50人以上の社員が会社のピクニックに申し込んでいる。"
+        }
+      ],
+      "note": "sign up for 〜（〜に申し込む）は高校3年生レベルで既出。for なしでも使う（Sign up now! など）。"
+    },
+    {
+      "id": "toeic600:turnstile",
+      "headword": "turnstile",
+      "kind": "word",
+      "ipa": "/ˈtɜːrnstaɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "回転式改札口、回転ゲート",
+          "example": "Passengers pass through the turnstile after scanning their tickets.",
+          "exampleJa": "乗客は切符を読み取らせてから回転式の改札を通る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:amenities",
+      "headword": "amenities",
+      "kind": "word",
+      "ipa": "/əˈmenətiz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（ホテル・住宅などの）設備、生活に便利な施設",
+          "example": "The hotel's amenities include a fitness center, a pool, and free Wi-Fi.",
+          "exampleJa": "そのホテルの設備には、フィットネスセンター、プール、無料Wi-Fiがある。"
+        }
+      ],
+      "note": "通常は複数形で使う。単数形は amenity。日本語の「アメニティグッズ」とは意味の範囲が異なる。"
+    },
+    {
+      "id": "toeic600:homepage",
+      "headword": "homepage",
+      "kind": "word",
+      "ipa": "/ˈhoʊmpeɪdʒ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（ウェブサイトの）トップページ",
+          "example": "You can find our store hours at the bottom of our homepage.",
+          "exampleJa": "当店の営業時間はトップページの下部でご確認いただけます。"
+        }
+      ],
+      "note": "英語ではサイト全体ではなく最初のページを指す。サイト全体は website。"
+    },
+    {
+      "id": "toeic600:legroom",
+      "headword": "legroom",
+      "kind": "word",
+      "ipa": "/ˈleɡruːm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（座席の前の）足を伸ばせる空間",
+          "example": "I paid a little extra for a seat with more legroom on the long flight.",
+          "exampleJa": "長時間のフライトだったので、少し追加料金を払って足元の広い席にした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:overnight",
+      "headword": "overnight",
+      "kind": "word",
+      "ipa": "/ˌoʊvərˈnaɪt/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "一晩（中）、夜通し",
+          "example": "Guests can leave their cars in the hotel parking lot overnight.",
+          "exampleJa": "宿泊客は一晩ホテルの駐車場に車を置いておける。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "翌日配達の；一泊の",
+          "example": "We sent the contract by overnight delivery so it would arrive tomorrow.",
+          "exampleJa": "明日届くように、契約書を翌日配達便で送った。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "一夜にして、急に",
+          "example": "The small café did not become popular overnight; it took years.",
+          "exampleJa": "その小さなカフェは一夜にして人気店になったわけではなく、何年もかかった。"
+        }
+      ],
+      "note": "形容詞は名詞の前で使い、強勢が前に来て /ˈoʊvərnaɪt/ となることが多い。"
+    },
+    {
+      "id": "toeic600:meet-up-with",
+      "headword": "meet up with",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（約束して）〜と会う、落ち合う",
+          "example": "I'm going to meet up with a client for coffee after the trade show.",
+          "exampleJa": "展示会の後、取引先とコーヒーを飲みに会う予定だ。"
+        }
+      ],
+      "note": "くだけた言い方。meet up（落ち合う）だけでも使う。"
+    },
+    {
+      "id": "toeic600:transfer",
+      "headword": "transfer",
+      "kind": "word",
+      "ipa": "/trænsˈfɜːr/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を転勤させる；転勤する",
+          "example": "She was transferred to the Osaka branch at the beginning of April.",
+          "exampleJa": "彼女は4月の初めに大阪支店へ転勤になった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "転勤、異動",
+          "example": "He asked for a transfer to a branch closer to his family.",
+          "exampleJa": "彼は家族の近くの支店への異動を願い出た。"
+        }
+      ],
+      "note": "基本の意味（〜を移す、乗り換える、移動）は高校2年生レベルで既出。名詞は /ˈtrænsfɜːr/ と前に強勢。"
+    },
+    {
+      "id": "toeic600:paycheck",
+      "headword": "paycheck",
+      "kind": "word",
+      "ipa": "/ˈpeɪtʃek/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "給料、給料支払い小切手",
+          "example": "Employees receive their paycheck on the last Friday of every month.",
+          "exampleJa": "社員は毎月最終金曜日に給料を受け取る。"
+        }
+      ],
+      "note": "イギリス英語では pay cheque とつづる。"
+    },
+    {
+      "id": "toeic600:cyclist",
+      "headword": "cyclist",
+      "kind": "word",
+      "ipa": "/ˈsaɪklɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "自転車に乗る人",
+          "example": "A cyclist is riding along the path next to the river.",
+          "exampleJa": "自転車に乗った人が川沿いの道を走っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:template",
+      "headword": "template",
+      "kind": "word",
+      "ipa": "/ˈtemplət/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ひな形、テンプレート",
+          "example": "Please use this template when you write your monthly sales report.",
+          "exampleJa": "月次の売上報告書を書くときは、このひな形を使ってください。"
+        }
+      ],
+      "note": "/ˈtempleɪt/ とも発音する。"
+    },
+    {
+      "id": "toeic600:fair",
+      "headword": "fair",
+      "kind": "word",
+      "ipa": "/fer/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "見本市、展示会、フェア",
+          "example": "Our company will display its new products at the trade fair in May.",
+          "exampleJa": "当社は5月の見本市で新製品を展示する予定だ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（就職などの）説明会",
+          "example": "Over a hundred companies are taking part in this year's job fair.",
+          "exampleJa": "今年の就職説明会には100社を超える企業が参加している。"
+        }
+      ],
+      "note": "基本の意味（公平な）は高校1年生レベルで既出。trade fair（見本市）、job fair（就職説明会）の形でよく使う。"
+    },
+    {
+      "id": "toeic600:pay-in-cash",
+      "headword": "pay in cash",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "現金で払う",
+          "example": "The small shop does not take cards, so you'll need to pay in cash.",
+          "exampleJa": "その小さな店はカードが使えないので、現金で払う必要があります。"
+        }
+      ],
+      "note": "pay by credit card（クレジットカードで払う）と前置詞が違うので注意。"
+    },
+    {
+      "id": "toeic600:booth",
+      "headword": "booth",
+      "kind": "word",
+      "ipa": "/buːθ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（展示会の）ブース、売り場",
+          "example": "Visitors gathered at our booth to try the new coffee machine.",
+          "exampleJa": "来場者が新しいコーヒーマシンを試そうと当社のブースに集まった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（飲食店の）ボックス席",
+          "example": "We sat in a booth by the window and ordered lunch.",
+          "exampleJa": "私たちは窓際のボックス席に座って昼食を注文した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（仕切られた）小部屋、ボックス",
+          "example": "Please buy your tickets at the booth next to the main gate.",
+          "exampleJa": "チケットは正門の隣の売り場でお買い求めください。"
+        }
+      ],
+      "note": "ticket booth（切符売り場）、information booth（案内所）など。"
+    },
+    {
+      "id": "toeic600:carryout",
+      "headword": "carryout",
+      "kind": "word",
+      "ipa": "/ˈkæriaʊt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "持ち帰り用の料理（の店）",
+          "example": "We were too busy to go out, so we ordered carryout for lunch.",
+          "exampleJa": "忙しくて外に出られなかったので、昼食に持ち帰りの料理を頼んだ。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "持ち帰り用の",
+          "example": "The restaurant offers carryout meals at a lower price.",
+          "exampleJa": "そのレストランは持ち帰り用の料理を安めの値段で出している。"
+        }
+      ],
+      "note": "主にアメリカ英語。takeout とほぼ同じ意味。"
+    },
+    {
+      "id": "toeic600:lunchtime",
+      "headword": "lunchtime",
+      "kind": "word",
+      "ipa": "/ˈlʌntʃtaɪm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "昼食時、昼休み",
+          "example": "The café near our office is always crowded at lunchtime.",
+          "exampleJa": "会社の近くのカフェは昼食時はいつも混んでいる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:bakery",
+      "headword": "bakery",
+      "kind": "word",
+      "ipa": "/ˈbeɪkəri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パン屋、ベーカリー",
+          "example": "The bakery on the corner sells fresh bread every morning from seven.",
+          "exampleJa": "角のパン屋は毎朝7時から焼きたてのパンを売っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:offline",
+      "headword": "offline",
+      "kind": "word",
+      "ipa": "/ˌɔːfˈlaɪn/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "オフラインの、ネットにつながっていない",
+          "example": "The booking system will be offline for maintenance on Sunday morning.",
+          "exampleJa": "予約システムは日曜日の午前中、保守のため停止します。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "オフラインで",
+          "example": "You can download the files and read them offline on the plane.",
+          "exampleJa": "ファイルをダウンロードすれば、機内でオフラインで読めます。"
+        }
+      ],
+      "note": "/ˌɑːfˈlaɪn/ とも発音する。"
+    },
+    {
+      "id": "toeic600:around-the-corner",
+      "headword": "around the corner",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "角を曲がったところに、すぐ近くに",
+          "example": "There's a convenience store just around the corner from the hotel.",
+          "exampleJa": "ホテルの角を曲がってすぐのところにコンビニがある。"
+        },
+        {
+          "pos": "副詞句",
+          "meaning": "間近に迫って",
+          "example": "The holiday season is just around the corner, so stores are getting busy.",
+          "exampleJa": "休暇シーズンが間近に迫り、店は忙しくなってきている。"
+        }
+      ],
+      "note": "just around the corner の形でよく使う。"
+    },
+    {
+      "id": "toeic600:inbox",
+      "headword": "inbox",
+      "kind": "word",
+      "ipa": "/ˈɪnbɑːks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（メールの）受信箱",
+          "example": "I have over fifty unread messages in my inbox after the holiday.",
+          "exampleJa": "休み明けで、受信箱に未読メールが50通以上ある。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（机上の）未決書類入れ",
+          "example": "Please put the signed forms in the inbox on my desk.",
+          "exampleJa": "署名済みの用紙は私の机の書類入れに入れてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:tablecloth",
+      "headword": "tablecloth",
+      "kind": "word",
+      "ipa": "/ˈteɪblklɔːθ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "テーブルクロス",
+          "example": "The staff covered each table with a white tablecloth before the dinner.",
+          "exampleJa": "スタッフは夕食会の前に各テーブルに白いテーブルクロスを掛けた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:kiosk",
+      "headword": "kiosk",
+      "kind": "word",
+      "ipa": "/ˈkiːɑːsk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "売店、スタンド",
+          "example": "I bought a newspaper and a bottle of water at the kiosk in the station.",
+          "exampleJa": "駅の売店で新聞と水を1本買った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（駅・空港などの）自動端末",
+          "example": "Passengers can print their boarding passes at the self-service kiosk.",
+          "exampleJa": "乗客はセルフサービスの端末で搭乗券を印刷できる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:timesheet",
+      "headword": "timesheet",
+      "kind": "word",
+      "ipa": "/ˈtaɪmʃiːt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "勤務時間記録表、タイムシート",
+          "example": "Part-time staff must submit their timesheet to the manager every Friday.",
+          "exampleJa": "パートの従業員は毎週金曜日に勤務時間記録表を店長に提出しなければならない。"
+        }
+      ],
+      "note": "time sheet と2語でも書く。"
+    },
+    {
+      "id": "toeic600:waitstaff",
+      "headword": "waitstaff",
+      "kind": "word",
+      "ipa": "/ˈweɪtstæf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（飲食店の）接客係、給仕スタッフ",
+          "example": "The restaurant is hiring more waitstaff for the busy summer season.",
+          "exampleJa": "そのレストランは忙しい夏の時期に向けて接客係を増員している。"
+        }
+      ],
+      "note": "男女を区別しない言い方で、集合的に使う。"
+    },
+    {
+      "id": "toeic600:be-in-charge-of",
+      "headword": "be in charge of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜を担当している、〜の責任者である",
+          "example": "Ms. Kim is in charge of planning the company's annual meeting.",
+          "exampleJa": "キムさんが会社の年次総会の企画を担当している。"
+        }
+      ],
+      "note": "in charge of（〜を担当して）は高校2年生レベルで既出。TOEIC では人物紹介や担当者を尋ねる問題でよく出る。"
+    },
+    {
+      "id": "toeic600:round-trip",
+      "headword": "round-trip",
+      "kind": "word",
+      "ipa": "/ˌraʊndˈtrɪp/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "往復の",
+          "example": "A round-trip ticket to the airport costs less than two one-way tickets.",
+          "exampleJa": "空港までの往復切符は、片道切符2枚より安い。"
+        }
+      ],
+      "note": "名詞は round trip（往復旅行）と2語で書くことが多い。イギリス英語では return ticket と言う。"
+    },
+    {
+      "id": "toeic600:manager",
+      "headword": "manager",
+      "kind": "word",
+      "ipa": "/ˈmænɪdʒər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（部・課の）責任者、管理者、上司",
+          "example": "Please talk to your manager before you take any days off.",
+          "exampleJa": "休みを取る前に上司に相談してください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（店・ホテルの）店長、支配人",
+          "example": "The hotel manager apologized for the noise and gave us a free breakfast.",
+          "exampleJa": "ホテルの支配人は騒音について謝り、無料の朝食を出してくれた。"
+        }
+      ],
+      "note": "sales manager（営業部長）のように職名を付けて使う。"
+    },
+    {
+      "id": "toeic600:folder",
+      "headword": "folder",
+      "kind": "word",
+      "ipa": "/ˈfoʊldər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "書類ばさみ、フォルダー",
+          "example": "She put the meeting materials into a blue folder for each participant.",
+          "exampleJa": "彼女は参加者一人一人のために会議資料を青いフォルダーに入れた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（パソコンの）フォルダー",
+          "example": "I saved the photos in a shared folder so everyone can see them.",
+          "exampleJa": "全員が見られるように、写真を共有フォルダーに保存した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:saucer",
+      "headword": "saucer",
+      "kind": "word",
+      "ipa": "/ˈsɔːsər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（カップの）受け皿、ソーサー",
+          "example": "The server set a cup and saucer in front of each guest.",
+          "exampleJa": "給仕係は各客の前にカップと受け皿を置いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:shopkeeper",
+      "headword": "shopkeeper",
+      "kind": "word",
+      "ipa": "/ˈʃɑːpkiːpər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "店主、小売店の経営者",
+          "example": "The shopkeeper is arranging fruit in baskets in front of the store.",
+          "exampleJa": "店主が店の前でかごに果物を並べている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:push-a-cart",
+      "headword": "push a cart",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "カートを押す",
+          "example": "A woman is pushing a cart down the aisle of the supermarket.",
+          "exampleJa": "女性がスーパーの通路でカートを押している。"
+        }
+      ],
+      "note": "TOEIC の写真描写でよく使われる。"
+    },
+    {
+      "id": "toeic600:cash",
+      "headword": "cash",
+      "kind": "word",
+      "ipa": "/kæʃ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（小切手など）を現金に換える",
+          "example": "I went to the bank to cash the check from my client.",
+          "exampleJa": "顧客からの小切手を現金に換えるために銀行へ行った。"
+        }
+      ],
+      "note": "名詞の意味（現金）は高校2年生レベルで既出。"
+    },
+    {
+      "id": "toeic600:canteen",
+      "headword": "canteen",
+      "kind": "word",
+      "ipa": "/kænˈtiːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（社員・学生用の）食堂",
+          "example": "Most of the factory workers eat lunch in the canteen on the first floor.",
+          "exampleJa": "工場の従業員のほとんどは1階の食堂で昼食をとる。"
+        }
+      ],
+      "note": "主にイギリス英語。アメリカ英語では cafeteria が普通。「水筒」の意味もある。"
+    },
+    {
+      "id": "toeic600:projector",
+      "headword": "projector",
+      "kind": "word",
+      "ipa": "/prəˈdʒektər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "プロジェクター、映写機",
+          "example": "Could you check that the projector in Meeting Room B is working?",
+          "exampleJa": "会議室Bのプロジェクターが動くか確認してもらえますか。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:minivan",
+      "headword": "minivan",
+      "kind": "word",
+      "ipa": "/ˈmɪnivæn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ミニバン",
+          "example": "We rented a minivan so the whole team could travel together.",
+          "exampleJa": "チーム全員で一緒に移動できるようにミニバンを借りた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:off-duty",
+      "headword": "off duty",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "勤務時間外で、非番で",
+          "example": "The security guard was off duty, so another guard answered the phone.",
+          "exampleJa": "その警備員は非番だったので、別の警備員が電話に出た。"
+        }
+      ],
+      "note": "反対は on duty（勤務中で）。名詞の前では off-duty とハイフンを付ける。"
+    },
+    {
+      "id": "toeic600:upload",
+      "headword": "upload",
+      "kind": "word",
+      "ipa": "/ˈʌploʊd/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をアップロードする",
+          "example": "Please upload your presentation slides to the shared drive by noon.",
+          "exampleJa": "正午までに発表用スライドを共有ドライブにアップロードしてください。"
+        }
+      ],
+      "note": "動詞は /ˌʌpˈloʊd/ と後ろに強勢を置くこともある。反対は download。"
+    },
+    {
+      "id": "toeic600:railroad",
+      "headword": "railroad",
+      "kind": "word",
+      "ipa": "/ˈreɪlroʊd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "鉄道；線路",
+          "example": "The new railroad connects the airport with the city center.",
+          "exampleJa": "新しい鉄道が空港と市の中心部を結んでいる。"
+        }
+      ],
+      "note": "主にアメリカ英語。イギリス英語では railway。"
+    },
+    {
+      "id": "toeic600:barbershop",
+      "headword": "barbershop",
+      "kind": "word",
+      "ipa": "/ˈbɑːrbərʃɑːp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "理髪店、床屋",
+          "example": "I got my hair cut at the barbershop next to the train station.",
+          "exampleJa": "駅の隣の理髪店で髪を切ってもらった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:boarding",
+      "headword": "boarding",
+      "kind": "word",
+      "ipa": "/ˈbɔːrdɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "搭乗、乗車、乗船",
+          "example": "Boarding for Flight 210 will begin at Gate 15 in ten minutes.",
+          "exampleJa": "210便のご搭乗は10分後に15番ゲートで開始いたします。"
+        }
+      ],
+      "note": "boarding pass（搭乗券）、boarding gate（搭乗口）の形でよく使う。"
+    },
+    {
+      "id": "toeic600:tailor",
+      "headword": "tailor",
+      "kind": "word",
+      "ipa": "/ˈteɪlər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "仕立て屋、洋服店",
+          "example": "I took my suit to a tailor to have the sleeves shortened.",
+          "exampleJa": "袖を短くしてもらうためにスーツを仕立て屋に持っていった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を（目的に）合わせて作る",
+          "example": "We can tailor the training program to meet your company's needs.",
+          "exampleJa": "研修プログラムは御社のニーズに合わせて作ることができます。"
+        }
+      ],
+      "note": "動詞は tailor A to B（A を B に合わせる）の形でよく使う。"
+    },
+    {
+      "id": "toeic600:day-off",
+      "headword": "day off",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "休日、休み",
+          "example": "I'm taking a day off on Friday to visit my parents.",
+          "exampleJa": "両親に会いに行くため、金曜日は休みを取ります。"
+        }
+      ],
+      "note": "複数形は days off。take a day off（1日休みを取る）の形でよく使う。"
+    },
+    {
+      "id": "toeic600:present",
+      "headword": "present",
+      "kind": "word",
+      "ipa": "/prɪˈzent/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を提示する、見せる",
+          "example": "Please present your ticket and ID at the entrance.",
+          "exampleJa": "入り口でチケットと身分証明書をご提示ください。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を発表する",
+          "example": "Our team will present the results of the survey at the meeting.",
+          "exampleJa": "私たちのチームが会議で調査結果を発表します。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を贈呈する、授与する",
+          "example": "The president presented an award to the top salesperson of the year.",
+          "exampleJa": "社長がその年の最優秀営業担当者に賞を授与した。"
+        }
+      ],
+      "note": "名詞・形容詞の意味（贈り物、出席している、現在）は高校1年生レベルで既出。名詞・形容詞の発音は /ˈpreznt/。"
+    },
+    {
+      "id": "toeic600:carousel",
+      "headword": "carousel",
+      "kind": "word",
+      "ipa": "/ˌkærəˈsel/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（空港の）手荷物受取用ターンテーブル",
+          "example": "Passengers are waiting for their bags at the carousel.",
+          "exampleJa": "乗客たちがターンテーブルで自分の荷物を待っている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "回転木馬、メリーゴーラウンド",
+          "example": "The children rode the carousel twice at the amusement park.",
+          "exampleJa": "子どもたちは遊園地でメリーゴーラウンドに2回乗った。"
+        }
+      ],
+      "note": "baggage carousel とも言う。"
+    },
+    {
+      "id": "toeic600:minutes",
+      "headword": "minutes",
+      "kind": "word",
+      "ipa": "/ˈmɪnɪts/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "議事録",
+          "example": "Could you take the minutes at today's meeting and send them to everyone?",
+          "exampleJa": "今日の会議で議事録をとって、全員に送ってもらえますか。"
+        }
+      ],
+      "note": "この意味では常に複数形で the minutes とする。take (the) minutes（議事録をとる）。単数 minute は「分」。"
+    },
+    {
+      "id": "toeic600:spreadsheet",
+      "headword": "spreadsheet",
+      "kind": "word",
+      "ipa": "/ˈspredʃiːt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "表計算ソフト（の表）",
+          "example": "I entered all the sales figures for March into a spreadsheet.",
+          "exampleJa": "3月の売上の数字をすべて表計算ソフトの表に入力した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:duty-free",
+      "headword": "duty-free",
+      "kind": "word",
+      "ipa": "/ˌduːtiˈfriː/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "免税の",
+          "example": "You can buy duty-free goods after you pass through security.",
+          "exampleJa": "保安検査を通過した後で免税品を買えます。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "免税で",
+          "example": "Travelers can bring a limited amount of perfume into the country duty-free.",
+          "exampleJa": "旅行者は一定量までの香水を免税で国内に持ち込める。"
+        }
+      ],
+      "note": "duty-free shop（免税店）の形でよく使う。"
+    },
+    {
+      "id": "toeic600:lean-over",
+      "headword": "lean over",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（〜の上に）身をかがめる、身を乗り出す",
+          "example": "A man is leaning over the counter to read a document.",
+          "exampleJa": "男性が書類を読もうとカウンターの上に身をかがめている。"
+        }
+      ],
+      "note": "lean（寄りかかる、身を乗り出す）は高校3年生レベルで既出。TOEIC の写真描写でよく使われる。"
+    },
+    {
+      "id": "toeic600:pharmacist",
+      "headword": "pharmacist",
+      "kind": "word",
+      "ipa": "/ˈfɑːrməsɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "薬剤師",
+          "example": "Ask the pharmacist if this medicine can be taken with food.",
+          "exampleJa": "この薬を食事と一緒に飲んでよいか薬剤師に聞いてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:napkin",
+      "headword": "napkin",
+      "kind": "word",
+      "ipa": "/ˈnæpkɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ナプキン",
+          "example": "The waiter brought us some extra napkins and a glass of water.",
+          "exampleJa": "ウエーターが追加のナプキンと水を1杯持ってきてくれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:photocopier",
+      "headword": "photocopier",
+      "kind": "word",
+      "ipa": "/ˈfoʊtoʊkɑːpiər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コピー機",
+          "example": "The photocopier on the third floor is out of paper again.",
+          "exampleJa": "3階のコピー機がまた用紙切れだ。"
+        }
+      ],
+      "note": "copier とも言う。"
+    },
+    {
+      "id": "toeic600:full-time",
+      "headword": "full-time",
+      "kind": "word",
+      "ipa": "/ˌfʊlˈtaɪm/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "常勤の、フルタイムの",
+          "example": "The store is looking for a full-time cashier with weekend availability.",
+          "exampleJa": "その店は週末も勤務できる常勤のレジ係を募集している。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "常勤で、フルタイムで",
+          "example": "After her internship, she started working full-time at the bank.",
+          "exampleJa": "インターンシップの後、彼女はその銀行で常勤として働き始めた。"
+        }
+      ],
+      "note": "反対は part-time。"
+    },
+    {
+      "id": "toeic600:webpage",
+      "headword": "webpage",
+      "kind": "word",
+      "ipa": "/ˈwebpeɪdʒ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ウェブページ",
+          "example": "More information about the event is available on our webpage.",
+          "exampleJa": "イベントの詳細は当社のウェブページでご覧いただけます。"
+        }
+      ],
+      "note": "web page と2語でも書く。"
+    },
+    {
+      "id": "toeic600:make-a-reservation",
+      "headword": "make a reservation",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "予約する",
+          "example": "I'd like to make a reservation for two people at seven tonight.",
+          "exampleJa": "今夜7時に2名で予約したいのですが。"
+        }
+      ],
+      "note": "reservation（予約）は高校3年生レベル、reserve は高校2年生レベルで既出。電話での予約の決まり文句として使う。"
+    },
+    {
+      "id": "toeic600:toiletries",
+      "headword": "toiletries",
+      "kind": "word",
+      "ipa": "/ˈtɔɪlətriz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "洗面用品（せっけん・歯ブラシなど）",
+          "example": "The hotel provides free toiletries such as shampoo and toothpaste.",
+          "exampleJa": "そのホテルではシャンプーや歯磨き粉などの洗面用品を無料で用意している。"
+        }
+      ],
+      "note": "通常は複数形で使う。"
+    },
+    {
+      "id": "toeic600:organizer",
+      "headword": "organizer",
+      "kind": "word",
+      "ipa": "/ˈɔːrɡənaɪzər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "主催者、まとめ役",
+          "example": "The event organizers thanked all the volunteers at the end of the festival.",
+          "exampleJa": "イベントの主催者は祭りの最後にボランティア全員に感謝を述べた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "整理用品、手帳",
+          "example": "I keep my pens and clips in a small desk organizer.",
+          "exampleJa": "ペンやクリップは小さな卓上の整理用品に入れている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:timetable",
+      "headword": "timetable",
+      "kind": "word",
+      "ipa": "/ˈtaɪmteɪbl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "時刻表",
+          "example": "According to the timetable, the next bus leaves at 3:15.",
+          "exampleJa": "時刻表によると、次のバスは3時15分に出る。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "予定表、日程",
+          "example": "We need to agree on a timetable for the office move.",
+          "exampleJa": "事務所移転の日程について合意する必要がある。"
+        }
+      ],
+      "note": "アメリカ英語では時刻表に schedule も使う。"
+    },
+    {
+      "id": "toeic600:optional",
+      "headword": "optional",
+      "kind": "word",
+      "ipa": "/ˈɑːpʃənl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "任意の、自由選択の",
+          "example": "The afternoon tour is optional, so you can rest at the hotel instead.",
+          "exampleJa": "午後のツアーは任意参加なので、代わりにホテルで休んでもかまいません。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:carpool",
+      "headword": "carpool",
+      "kind": "word",
+      "ipa": "/ˈkɑːrpuːl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "車に相乗りする",
+          "example": "Three of us carpool to work to save money on gas.",
+          "exampleJa": "ガソリン代を節約するため、私たち3人は相乗りで通勤している。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "自動車の相乗り（グループ）",
+          "example": "The company encourages employees to join a carpool.",
+          "exampleJa": "その会社は社員に車の相乗りに加わるよう勧めている。"
+        }
+      ],
+      "note": "car pool と2語でも書く。"
+    },
+    {
+      "id": "toeic600:out-of-the-office",
+      "headword": "out of the office",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "不在で、外出中で",
+          "example": "I'll be out of the office until Wednesday, so please contact my assistant.",
+          "exampleJa": "水曜日まで不在にしますので、アシスタントにご連絡ください。"
+        }
+      ],
+      "note": "メールの自動返信（out-of-office reply）でもよく使う。"
+    },
+    {
+      "id": "toeic600:interviewer",
+      "headword": "interviewer",
+      "kind": "word",
+      "ipa": "/ˈɪntərvjuːər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "面接官、インタビューする人",
+          "example": "The interviewer asked me why I wanted to work for the company.",
+          "exampleJa": "面接官は、なぜその会社で働きたいのかと私に尋ねた。"
+        }
+      ],
+      "note": "面接を受ける人は interviewee。"
+    },
+    {
+      "id": "toeic600:complete",
+      "headword": "complete",
+      "kind": "word",
+      "ipa": "/kəmˈpliːt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（用紙）に記入する",
+          "example": "Please complete this form and return it to the front desk.",
+          "exampleJa": "この用紙にご記入のうえ、受付にお戻しください。"
+        }
+      ],
+      "note": "基本の意味（〜を完成させる、完全な）は高校1年生レベルで既出。fill out とほぼ同じ意味。"
+    },
+    {
+      "id": "toeic600:luncheon",
+      "headword": "luncheon",
+      "kind": "word",
+      "ipa": "/ˈlʌntʃən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（正式な）昼食会",
+          "example": "The company held a luncheon to honor employees who are retiring this year.",
+          "exampleJa": "会社は今年退職する社員をたたえるために昼食会を開いた。"
+        }
+      ],
+      "note": "lunch よりかたい語。"
+    },
+    {
+      "id": "toeic600:potluck",
+      "headword": "potluck",
+      "kind": "word",
+      "ipa": "/ˈpɑːtlʌk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "持ち寄りパーティー",
+          "example": "Everyone in the department brought a dish to the potluck on Friday.",
+          "exampleJa": "金曜日の持ち寄りパーティーに、部署の全員が料理を1品持ってきた。"
+        }
+      ],
+      "note": "potluck lunch / potluck dinner のように形容詞的にも使う。"
+    },
+    {
+      "id": "toeic600:railway",
+      "headword": "railway",
+      "kind": "word",
+      "ipa": "/ˈreɪlweɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "鉄道；線路",
+          "example": "The hotel is a short walk from the railway station.",
+          "exampleJa": "そのホテルは鉄道の駅から歩いてすぐだ。"
+        }
+      ],
+      "note": "主にイギリス英語。アメリカ英語では railroad が多い。"
+    },
+    {
+      "id": "toeic600:split-the-bill",
+      "headword": "split the bill",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "割り勘にする",
+          "example": "After dinner, the four of us decided to split the bill.",
+          "exampleJa": "夕食の後、私たち4人は割り勘にすることにした。"
+        }
+      ],
+      "note": "split（〜を分ける）は高校2年生レベルで既出。split the check とも言う。"
+    },
+    {
+      "id": "toeic600:storeroom",
+      "headword": "storeroom",
+      "kind": "word",
+      "ipa": "/ˈstɔːrruːm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "物置、倉庫",
+          "example": "Extra chairs for the event are kept in the storeroom behind the hall.",
+          "exampleJa": "イベント用の予備の椅子はホールの裏の物置に保管されている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:workshop",
+      "headword": "workshop",
+      "kind": "word",
+      "ipa": "/ˈwɜːrkʃɑːp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "研修会、講習会",
+          "example": "All new managers must attend a two-day leadership workshop.",
+          "exampleJa": "新任の管理職は全員、2日間のリーダーシップ研修会に参加しなければならない。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "作業場、工房",
+          "example": "He repairs old furniture in a small workshop behind his house.",
+          "exampleJa": "彼は家の裏の小さな作業場で古い家具を修理している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:uptown",
+      "headword": "uptown",
+      "kind": "word",
+      "ipa": "/ˌʌpˈtaʊn/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "（中心街から離れた）住宅地区へ・で",
+          "example": "After the meeting downtown, she took a taxi uptown to her apartment.",
+          "exampleJa": "中心街での会議の後、彼女はタクシーで住宅地区の自宅アパートへ帰った。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（中心街から離れた）住宅地区の",
+          "example": "The company opened a new branch in an uptown shopping area.",
+          "exampleJa": "その会社は住宅地区の商店街に新しい支店を開いた。"
+        }
+      ],
+      "note": "主にアメリカ英語。都市の中心部（downtown）から離れた、主に住宅の多い地域を指す。"
+    },
+    {
+      "id": "toeic600:username",
+      "headword": "username",
+      "kind": "word",
+      "ipa": "/ˈjuːzərneɪm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ユーザー名",
+          "example": "Enter your username and password to log in to the system.",
+          "exampleJa": "システムにログインするにはユーザー名とパスワードを入力してください。"
+        }
+      ],
+      "note": "user name と2語でも書く。"
+    },
+    {
+      "id": "toeic600:teammate",
+      "headword": "teammate",
+      "kind": "word",
+      "ipa": "/ˈtiːmmeɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "チームの仲間、同僚",
+          "example": "My teammates helped me finish the project before the deadline.",
+          "exampleJa": "チームの仲間が締め切り前にプロジェクトを終えるのを手伝ってくれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:run-late",
+      "headword": "run late",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（予定より）遅れる",
+          "example": "I'm running late, so please start the meeting without me.",
+          "exampleJa": "遅れているので、私抜きで会議を始めてください。"
+        }
+      ],
+      "note": "進行形 be running late で使うことが多い。"
+    },
+    {
+      "id": "toeic600:downtown",
+      "headword": "downtown",
+      "kind": "word",
+      "ipa": "/ˌdaʊnˈtaʊn/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "中心街へ、繁華街で",
+          "example": "I take the subway downtown every morning to get to work.",
+          "exampleJa": "毎朝地下鉄で中心街へ通勤している。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "中心街の、繁華街の",
+          "example": "Our downtown office is close to several hotels and restaurants.",
+          "exampleJa": "当社の中心街のオフィスは、いくつかのホテルやレストランに近い。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "中心街、繁華街",
+          "example": "Downtown is usually full of tourists and shoppers on weekends.",
+          "exampleJa": "中心街は週末たいてい観光客と買い物客でいっぱいだ。"
+        }
+      ],
+      "note": "主にアメリカ英語。日本語の「下町」とは意味が異なる。"
+    },
+    {
+      "id": "toeic600:internship",
+      "headword": "internship",
+      "kind": "word",
+      "ipa": "/ˈɪntɜːrnʃɪp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "インターンシップ、実務研修",
+          "example": "She did a three-month internship at an advertising agency.",
+          "exampleJa": "彼女は広告代理店で3か月間のインターンシップをした。"
+        }
+      ],
+      "note": "研修生は intern。"
+    },
+    {
+      "id": "toeic600:coworker",
+      "headword": "coworker",
+      "kind": "word",
+      "ipa": "/ˈkoʊwɜːrkər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "同僚、仕事仲間",
+          "example": "I often have lunch with my coworkers at a café near the office.",
+          "exampleJa": "会社の近くのカフェで同僚とよく昼食をとる。"
+        }
+      ],
+      "note": "co-worker とも書く。colleague とほぼ同じ意味。"
+    },
+    {
+      "id": "toeic600:hallway",
+      "headword": "hallway",
+      "kind": "word",
+      "ipa": "/ˈhɔːlweɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "廊下；玄関ホール",
+          "example": "The restrooms are at the end of the hallway on the left.",
+          "exampleJa": "お手洗いは廊下の突き当たりの左側にあります。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:drugstore",
+      "headword": "drugstore",
+      "kind": "word",
+      "ipa": "/ˈdrʌɡstɔːr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ドラッグストア、薬局",
+          "example": "I stopped at the drugstore to buy cold medicine and tissues.",
+          "exampleJa": "ドラッグストアに寄って、風邪薬とティッシュを買った。"
+        }
+      ],
+      "note": "主にアメリカ英語。日用品や菓子なども売る店を指す。"
+    },
+    {
+      "id": "toeic600:take-a-message",
+      "headword": "take a message",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "伝言を受ける",
+          "example": "Mr. Lee is in a meeting right now. May I take a message?",
+          "exampleJa": "リーはただいま会議中です。ご伝言を承りましょうか。"
+        }
+      ],
+      "note": "電話応対の決まり文句。伝言を残すのは leave a message。"
+    },
+    {
+      "id": "toeic600:storefront",
+      "headword": "storefront",
+      "kind": "word",
+      "ipa": "/ˈstɔːrfrʌnt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "店の正面、店頭",
+          "example": "Workers are painting the storefront before the grand opening.",
+          "exampleJa": "開店に備えて、作業員たちが店の正面を塗装している。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（通りに面した）店舗",
+          "example": "The bakery moved into a small storefront on Main Street.",
+          "exampleJa": "そのパン屋は大通りにある小さな店舗に移った。"
+        }
+      ],
+      "note": "online storefront（ネット上の店舗）のようにも使う。"
+    },
+    {
+      "id": "toeic600:claim",
+      "headword": "claim",
+      "kind": "word",
+      "ipa": "/kleɪm/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（荷物）を受け取る",
+          "example": "Passengers can claim their luggage in the arrival hall on the first floor.",
+          "exampleJa": "乗客は1階の到着ロビーで手荷物を受け取ることができる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（保険金などの）請求",
+          "example": "You should file an insurance claim as soon as possible after the accident.",
+          "exampleJa": "事故の後はできるだけ早く保険金の請求をすべきだ。"
+        }
+      ],
+      "note": "基本の意味（〜だと主張する、主張）は高校2年生レベルで既出。baggage claim（手荷物受取所）の形でよく使う。日本語の「クレーム（苦情）」は complaint。"
+    },
+    {
+      "id": "toeic600:dry-cleaner",
+      "headword": "dry-cleaner",
+      "kind": "word",
+      "ipa": "/ˌdraɪˈkliːnər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "クリーニング店",
+          "example": "I need to pick up my suit from the dry-cleaner before the interview.",
+          "exampleJa": "面接の前にクリーニング店からスーツを受け取らなければならない。"
+        }
+      ],
+      "note": "dry cleaner と2語で書くことも多い。店は the dry cleaner's / the dry cleaners とも言う。"
+    },
+    {
+      "id": "toeic600:training",
+      "headword": "training",
+      "kind": "word",
+      "ipa": "/ˈtreɪnɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "研修、訓練",
+          "example": "New employees receive two weeks of training before they start work.",
+          "exampleJa": "新入社員は仕事を始める前に2週間の研修を受ける。"
+        }
+      ],
+      "note": "数えられない名詞。training session（研修会）、on-the-job training（実地研修）。"
+    },
+    {
+      "id": "toeic600:on-the-shelf",
+      "headword": "on the shelf",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "棚に（並んで）",
+          "example": "Some books have been placed on the shelf next to the window.",
+          "exampleJa": "何冊かの本が窓際の棚に置かれている。"
+        },
+        {
+          "pos": "副詞句",
+          "meaning": "店頭に並んで、販売されて",
+          "example": "The new model will be on the shelf in most stores by next month.",
+          "exampleJa": "新型モデルは来月までにほとんどの店で店頭に並ぶ予定だ。"
+        }
+      ],
+      "note": "複数形 on the shelves もよく使う。比喩的に「棚上げされて」の意味もある。"
+    }
+  ]
+}
