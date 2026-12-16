@@ -1,0 +1,1807 @@
+{
+  "levelId": "exam",
+  "ring": 6,
+  "title": null,
+  "words": [
+    {
+      "id": "exam:precipitation",
+      "headword": "precipitation",
+      "kind": "word",
+      "ipa": "/prɪˌsɪpɪˈteɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "降水（量）",
+          "example": "Heavy precipitation is expected in the mountains over the weekend.",
+          "exampleJa": "週末にかけて山間部では激しい降水が予想されている。"
+        }
+      ],
+      "note": "雨・雪・ひょうなどをまとめていう語。"
+    },
+    {
+      "id": "exam:exclusive",
+      "headword": "exclusive",
+      "kind": "word",
+      "ipa": "/ɪkˈskluːsɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "独占的な、専用の",
+          "example": "The magazine got an exclusive interview with the famous scientist.",
+          "exampleJa": "その雑誌は有名な科学者への独占インタビューを手に入れた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "高級な、限られた人だけの",
+          "example": "They stayed at an exclusive hotel that only wealthy people could afford.",
+          "exampleJa": "彼らは裕福な人しか泊まれない高級ホテルに滞在した。"
+        }
+      ],
+      "note": "mutually exclusive「互いに相いれない」、exclusive of 〜「〜を除いて」。"
+    },
+    {
+      "id": "exam:pharmaceutical",
+      "headword": "pharmaceutical",
+      "kind": "word",
+      "ipa": "/ˌfɑːrməˈsuːtɪkl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "製薬の、薬学の",
+          "example": "She works as a researcher for a large pharmaceutical company.",
+          "exampleJa": "彼女は大手製薬会社で研究者として働いている。"
+        }
+      ],
+      "note": "名詞 pharmaceuticals で「医薬品」。"
+    },
+    {
+      "id": "exam:habitual",
+      "headword": "habitual",
+      "kind": "word",
+      "ipa": "/həˈbɪtʃuəl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "習慣的な、いつもの",
+          "example": "His habitual lateness finally made his boss lose patience.",
+          "exampleJa": "彼のいつもの遅刻に、上司はついに我慢できなくなった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "常習的な",
+          "example": "The police arrested a habitual thief who had stolen from many shops.",
+          "exampleJa": "警察は多くの店で盗みを働いていた常習の泥棒を逮捕した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:as-such",
+      "headword": "as such",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "それ自体としては",
+          "example": "The plan is not bad as such, but it costs too much money.",
+          "exampleJa": "その計画はそれ自体は悪くないが、お金がかかりすぎる。"
+        },
+        {
+          "pos": "副詞句",
+          "meaning": "そういうものとして、それにふさわしく",
+          "example": "She is a professional, and she expects to be treated as such.",
+          "exampleJa": "彼女はプロであり、プロとして扱われることを期待している。"
+        }
+      ],
+      "note": "文頭で「したがって」の意味で使われることもある。"
+    },
+    {
+      "id": "exam:racism",
+      "headword": "racism",
+      "kind": "word",
+      "ipa": "/ˈreɪsɪzəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "人種差別（主義）",
+          "example": "Many people joined the march to protest against racism in society.",
+          "exampleJa": "社会の人種差別に抗議するため、多くの人がデモ行進に参加した。"
+        }
+      ],
+      "note": "racist は「人種差別主義者（の）」。"
+    },
+    {
+      "id": "exam:hamper",
+      "headword": "hamper",
+      "kind": "word",
+      "ipa": "/ˈhæmpər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を妨げる、阻む",
+          "example": "Heavy snow hampered the rescue team's efforts to reach the village.",
+          "exampleJa": "大雪のため、救助隊は村にたどり着くのを阻まれた。"
+        }
+      ],
+      "note": "名詞で「（ふた付きの）大きなかご」の意味もある。"
+    },
+    {
+      "id": "exam:custody",
+      "headword": "custody",
+      "kind": "word",
+      "ipa": "/ˈkʌstədi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "拘留、身柄の拘束",
+          "example": "The suspect was taken into custody on the night of the crime.",
+          "exampleJa": "容疑者は犯行当日の夜に身柄を拘束された。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（子どもの）親権、保護",
+          "example": "After the divorce, the mother was given custody of the two children.",
+          "exampleJa": "離婚後、母親が2人の子どもの親権を得た。"
+        }
+      ],
+      "note": "take A into custody「Aを拘留する」。"
+    },
+    {
+      "id": "exam:exempt",
+      "headword": "exempt",
+      "kind": "word",
+      "ipa": "/ɪɡˈzempt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "免除された",
+          "example": "Students with high grades are exempt from the final exam.",
+          "exampleJa": "成績の良い生徒は期末試験を免除される。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を免除する",
+          "example": "The new law exempts small businesses from the tax.",
+          "exampleJa": "新しい法律は小規模企業をその税から免除する。"
+        }
+      ],
+      "note": "be exempt from 〜「〜を免除されている」、exempt A from B「AのBを免除する」。"
+    },
+    {
+      "id": "exam:all-but",
+      "headword": "all but",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "ほとんど、ほぼ",
+          "example": "The project was all but finished when the money suddenly ran out.",
+          "exampleJa": "資金が突然尽きたとき、その計画はほぼ完成していた。"
+        }
+      ],
+      "note": "All but one of the students passed. のように「〜以外はすべて」の意味もある。"
+    },
+    {
+      "id": "exam:symbolic",
+      "headword": "symbolic",
+      "kind": "word",
+      "ipa": "/sɪmˈbɑːlɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "象徴的な",
+          "example": "The white dove is symbolic of peace in many cultures.",
+          "exampleJa": "白いハトは多くの文化で平和の象徴となっている。"
+        }
+      ],
+      "note": "be symbolic of 〜「〜を象徴している」。"
+    },
+    {
+      "id": "exam:foul",
+      "headword": "foul",
+      "kind": "word",
+      "ipa": "/faʊl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "不快な、ひどい（におい・味・天気など）",
+          "example": "A foul smell was coming from the trash can in the kitchen.",
+          "exampleJa": "台所のごみ箱からひどいにおいがしていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（スポーツの）反則、ファウル",
+          "example": "The referee called a foul when the player pushed his opponent from behind.",
+          "exampleJa": "その選手が相手を後ろから押したので、審判は反則を取った。"
+        }
+      ],
+      "note": "fowl（家禽）と同じ発音。"
+    },
+    {
+      "id": "exam:blueprint",
+      "headword": "blueprint",
+      "kind": "word",
+      "ipa": "/ˈbluːprɪnt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（詳細な）計画、青写真",
+          "example": "The report offers a blueprint for reforming the country's education system.",
+          "exampleJa": "その報告書は国の教育制度を改革するための青写真を示している。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "設計図",
+          "example": "The architect showed us the blueprints for the new library.",
+          "exampleJa": "建築家は私たちに新しい図書館の設計図を見せてくれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:disposable",
+      "headword": "disposable",
+      "kind": "word",
+      "ipa": "/dɪˈspoʊzəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "使い捨ての",
+          "example": "Many cafés are trying to reduce the use of disposable cups.",
+          "exampleJa": "多くのカフェが使い捨てカップの使用を減らそうとしている。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（収入などが）自由に使える",
+          "example": "Young people today often have less disposable income than their parents did.",
+          "exampleJa": "今の若者は、親の世代よりも自由に使えるお金が少ないことが多い。"
+        }
+      ],
+      "note": "disposable income「可処分所得」。"
+    },
+    {
+      "id": "exam:at-large",
+      "headword": "at large",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "（犯人などが）捕まらずに、逃走中で",
+          "example": "The prisoner who escaped last week is still at large.",
+          "exampleJa": "先週脱走した囚人はまだ捕まっていない。"
+        },
+        {
+          "pos": "形容詞句",
+          "meaning": "全体としての、一般の",
+          "example": "The new policy will affect not only students but society at large.",
+          "exampleJa": "新しい政策は学生だけでなく社会全体に影響を与えるだろう。"
+        }
+      ],
+      "note": "「全体としての」の意味では名詞の後ろに置く（society at large, the public at large）。"
+    },
+    {
+      "id": "exam:persistence",
+      "headword": "persistence",
+      "kind": "word",
+      "ipa": "/pərˈsɪstəns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "粘り強さ、根気",
+          "example": "Her persistence finally paid off when she passed the exam on her third try.",
+          "exampleJa": "3回目の挑戦で試験に合格し、彼女の粘り強さはついに報われた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "持続、しつこく続くこと",
+          "example": "The persistence of the cough worried the doctor.",
+          "exampleJa": "せきがなかなか治まらないことを医者は心配した。"
+        }
+      ],
+      "note": "動詞は persist、形容詞は persistent。"
+    },
+    {
+      "id": "exam:fallacy",
+      "headword": "fallacy",
+      "kind": "word",
+      "ipa": "/ˈfæləsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "誤った考え、誤信",
+          "example": "It is a common fallacy that expensive products are always better.",
+          "exampleJa": "高い製品のほうが必ず良いというのは、よくある誤った考えだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "誤った推論",
+          "example": "The teacher pointed out the fallacy in the student's argument.",
+          "exampleJa": "先生はその生徒の議論にある推論の誤りを指摘した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:convict",
+      "headword": "convict",
+      "kind": "word",
+      "ipa": "/kənˈvɪkt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜に有罪判決を下す",
+          "example": "He was convicted of stealing money from the company he worked for.",
+          "exampleJa": "彼は勤めていた会社からお金を盗んだ罪で有罪判決を受けた。"
+        }
+      ],
+      "note": "be convicted of 〜「〜で有罪となる」。名詞「受刑者」は /ˈkɑːnvɪkt/。"
+    },
+    {
+      "id": "exam:fortify",
+      "headword": "fortify",
+      "kind": "word",
+      "ipa": "/ˈfɔːrtɪfaɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜の守りを固める、〜を強化する",
+          "example": "The soldiers fortified the town with high walls and deep ditches.",
+          "exampleJa": "兵士たちは高い壁と深い堀で町の守りを固めた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（食品）に栄養素を加える",
+          "example": "This breakfast cereal is fortified with iron and several vitamins.",
+          "exampleJa": "この朝食用シリアルには鉄分といくつかのビタミンが加えられている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:at-odds-with",
+      "headword": "at odds with",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "〜と対立して、〜と食い違って",
+          "example": "His actions are often at odds with what he says in public.",
+          "exampleJa": "彼の行動は、人前で言うこととしばしば食い違っている。"
+        }
+      ],
+      "note": "be at odds with A over B「Bのことで A と対立している」。"
+    },
+    {
+      "id": "exam:extinction",
+      "headword": "extinction",
+      "kind": "word",
+      "ipa": "/ɪkˈstɪŋkʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "絶滅",
+          "example": "Many species of animals are in danger of extinction because of climate change.",
+          "exampleJa": "気候変動のせいで、多くの種類の動物が絶滅の危機にある。"
+        }
+      ],
+      "note": "be in danger of extinction / face extinction の形でよく使う。"
+    },
+    {
+      "id": "exam:theoretical",
+      "headword": "theoretical",
+      "kind": "word",
+      "ipa": "/ˌθiːəˈretɪkl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "理論的な、理論上の",
+          "example": "His theoretical knowledge is excellent, but he lacks practical experience.",
+          "exampleJa": "彼の理論的な知識は素晴らしいが、実務経験が足りない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:tariff",
+      "headword": "tariff",
+      "kind": "word",
+      "ipa": "/ˈtærɪf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "関税",
+          "example": "The government decided to raise tariffs on imported cars.",
+          "exampleJa": "政府は輸入車にかける関税を引き上げることを決めた。"
+        }
+      ],
+      "note": "impose a tariff on 〜「〜に関税を課す」。"
+    },
+    {
+      "id": "exam:analogy",
+      "headword": "analogy",
+      "kind": "word",
+      "ipa": "/əˈnælədʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "たとえ、類推",
+          "example": "The teacher used an analogy to explain that the heart works like a pump.",
+          "exampleJa": "先生は心臓がポンプのように働くことを、たとえを使って説明した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "類似（点）",
+          "example": "There is a clear analogy between the human brain and a computer.",
+          "exampleJa": "人間の脳とコンピューターの間には明らかな類似点がある。"
+        }
+      ],
+      "note": "draw an analogy between A and B「AとBを比較してたとえる」、by analogy「類推によって」。"
+    },
+    {
+      "id": "exam:at-one-s-disposal",
+      "headword": "at one's disposal",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "〜の自由に使える",
+          "example": "We have plenty of useful tools at our disposal for this project.",
+          "exampleJa": "この企画には、私たちが自由に使える便利な道具がたくさんある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:compliment",
+      "headword": "compliment",
+      "kind": "word",
+      "ipa": "/ˈkɑːmplɪmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "褒め言葉、賛辞",
+          "example": "She paid me a compliment on my new haircut.",
+          "exampleJa": "彼女は私の新しい髪型を褒めてくれた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を褒める",
+          "example": "He complimented her on her excellent speech at the ceremony.",
+          "exampleJa": "彼は式典での彼女の素晴らしいスピーチを褒めた。"
+        }
+      ],
+      "note": "動詞は /ˈkɑːmplɪment/。compliment A on B「AのBを褒める」。complement（補うもの）とつづりに注意。"
+    },
+    {
+      "id": "exam:successor",
+      "headword": "successor",
+      "kind": "word",
+      "ipa": "/səkˈsesər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "後継者、後任",
+          "example": "The president has not yet chosen a successor to lead the company.",
+          "exampleJa": "社長は会社を率いる後継者をまだ選んでいない。"
+        }
+      ],
+      "note": "successor to 〜「〜の後継者」。反対語は predecessor「前任者」。"
+    },
+    {
+      "id": "exam:imperative",
+      "headword": "imperative",
+      "kind": "word",
+      "ipa": "/ɪmˈperətɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "絶対に必要な、緊急の",
+          "example": "It is imperative that we act now to protect the environment.",
+          "exampleJa": "環境を守るために、私たちが今行動することが絶対に必要だ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "急務、絶対に必要なこと",
+          "example": "Reducing carbon emissions has become a global imperative.",
+          "exampleJa": "二酸化炭素の排出を減らすことは世界的な急務となっている。"
+        }
+      ],
+      "note": "It is imperative that S (should) do の形が多い。文法用語で「命令法」の意味もある。"
+    },
+    {
+      "id": "exam:excel",
+      "headword": "excel",
+      "kind": "word",
+      "ipa": "/ɪkˈsel/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "秀でている、優れている",
+          "example": "She excels in mathematics and often helps her classmates with it.",
+          "exampleJa": "彼女は数学に秀でていて、よくクラスメートに教えている。"
+        }
+      ],
+      "note": "excel in / at 〜「〜に秀でている」。"
+    },
+    {
+      "id": "exam:at-the-expense-of",
+      "headword": "at the expense of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "前置詞句",
+          "meaning": "〜を犠牲にして",
+          "example": "He worked day and night at the expense of his health.",
+          "exampleJa": "彼は健康を犠牲にして昼も夜も働いた。"
+        }
+      ],
+      "note": "at A's expense で「Aの費用で」「Aをだしにして」の意味もある。"
+    },
+    {
+      "id": "exam:parliament",
+      "headword": "parliament",
+      "kind": "word",
+      "ipa": "/ˈpɑːrləmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "議会、国会",
+          "example": "The new law was passed by parliament after a long debate.",
+          "exampleJa": "長い議論の末、その新しい法律は議会で可決された。"
+        }
+      ],
+      "note": "主に英国などの議会を指す。米国の議会は Congress、日本の国会は the Diet。"
+    },
+    {
+      "id": "exam:advocate",
+      "headword": "advocate",
+      "kind": "word",
+      "ipa": "/ˈædvəkeɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を主張する、提唱する",
+          "example": "Many doctors advocate regular exercise as a way to prevent disease.",
+          "exampleJa": "多くの医師が、病気を防ぐ方法として定期的な運動を勧めている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "支持者、提唱者",
+          "example": "She is a strong advocate of equal rights for women.",
+          "exampleJa": "彼女は女性の平等な権利の熱心な支持者だ。"
+        }
+      ],
+      "note": "名詞は /ˈædvəkət/。"
+    },
+    {
+      "id": "exam:breach",
+      "headword": "breach",
+      "kind": "word",
+      "ipa": "/briːtʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（法律・約束などの）違反、侵害",
+          "example": "Sharing customer information without permission is a breach of privacy.",
+          "exampleJa": "許可なく顧客情報を共有することはプライバシーの侵害だ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（法律・約束など）を破る",
+          "example": "The company was accused of breaching the contract.",
+          "exampleJa": "その会社は契約を破ったとして訴えられた。"
+        }
+      ],
+      "note": "a breach of contract「契約違反」。"
+    },
+    {
+      "id": "exam:abuse",
+      "headword": "abuse",
+      "kind": "word",
+      "ipa": "/əˈbjuːs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "乱用、悪用",
+          "example": "Drug abuse is a serious problem among young people in some countries.",
+          "exampleJa": "一部の国では、若者の薬物乱用が深刻な問題になっている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "虐待",
+          "example": "The organization works to protect children from abuse at home.",
+          "exampleJa": "その団体は、家庭での虐待から子どもを守る活動をしている。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を乱用する、悪用する",
+          "example": "Some officials abused their power for personal gain.",
+          "exampleJa": "一部の役人は私利のために権力を乱用した。"
+        }
+      ],
+      "note": "動詞は /əˈbjuːz/。"
+    },
+    {
+      "id": "exam:at-the-mercy-of",
+      "headword": "at the mercy of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "〜のなすがままで、〜に翻弄されて",
+          "example": "Small boats are completely at the mercy of the wind and waves.",
+          "exampleJa": "小さな船は風と波にまったくなすすべがない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:flicker",
+      "headword": "flicker",
+      "kind": "word",
+      "ipa": "/ˈflɪkər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（光・炎が）ちらちらする、明滅する",
+          "example": "The candle flickered in the wind and then went out.",
+          "exampleJa": "ろうそくの炎は風に揺らめき、やがて消えた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（感情などの）かすかな表れ",
+          "example": "I saw a flicker of hope in her eyes when she heard the news.",
+          "exampleJa": "その知らせを聞いたとき、彼女の目にかすかな希望の光が見えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:abundant",
+      "headword": "abundant",
+      "kind": "word",
+      "ipa": "/əˈbʌndənt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "豊富な、たくさんの",
+          "example": "The region has abundant natural resources such as coal and oil.",
+          "exampleJa": "その地域には石炭や石油などの天然資源が豊富にある。"
+        }
+      ],
+      "note": "be abundant in 〜「〜が豊富だ」。名詞は abundance。"
+    },
+    {
+      "id": "exam:humiliate",
+      "headword": "humiliate",
+      "kind": "word",
+      "ipa": "/hjuːˈmɪlieɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜に恥をかかせる、屈辱を与える",
+          "example": "The coach humiliated the player by shouting at him in front of everyone.",
+          "exampleJa": "コーチはみんなの前でその選手を怒鳴りつけて恥をかかせた。"
+        }
+      ],
+      "note": "humiliating「屈辱的な」、humiliation「屈辱」。"
+    },
+    {
+      "id": "exam:candid",
+      "headword": "candid",
+      "kind": "word",
+      "ipa": "/ˈkændɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "率直な、遠慮のない",
+          "example": "To be candid, I don't think your plan will work.",
+          "exampleJa": "率直に言うと、あなたの計画はうまくいかないと思う。"
+        }
+      ],
+      "note": "candid photo は「（ポーズを取らない）自然な写真、スナップ」。"
+    },
+    {
+      "id": "exam:at-stake",
+      "headword": "at stake",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "かかって、危険にさらされて",
+          "example": "With the championship at stake, the players gave everything they had.",
+          "exampleJa": "優勝がかかっていたので、選手たちは持てる力をすべて出し切った。"
+        }
+      ],
+      "note": "What is at stake ...?「何がかかっているのか」の形も多い。"
+    },
+    {
+      "id": "exam:commentary",
+      "headword": "commentary",
+      "kind": "word",
+      "ipa": "/ˈkɑːmənteri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "実況、解説",
+          "example": "We listened to the live commentary on the soccer game on the radio.",
+          "exampleJa": "私たちはラジオでサッカーの試合の実況を聞いた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "論評",
+          "example": "The book offers a sharp commentary on modern society.",
+          "exampleJa": "その本は現代社会に対する鋭い論評を示している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:grumble",
+      "headword": "grumble",
+      "kind": "word",
+      "ipa": "/ˈɡrʌmbl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "不平を言う、ぶつぶつ言う",
+          "example": "He always grumbles about the food in the school cafeteria.",
+          "exampleJa": "彼はいつも学校の食堂の食べ物について文句を言っている。"
+        }
+      ],
+      "note": "grumble about 〜「〜について不平を言う」。complain よりくだけた語。"
+    },
+    {
+      "id": "exam:equate",
+      "headword": "equate",
+      "kind": "word",
+      "ipa": "/iˈkweɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を同一視する、同等とみなす",
+          "example": "Many people equate success with making a lot of money.",
+          "exampleJa": "多くの人は成功を大金を稼ぐことと同一視している。"
+        }
+      ],
+      "note": "equate A with B「AをBと同一視する」。"
+    },
+    {
+      "id": "exam:identical",
+      "headword": "identical",
+      "kind": "word",
+      "ipa": "/aɪˈdentɪkl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "まったく同じ、同一の",
+          "example": "The two paintings look identical, but one of them is a copy.",
+          "exampleJa": "その2枚の絵はまったく同じに見えるが、片方は複製だ。"
+        }
+      ],
+      "note": "be identical to / with 〜。identical twins「一卵性双生児」。"
+    },
+    {
+      "id": "exam:at-will",
+      "headword": "at will",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "意のままに、自由に",
+          "example": "Students can use the computers in the library at will.",
+          "exampleJa": "学生は図書館のコンピューターを自由に使える。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:ballot",
+      "headword": "ballot",
+      "kind": "word",
+      "ipa": "/ˈbælət/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（無記名）投票",
+          "example": "The club members chose their new leader by secret ballot.",
+          "exampleJa": "部員たちは無記名投票で新しいリーダーを選んだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "投票用紙",
+          "example": "Voters marked their ballots and placed them in the box.",
+          "exampleJa": "有権者は投票用紙に記入して箱に入れた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:deteriorate",
+      "headword": "deteriorate",
+      "kind": "word",
+      "ipa": "/dɪˈtɪriəreɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "悪化する、低下する",
+          "example": "His health began to deteriorate after he stopped exercising.",
+          "exampleJa": "運動をやめてから、彼の健康は悪化し始めた。"
+        }
+      ],
+      "note": "名詞は deterioration。"
+    },
+    {
+      "id": "exam:banquet",
+      "headword": "banquet",
+      "kind": "word",
+      "ipa": "/ˈbæŋkwɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "宴会、晩餐会",
+          "example": "A banquet was held at the hotel to welcome the foreign guests.",
+          "exampleJa": "外国からの客を歓迎するため、ホテルで晩餐会が開かれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:anatomy",
+      "headword": "anatomy",
+      "kind": "word",
+      "ipa": "/əˈnætəmi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "解剖学",
+          "example": "Medical students spend many hours studying human anatomy.",
+          "exampleJa": "医学生は人体解剖学の勉強に長い時間を費やす。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（生物の）構造、体のつくり",
+          "example": "Understanding the anatomy of a bird helps explain how it flies.",
+          "exampleJa": "鳥の体のつくりを理解すると、鳥がどのように飛ぶのかが説明しやすくなる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:at-the-outset",
+      "headword": "at the outset",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "最初に、初めに",
+          "example": "At the outset, nobody expected the project to be so successful.",
+          "exampleJa": "当初は、その計画がこれほど成功するとは誰も思っていなかった。"
+        }
+      ],
+      "note": "at the outset of 〜「〜の初めに」。from the outset「最初から」。"
+    },
+    {
+      "id": "exam:dormant",
+      "headword": "dormant",
+      "kind": "word",
+      "ipa": "/ˈdɔːrmənt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "活動を休止している",
+          "example": "The volcano has been dormant for more than two hundred years.",
+          "exampleJa": "その火山は200年以上活動を休止している。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "休眠中の、潜在している",
+          "example": "Some seeds can remain dormant in the soil for many years.",
+          "exampleJa": "種の中には、土の中で何年も休眠したままでいられるものがある。"
+        }
+      ],
+      "note": "a dormant volcano「休火山」。"
+    },
+    {
+      "id": "exam:harness",
+      "headword": "harness",
+      "kind": "word",
+      "ipa": "/ˈhɑːrnɪs/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（自然の力など）を利用する",
+          "example": "Scientists are looking for better ways to harness energy from the sun.",
+          "exampleJa": "科学者たちは太陽のエネルギーを利用するより良い方法を探している。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（安全用の）ハーネス、馬具",
+          "example": "The climber checked that his safety harness was fastened tightly.",
+          "exampleJa": "登山者は安全ハーネスがしっかり締まっているか確認した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:enlighten",
+      "headword": "enlighten",
+      "kind": "word",
+      "ipa": "/ɪnˈlaɪtn/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を啓発する、〜に教える",
+          "example": "The documentary enlightened viewers about the dangers of plastic waste.",
+          "exampleJa": "そのドキュメンタリーは、プラスチックごみの危険性について視聴者を啓発した。"
+        }
+      ],
+      "note": "enlighten A about / on B。enlightened「見識のある、啓発された」。"
+    },
+    {
+      "id": "exam:diplomacy",
+      "headword": "diplomacy",
+      "kind": "word",
+      "ipa": "/dɪˈploʊməsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "外交",
+          "example": "The two countries solved the conflict through diplomacy rather than war.",
+          "exampleJa": "両国は戦争ではなく外交によって対立を解決した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（人との）駆け引き、如才なさ",
+          "example": "She handled the angry customer with great diplomacy.",
+          "exampleJa": "彼女は怒った客にとても如才なく対応した。"
+        }
+      ],
+      "note": "形容詞は diplomatic。"
+    },
+    {
+      "id": "exam:at-the-risk-of",
+      "headword": "at the risk of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "前置詞句",
+          "meaning": "〜の危険を冒して、〜を覚悟で",
+          "example": "He jumped into the river to save the child at the risk of his own life.",
+          "exampleJa": "彼は自分の命の危険を冒して、その子を救うために川に飛び込んだ。"
+        }
+      ],
+      "note": "At the risk of sounding rude, ...「失礼に聞こえるかもしれないが」のように前置きにも使う。"
+    },
+    {
+      "id": "exam:esteem",
+      "headword": "esteem",
+      "kind": "word",
+      "ipa": "/ɪˈstiːm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "尊敬、高い評価",
+          "example": "The doctor is held in high esteem by everyone in the town.",
+          "exampleJa": "その医者は町のみんなから高く評価されている。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を尊敬する、高く評価する",
+          "example": "He was greatly esteemed by his students for his kindness.",
+          "exampleJa": "彼はその優しさから生徒たちにとても尊敬されていた。"
+        }
+      ],
+      "note": "hold A in high esteem「Aを高く評価する」、self-esteem「自尊心」。"
+    },
+    {
+      "id": "exam:climax",
+      "headword": "climax",
+      "kind": "word",
+      "ipa": "/ˈklaɪmæks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "最高潮、クライマックス",
+          "example": "The climax of the movie comes when the hero finally faces his enemy.",
+          "exampleJa": "その映画のクライマックスは、主人公がついに敵と向き合う場面だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:assimilate",
+      "headword": "assimilate",
+      "kind": "word",
+      "ipa": "/əˈsɪməleɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "同化する、溶け込む",
+          "example": "Immigrants often find it difficult to assimilate into a new culture.",
+          "exampleJa": "移民は新しい文化に溶け込むのが難しいと感じることが多い。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（知識など）を吸収する、理解する",
+          "example": "It takes time to assimilate so much new information at once.",
+          "exampleJa": "一度にそれほど多くの新しい情報を吸収するには時間がかかる。"
+        }
+      ],
+      "note": "assimilate into 〜「〜に同化する」。"
+    },
+    {
+      "id": "exam:avert",
+      "headword": "avert",
+      "kind": "word",
+      "ipa": "/əˈvɜːrt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を回避する、防ぐ",
+          "example": "Quick action by the pilot averted a terrible accident.",
+          "exampleJa": "パイロットのすばやい行動が大事故を防いだ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（目・顔）をそむける",
+          "example": "She averted her eyes from the shocking scene on the screen.",
+          "exampleJa": "彼女は画面の衝撃的な場面から目をそむけた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:behind-one-s-back",
+      "headword": "behind one's back",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "（人の）いないところで、陰で",
+          "example": "I don't like people who say bad things about others behind their backs.",
+          "exampleJa": "陰で他人の悪口を言う人は好きではない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:cater",
+      "headword": "cater",
+      "kind": "word",
+      "ipa": "/ˈkeɪtər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（cater to で）〜の要求に応える、〜向けである",
+          "example": "This store caters to customers who want organic food.",
+          "exampleJa": "この店は有機食品を求める客向けの店だ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（宴会など）の料理を提供する",
+          "example": "A local restaurant catered the wedding party last weekend.",
+          "exampleJa": "先週末、地元のレストランが結婚披露宴の料理を提供した。"
+        }
+      ],
+      "note": "cater to / for 〜。catering「仕出し、ケータリング」。"
+    },
+    {
+      "id": "exam:discreet",
+      "headword": "discreet",
+      "kind": "word",
+      "ipa": "/dɪˈskriːt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "慎重な、口の堅い",
+          "example": "Please be discreet and don't tell anyone about our plan.",
+          "exampleJa": "内密にお願いします。私たちの計画を誰にも言わないでください。"
+        }
+      ],
+      "note": "discrete（個別の）と同じ発音でつづりが違うので注意。"
+    },
+    {
+      "id": "exam:accelerate",
+      "headword": "accelerate",
+      "kind": "word",
+      "ipa": "/əkˈseləreɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を加速させる、促進する",
+          "example": "The new policy is expected to accelerate economic growth.",
+          "exampleJa": "新しい政策は経済成長を加速させると期待されている。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "加速する、速度を上げる",
+          "example": "The car accelerated quickly as it entered the highway.",
+          "exampleJa": "その車は幹線道路に入ると急速に加速した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:modernize",
+      "headword": "modernize",
+      "kind": "word",
+      "ipa": "/ˈmɑːdərnaɪz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を近代化する、現代的にする",
+          "example": "The city plans to modernize its old railway system.",
+          "exampleJa": "市は古い鉄道網を近代化する計画だ。"
+        }
+      ],
+      "note": "名詞は modernization。"
+    },
+    {
+      "id": "exam:beside-oneself",
+      "headword": "beside oneself",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "（喜び・怒りなどで）我を忘れて",
+          "example": "She was beside herself with joy when she heard the news.",
+          "exampleJa": "その知らせを聞いて、彼女は我を忘れるほど喜んだ。"
+        }
+      ],
+      "note": "beside oneself with 〜「〜で我を忘れて」。"
+    },
+    {
+      "id": "exam:formidable",
+      "headword": "formidable",
+      "kind": "word",
+      "ipa": "/ˈfɔːrmɪdəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "手ごわい、恐るべき",
+          "example": "Our team will face a formidable opponent in the final match.",
+          "exampleJa": "私たちのチームは決勝で手ごわい相手と戦う。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（能力などが）非常に優れた",
+          "example": "She has a formidable memory for names and faces.",
+          "exampleJa": "彼女は人の名前と顔に関して並外れた記憶力を持っている。"
+        }
+      ],
+      "note": "/fərˈmɪdəbl/ と発音されることもある。"
+    },
+    {
+      "id": "exam:autonomy",
+      "headword": "autonomy",
+      "kind": "word",
+      "ipa": "/ɔːˈtɑːnəmi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "自治（権）",
+          "example": "The region was granted greater autonomy by the central government.",
+          "exampleJa": "その地域は中央政府からより大きな自治権を与えられた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "自主性、自律",
+          "example": "Teachers should give students more autonomy in their learning.",
+          "exampleJa": "教師は生徒の学習にもっと自主性を認めるべきだ。"
+        }
+      ],
+      "note": "形容詞は autonomous。"
+    },
+    {
+      "id": "exam:contend",
+      "headword": "contend",
+      "kind": "word",
+      "ipa": "/kənˈtend/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜だと主張する",
+          "example": "Some scientists contend that the theory is wrong.",
+          "exampleJa": "その理論は間違っていると主張する科学者もいる。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "争う、競う",
+          "example": "Five teams are contending for the championship this year.",
+          "exampleJa": "今年は5チームが優勝を争っている。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（contend with で）〜に対処する、立ち向かう",
+          "example": "Farmers have to contend with long periods of dry weather.",
+          "exampleJa": "農家は長く続く乾燥した天候に対処しなければならない。"
+        }
+      ],
+      "note": "「主張する」は contend that 節の形。"
+    },
+    {
+      "id": "exam:compile",
+      "headword": "compile",
+      "kind": "word",
+      "ipa": "/kəmˈpaɪl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（資料など）を集めてまとめる、編集する",
+          "example": "The researchers compiled a list of all the plants found on the island.",
+          "exampleJa": "研究者たちは島で見つかったすべての植物の一覧を作成した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:beside-the-point",
+      "headword": "beside the point",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "的外れの、本題とは関係ない",
+          "example": "Whether he is rich or not is beside the point.",
+          "exampleJa": "彼が金持ちかどうかは本題とは関係ない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:magnet",
+      "headword": "magnet",
+      "kind": "word",
+      "ipa": "/ˈmæɡnət/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "磁石",
+          "example": "The children used a magnet to pick up the paper clips.",
+          "exampleJa": "子どもたちは磁石を使ってクリップを拾い上げた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "人を引きつけるもの",
+          "example": "The beautiful beach is a magnet for tourists every summer.",
+          "exampleJa": "その美しい海岸は毎年夏に観光客を引きつけている。"
+        }
+      ],
+      "note": "形容詞は magnetic。"
+    },
+    {
+      "id": "exam:elicit",
+      "headword": "elicit",
+      "kind": "word",
+      "ipa": "/iˈlɪsɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（反応・情報など）を引き出す",
+          "example": "The teacher's question failed to elicit any response from the class.",
+          "exampleJa": "先生の質問は、クラスから何の反応も引き出せなかった。"
+        }
+      ],
+      "note": "elicit A from B「BからAを引き出す」。"
+    },
+    {
+      "id": "exam:rehabilitation",
+      "headword": "rehabilitation",
+      "kind": "word",
+      "ipa": "/ˌriːəˌbɪlɪˈteɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "リハビリ、機能回復訓練",
+          "example": "After the accident, he spent six months in rehabilitation learning to walk again.",
+          "exampleJa": "事故の後、彼は再び歩けるようになるまで半年間リハビリを続けた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "社会復帰、更生",
+          "example": "The program focuses on the rehabilitation of young offenders.",
+          "exampleJa": "その制度は若い犯罪者の更生に重点を置いている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:incur",
+      "headword": "incur",
+      "kind": "word",
+      "ipa": "/ɪnˈkɜːr/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（損失・費用など）を負う、招く",
+          "example": "The company incurred heavy losses because of the sudden fall in sales.",
+          "exampleJa": "売り上げの急な落ち込みで、その会社は大きな損失を被った。"
+        }
+      ],
+      "note": "incur A's anger「Aの怒りを買う」。"
+    },
+    {
+      "id": "exam:beyond-description",
+      "headword": "beyond description",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "言葉では言い表せない（ほど）",
+          "example": "The view from the top of the mountain was beautiful beyond description.",
+          "exampleJa": "山頂からの眺めは言葉では言い表せないほど美しかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:dictate",
+      "headword": "dictate",
+      "kind": "word",
+      "ipa": "/ˈdɪkteɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を決定づける、命じる",
+          "example": "Tradition dictates that the oldest son should take over the family business.",
+          "exampleJa": "伝統によって、長男が家業を継ぐことになっている。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を口述する、書き取らせる",
+          "example": "The manager dictated a letter, and his assistant typed it.",
+          "exampleJa": "部長が手紙を口述し、アシスタントがそれを打ち込んだ。"
+        }
+      ],
+      "note": "dictation「書き取り」、dictator「独裁者」。"
+    },
+    {
+      "id": "exam:sustainability",
+      "headword": "sustainability",
+      "kind": "word",
+      "ipa": "/səˌsteɪnəˈbɪləti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "持続可能性",
+          "example": "The company is focusing on sustainability by reducing its use of plastic.",
+          "exampleJa": "その会社はプラスチックの使用を減らすことで持続可能性に力を入れている。"
+        }
+      ],
+      "note": "形容詞は sustainable。"
+    },
+    {
+      "id": "exam:entity",
+      "headword": "entity",
+      "kind": "word",
+      "ipa": "/ˈentəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（独立した）組織、存在",
+          "example": "After the merger, the two companies became a single entity.",
+          "exampleJa": "合併後、その2社は1つの組織になった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:settlement",
+      "headword": "settlement",
+      "kind": "word",
+      "ipa": "/ˈsetlmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "解決、和解",
+          "example": "The two sides finally reached a settlement after months of talks.",
+          "exampleJa": "数か月の話し合いの末、双方はついに和解に達した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "入植地、集落",
+          "example": "Archaeologists discovered the remains of an ancient settlement near the river.",
+          "exampleJa": "考古学者たちは川の近くで古代の集落の跡を発見した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:by-birth",
+      "headword": "by birth",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "生まれは、生まれながらの",
+          "example": "She is Japanese by birth but has lived in Canada most of her life.",
+          "exampleJa": "彼女は生まれは日本人だが、人生の大半をカナダで過ごしてきた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:indicator",
+      "headword": "indicator",
+      "kind": "word",
+      "ipa": "/ˈɪndɪkeɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "指標、表れ",
+          "example": "Unemployment is an important indicator of the health of the economy.",
+          "exampleJa": "失業率は経済の健全さを示す重要な指標だ。"
+        }
+      ],
+      "note": "車の「方向指示器」の意味もある。"
+    },
+    {
+      "id": "exam:contagious",
+      "headword": "contagious",
+      "kind": "word",
+      "ipa": "/kənˈteɪdʒəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（病気が）伝染性の、うつる",
+          "example": "The doctor said the disease was highly contagious, so I stayed home from school.",
+          "exampleJa": "その病気は非常にうつりやすいと医者に言われたので、私は学校を休んだ。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（感情などが）人に伝わりやすい",
+          "example": "Her laughter was so contagious that everyone in the room began to smile.",
+          "exampleJa": "彼女の笑い声につられて、部屋のみんなが笑顔になり始めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:detergent",
+      "headword": "detergent",
+      "kind": "word",
+      "ipa": "/dɪˈtɜːrdʒənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "洗剤",
+          "example": "Add a small amount of detergent to the water before washing the dishes.",
+          "exampleJa": "皿を洗う前に、水に洗剤を少し入れなさい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:offset",
+      "headword": "offset",
+      "kind": "word",
+      "ipa": "/ˌɔːfˈset/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を相殺する、埋め合わせる",
+          "example": "The rise in sales offset the high cost of advertising.",
+          "exampleJa": "売り上げの増加が高い広告費を埋め合わせた。"
+        }
+      ],
+      "note": "活用は offset-offset-offset。名詞「相殺するもの」は /ˈɔːfset/。"
+    },
+    {
+      "id": "exam:by-degrees",
+      "headword": "by degrees",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "徐々に、少しずつ",
+          "example": "By degrees, the patient began to recover his strength after the operation.",
+          "exampleJa": "手術の後、患者は少しずつ体力を取り戻し始めた。"
+        }
+      ],
+      "note": "gradually とほぼ同じ意味。"
+    },
+    {
+      "id": "exam:decree",
+      "headword": "decree",
+      "kind": "word",
+      "ipa": "/dɪˈkriː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "法令、命令",
+          "example": "The king issued a decree that banned the sale of alcohol.",
+          "exampleJa": "王は酒の販売を禁じる命令を出した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を（法令で）命じる、定める",
+          "example": "The government decreed that all schools must close for a week.",
+          "exampleJa": "政府はすべての学校を1週間休校にするよう命じた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:denial",
+      "headword": "denial",
+      "kind": "word",
+      "ipa": "/dɪˈnaɪəl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "否定、否認",
+          "example": "The minister issued a firm denial of the reports about the scandal.",
+          "exampleJa": "大臣はその不祥事についての報道をきっぱりと否定した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（つらい事実を）認めようとしないこと",
+          "example": "He is still in denial about how serious his illness is.",
+          "exampleJa": "彼は自分の病気がどれほど深刻かをいまだに認めようとしない。"
+        }
+      ],
+      "note": "be in denial「現実を認めようとしない」。"
+    },
+    {
+      "id": "exam:audit",
+      "headword": "audit",
+      "kind": "word",
+      "ipa": "/ˈɔːdɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "会計監査、（詳しい）検査",
+          "example": "The company must undergo an annual audit by an outside firm.",
+          "exampleJa": "その会社は毎年、外部の会社による会計監査を受けなければならない。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を監査する",
+          "example": "Experts audited the hospital's financial records last month.",
+          "exampleJa": "先月、専門家たちがその病院の財務記録を監査した。"
+        }
+      ],
+      "note": "auditor「監査役」。"
+    },
+    {
+      "id": "exam:solidarity",
+      "headword": "solidarity",
+      "kind": "word",
+      "ipa": "/ˌsɑːlɪˈdærəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "団結、連帯",
+          "example": "Workers showed solidarity with each other by refusing to work.",
+          "exampleJa": "労働者たちは就業を拒否して互いの連帯を示した。"
+        }
+      ],
+      "note": "solidarity with 〜「〜との連帯」。"
+    },
+    {
+      "id": "exam:by-way-of",
+      "headword": "by way of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "前置詞句",
+          "meaning": "〜経由で、〜を通って",
+          "example": "We traveled to the island by way of a small fishing village.",
+          "exampleJa": "私たちは小さな漁村を経由してその島へ行った。"
+        },
+        {
+          "pos": "前置詞句",
+          "meaning": "〜として、〜のつもりで",
+          "example": "He sent her some flowers by way of an apology.",
+          "exampleJa": "彼はおわびのしるしとして彼女に花を贈った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:declaration",
+      "headword": "declaration",
+      "kind": "word",
+      "ipa": "/ˌdekləˈreɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "宣言、布告",
+          "example": "The leaders signed a declaration promising to protect the environment.",
+          "exampleJa": "首脳たちは環境保護を約束する宣言に署名した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（税関などへの）申告（書）",
+          "example": "Passengers must fill out a customs declaration form before arriving.",
+          "exampleJa": "乗客は到着前に税関申告書に記入しなければならない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:coherent",
+      "headword": "coherent",
+      "kind": "word",
+      "ipa": "/koʊˈhɪrənt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "筋の通った、首尾一貫した",
+          "example": "Your essay needs a more coherent structure so that readers can follow your argument.",
+          "exampleJa": "読み手が主張を追えるように、君の作文はもっと筋の通った構成にする必要がある。"
+        }
+      ],
+      "note": "名詞は coherence。"
+    },
+    {
+      "id": "exam:brisk",
+      "headword": "brisk",
+      "kind": "word",
+      "ipa": "/brɪsk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "きびきびした、速い",
+          "example": "We took a brisk walk around the park before breakfast.",
+          "exampleJa": "私たちは朝食前に公園の周りを早足で散歩した。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（商売などが）活発な、盛況な",
+          "example": "Business was brisk at the shop during the holiday season.",
+          "exampleJa": "休暇シーズンの間、その店は商売が繁盛していた。"
+        }
+      ],
+      "note": "a brisk wind「冷たくさわやかな風」のようにも使う。"
+    },
+    {
+      "id": "exam:deficiency",
+      "headword": "deficiency",
+      "kind": "word",
+      "ipa": "/dɪˈfɪʃnsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "不足、欠乏",
+          "example": "A deficiency of vitamin D can make your bones weak.",
+          "exampleJa": "ビタミンDが不足すると骨が弱くなることがある。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "欠陥、不備",
+          "example": "The report pointed out several deficiencies in the safety system.",
+          "exampleJa": "その報告書は安全システムのいくつかの不備を指摘した。"
+        }
+      ],
+      "note": "形容詞は deficient。"
+    },
+    {
+      "id": "exam:by-virtue-of",
+      "headword": "by virtue of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "前置詞句",
+          "meaning": "〜のおかげで、〜によって",
+          "example": "She got the job by virtue of her excellent language skills.",
+          "exampleJa": "彼女は優れた語学力のおかげでその仕事を得た。"
+        }
+      ],
+      "note": "やや堅い表現。"
+    },
+    {
+      "id": "exam:dispose",
+      "headword": "dispose",
+      "kind": "word",
+      "ipa": "/dɪˈspoʊz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（dispose of で）〜を処分する、捨てる",
+          "example": "Please dispose of used batteries in the proper way.",
+          "exampleJa": "使用済みの電池は適切な方法で処分してください。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（be disposed to do で）〜する気がある",
+          "example": "I am not disposed to accept his offer at the moment.",
+          "exampleJa": "今のところ、彼の申し出を受ける気はない。"
+        }
+      ],
+      "note": "名詞は disposal。"
+    },
+    {
+      "id": "exam:collective",
+      "headword": "collective",
+      "kind": "word",
+      "ipa": "/kəˈlektɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "集団の、共同の",
+          "example": "Solving climate change requires collective action from countries around the world.",
+          "exampleJa": "気候変動の解決には、世界中の国々による共同の行動が必要だ。"
+        }
+      ],
+      "note": "collective responsibility「連帯責任」。"
+    },
+    {
+      "id": "exam:consolidate",
+      "headword": "consolidate",
+      "kind": "word",
+      "ipa": "/kənˈsɑːlɪdeɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を強化する、固める",
+          "example": "The company consolidated its position as the market leader.",
+          "exampleJa": "その会社は業界トップとしての地位を固めた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を統合する、一本化する",
+          "example": "The two departments were consolidated into one to save money.",
+          "exampleJa": "経費を節約するため、2つの部署が1つに統合された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:domain",
+      "headword": "domain",
+      "kind": "word",
+      "ipa": "/doʊˈmeɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "領域、分野",
+          "example": "Economics is outside my domain, so I can't answer your question.",
+          "exampleJa": "経済学は私の専門外なので、あなたの質問には答えられない。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "領地、領土",
+          "example": "The king ruled over a vast domain in the north.",
+          "exampleJa": "その王は北方の広大な領地を治めていた。"
+        }
+      ],
+      "note": "インターネットの「ドメイン」の意味もある。"
+    },
+    {
+      "id": "exam:by-the-same-token",
+      "headword": "by the same token",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "同様に、同じ理由で",
+          "example": "Hard work brings success; by the same token, laziness leads to failure.",
+          "exampleJa": "努力は成功をもたらす。同様に、怠けることは失敗につながる。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}
