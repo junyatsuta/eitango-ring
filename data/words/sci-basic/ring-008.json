@@ -1,0 +1,1549 @@
+{
+  "levelId": "sci-basic",
+  "ring": 8,
+  "title": null,
+  "words": [
+    {
+      "id": "sci-basic:diurnal",
+      "headword": "diurnal",
+      "kind": "word",
+      "ipa": "/daɪˈɜːrnl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "昼行性の",
+          "example": "Most squirrels are diurnal, so they search for food during the day.",
+          "exampleJa": "ほとんどのリスは昼行性なので、日中に食べ物を探す。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "日周の（1日周期の）",
+          "example": "The diurnal motion of the stars is caused by Earth's rotation.",
+          "exampleJa": "星の日周運動は地球の自転によって起こる。"
+        }
+      ],
+      "note": "対義語は nocturnal（夜行性の）。"
+    },
+    {
+      "id": "sci-basic:filtrate",
+      "headword": "filtrate",
+      "kind": "word",
+      "ipa": "/ˈfɪltreɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ろ液",
+          "example": "The filtrate that passed through the paper was clear and colorless.",
+          "exampleJa": "ろ紙を通過したろ液は無色透明だった。"
+        }
+      ],
+      "note": "ろ紙の上に残る固体は residue（残留物）。"
+    },
+    {
+      "id": "sci-basic:stratified",
+      "headword": "stratified",
+      "kind": "word",
+      "ipa": "/ˈstrætɪfaɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "層状の、成層した",
+          "example": "The cliff shows stratified rock formed by layers of sediment over millions of years.",
+          "exampleJa": "その崖には、何百万年もかけて堆積物が積み重なってできた層状の岩が見られる。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（統計で）層別の",
+          "example": "We used stratified sampling so that each grade was fairly represented.",
+          "exampleJa": "各学年が公平に反映されるよう、層別抽出を用いた。"
+        }
+      ],
+      "note": "stratified sampling（層別抽出法）"
+    },
+    {
+      "id": "sci-basic:urea",
+      "headword": "urea",
+      "kind": "word",
+      "ipa": "/juˈriːə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "尿素",
+          "example": "The liver converts toxic ammonia into urea, which leaves the body in urine.",
+          "exampleJa": "肝臓は有毒なアンモニアを尿素に変え、尿素は尿として体外に出る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:spleen",
+      "headword": "spleen",
+      "kind": "word",
+      "ipa": "/spliːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "脾臓",
+          "example": "The spleen filters the blood and removes old red blood cells.",
+          "exampleJa": "脾臓は血液をろ過し、古い赤血球を取り除く。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:kinematics",
+      "headword": "kinematics",
+      "kind": "word",
+      "ipa": "/ˌkɪnəˈmætɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "運動学",
+          "example": "Kinematics describes how objects move without asking what forces cause the motion.",
+          "exampleJa": "運動学は、どんな力が運動を引き起こすかを問わずに物体の動き方を記述する。"
+        }
+      ],
+      "note": "単数扱い。力と運動の関係を扱うのは dynamics（動力学）。"
+    },
+    {
+      "id": "sci-basic:standard-deviation",
+      "headword": "standard deviation",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "標準偏差",
+          "example": "A small standard deviation means that most data points are close to the mean.",
+          "exampleJa": "標準偏差が小さいということは、ほとんどのデータが平均値の近くにあるということだ。"
+        }
+      ],
+      "note": "分散（variance）の正の平方根。"
+    },
+    {
+      "id": "sci-basic:octahedron",
+      "headword": "octahedron",
+      "kind": "word",
+      "ipa": "/ˌɑːktəˈhiːdrən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "八面体",
+          "example": "A regular octahedron has eight faces, and each face is an equilateral triangle.",
+          "exampleJa": "正八面体には8つの面があり、各面は正三角形である。"
+        }
+      ],
+      "note": "複数形は octahedrons または octahedra。"
+    },
+    {
+      "id": "sci-basic:statics",
+      "headword": "statics",
+      "kind": "word",
+      "ipa": "/ˈstætɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "静力学",
+          "example": "In statics, we study bodies at rest, where all the forces are balanced.",
+          "exampleJa": "静力学では、すべての力がつり合って静止している物体を扱う。"
+        }
+      ],
+      "note": "単数扱い。"
+    },
+    {
+      "id": "sci-basic:chromatid",
+      "headword": "chromatid",
+      "kind": "word",
+      "ipa": "/ˈkroʊmətɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "染色分体",
+          "example": "During cell division, the two sister chromatids separate and move to opposite poles.",
+          "exampleJa": "細胞分裂の間、2本の姉妹染色分体は分かれて反対の極へ移動する。"
+        }
+      ],
+      "note": "sister chromatids（姉妹染色分体）"
+    },
+    {
+      "id": "sci-basic:decagon",
+      "headword": "decagon",
+      "kind": "word",
+      "ipa": "/ˈdekəɡɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "十角形",
+          "example": "The sum of the interior angles of a decagon is 1,440 degrees.",
+          "exampleJa": "十角形の内角の和は1440度である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:refrigerant",
+      "headword": "refrigerant",
+      "kind": "word",
+      "ipa": "/rɪˈfrɪdʒərənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "冷媒",
+          "example": "The refrigerant absorbs heat inside the fridge as it evaporates.",
+          "exampleJa": "冷媒は蒸発するときに冷蔵庫内の熱を吸収する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:monocot",
+      "headword": "monocot",
+      "kind": "word",
+      "ipa": "/ˈmɑːnəkɑːt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "単子葉植物",
+          "example": "Rice and corn are monocots, so their leaves have parallel veins.",
+          "exampleJa": "イネやトウモロコシは単子葉植物なので、葉脈が平行である。"
+        }
+      ],
+      "note": "monocotyledon の略。対になる語は dicot（双子葉植物）。"
+    },
+    {
+      "id": "sci-basic:cytokinesis",
+      "headword": "cytokinesis",
+      "kind": "word",
+      "ipa": "/ˌsaɪtoʊkɪˈniːsɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "細胞質分裂",
+          "example": "Cytokinesis divides the cytoplasm, producing two separate daughter cells.",
+          "exampleJa": "細胞質分裂によって細胞質が分かれ、2つの別々の娘細胞ができる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:rhizome",
+      "headword": "rhizome",
+      "kind": "word",
+      "ipa": "/ˈraɪzoʊm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "根茎、地下茎",
+          "example": "Ginger grows from a rhizome, an underground stem that spreads sideways.",
+          "exampleJa": "ショウガは根茎、つまり横に広がる地下茎から育つ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:coprime",
+      "headword": "coprime",
+      "kind": "word",
+      "ipa": "/koʊˈpraɪm/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "互いに素な",
+          "example": "Two numbers are coprime if their greatest common divisor is 1.",
+          "exampleJa": "2つの数は、最大公約数が1であれば互いに素である。"
+        }
+      ],
+      "note": "relatively prime とも言う。"
+    },
+    {
+      "id": "sci-basic:auxin",
+      "headword": "auxin",
+      "kind": "word",
+      "ipa": "/ˈɔːksɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "オーキシン（植物ホルモン）",
+          "example": "Auxin collects on the shaded side of the stem and makes those cells grow longer.",
+          "exampleJa": "オーキシンは茎の日陰側に集まり、そこの細胞をより長く伸ばす。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:ionization",
+      "headword": "ionization",
+      "kind": "word",
+      "ipa": "/ˌaɪənəˈzeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "電離、イオン化",
+          "example": "The ionization of hydrochloric acid in water produces hydrogen ions and chloride ions.",
+          "exampleJa": "水中での塩酸の電離によって、水素イオンと塩化物イオンが生じる。"
+        }
+      ],
+      "note": "ionization energy（イオン化エネルギー）"
+    },
+    {
+      "id": "sci-basic:prophase",
+      "headword": "prophase",
+      "kind": "word",
+      "ipa": "/ˈproʊfeɪz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（細胞分裂の）前期",
+          "example": "During prophase, the chromosomes condense and become visible under a microscope.",
+          "exampleJa": "前期には染色体が凝縮し、顕微鏡で見えるようになる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:normal-distribution",
+      "headword": "normal distribution",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "正規分布",
+          "example": "Heights of adults roughly follow a normal distribution, with a bell-shaped curve.",
+          "exampleJa": "成人の身長はおおよそ正規分布に従い、釣鐘形の曲線を描く。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:lysosome",
+      "headword": "lysosome",
+      "kind": "word",
+      "ipa": "/ˈlaɪsəsoʊm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "リソソーム",
+          "example": "Lysosomes contain enzymes that break down worn-out parts of the cell.",
+          "exampleJa": "リソソームは、細胞の古くなった部分を分解する酵素を含む。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:gastric",
+      "headword": "gastric",
+      "kind": "word",
+      "ipa": "/ˈɡæstrɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "胃の",
+          "example": "Gastric juice contains strong acid that helps digest proteins in food.",
+          "exampleJa": "胃液には、食物中のタンパク質の消化を助ける強い酸が含まれている。"
+        }
+      ],
+      "note": "gastric juice（胃液）"
+    },
+    {
+      "id": "sci-basic:parametric",
+      "headword": "parametric",
+      "kind": "word",
+      "ipa": "/ˌpærəˈmetrɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "媒介変数の、パラメータ表示の",
+          "example": "Using parametric equations, we can describe the path of a ball over time.",
+          "exampleJa": "媒介変数表示を使うと、時間とともに変わるボールの軌道を表せる。"
+        }
+      ],
+      "note": "parametric equations（媒介変数表示）"
+    },
+    {
+      "id": "sci-basic:lemma",
+      "headword": "lemma",
+      "kind": "word",
+      "ipa": "/ˈlemə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "補題",
+          "example": "Before proving the main theorem, we first prove a simple lemma.",
+          "exampleJa": "主定理を証明する前に、まず簡単な補題を証明する。"
+        }
+      ],
+      "note": "言語学では「見出し語、基本形」の意味でも使う。"
+    },
+    {
+      "id": "sci-basic:cytoskeleton",
+      "headword": "cytoskeleton",
+      "kind": "word",
+      "ipa": "/ˌsaɪtoʊˈskelətn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "細胞骨格",
+          "example": "The cytoskeleton gives the cell its shape and helps it move.",
+          "exampleJa": "細胞骨格は細胞の形を保ち、細胞の運動を助ける。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:cotangent",
+      "headword": "cotangent",
+      "kind": "word",
+      "ipa": "/koʊˈtændʒənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コタンジェント、余接",
+          "example": "The cotangent of an angle is the reciprocal of its tangent.",
+          "exampleJa": "ある角のコタンジェントは、その角のタンジェントの逆数である。"
+        }
+      ],
+      "note": "cot と略す。"
+    },
+    {
+      "id": "sci-basic:levitation",
+      "headword": "levitation",
+      "kind": "word",
+      "ipa": "/ˌlevɪˈteɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "浮上、浮揚",
+          "example": "Magnetic levitation lets the train float above the track without touching it.",
+          "exampleJa": "磁気浮上によって、列車は線路に触れずにその上に浮くことができる。"
+        }
+      ],
+      "note": "magnetic levitation（磁気浮上、略して maglev）"
+    },
+    {
+      "id": "sci-basic:plasmid",
+      "headword": "plasmid",
+      "kind": "word",
+      "ipa": "/ˈplæzmɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "プラスミド",
+          "example": "Scientists inserted the gene into a plasmid and introduced it into bacteria.",
+          "exampleJa": "科学者たちはその遺伝子をプラスミドに組み込み、細菌に導入した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:metabolize",
+      "headword": "metabolize",
+      "kind": "word",
+      "ipa": "/məˈtæbəlaɪz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を代謝する",
+          "example": "The liver metabolizes alcohol and many drugs into less harmful substances.",
+          "exampleJa": "肝臓はアルコールや多くの薬物を代謝して、害の少ない物質に変える。"
+        }
+      ],
+      "note": "英式つづりは metabolise。"
+    },
+    {
+      "id": "sci-basic:electrostatics",
+      "headword": "electrostatics",
+      "kind": "word",
+      "ipa": "/ɪˌlektroʊˈstætɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "静電気学",
+          "example": "In electrostatics, we study the forces between charges that are not moving.",
+          "exampleJa": "静電気学では、動いていない電荷の間にはたらく力を学ぶ。"
+        }
+      ],
+      "note": "単数扱い。"
+    },
+    {
+      "id": "sci-basic:lymph",
+      "headword": "lymph",
+      "kind": "word",
+      "ipa": "/lɪmf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "リンパ（液）",
+          "example": "Lymph flows through vessels and carries white blood cells around the body.",
+          "exampleJa": "リンパ液は管の中を流れ、白血球を体中に運ぶ。"
+        }
+      ],
+      "note": "lymph node（リンパ節）"
+    },
+    {
+      "id": "sci-basic:null-hypothesis",
+      "headword": "null hypothesis",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "帰無仮説",
+          "example": "If the p-value is very small, we reject the null hypothesis.",
+          "exampleJa": "p値が非常に小さければ、帰無仮説を棄却する。"
+        }
+      ],
+      "note": "対立仮説は alternative hypothesis。"
+    },
+    {
+      "id": "sci-basic:electroplate",
+      "headword": "electroplate",
+      "kind": "word",
+      "ipa": "/ɪˈlektrəpleɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜に電気めっきする",
+          "example": "We electroplated the iron key with a thin layer of copper.",
+          "exampleJa": "私たちはその鉄の鍵に薄い銅の層を電気めっきした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:unsaturated",
+      "headword": "unsaturated",
+      "kind": "word",
+      "ipa": "/ʌnˈsætʃəreɪtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（化合物が）不飽和の",
+          "example": "Unsaturated fats have at least one double bond between carbon atoms.",
+          "exampleJa": "不飽和脂肪には、炭素原子間に少なくとも1つの二重結合がある。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（溶液が）未飽和の",
+          "example": "The solution is still unsaturated, so more salt can dissolve in it.",
+          "exampleJa": "その溶液はまだ飽和していないので、さらに塩が溶ける。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:phylogeny",
+      "headword": "phylogeny",
+      "kind": "word",
+      "ipa": "/faɪˈlɑːdʒəni/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "系統発生、系統",
+          "example": "Scientists compare DNA sequences to reconstruct the phylogeny of mammals.",
+          "exampleJa": "科学者たちはDNA配列を比較して、哺乳類の系統を復元する。"
+        }
+      ],
+      "note": "phylogenetic tree（系統樹）"
+    },
+    {
+      "id": "sci-basic:neutrino",
+      "headword": "neutrino",
+      "kind": "word",
+      "ipa": "/nuːˈtriːnoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ニュートリノ",
+          "example": "A neutrino has almost no mass and rarely interacts with ordinary matter.",
+          "exampleJa": "ニュートリノはほとんど質量がなく、通常の物質とめったに相互作用しない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:virology",
+      "headword": "virology",
+      "kind": "word",
+      "ipa": "/vaɪˈrɑːlədʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ウイルス学",
+          "example": "She studied virology to understand how viruses infect and multiply inside cells.",
+          "exampleJa": "彼女はウイルスが細胞にどう感染し、その中でどう増殖するかを理解するためにウイルス学を学んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:hydrolysis",
+      "headword": "hydrolysis",
+      "kind": "word",
+      "ipa": "/haɪˈdrɑːləsɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "加水分解",
+          "example": "The hydrolysis of starch by enzymes produces many glucose molecules.",
+          "exampleJa": "酵素によるデンプンの加水分解で、多くのグルコース分子ができる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:flagellum",
+      "headword": "flagellum",
+      "kind": "word",
+      "ipa": "/fləˈdʒeləm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "鞭毛",
+          "example": "The bacterium moves forward by rotating its long flagellum like a propeller.",
+          "exampleJa": "その細菌は長い鞭毛をプロペラのように回転させて前進する。"
+        }
+      ],
+      "note": "複数形は flagella。"
+    },
+    {
+      "id": "sci-basic:glycolysis",
+      "headword": "glycolysis",
+      "kind": "word",
+      "ipa": "/ɡlaɪˈkɑːləsɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "解糖系",
+          "example": "Glycolysis breaks one glucose molecule into two molecules of pyruvate.",
+          "exampleJa": "解糖系では1分子のグルコースが2分子のピルビン酸に分解される。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:arachnid",
+      "headword": "arachnid",
+      "kind": "word",
+      "ipa": "/əˈræknɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "クモ類（の動物）",
+          "example": "Spiders and scorpions are arachnids, which have eight legs instead of six.",
+          "exampleJa": "クモやサソリはクモ類であり、脚は6本ではなく8本ある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:homozygous",
+      "headword": "homozygous",
+      "kind": "word",
+      "ipa": "/ˌhoʊməˈzaɪɡəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ホモ接合の",
+          "example": "A plant that is homozygous for this trait has two identical alleles.",
+          "exampleJa": "この形質についてホモ接合の植物は、同じ対立遺伝子を2つ持つ。"
+        }
+      ],
+      "note": "対になる語は heterozygous（ヘテロ接合の）。"
+    },
+    {
+      "id": "sci-basic:calorimetry",
+      "headword": "calorimetry",
+      "kind": "word",
+      "ipa": "/ˌkæləˈrɪmətri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "熱量測定",
+          "example": "We used calorimetry to measure the heat released when the fuel burned.",
+          "exampleJa": "燃料が燃えたときに放出された熱を、熱量測定によって求めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:nonpolar",
+      "headword": "nonpolar",
+      "kind": "word",
+      "ipa": "/ˌnɑːnˈpoʊlər/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "無極性の",
+          "example": "Oil is nonpolar, so it does not mix well with water.",
+          "exampleJa": "油は無極性なので、水とよく混ざらない。"
+        }
+      ],
+      "note": "non-polar ともつづる。"
+    },
+    {
+      "id": "sci-basic:alternating-current",
+      "headword": "alternating current",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "交流",
+          "example": "Household outlets supply alternating current, which changes direction many times per second.",
+          "exampleJa": "家庭のコンセントは交流を供給しており、その向きは1秒間に何度も変わる。"
+        }
+      ],
+      "note": "AC と略す。直流は direct current（DC）。"
+    },
+    {
+      "id": "sci-basic:umbilical",
+      "headword": "umbilical",
+      "kind": "word",
+      "ipa": "/ʌmˈbɪlɪkl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "へその",
+          "example": "The umbilical cord carries nutrients and oxygen from the mother to the fetus.",
+          "exampleJa": "へその緒は、母体から胎児へ栄養と酸素を運ぶ。"
+        }
+      ],
+      "note": "umbilical cord（へその緒）"
+    },
+    {
+      "id": "sci-basic:pneumatic",
+      "headword": "pneumatic",
+      "kind": "word",
+      "ipa": "/nuːˈmætɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "空気圧の、圧縮空気で動く",
+          "example": "The pneumatic drill uses compressed air to break up hard concrete.",
+          "exampleJa": "その空気圧ドリルは圧縮空気を使って硬いコンクリートを砕く。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:recursive",
+      "headword": "recursive",
+      "kind": "word",
+      "ipa": "/rɪˈkɜːrsɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（プログラムなどが）再帰的な",
+          "example": "A recursive function calls itself until it reaches a simple base case.",
+          "exampleJa": "再帰関数は、単純な基底ケースに達するまで自分自身を呼び出す。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（数列が）漸化式による",
+          "example": "The sequence is defined by a recursive formula that uses the previous term.",
+          "exampleJa": "その数列は、前の項を使う漸化式で定義されている。"
+        }
+      ],
+      "note": "名詞は recursion（再帰）。"
+    },
+    {
+      "id": "sci-basic:dicot",
+      "headword": "dicot",
+      "kind": "word",
+      "ipa": "/ˈdaɪkɑːt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "双子葉植物",
+          "example": "Beans are dicots, so their seeds have two cotyledons.",
+          "exampleJa": "マメは双子葉植物なので、種子に子葉が2枚ある。"
+        }
+      ],
+      "note": "dicotyledon の略。"
+    },
+    {
+      "id": "sci-basic:angiosperm",
+      "headword": "angiosperm",
+      "kind": "word",
+      "ipa": "/ˈændʒiəspɜːrm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "被子植物",
+          "example": "In an angiosperm, the seeds develop inside an ovary that becomes a fruit.",
+          "exampleJa": "被子植物では、種子は果実になる子房の中で発達する。"
+        }
+      ],
+      "note": "裸子植物は gymnosperm。"
+    },
+    {
+      "id": "sci-basic:polyethylene",
+      "headword": "polyethylene",
+      "kind": "word",
+      "ipa": "/ˌpɑːliˈeθəliːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ポリエチレン",
+          "example": "Polyethylene is made by joining many small ethylene molecules into long chains.",
+          "exampleJa": "ポリエチレンは、多数の小さなエチレン分子を長い鎖状につなげて作られる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:paramecium",
+      "headword": "paramecium",
+      "kind": "word",
+      "ipa": "/ˌpærəˈmiːsiəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ゾウリムシ",
+          "example": "Under the microscope, the paramecium moved quickly by beating its tiny cilia.",
+          "exampleJa": "顕微鏡の下で、ゾウリムシは小さな繊毛を動かして素早く動いた。"
+        }
+      ],
+      "note": "複数形は paramecia。"
+    },
+    {
+      "id": "sci-basic:villus",
+      "headword": "villus",
+      "kind": "word",
+      "ipa": "/ˈvɪləs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "柔毛、絨毛",
+          "example": "Each villus in the small intestine increases the surface area for absorbing nutrients.",
+          "exampleJa": "小腸の柔毛の一つ一つが、栄養を吸収する表面積を増やしている。"
+        }
+      ],
+      "note": "複数形は villi で、ふつう複数形で使う。"
+    },
+    {
+      "id": "sci-basic:liquefy",
+      "headword": "liquefy",
+      "kind": "word",
+      "ipa": "/ˈlɪkwɪfaɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を液化する、液化する",
+          "example": "At very low temperatures, nitrogen gas can be liquefied.",
+          "exampleJa": "非常に低い温度では、窒素ガスを液化することができる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:sublimate",
+      "headword": "sublimate",
+      "kind": "word",
+      "ipa": "/ˈsʌblɪmeɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "昇華する、〜を昇華させる",
+          "example": "When heated gently, iodine crystals sublimate and form a purple gas.",
+          "exampleJa": "穏やかに加熱すると、ヨウ素の結晶は昇華して紫色の気体になる。"
+        }
+      ],
+      "note": "化学では sublime も同じ意味で使う。名詞は sublimation（昇華）。"
+    },
+    {
+      "id": "sci-basic:tangency",
+      "headword": "tangency",
+      "kind": "word",
+      "ipa": "/ˈtændʒənsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "接すること、接触",
+          "example": "The point of tangency is where the line touches the circle.",
+          "exampleJa": "接点とは、その直線が円に接する点である。"
+        }
+      ],
+      "note": "point of tangency（接点）"
+    },
+    {
+      "id": "sci-basic:double-helix",
+      "headword": "double helix",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "二重らせん",
+          "example": "DNA has a double helix structure, like a twisted ladder.",
+          "exampleJa": "DNAは、ねじれたはしごのような二重らせん構造をしている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:hexagonal",
+      "headword": "hexagonal",
+      "kind": "word",
+      "ipa": "/hekˈsæɡənl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "六角形の",
+          "example": "Bees build hexagonal cells because the shape uses space very efficiently.",
+          "exampleJa": "ミツバチが六角形の巣房を作るのは、その形が空間をとても効率よく使うからだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:subscript",
+      "headword": "subscript",
+      "kind": "word",
+      "ipa": "/ˈsʌbskrɪpt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "下付き文字、添え字",
+          "example": "In the formula H2O, the subscript 2 shows there are two hydrogen atoms.",
+          "exampleJa": "H2Oという化学式で、下付き文字の2は水素原子が2つあることを示す。"
+        }
+      ],
+      "note": "上付き文字は superscript。"
+    },
+    {
+      "id": "sci-basic:trophic",
+      "headword": "trophic",
+      "kind": "word",
+      "ipa": "/ˈtroʊfɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "栄養の（食物連鎖に関する）",
+          "example": "Only about ten percent of energy passes from one trophic level to the next.",
+          "exampleJa": "ある栄養段階から次の段階へ移るエネルギーは約10%にすぎない。"
+        }
+      ],
+      "note": "trophic level（栄養段階）"
+    },
+    {
+      "id": "sci-basic:heterotroph",
+      "headword": "heterotroph",
+      "kind": "word",
+      "ipa": "/ˈhetərətroʊf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "従属栄養生物",
+          "example": "Animals are heterotrophs because they must eat other organisms to get energy.",
+          "exampleJa": "動物は、エネルギーを得るためにほかの生物を食べなければならないので従属栄養生物である。"
+        }
+      ],
+      "note": "独立栄養生物は autotroph。"
+    },
+    {
+      "id": "sci-basic:trinomial",
+      "headword": "trinomial",
+      "kind": "word",
+      "ipa": "/traɪˈnoʊmiəl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "三項式",
+          "example": "We factored the trinomial into the product of two binomials.",
+          "exampleJa": "私たちはその三項式を2つの二項式の積に因数分解した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:catabolism",
+      "headword": "catabolism",
+      "kind": "word",
+      "ipa": "/kəˈtæbəlɪzəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "異化",
+          "example": "Catabolism breaks down large molecules and releases energy the cell can use.",
+          "exampleJa": "異化は大きな分子を分解し、細胞が使えるエネルギーを放出する。"
+        }
+      ],
+      "note": "対になる語は anabolism（同化）。"
+    },
+    {
+      "id": "sci-basic:resonant",
+      "headword": "resonant",
+      "kind": "word",
+      "ipa": "/ˈrezənənt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "共振の、共鳴の",
+          "example": "The bridge shook violently when the wind made it vibrate at its resonant frequency.",
+          "exampleJa": "風によって共振周波数で振動させられたとき、その橋は激しく揺れた。"
+        }
+      ],
+      "note": "resonant frequency（共振周波数、固有振動数）"
+    },
+    {
+      "id": "sci-basic:polymerization",
+      "headword": "polymerization",
+      "kind": "word",
+      "ipa": "/pəˌlɪmərəˈzeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "重合",
+          "example": "Polymerization links small monomers together to form a long polymer chain.",
+          "exampleJa": "重合によって小さな単量体がつながり、長い高分子の鎖ができる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:commensalism",
+      "headword": "commensalism",
+      "kind": "word",
+      "ipa": "/kəˈmensəlɪzəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "片利共生",
+          "example": "Barnacles living on a whale are an example of commensalism.",
+          "exampleJa": "クジラに付着して生きるフジツボは片利共生の一例である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:permeability",
+      "headword": "permeability",
+      "kind": "word",
+      "ipa": "/ˌpɜːrmiəˈbɪləti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "透過性",
+          "example": "The permeability of the cell membrane controls which substances can enter the cell.",
+          "exampleJa": "細胞膜の透過性によって、どの物質が細胞に入れるかが決まる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "透磁率",
+          "example": "Iron has a high magnetic permeability, so it strengthens the field inside a coil.",
+          "exampleJa": "鉄は透磁率が高いので、コイル内の磁場を強める。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:coagulation",
+      "headword": "coagulation",
+      "kind": "word",
+      "ipa": "/koʊˌæɡjəˈleɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（血液などの）凝固",
+          "example": "Platelets play a key role in blood coagulation after an injury.",
+          "exampleJa": "血小板はけがの後の血液凝固で重要な役割を果たす。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（コロイドの）凝析",
+          "example": "Adding a small amount of electrolyte causes the coagulation of hydrophobic colloid particles.",
+          "exampleJa": "少量の電解質を加えると、疎水コロイドの粒子が凝析する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:vestigial",
+      "headword": "vestigial",
+      "kind": "word",
+      "ipa": "/veˈstɪdʒiəl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "痕跡的な、退化した",
+          "example": "The human appendix is often described as a vestigial organ.",
+          "exampleJa": "人間の虫垂はしばしば痕跡器官と表現される。"
+        }
+      ],
+      "note": "vestigial organ（痕跡器官）"
+    },
+    {
+      "id": "sci-basic:carrying-capacity",
+      "headword": "carrying capacity",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "環境収容力",
+          "example": "When a population reaches the carrying capacity, its growth slows and levels off.",
+          "exampleJa": "個体数が環境収容力に達すると、増加が鈍って横ばいになる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:purebred",
+      "headword": "purebred",
+      "kind": "word",
+      "ipa": "/ˈpjʊrbred/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "純系の、純血種の",
+          "example": "The scientist crossed purebred tall pea plants with purebred short ones.",
+          "exampleJa": "その科学者は、純系の背の高いエンドウと純系の背の低いエンドウを交配した。"
+        }
+      ],
+      "note": "名詞で「純血種」の意味でも使う。"
+    },
+    {
+      "id": "sci-basic:protist",
+      "headword": "protist",
+      "kind": "word",
+      "ipa": "/ˈproʊtɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "原生生物",
+          "example": "Amoebas and many algae are classified as protists.",
+          "exampleJa": "アメーバや多くの藻類は原生生物に分類される。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:probabilistic",
+      "headword": "probabilistic",
+      "kind": "word",
+      "ipa": "/ˌprɑːbəbəˈlɪstɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "確率的な",
+          "example": "Weather forecasts use probabilistic models to estimate the chance of rain.",
+          "exampleJa": "天気予報は、雨の確率を見積もるために確率モデルを使う。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:shear",
+      "headword": "shear",
+      "kind": "word",
+      "ipa": "/ʃɪr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "せん断、ずれ",
+          "example": "Shear forces act parallel to a surface and can make layers slide past each other.",
+          "exampleJa": "せん断力は面に平行にはたらき、層どうしをずれさせることがある。"
+        }
+      ],
+      "note": "shear force（せん断力）。動詞では「（羊毛などを）刈る」の意味もある。"
+    },
+    {
+      "id": "sci-basic:phototropism",
+      "headword": "phototropism",
+      "kind": "word",
+      "ipa": "/foʊˈtɑːtrəpɪzəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "光屈性",
+          "example": "Phototropism makes a plant on a windowsill bend toward the light.",
+          "exampleJa": "光屈性により、窓辺の植物は光の方へ曲がる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:tuber",
+      "headword": "tuber",
+      "kind": "word",
+      "ipa": "/ˈtuːbər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "塊茎",
+          "example": "A potato is a tuber, a swollen underground stem that stores starch.",
+          "exampleJa": "ジャガイモは塊茎、つまりデンプンをたくわえて太くなった地下茎である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:scalene",
+      "headword": "scalene",
+      "kind": "word",
+      "ipa": "/ˈskeɪliːn/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "不等辺の",
+          "example": "A scalene triangle has three sides of different lengths.",
+          "exampleJa": "不等辺三角形は、3辺の長さがすべて異なる。"
+        }
+      ],
+      "note": "scalene triangle（不等辺三角形）"
+    },
+    {
+      "id": "sci-basic:metalloid",
+      "headword": "metalloid",
+      "kind": "word",
+      "ipa": "/ˈmetlɔɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "半金属、メタロイド",
+          "example": "Silicon is a metalloid with properties between those of metals and nonmetals.",
+          "exampleJa": "ケイ素は、金属と非金属の中間の性質をもつ半金属である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:calorimeter",
+      "headword": "calorimeter",
+      "kind": "word",
+      "ipa": "/ˌkæləˈrɪmətər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "熱量計",
+          "example": "We placed the hot metal in a calorimeter filled with water.",
+          "exampleJa": "熱した金属を、水を入れた熱量計に入れた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:numeral",
+      "headword": "numeral",
+      "kind": "word",
+      "ipa": "/ˈnuːmərəl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "数字",
+          "example": "The clock face uses Roman numerals instead of ordinary digits.",
+          "exampleJa": "その時計の文字盤には、普通の数字の代わりにローマ数字が使われている。"
+        }
+      ],
+      "note": "Arabic numerals（アラビア数字）、Roman numerals（ローマ数字）"
+    },
+    {
+      "id": "sci-basic:dodecahedron",
+      "headword": "dodecahedron",
+      "kind": "word",
+      "ipa": "/ˌdoʊdekəˈhiːdrən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "十二面体",
+          "example": "A regular dodecahedron has twelve faces, each shaped like a regular pentagon.",
+          "exampleJa": "正十二面体には12の面があり、それぞれ正五角形をしている。"
+        }
+      ],
+      "note": "複数形は dodecahedrons または dodecahedra。"
+    },
+    {
+      "id": "sci-basic:neural-network",
+      "headword": "neural network",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ニューラルネットワーク",
+          "example": "The neural network learned to recognize handwritten digits after training on many examples.",
+          "exampleJa": "そのニューラルネットワークは多くの例で訓練されて、手書きの数字を認識できるようになった。"
+        },
+        {
+          "pos": "名詞句",
+          "meaning": "神経回路網",
+          "example": "The brain contains a neural network of billions of connected nerve cells.",
+          "exampleJa": "脳には、何十億もの神経細胞がつながった神経回路網がある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:luminescence",
+      "headword": "luminescence",
+      "kind": "word",
+      "ipa": "/ˌluːmɪˈnesns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "発光、ルミネセンス",
+          "example": "The luminescence of fireflies comes from a chemical reaction, not from heat.",
+          "exampleJa": "ホタルの発光は熱ではなく化学反応によるものだ。"
+        }
+      ],
+      "note": "熱によらない発光を指す。"
+    },
+    {
+      "id": "sci-basic:irritant",
+      "headword": "irritant",
+      "kind": "word",
+      "ipa": "/ˈɪrɪtənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "刺激物",
+          "example": "Ammonia is an irritant, so avoid breathing its vapor directly.",
+          "exampleJa": "アンモニアは刺激物なので、その蒸気を直接吸い込まないようにしなさい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:luminosity",
+      "headword": "luminosity",
+      "kind": "word",
+      "ipa": "/ˌluːmɪˈnɑːsəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "光度",
+          "example": "A star's luminosity is the total amount of energy it gives off each second.",
+          "exampleJa": "恒星の光度とは、その星が1秒間に放出するエネルギーの総量である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:nucleolus",
+      "headword": "nucleolus",
+      "kind": "word",
+      "ipa": "/nuːˈkliːələs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "核小体、仁",
+          "example": "The nucleolus is a dense region inside the nucleus where ribosomes are made.",
+          "exampleJa": "核小体は核の内部の密な領域で、そこでリボソームが作られる。"
+        }
+      ],
+      "note": "複数形は nucleoli。"
+    },
+    {
+      "id": "sci-basic:cotyledon",
+      "headword": "cotyledon",
+      "kind": "word",
+      "ipa": "/ˌkɑːtəˈliːdn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "子葉",
+          "example": "The cotyledons supply food to the young plant until its true leaves grow.",
+          "exampleJa": "子葉は、本葉が育つまで若い植物に養分を供給する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:cuticle",
+      "headword": "cuticle",
+      "kind": "word",
+      "ipa": "/ˈkjuːtɪkl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "クチクラ（層）",
+          "example": "The waxy cuticle on the leaf surface reduces water loss.",
+          "exampleJa": "葉の表面のろう質のクチクラは、水分の損失を減らす。"
+        }
+      ],
+      "note": "日常語では「（爪の）甘皮」の意味でも使う。"
+    },
+    {
+      "id": "sci-basic:distillate",
+      "headword": "distillate",
+      "kind": "word",
+      "ipa": "/ˈdɪstəleɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "留出液",
+          "example": "The distillate collected in the flask was almost pure ethanol.",
+          "exampleJa": "フラスコにたまった留出液は、ほぼ純粋なエタノールだった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:damping",
+      "headword": "damping",
+      "kind": "word",
+      "ipa": "/ˈdæmpɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（振動の）減衰",
+          "example": "Because of damping, the swinging pendulum gradually loses energy and stops.",
+          "exampleJa": "減衰のため、振れている振り子は徐々にエネルギーを失って止まる。"
+        }
+      ],
+      "note": "damped oscillation（減衰振動）"
+    },
+    {
+      "id": "sci-basic:semipermeable",
+      "headword": "semipermeable",
+      "kind": "word",
+      "ipa": "/ˌsemiˈpɜːrmiəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "半透性の",
+          "example": "A semipermeable membrane lets water pass through but blocks larger molecules.",
+          "exampleJa": "半透膜は水を通すが、より大きな分子は通さない。"
+        }
+      ],
+      "note": "semipermeable membrane（半透膜）"
+    },
+    {
+      "id": "sci-basic:antiderivative",
+      "headword": "antiderivative",
+      "kind": "word",
+      "ipa": "/ˌæntidɪˈrɪvətɪv/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "原始関数",
+          "example": "An antiderivative of 2x is x squared plus any constant.",
+          "exampleJa": "2xの原始関数は、xの2乗に任意の定数を加えたものである。"
+        }
+      ],
+      "note": "indefinite integral（不定積分）とほぼ同じ意味で使われる。"
+    },
+    {
+      "id": "sci-basic:solenoid",
+      "headword": "solenoid",
+      "kind": "word",
+      "ipa": "/ˈsoʊlənɔɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ソレノイド",
+          "example": "A current through the solenoid produces a nearly uniform magnetic field inside it.",
+          "exampleJa": "ソレノイドに電流を流すと、その内部にほぼ一様な磁場ができる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:effervescence",
+      "headword": "effervescence",
+      "kind": "word",
+      "ipa": "/ˌefərˈvesns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "発泡",
+          "example": "Adding acid to limestone caused strong effervescence as carbon dioxide escaped.",
+          "exampleJa": "石灰石に酸を加えると、二酸化炭素が発生して激しく泡立った。"
+        }
+      ],
+      "note": "比喩的に「活気、快活さ」の意味もある。"
+    },
+    {
+      "id": "sci-basic:factor-out",
+      "headword": "factor out",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜をくくり出す",
+          "example": "We can factor out x from both terms of the expression.",
+          "exampleJa": "その式の両方の項から x をくくり出すことができる。"
+        }
+      ],
+      "note": "「（要因として）〜を除外して考える」の意味でも使う。"
+    },
+    {
+      "id": "sci-basic:galvanometer",
+      "headword": "galvanometer",
+      "kind": "word",
+      "ipa": "/ˌɡælvəˈnɑːmɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "検流計",
+          "example": "The galvanometer needle moved when the magnet was pushed into the coil.",
+          "exampleJa": "磁石をコイルに押し込むと、検流計の針が振れた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:heterozygous",
+      "headword": "heterozygous",
+      "kind": "word",
+      "ipa": "/ˌhetərəˈzaɪɡəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ヘテロ接合の",
+          "example": "A heterozygous parent carries one dominant allele and one recessive allele.",
+          "exampleJa": "ヘテロ接合の親は、顕性（優性）の対立遺伝子と潜性（劣性）の対立遺伝子を1つずつ持つ。"
+        }
+      ],
+      "note": "対になる語は homozygous（ホモ接合の）。"
+    },
+    {
+      "id": "sci-basic:lipase",
+      "headword": "lipase",
+      "kind": "word",
+      "ipa": "/ˈlaɪpeɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "リパーゼ（脂肪分解酵素）",
+          "example": "Lipase from the pancreas helps break down fats in the small intestine.",
+          "exampleJa": "すい臓から出るリパーゼは、小腸で脂肪の分解を助ける。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:stoichiometry",
+      "headword": "stoichiometry",
+      "kind": "word",
+      "ipa": "/ˌstɔɪkiˈɑːmətri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "化学量論",
+          "example": "Using stoichiometry, we calculated how much oxygen is needed to burn the fuel.",
+          "exampleJa": "化学量論を使って、その燃料を燃やすのに必要な酸素の量を計算した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:theta",
+      "headword": "theta",
+      "kind": "word",
+      "ipa": "/ˈθeɪtə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "シータ（θ）",
+          "example": "In trigonometry, the Greek letter theta often represents an unknown angle.",
+          "exampleJa": "三角法では、ギリシャ文字のシータがしばしば未知の角を表す。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}

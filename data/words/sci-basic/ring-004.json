@@ -1,0 +1,1603 @@
+{
+  "levelId": "sci-basic",
+  "ring": 4,
+  "title": null,
+  "words": [
+    {
+      "id": "sci-basic:hydroelectric",
+      "headword": "hydroelectric",
+      "kind": "word",
+      "ipa": "/ˌhaɪdroʊɪˈlektrɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "水力発電の",
+          "example": "A hydroelectric plant uses falling water to turn large turbines.",
+          "exampleJa": "水力発電所は、落ちる水を利用して大きなタービンを回す。"
+        }
+      ],
+      "note": "hydroelectric power（水力発電）"
+    },
+    {
+      "id": "sci-basic:photoelectric",
+      "headword": "photoelectric",
+      "kind": "word",
+      "ipa": "/ˌfoʊtoʊɪˈlektrɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "光電の、光電効果の",
+          "example": "The photoelectric effect shows that light can knock electrons out of a metal.",
+          "exampleJa": "光電効果は、光が金属から電子をたたき出せることを示している。"
+        }
+      ],
+      "note": "photoelectric effect（光電効果）"
+    },
+    {
+      "id": "sci-basic:continental",
+      "headword": "continental",
+      "kind": "word",
+      "ipa": "/ˌkɑːntɪˈnentl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "大陸の",
+          "example": "Continental crust is thicker and less dense than oceanic crust.",
+          "exampleJa": "大陸地殻は海洋地殻よりも厚く、密度が小さい。"
+        }
+      ],
+      "note": "continental drift（大陸移動）、continental shelf（大陸棚）"
+    },
+    {
+      "id": "sci-basic:vascular",
+      "headword": "vascular",
+      "kind": "word",
+      "ipa": "/ˈvæskjələr/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（植物の）維管束の",
+          "example": "Ferns are vascular plants, so they have tubes that carry water.",
+          "exampleJa": "シダは維管束植物なので、水を運ぶ管を持っている。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（動物の）血管の",
+          "example": "The vascular system carries blood to every part of the body.",
+          "exampleJa": "血管系は体のすみずみまで血液を運ぶ。"
+        }
+      ],
+      "note": "vascular bundle（維管束）"
+    },
+    {
+      "id": "sci-basic:astrophysics",
+      "headword": "astrophysics",
+      "kind": "word",
+      "ipa": "/ˌæstroʊˈfɪzɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "天体物理学",
+          "example": "Astrophysics uses the laws of physics to explain how stars shine.",
+          "exampleJa": "天体物理学は、物理法則を使って星が輝くしくみを説明する。"
+        }
+      ],
+      "note": "単数扱い"
+    },
+    {
+      "id": "sci-basic:packet",
+      "headword": "packet",
+      "kind": "word",
+      "ipa": "/ˈpækɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パケット（送信するデータの小さな単位）",
+          "example": "Data sent over the internet is split into many small packets.",
+          "exampleJa": "インターネットで送られるデータは、多くの小さなパケットに分けられる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "小さな包み、小袋",
+          "example": "Each group received a packet of seeds for the growth experiment.",
+          "exampleJa": "各班は成長実験のために種の小袋を1つ受け取った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:freezing-point",
+      "headword": "freezing point",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "凝固点、氷点",
+          "example": "Adding salt to water lowers its freezing point by a few degrees.",
+          "exampleJa": "水に塩を加えると、凝固点が数度下がる。"
+        }
+      ],
+      "note": "boiling point（沸点）、melting point（融点）と合わせて覚える。genre の freezing（名詞: 氷点）も参照"
+    },
+    {
+      "id": "sci-basic:stalactite",
+      "headword": "stalactite",
+      "kind": "word",
+      "ipa": "/stəˈlæktaɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "鍾乳石（つらら石）",
+          "example": "Water dripping from the cave ceiling slowly forms a stalactite over centuries.",
+          "exampleJa": "洞窟の天井から滴る水が、何世紀もかけてゆっくりとつらら石をつくる。"
+        }
+      ],
+      "note": "床から上に伸びるものは stalagmite（石筍）"
+    },
+    {
+      "id": "sci-basic:photosynthetic",
+      "headword": "photosynthetic",
+      "kind": "word",
+      "ipa": "/ˌfoʊtoʊsɪnˈθetɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "光合成の、光合成をする",
+          "example": "Photosynthetic bacteria can make their own food using sunlight.",
+          "exampleJa": "光合成細菌は、日光を使って自分で栄養をつくることができる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:trachea",
+      "headword": "trachea",
+      "kind": "word",
+      "ipa": "/ˈtreɪkiə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "気管",
+          "example": "Air passes through the trachea before it reaches the lungs.",
+          "exampleJa": "空気は肺に届く前に気管を通る。"
+        }
+      ],
+      "note": "複数形は tracheae または tracheas。日常語では windpipe"
+    },
+    {
+      "id": "sci-basic:spectral",
+      "headword": "spectral",
+      "kind": "word",
+      "ipa": "/ˈspektrəl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "スペクトルの",
+          "example": "Each element produces its own pattern of spectral lines when it is heated.",
+          "exampleJa": "各元素は加熱されると、それぞれ固有のスペクトル線の模様を示す。"
+        }
+      ],
+      "note": "spectral lines（スペクトル線）"
+    },
+    {
+      "id": "sci-basic:quadrilateral",
+      "headword": "quadrilateral",
+      "kind": "word",
+      "ipa": "/ˌkwɑːdrɪˈlætərəl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "四角形、四辺形",
+          "example": "A square, a rectangle, and a trapezoid are all quadrilaterals.",
+          "exampleJa": "正方形、長方形、台形はすべて四角形である。"
+        }
+      ],
+      "note": "形容詞として「四辺形の」の意味でも使う"
+    },
+    {
+      "id": "sci-basic:percentile",
+      "headword": "percentile",
+      "kind": "word",
+      "ipa": "/pərˈsentaɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パーセンタイル、百分位数",
+          "example": "A score in the 90th percentile is higher than 90 percent of all scores.",
+          "exampleJa": "90パーセンタイルの得点は、全得点の90%より高い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:xylem",
+      "headword": "xylem",
+      "kind": "word",
+      "ipa": "/ˈzaɪləm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "木部（道管を含む組織）",
+          "example": "Water moves up from the roots through the xylem to the leaves.",
+          "exampleJa": "水は根から木部を通って葉まで上がっていく。"
+        }
+      ],
+      "note": "養分を運ぶ組織は phloem（師部）"
+    },
+    {
+      "id": "sci-basic:hydrate",
+      "headword": "hydrate",
+      "kind": "word",
+      "ipa": "/ˈhaɪdreɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "水和物",
+          "example": "Copper sulfate forms a blue hydrate that turns white when heated.",
+          "exampleJa": "硫酸銅は青色の水和物をつくり、加熱すると白くなる。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜に水分を補給する、〜を水和させる",
+          "example": "Drink water often during the field trip to keep yourself hydrated.",
+          "exampleJa": "野外実習の間は、水分補給のためにこまめに水を飲みなさい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:tensile",
+      "headword": "tensile",
+      "kind": "word",
+      "ipa": "/ˈtensl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "引っ張りの、張力の",
+          "example": "Steel has high tensile strength, so it is widely used in bridges.",
+          "exampleJa": "鋼鉄は引っ張り強さが大きいので、橋に広く使われている。"
+        }
+      ],
+      "note": "tensile strength（引っ張り強さ）"
+    },
+    {
+      "id": "sci-basic:neuroscience",
+      "headword": "neuroscience",
+      "kind": "word",
+      "ipa": "/ˈnʊroʊsaɪəns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "神経科学",
+          "example": "Neuroscience studies how the brain and nerves control our behavior.",
+          "exampleJa": "神経科学は、脳と神経がどのように行動を制御するかを研究する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:prokaryote",
+      "headword": "prokaryote",
+      "kind": "word",
+      "ipa": "/proʊˈkærioʊt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "原核生物",
+          "example": "A prokaryote, such as a bacterium, has no nucleus in its cell.",
+          "exampleJa": "細菌などの原核生物は、細胞に核を持たない。"
+        }
+      ],
+      "note": "反対は eukaryote（真核生物）"
+    },
+    {
+      "id": "sci-basic:mutualism",
+      "headword": "mutualism",
+      "kind": "word",
+      "ipa": "/ˈmjuːtʃuəlɪzəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "相利共生",
+          "example": "Bees and flowers show mutualism because both benefit from the relationship.",
+          "exampleJa": "ハチと花はどちらも利益を得るので、相利共生の例である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:number-line",
+      "headword": "number line",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "数直線",
+          "example": "Negative numbers are placed to the left of zero on a number line.",
+          "exampleJa": "負の数は数直線上で0の左側に置かれる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:stomata",
+      "headword": "stomata",
+      "kind": "word",
+      "ipa": "/ˈstoʊmətə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "気孔（stoma の複数形）",
+          "example": "Plants take in carbon dioxide through tiny stomata on their leaves.",
+          "exampleJa": "植物は葉にある小さな気孔から二酸化炭素を取り込む。"
+        }
+      ],
+      "note": "単数形は stoma"
+    },
+    {
+      "id": "sci-basic:secant",
+      "headword": "secant",
+      "kind": "word",
+      "ipa": "/ˈsiːkənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "割線（円や曲線と2点で交わる直線）",
+          "example": "A secant is a line that crosses a circle at two points.",
+          "exampleJa": "割線とは、円と2点で交わる直線のことだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "セカント、正割",
+          "example": "The secant of an angle is the reciprocal of its cosine.",
+          "exampleJa": "角のセカントは、そのコサインの逆数である。"
+        }
+      ],
+      "note": "略号は sec"
+    },
+    {
+      "id": "sci-basic:commutative",
+      "headword": "commutative",
+      "kind": "word",
+      "ipa": "/kəˈmjuːtətɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "交換法則が成り立つ、可換の",
+          "example": "Addition is commutative, so 3 plus 5 equals 5 plus 3.",
+          "exampleJa": "足し算は交換法則が成り立つので、3＋5は5＋3に等しい。"
+        }
+      ],
+      "note": "commutative law（交換法則）"
+    },
+    {
+      "id": "sci-basic:eukaryote",
+      "headword": "eukaryote",
+      "kind": "word",
+      "ipa": "/juːˈkærioʊt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "真核生物",
+          "example": "Every eukaryote, including plants and animals, has cells with a nucleus.",
+          "exampleJa": "植物や動物を含むすべての真核生物は、核のある細胞を持つ。"
+        }
+      ],
+      "note": "反対は prokaryote（原核生物）"
+    },
+    {
+      "id": "sci-basic:lithium",
+      "headword": "lithium",
+      "kind": "word",
+      "ipa": "/ˈlɪθiəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "リチウム",
+          "example": "Lithium is a light metal used in many rechargeable batteries.",
+          "exampleJa": "リチウムは多くの充電式電池に使われる軽い金属だ。"
+        }
+      ],
+      "note": "元素記号 Li"
+    },
+    {
+      "id": "sci-basic:argon",
+      "headword": "argon",
+      "kind": "word",
+      "ipa": "/ˈɑːrɡɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "アルゴン",
+          "example": "Argon is a noble gas that rarely reacts with other elements.",
+          "exampleJa": "アルゴンは、ほかの元素とほとんど反応しない貴ガスである。"
+        }
+      ],
+      "note": "元素記号 Ar"
+    },
+    {
+      "id": "sci-basic:acetic",
+      "headword": "acetic",
+      "kind": "word",
+      "ipa": "/əˈsiːtɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "酢酸の",
+          "example": "Vinegar contains acetic acid, which gives it a sour taste.",
+          "exampleJa": "酢には酢酸が含まれていて、それが酸っぱい味のもとになる。"
+        }
+      ],
+      "note": "acetic acid（酢酸）の形で使うことが多い"
+    },
+    {
+      "id": "sci-basic:electrolyte",
+      "headword": "electrolyte",
+      "kind": "word",
+      "ipa": "/ɪˈlektrəlaɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "電解質",
+          "example": "Salt water conducts electricity because the dissolved salt acts as an electrolyte.",
+          "exampleJa": "溶けた塩が電解質として働くので、塩水は電気を通す。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:focal",
+      "headword": "focal",
+      "kind": "word",
+      "ipa": "/ˈfoʊkl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "焦点の",
+          "example": "The focal length of this convex lens is 20 centimeters.",
+          "exampleJa": "この凸レンズの焦点距離は20センチメートルだ。"
+        }
+      ],
+      "note": "focal length（焦点距離）、focal point（焦点）"
+    },
+    {
+      "id": "sci-basic:atp",
+      "headword": "ATP",
+      "kind": "word",
+      "ipa": "/ˌeɪtiːˈpiː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ATP（アデノシン三リン酸）",
+          "example": "Cells use ATP as their main source of energy for chemical reactions.",
+          "exampleJa": "細胞は化学反応のおもなエネルギー源として ATP を使う。"
+        }
+      ],
+      "note": "adenosine triphosphate の略"
+    },
+    {
+      "id": "sci-basic:codon",
+      "headword": "codon",
+      "kind": "word",
+      "ipa": "/ˈkoʊdɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コドン（アミノ酸を指定する3塩基の並び）",
+          "example": "Each codon is a set of three bases that codes for one amino acid.",
+          "exampleJa": "各コドンは、1つのアミノ酸を指定する3つの塩基の組である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:decimal-point",
+      "headword": "decimal point",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "小数点",
+          "example": "Move the decimal point two places to the right to multiply by 100.",
+          "exampleJa": "100倍するには、小数点を右に2けた動かしなさい。"
+        }
+      ],
+      "note": "読むときは point と言う（3.5 = three point five）"
+    },
+    {
+      "id": "sci-basic:viscosity",
+      "headword": "viscosity",
+      "kind": "word",
+      "ipa": "/vɪˈskɑːsəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "粘性、粘度",
+          "example": "Honey has a much higher viscosity than water, so it flows slowly.",
+          "exampleJa": "はちみつは水よりずっと粘度が高いので、ゆっくり流れる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:nitrate",
+      "headword": "nitrate",
+      "kind": "word",
+      "ipa": "/ˈnaɪtreɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "硝酸塩",
+          "example": "Plants absorb nitrate from the soil to get the nitrogen they need.",
+          "exampleJa": "植物は必要な窒素を得るために、土から硝酸塩を吸収する。"
+        }
+      ],
+      "note": "silver nitrate（硝酸銀）"
+    },
+    {
+      "id": "sci-basic:troposphere",
+      "headword": "troposphere",
+      "kind": "word",
+      "ipa": "/ˈtroʊpəsfɪr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "対流圏",
+          "example": "Almost all weather, including rain and clouds, happens in the troposphere.",
+          "exampleJa": "雨や雲を含め、ほぼすべての気象現象は対流圏で起こる。"
+        }
+      ],
+      "note": "その上の層は stratosphere（成層圏）"
+    },
+    {
+      "id": "sci-basic:deformation",
+      "headword": "deformation",
+      "kind": "word",
+      "ipa": "/ˌdiːfɔːrˈmeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "変形、ひずみ",
+          "example": "The spring returns to its original shape after a small deformation.",
+          "exampleJa": "ばねは小さく変形したあと、元の形に戻る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:trapezoid",
+      "headword": "trapezoid",
+      "kind": "word",
+      "ipa": "/ˈtræpəzɔɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "台形",
+          "example": "To find the area of a trapezoid, first add the lengths of the two parallel sides.",
+          "exampleJa": "台形の面積を求めるには、まず平行な2辺の長さを足す。"
+        }
+      ],
+      "note": "イギリス英語では trapezium"
+    },
+    {
+      "id": "sci-basic:thermodynamics",
+      "headword": "thermodynamics",
+      "kind": "word",
+      "ipa": "/ˌθɜːrmoʊdaɪˈnæmɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "熱力学",
+          "example": "The first law of thermodynamics says that energy cannot be created or destroyed.",
+          "exampleJa": "熱力学の第一法則は、エネルギーは生み出されることも消滅することもないと述べている。"
+        }
+      ],
+      "note": "単数扱い"
+    },
+    {
+      "id": "sci-basic:nylon",
+      "headword": "nylon",
+      "kind": "word",
+      "ipa": "/ˈnaɪlɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ナイロン",
+          "example": "Nylon is a synthetic fiber made from chemicals rather than plants.",
+          "exampleJa": "ナイロンは、植物ではなく化学物質からつくられる合成繊維だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:waxing",
+      "headword": "waxing",
+      "kind": "word",
+      "ipa": "/ˈwæksɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（月が）満ちていく",
+          "example": "A waxing moon looks a little larger each night until it becomes full.",
+          "exampleJa": "満ちていく月は、満月になるまで毎晩少しずつ大きく見える。"
+        }
+      ],
+      "note": "反対は waning（欠けていく）"
+    },
+    {
+      "id": "sci-basic:alveolus",
+      "headword": "alveolus",
+      "kind": "word",
+      "ipa": "/ælˈviːələs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "肺胞",
+          "example": "Oxygen passes from each alveolus into the tiny blood vessels around it.",
+          "exampleJa": "酸素はそれぞれの肺胞から、周りの細い血管へと移る。"
+        }
+      ],
+      "note": "複数形は alveoli"
+    },
+    {
+      "id": "sci-basic:half-life",
+      "headword": "half-life",
+      "kind": "word",
+      "ipa": "/ˈhæflaɪf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "半減期",
+          "example": "The half-life of this radioactive isotope is about eight days.",
+          "exampleJa": "この放射性同位体の半減期は約8日だ。"
+        }
+      ],
+      "note": "複数形は half-lives"
+    },
+    {
+      "id": "sci-basic:discriminant",
+      "headword": "discriminant",
+      "kind": "word",
+      "ipa": "/dɪˈskrɪmɪnənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "判別式",
+          "example": "If the discriminant is negative, the quadratic equation has no real solutions.",
+          "exampleJa": "判別式が負なら、その2次方程式は実数解を持たない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:gravitation",
+      "headword": "gravitation",
+      "kind": "word",
+      "ipa": "/ˌɡrævɪˈteɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "重力、万有引力",
+          "example": "The law of universal gravitation explains why the planets orbit the sun.",
+          "exampleJa": "万有引力の法則は、惑星が太陽の周りを回る理由を説明する。"
+        }
+      ],
+      "note": "日常的には gravity を使うことが多い"
+    },
+    {
+      "id": "sci-basic:kinetic-energy",
+      "headword": "kinetic energy",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "運動エネルギー",
+          "example": "A moving car has more kinetic energy when it travels faster.",
+          "exampleJa": "走っている車は、速く走るほど大きな運動エネルギーを持つ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:motherboard",
+      "headword": "motherboard",
+      "kind": "word",
+      "ipa": "/ˈmʌðərbɔːrd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "マザーボード",
+          "example": "The CPU and the memory are installed on the motherboard.",
+          "exampleJa": "CPU とメモリはマザーボードに取り付けられている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:asymptote",
+      "headword": "asymptote",
+      "kind": "word",
+      "ipa": "/ˈæsɪmptoʊt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "漸近線",
+          "example": "As x gets larger, the graph of y = 1/x gets closer and closer to its asymptote.",
+          "exampleJa": "x が大きくなるにつれて、y = 1/x のグラフは漸近線にどんどん近づいていく。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:heliocentric",
+      "headword": "heliocentric",
+      "kind": "word",
+      "ipa": "/ˌhiːlioʊˈsentrɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "太陽中心の、地動説の",
+          "example": "The heliocentric model places the sun at the center of the solar system.",
+          "exampleJa": "地動説のモデルでは、太陽を太陽系の中心に置く。"
+        }
+      ],
+      "note": "反対は geocentric（地球中心の、天動説の）"
+    },
+    {
+      "id": "sci-basic:nozzle",
+      "headword": "nozzle",
+      "kind": "word",
+      "ipa": "/ˈnɑːzl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ノズル、噴出口",
+          "example": "Hot gas rushes out of the rocket's nozzle and pushes the rocket upward.",
+          "exampleJa": "高温のガスがロケットの噴出口から勢いよく出て、ロケットを上へ押し上げる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:initialize",
+      "headword": "initialize",
+      "kind": "word",
+      "ipa": "/ɪˈnɪʃəlaɪz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を初期化する",
+          "example": "Always initialize the variable to zero before the loop starts.",
+          "exampleJa": "ループが始まる前に、必ず変数を0に初期化しなさい。"
+        }
+      ],
+      "note": "イギリス英語では initialise とも書く"
+    },
+    {
+      "id": "sci-basic:scalar",
+      "headword": "scalar",
+      "kind": "word",
+      "ipa": "/ˈskeɪlər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スカラー（大きさだけを持つ量）",
+          "example": "Speed is a scalar, while velocity is a vector with a direction.",
+          "exampleJa": "速さはスカラーだが、速度は向きを持つベクトルである。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "スカラーの",
+          "example": "Mass, time, and temperature are all examples of scalar quantities.",
+          "exampleJa": "質量、時間、温度はすべてスカラー量の例である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:subatomic",
+      "headword": "subatomic",
+      "kind": "word",
+      "ipa": "/ˌsʌbəˈtɑːmɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "原子より小さい、亜原子の",
+          "example": "Protons, neutrons, and electrons are the three main subatomic particles.",
+          "exampleJa": "陽子、中性子、電子は、原子を構成する3つの主な粒子である。"
+        }
+      ],
+      "note": "subatomic particle（原子より小さい粒子。陽子・中性子・電子など）"
+    },
+    {
+      "id": "sci-basic:monomial",
+      "headword": "monomial",
+      "kind": "word",
+      "ipa": "/moʊˈnoʊmiəl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "単項式",
+          "example": "A monomial such as 5x squared has only one term.",
+          "exampleJa": "5x² のような単項式は、項を1つしか持たない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:geometric",
+      "headword": "geometric",
+      "kind": "word",
+      "ipa": "/ˌdʒiːəˈmetrɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "幾何学の、幾何学的な",
+          "example": "Students drew triangles, circles, and other geometric shapes with a ruler and a compass.",
+          "exampleJa": "生徒たちは定規とコンパスで三角形や円などの図形を描いた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "等比の",
+          "example": "In a geometric sequence, each term is multiplied by the same number.",
+          "exampleJa": "等比数列では、各項に同じ数が掛けられる。"
+        }
+      ],
+      "note": "geometric sequence（等比数列）、geometric mean（相乗平均）"
+    },
+    {
+      "id": "sci-basic:pointer",
+      "headword": "pointer",
+      "kind": "word",
+      "ipa": "/ˈpɔɪntər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ポインタ（メモリ上の位置を指す変数）",
+          "example": "A pointer stores the memory address of another variable.",
+          "exampleJa": "ポインタは、別の変数のメモリアドレスを保持する。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "指し棒、（計器の）針",
+          "example": "The teacher used a pointer to show each part of the diagram.",
+          "exampleJa": "先生は指し棒を使って図の各部分を示した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:trigonometric",
+      "headword": "trigonometric",
+      "kind": "word",
+      "ipa": "/ˌtrɪɡənəˈmetrɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "三角法の、三角関数の",
+          "example": "Sine, cosine, and tangent are the basic trigonometric functions.",
+          "exampleJa": "サイン、コサイン、タンジェントは基本的な三角関数である。"
+        }
+      ],
+      "note": "trigonometric function（三角関数）"
+    },
+    {
+      "id": "sci-basic:potential-energy",
+      "headword": "potential energy",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "位置エネルギー、ポテンシャルエネルギー",
+          "example": "A book on a high shelf has more potential energy than one on the floor.",
+          "exampleJa": "高い棚の上の本は、床の上の本より大きな位置エネルギーを持つ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:pseudocode",
+      "headword": "pseudocode",
+      "kind": "word",
+      "ipa": "/ˈsuːdoʊkoʊd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "擬似コード",
+          "example": "Write the steps in pseudocode before you start the actual program.",
+          "exampleJa": "実際のプログラムを書き始める前に、手順を擬似コードで書きなさい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:phylum",
+      "headword": "phylum",
+      "kind": "word",
+      "ipa": "/ˈfaɪləm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（生物分類の）門",
+          "example": "Insects and spiders belong to the same phylum of animals.",
+          "exampleJa": "昆虫とクモは、動物の同じ門に属している。"
+        }
+      ],
+      "note": "複数形は phyla。kingdom（界）の下、class（綱）の上"
+    },
+    {
+      "id": "sci-basic:sedimentary",
+      "headword": "sedimentary",
+      "kind": "word",
+      "ipa": "/ˌsedɪˈmentəri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "堆積の、堆積による",
+          "example": "Sandstone is a sedimentary rock formed from layers of sand.",
+          "exampleJa": "砂岩は、砂の層からできた堆積岩である。"
+        }
+      ],
+      "note": "sedimentary rock（堆積岩）"
+    },
+    {
+      "id": "sci-basic:meteorologist",
+      "headword": "meteorologist",
+      "kind": "word",
+      "ipa": "/ˌmiːtiəˈrɑːlədʒɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "気象学者、気象予報士",
+          "example": "The meteorologist used satellite images to predict the path of the storm.",
+          "exampleJa": "気象予報士は衛星画像を使って嵐の進路を予測した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:basalt",
+      "headword": "basalt",
+      "kind": "word",
+      "ipa": "/bəˈsɔːlt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "玄武岩",
+          "example": "Basalt is a dark volcanic rock that forms when lava cools quickly.",
+          "exampleJa": "玄武岩は、溶岩が急に冷えてできる黒っぽい火山岩である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:cubed",
+      "headword": "cubed",
+      "kind": "word",
+      "ipa": "/kjuːbd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "3乗した",
+          "example": "Two cubed is eight, because two times two times two equals eight.",
+          "exampleJa": "2×2×2＝8なので、2の3乗は8だ。"
+        }
+      ],
+      "note": "squared（2乗した）と対で使う。数の後ろに置く"
+    },
+    {
+      "id": "sci-basic:latency",
+      "headword": "latency",
+      "kind": "word",
+      "ipa": "/ˈleɪtnsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "遅延（時間）、レイテンシ",
+          "example": "Low latency is important for online games and video calls.",
+          "exampleJa": "オンラインゲームやビデオ通話では、遅延が小さいことが重要だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:cosmology",
+      "headword": "cosmology",
+      "kind": "word",
+      "ipa": "/kɑːzˈmɑːlədʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "宇宙論",
+          "example": "Cosmology tries to explain how the universe began and how it will change.",
+          "exampleJa": "宇宙論は、宇宙がどのように始まり、どう変わっていくかを説明しようとする。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:nonlinear",
+      "headword": "nonlinear",
+      "kind": "word",
+      "ipa": "/ˌnɑːnˈlɪniər/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "非線形の",
+          "example": "The graph of a nonlinear function is not a straight line.",
+          "exampleJa": "非線形関数のグラフは直線にならない。"
+        }
+      ],
+      "note": "non-linear ともつづる"
+    },
+    {
+      "id": "sci-basic:explosive",
+      "headword": "explosive",
+      "kind": "word",
+      "ipa": "/ɪkˈsploʊsɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "爆発性の、爆発しやすい",
+          "example": "A mixture of hydrogen and oxygen can be explosive, so handle it carefully.",
+          "exampleJa": "水素と酸素の混合物は爆発しやすいので、注意して扱いなさい。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "爆薬、爆発物",
+          "example": "Dynamite is a powerful explosive that was once widely used in mining.",
+          "exampleJa": "ダイナマイトは、かつて採掘で広く使われた強力な爆薬だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:chromatography",
+      "headword": "chromatography",
+      "kind": "word",
+      "ipa": "/ˌkroʊməˈtɑːɡrəfi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "クロマトグラフィー（混合物を分離する方法）",
+          "example": "We used paper chromatography to separate the colors in black ink.",
+          "exampleJa": "私たちはペーパークロマトグラフィーを使って、黒インクの色を分離した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:gemstone",
+      "headword": "gemstone",
+      "kind": "word",
+      "ipa": "/ˈdʒemstoʊn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "宝石（の原石）",
+          "example": "Diamond is a gemstone made entirely of carbon atoms arranged in a crystal.",
+          "exampleJa": "ダイヤモンドは、結晶状に並んだ炭素原子だけでできた宝石である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:static-electricity",
+      "headword": "static electricity",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "静電気",
+          "example": "Rubbing a balloon on your hair creates static electricity.",
+          "exampleJa": "風船を髪にこすりつけると静電気が生じる。"
+        }
+      ],
+      "note": "exam の static（名詞: 静電気）とほぼ同じ意味。授業では static electricity の形が多い"
+    },
+    {
+      "id": "sci-basic:crystallization",
+      "headword": "crystallization",
+      "kind": "word",
+      "ipa": "/ˌkrɪstələˈzeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "結晶化、晶析",
+          "example": "During crystallization, slow cooling produces larger and clearer crystals of salt.",
+          "exampleJa": "結晶化の際、ゆっくり冷やすと、より大きく透明な塩の結晶ができる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:capacitor",
+      "headword": "capacitor",
+      "kind": "word",
+      "ipa": "/kəˈpæsɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コンデンサー、キャパシタ",
+          "example": "A capacitor stores electric charge and can release it very quickly.",
+          "exampleJa": "コンデンサーは電荷をたくわえ、それをとても速く放出できる。"
+        }
+      ],
+      "note": "日本語の「コンデンサー」は、英語では capacitor が普通"
+    },
+    {
+      "id": "sci-basic:altitude",
+      "headword": "altitude",
+      "kind": "word",
+      "ipa": "/ˈæltɪtuːd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "高度、標高",
+          "example": "Water boils at a lower temperature at high altitude.",
+          "exampleJa": "標高の高い所では、水はより低い温度で沸騰する。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（三角形の）高さ、垂線",
+          "example": "The altitude of a triangle meets the opposite side at a right angle.",
+          "exampleJa": "三角形の高さ（垂線）は、向かい合う辺と直角に交わる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:api",
+      "headword": "API",
+      "kind": "word",
+      "ipa": "/ˌeɪpiːˈaɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "API（ソフトウェア同士をつなぐ仕組み）",
+          "example": "The app uses a weather API to get the latest forecast data.",
+          "exampleJa": "そのアプリは天気の API を使って最新の予報データを取得する。"
+        }
+      ],
+      "note": "application programming interface の略"
+    },
+    {
+      "id": "sci-basic:fossilized",
+      "headword": "fossilized",
+      "kind": "word",
+      "ipa": "/ˈfɑːsəlaɪzd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "化石化した",
+          "example": "Scientists found fossilized footprints of a dinosaur in the rock.",
+          "exampleJa": "科学者たちは岩の中から恐竜の足跡の化石を見つけた。"
+        }
+      ],
+      "note": "イギリス英語では fossilised とも書く"
+    },
+    {
+      "id": "sci-basic:isomer",
+      "headword": "isomer",
+      "kind": "word",
+      "ipa": "/ˈaɪsəmər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "異性体",
+          "example": "Two isomers have the same molecular formula but different structures.",
+          "exampleJa": "2つの異性体は、分子式が同じでも構造が異なる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:reactive",
+      "headword": "reactive",
+      "kind": "word",
+      "ipa": "/riˈæktɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "反応しやすい、反応性の高い",
+          "example": "Sodium is very reactive, so it must be stored in oil.",
+          "exampleJa": "ナトリウムは非常に反応しやすいので、油の中で保存しなければならない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:centroid",
+      "headword": "centroid",
+      "kind": "word",
+      "ipa": "/ˈsentrɔɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（図形の）重心",
+          "example": "The centroid of a triangle is the point where its three medians meet.",
+          "exampleJa": "三角形の重心は、3本の中線が交わる点である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:subroutine",
+      "headword": "subroutine",
+      "kind": "word",
+      "ipa": "/ˈsʌbruːtiːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サブルーチン",
+          "example": "The main program calls a subroutine to sort the list of names.",
+          "exampleJa": "メインプログラムは、名前のリストを並べ替えるためにサブルーチンを呼び出す。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:decomposition",
+      "headword": "decomposition",
+      "kind": "word",
+      "ipa": "/ˌdiːkɑːmpəˈzɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（化学的な）分解",
+          "example": "The decomposition of hydrogen peroxide produces water and oxygen.",
+          "exampleJa": "過酸化水素の分解によって、水と酸素が生じる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "腐敗、（生物による）分解",
+          "example": "Bacteria and fungi speed up the decomposition of dead leaves.",
+          "exampleJa": "細菌と菌類は落ち葉の分解を速める。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:debugger",
+      "headword": "debugger",
+      "kind": "word",
+      "ipa": "/diːˈbʌɡər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "デバッガ（プログラムの誤りを探す道具）",
+          "example": "The debugger lets you run the program one line at a time.",
+          "exampleJa": "デバッガを使うと、プログラムを1行ずつ実行できる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:magnetic-field",
+      "headword": "magnetic field",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "磁場、磁界",
+          "example": "A compass needle lines up with the earth's magnetic field.",
+          "exampleJa": "方位磁針の針は地球の磁場に沿って向きをそろえる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:computation",
+      "headword": "computation",
+      "kind": "word",
+      "ipa": "/ˌkɑːmpjuˈteɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "計算",
+          "example": "This computation takes only a few seconds on a modern computer.",
+          "exampleJa": "この計算は、現代のコンピュータならほんの数秒で終わる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:conifer",
+      "headword": "conifer",
+      "kind": "word",
+      "ipa": "/ˈkɑːnɪfər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "針葉樹",
+          "example": "A pine is a conifer that keeps its needle-like leaves all year.",
+          "exampleJa": "マツは、針のような葉を一年中つけている針葉樹だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:decrement",
+      "headword": "decrement",
+      "kind": "word",
+      "ipa": "/ˈdekrəmənt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（変数の値）を減らす",
+          "example": "The loop decrements the counter by one each time it runs.",
+          "exampleJa": "そのループは、実行されるたびにカウンタを1ずつ減らす。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "減少（量）",
+          "example": "The timer counts down in decrements of one second.",
+          "exampleJa": "そのタイマーは1秒ずつの減少でカウントダウンする。"
+        }
+      ],
+      "note": "反対は increment（増加、〜を増やす）"
+    },
+    {
+      "id": "sci-basic:dispersion",
+      "headword": "dispersion",
+      "kind": "word",
+      "ipa": "/dɪˈspɜːrʒn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（光の）分散",
+          "example": "The dispersion of white light by a prism produces a band of colors.",
+          "exampleJa": "プリズムによる白色光の分散で、色の帯ができる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（データの）散らばり、散布度",
+          "example": "Standard deviation measures the dispersion of data around the mean.",
+          "exampleJa": "標準偏差は、平均の周りのデータの散らばりを測る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:emulsion",
+      "headword": "emulsion",
+      "kind": "word",
+      "ipa": "/ɪˈmʌlʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "乳濁液、エマルション",
+          "example": "Milk is an emulsion of tiny fat droplets in water.",
+          "exampleJa": "牛乳は、水の中に小さな脂肪の粒が分散した乳濁液である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:waning",
+      "headword": "waning",
+      "kind": "word",
+      "ipa": "/ˈweɪnɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（月が）欠けていく",
+          "example": "After the full moon, the waning moon rises later each night.",
+          "exampleJa": "満月のあと、欠けていく月は毎晩遅く昇るようになる。"
+        }
+      ],
+      "note": "反対は waxing（満ちていく）。動詞 wane（欠ける）は exam レベルを参照"
+    },
+    {
+      "id": "sci-basic:binomial",
+      "headword": "binomial",
+      "kind": "word",
+      "ipa": "/baɪˈnoʊmiəl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "二項式",
+          "example": "A binomial such as x plus 3 has exactly two terms.",
+          "exampleJa": "x＋3のような二項式は、ちょうど2つの項を持つ。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "二項の",
+          "example": "The binomial theorem shows how to expand powers of a sum.",
+          "exampleJa": "二項定理は、和の累乗を展開する方法を示す。"
+        }
+      ],
+      "note": "binomial theorem（二項定理）"
+    },
+    {
+      "id": "sci-basic:clotting",
+      "headword": "clotting",
+      "kind": "word",
+      "ipa": "/ˈklɑːtɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（血液の）凝固",
+          "example": "Platelets play a key role in blood clotting after an injury.",
+          "exampleJa": "血小板は、けがをしたあとの血液凝固で重要な役割を果たす。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:molarity",
+      "headword": "molarity",
+      "kind": "word",
+      "ipa": "/moʊˈlærəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "モル濃度",
+          "example": "Calculate the molarity by dividing the moles of solute by the liters of solution.",
+          "exampleJa": "溶質の物質量を溶液のリットル数で割って、モル濃度を求めなさい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:tuple",
+      "headword": "tuple",
+      "kind": "word",
+      "ipa": "/ˈtuːpl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "タプル（複数の値の組）",
+          "example": "In this language, a tuple holds several values that cannot be changed.",
+          "exampleJa": "この言語では、タプルは変更できない複数の値をまとめて保持する。"
+        }
+      ],
+      "note": "/ˈtʌpl/ と発音する人もいる"
+    },
+    {
+      "id": "sci-basic:elasticity",
+      "headword": "elasticity",
+      "kind": "word",
+      "ipa": "/ˌiːlæˈstɪsəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "弾性",
+          "example": "Rubber has high elasticity, so it returns to its shape after stretching.",
+          "exampleJa": "ゴムは弾性が大きいので、伸ばしたあと元の形に戻る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:phishing",
+      "headword": "phishing",
+      "kind": "word",
+      "ipa": "/ˈfɪʃɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "フィッシング（詐欺）",
+          "example": "Phishing emails try to trick people into giving away their passwords.",
+          "exampleJa": "フィッシングメールは、人をだましてパスワードを聞き出そうとする。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:amino-acid",
+      "headword": "amino acid",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "アミノ酸",
+          "example": "Proteins are long chains made from about twenty kinds of amino acids.",
+          "exampleJa": "タンパク質は、約20種類のアミノ酸からできた長い鎖である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:valve",
+      "headword": "valve",
+      "kind": "word",
+      "ipa": "/vælv/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（心臓・血管の）弁",
+          "example": "Valves in the heart keep blood flowing in one direction.",
+          "exampleJa": "心臓の弁は、血液を一方向に流れさせる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "バルブ、弁（流れを調節する装置）",
+          "example": "Open the valve slowly to let the gas flow into the tube.",
+          "exampleJa": "バルブをゆっくり開けて、ガスを管に流し込みなさい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:sandstone",
+      "headword": "sandstone",
+      "kind": "word",
+      "ipa": "/ˈsændstoʊn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "砂岩",
+          "example": "Sandstone forms when grains of sand are pressed and cemented together.",
+          "exampleJa": "砂岩は、砂粒が押し固められてくっつくことでできる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-basic:bounded",
+      "headword": "bounded",
+      "kind": "word",
+      "ipa": "/ˈbaʊndɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（〜で）囲まれた",
+          "example": "Find the area of the region bounded by the curve and the x-axis.",
+          "exampleJa": "曲線と x 軸で囲まれた部分の面積を求めよ。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "有界の",
+          "example": "A bounded function never goes above or below certain values.",
+          "exampleJa": "有界な関数は、ある値より上にも下にも決していかない。"
+        }
+      ],
+      "note": "bounded by A（A で囲まれた）"
+    },
+    {
+      "id": "sci-basic:astronomical",
+      "headword": "astronomical",
+      "kind": "word",
+      "ipa": "/ˌæstrəˈnɑːmɪkl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "天文の、天文学の",
+          "example": "An astronomical unit is the average distance between the earth and the sun.",
+          "exampleJa": "天文単位とは、地球と太陽の間の平均距離である。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（数量が）天文学的な、ばく大な",
+          "example": "The cost of building the new space telescope was astronomical.",
+          "exampleJa": "新しい宇宙望遠鏡の建造費はばく大だった。"
+        }
+      ],
+      "note": "astronomical unit（天文単位、AU）"
+    },
+    {
+      "id": "sci-basic:cipher",
+      "headword": "cipher",
+      "kind": "word",
+      "ipa": "/ˈsaɪfər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "暗号（方式）",
+          "example": "The message was written in a simple cipher that shifts each letter.",
+          "exampleJa": "そのメッセージは、各文字をずらす簡単な暗号で書かれていた。"
+        }
+      ],
+      "note": "イギリス英語では cypher ともつづる"
+    }
+  ]
+}
