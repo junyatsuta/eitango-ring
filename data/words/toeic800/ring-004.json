@@ -1,0 +1,1633 @@
+{
+  "levelId": "toeic800",
+  "ring": 4,
+  "title": null,
+  "words": [
+    {
+      "id": "toeic800:registered",
+      "headword": "registered",
+      "kind": "word",
+      "ipa": "/ˈredʒɪstərd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "登録された、登録済みの",
+          "example": "Only registered participants may enter the seminar room after nine o'clock.",
+          "exampleJa": "9時以降にセミナー会場に入れるのは、登録済みの参加者だけです。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "書留の",
+          "example": "The signed contract was sent by registered mail to the client's office.",
+          "exampleJa": "署名済みの契約書は、書留郵便で顧客の事務所に送られた。"
+        }
+      ],
+      "note": "registered trademark（登録商標）、registered mail（書留郵便）の形でよく使う。"
+    },
+    {
+      "id": "toeic800:partnership",
+      "headword": "partnership",
+      "kind": "word",
+      "ipa": "/ˈpɑːrtnərʃɪp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "提携、協力関係",
+          "example": "The two firms formed a partnership to develop software for hospitals.",
+          "exampleJa": "その2社は病院向けソフトウェアを開発するために提携した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "共同経営（の事業）",
+          "example": "He left the law partnership after twenty years to start his own practice.",
+          "exampleJa": "彼は20年勤めた共同経営の法律事務所を離れ、自分の事務所を開いた。"
+        }
+      ],
+      "note": "in partnership with（〜と提携して）の形でよく使う。"
+    },
+    {
+      "id": "toeic800:postdate",
+      "headword": "postdate",
+      "kind": "word",
+      "ipa": "/ˌpoʊstˈdeɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（小切手など）の日付を実際より後にする",
+          "example": "The tenant postdated the check so that it could not be cashed until Friday.",
+          "exampleJa": "借主は金曜日まで換金できないように、小切手の日付を先の日にした。"
+        }
+      ],
+      "note": "逆に日付を実際より前にするのは backdate。"
+    },
+    {
+      "id": "toeic800:shareholding",
+      "headword": "shareholding",
+      "kind": "word",
+      "ipa": "/ˈʃerhoʊldɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "持ち株、株式保有",
+          "example": "The bank increased its shareholding in the airline to fifteen percent.",
+          "exampleJa": "その銀行は航空会社の持ち株比率を15パーセントに引き上げた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:admittance",
+      "headword": "admittance",
+      "kind": "word",
+      "ipa": "/ədˈmɪtns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "入場（許可）、立ち入り",
+          "example": "Admittance to the trade show is limited to registered industry professionals.",
+          "exampleJa": "見本市への入場は、登録済みの業界関係者に限られている。"
+        }
+      ],
+      "note": "No admittance（立入禁止）の掲示でよく見る。"
+    },
+    {
+      "id": "toeic800:profit-margin",
+      "headword": "profit margin",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "利益率",
+          "example": "Rising material costs have cut our profit margin on furniture by three percent.",
+          "exampleJa": "材料費の上昇で、家具の利益率が3パーセント下がった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:freeze",
+      "headword": "freeze",
+      "kind": "word",
+      "ipa": "/friːz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（賃金・採用などの）凍結",
+          "example": "The company announced a hiring freeze until the end of the fiscal year.",
+          "exampleJa": "会社は会計年度末までの採用凍結を発表した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（賃金・価格など）を凍結する、据え置く",
+          "example": "Management decided to freeze salaries for another year due to weak sales.",
+          "exampleJa": "売り上げ不振のため、経営陣は給与をもう1年据え置くことにした。"
+        }
+      ],
+      "note": "基本の意味（凍る、動けなくなる）は高校2年生レベルで既出。hiring freeze（採用凍結）、price freeze（価格凍結）。"
+    },
+    {
+      "id": "toeic800:suit",
+      "headword": "suit",
+      "kind": "word",
+      "ipa": "/suːt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "訴訟",
+          "example": "The supplier filed a suit against the retailer over unpaid invoices.",
+          "exampleJa": "その供給業者は、未払いの請求書をめぐって小売業者を相手に訴訟を起こした。"
+        }
+      ],
+      "note": "基本の意味（似合う、スーツなど）は高校2年生レベルで既出。lawsuit（大学受験レベル）と同じ意味。file a suit（訴訟を起こす）。"
+    },
+    {
+      "id": "toeic800:appreciate",
+      "headword": "appreciate",
+      "kind": "word",
+      "ipa": "/əˈpriːʃieɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（資産・通貨の）価値が上がる",
+          "example": "Property in the downtown area has appreciated steadily over the past decade.",
+          "exampleJa": "中心街の不動産は、この10年で着実に値上がりしてきた。"
+        }
+      ],
+      "note": "基本の意味（感謝する、良さが分かる）は高校2年生レベルで既出。この意味では自動詞。反対は depreciate（価値が下がる）。"
+    },
+    {
+      "id": "toeic800:serve",
+      "headword": "serve",
+      "kind": "word",
+      "ipa": "/sɜːrv/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（〜として）務める、任期を務める",
+          "example": "She served as finance director for six years before joining the board.",
+          "exampleJa": "彼女は取締役会に加わる前、6年間財務部長を務めた。"
+        }
+      ],
+      "note": "基本の意味（食事を出す、仕える）は高校1年生レベルで既出。serve as A（Aを務める）、serve a term（任期を務める）。"
+    },
+    {
+      "id": "toeic800:corresponding",
+      "headword": "corresponding",
+      "kind": "word",
+      "ipa": "/ˌkɔːrəˈspɑːndɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "対応する、相当する",
+          "example": "Sales rose ten percent compared with the corresponding period last year.",
+          "exampleJa": "売り上げは前年同期と比べて10パーセント増えた。"
+        }
+      ],
+      "note": "the corresponding period last year（前年同期）は決算発表でよく使う。"
+    },
+    {
+      "id": "toeic800:with-respect-to",
+      "headword": "with respect to",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "前置詞句",
+          "meaning": "〜に関して",
+          "example": "With respect to your recent inquiry, we have attached the updated price list.",
+          "exampleJa": "先日のお問い合わせに関しまして、最新の価格表を添付いたしました。"
+        }
+      ],
+      "note": "with regard to（高校3年生レベル）とほぼ同じ意味の、堅い書き言葉。"
+    },
+    {
+      "id": "toeic800:counsel",
+      "headword": "counsel",
+      "kind": "word",
+      "ipa": "/ˈkaʊnsl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "弁護士、法律顧問",
+          "example": "The firm's legal counsel reviewed the contract before it was signed.",
+          "exampleJa": "契約書は署名の前に、会社の法律顧問が確認した。"
+        }
+      ],
+      "note": "基本の意味（助言、助言する）は大学受験レベルで既出。legal counsel、in-house counsel（社内弁護士）の形でよく使う。"
+    },
+    {
+      "id": "toeic800:concerning",
+      "headword": "concerning",
+      "kind": "word",
+      "ipa": "/kənˈsɜːrnɪŋ/",
+      "senses": [
+        {
+          "pos": "前置詞",
+          "meaning": "〜に関して",
+          "example": "Please direct all questions concerning the new policy to the HR department.",
+          "exampleJa": "新しい方針に関するご質問は、すべて人事部にお寄せください。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "気がかりな、懸念される",
+          "example": "The recent drop in customer satisfaction scores is concerning to management.",
+          "exampleJa": "最近の顧客満足度の低下は、経営陣にとって気がかりだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:securities",
+      "headword": "securities",
+      "kind": "word",
+      "ipa": "/sɪˈkjʊrətiz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "有価証券（株式・債券など）",
+          "example": "He works for a securities firm that handles stocks and bonds for corporations.",
+          "exampleJa": "彼は企業向けに株式や債券を扱う証券会社で働いている。"
+        }
+      ],
+      "note": "security の複数形で、この意味では通常複数形。securities firm（証券会社）。"
+    },
+    {
+      "id": "toeic800:consultancy",
+      "headword": "consultancy",
+      "kind": "word",
+      "ipa": "/kənˈsʌltənsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コンサルティング会社",
+          "example": "We hired a small consultancy to help us improve our supply chain.",
+          "exampleJa": "サプライチェーンの改善のため、小さなコンサルティング会社に依頼した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "コンサルティング業務、専門的助言",
+          "example": "The contract includes six months of consultancy on system design.",
+          "exampleJa": "その契約には、システム設計に関する6か月間のコンサルティングが含まれている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:knockoff",
+      "headword": "knockoff",
+      "kind": "word",
+      "ipa": "/ˈnɑːkɔːf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "模造品、コピー商品",
+          "example": "Customers should buy from authorized dealers to avoid cheap knockoffs.",
+          "exampleJa": "安い模造品を避けるため、お客様は正規販売店で購入すべきだ。"
+        }
+      ],
+      "note": "ややくだけた語。knockoff bags のように名詞の前でも使う。"
+    },
+    {
+      "id": "toeic800:market-share",
+      "headword": "market share",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "市場占有率、シェア",
+          "example": "Our goal is to increase our market share in Southeast Asia by next year.",
+          "exampleJa": "私たちの目標は、来年までに東南アジアでの市場シェアを伸ばすことだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:availability",
+      "headword": "availability",
+      "kind": "word",
+      "ipa": "/əˌveɪləˈbɪləti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "入手（利用）できること、空き状況",
+          "example": "Please check the availability of the meeting room before sending invitations.",
+          "exampleJa": "招待状を送る前に、会議室の空き状況を確認してください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（人の）都合、空いている時間",
+          "example": "Could you let me know your availability for a call next week?",
+          "exampleJa": "来週お電話できるご都合を教えていただけますか。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:valuation",
+      "headword": "valuation",
+      "kind": "word",
+      "ipa": "/ˌvæljuˈeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "評価額、査定",
+          "example": "An independent firm will conduct a valuation of the company's assets.",
+          "exampleJa": "独立した会社が、その企業の資産を査定する予定だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:underutilized",
+      "headword": "underutilized",
+      "kind": "word",
+      "ipa": "/ˌʌndərˈjuːtəlaɪzd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "十分に活用されていない",
+          "example": "The warehouse on the east side is underutilized and could be rented out.",
+          "exampleJa": "東側の倉庫は十分に活用されておらず、貸し出すこともできそうだ。"
+        }
+      ],
+      "note": "イギリス英語のつづりは underutilised。"
+    },
+    {
+      "id": "toeic800:batch",
+      "headword": "batch",
+      "kind": "word",
+      "ipa": "/bætʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（一度に処理する）一群、一回分",
+          "example": "The first batch of samples will be shipped to clients on Monday.",
+          "exampleJa": "サンプルの第1便は月曜日に顧客へ発送される。"
+        }
+      ],
+      "note": "in batches（何回かに分けて）。製品の「ロット」の意味でも使う。"
+    },
+    {
+      "id": "toeic800:mark",
+      "headword": "mark",
+      "kind": "word",
+      "ipa": "/mɑːrk/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を記念する、祝う",
+          "example": "The company held a reception to mark its fiftieth anniversary.",
+          "exampleJa": "会社は創立50周年を記念して祝賀会を開いた。"
+        }
+      ],
+      "note": "基本の意味（印、印を付ける、点数）は高校1年生レベルで既出。"
+    },
+    {
+      "id": "toeic800:be-on-par-with",
+      "headword": "be on par with",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜と同等である、〜と肩を並べる",
+          "example": "The performance of our new model is on par with that of more expensive brands.",
+          "exampleJa": "当社の新モデルの性能は、もっと高価なブランドと同等だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:lasting",
+      "headword": "lasting",
+      "kind": "word",
+      "ipa": "/ˈlæstɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "永続的な、長続きする",
+          "example": "We aim to build lasting relationships with every client we work with.",
+          "exampleJa": "私たちは、取引するすべての顧客と長く続く関係を築くことを目指している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:succeed",
+      "headword": "succeed",
+      "kind": "word",
+      "ipa": "/səkˈsiːd/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜の後を継ぐ、〜の後任になる",
+          "example": "The current vice president is expected to succeed the retiring CEO next spring.",
+          "exampleJa": "現副社長が、来春退任するCEOの後を継ぐ見込みだ。"
+        }
+      ],
+      "note": "基本の意味（成功する）は高校1年生レベルで既出。この意味では他動詞。succeed A as B（Aの後任としてBになる）。"
+    },
+    {
+      "id": "toeic800:panoramic",
+      "headword": "panoramic",
+      "kind": "word",
+      "ipa": "/ˌpænəˈræmɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "全景が見渡せる、パノラマの",
+          "example": "The conference hall on the top floor offers panoramic views of the harbor.",
+          "exampleJa": "最上階の会議場からは港の全景が見渡せる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:competency",
+      "headword": "competency",
+      "kind": "word",
+      "ipa": "/ˈkɑːmpɪtənsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（職務上の）能力、適性",
+          "example": "Employees are evaluated on key competencies such as communication and teamwork.",
+          "exampleJa": "社員はコミュニケーションやチームワークなどの主要な能力で評価される。"
+        }
+      ],
+      "note": "competence（大学レベル）とほぼ同じ意味。人事評価の項目として複数形 competencies でよく使う。"
+    },
+    {
+      "id": "toeic800:marketplace",
+      "headword": "marketplace",
+      "kind": "word",
+      "ipa": "/ˈmɑːrkɪtpleɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（競争の場としての）市場",
+          "example": "Companies must innovate constantly to survive in today's competitive marketplace.",
+          "exampleJa": "今日の競争の激しい市場で生き残るには、企業は絶えず革新しなければならない。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（オンラインの）取引サイト",
+          "example": "The online marketplace connects small farmers directly with restaurant owners.",
+          "exampleJa": "そのオンライン取引サイトは、小規模農家と飲食店経営者を直接結びつけている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:target-market",
+      "headword": "target market",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "対象市場、ターゲット市場",
+          "example": "Our target market consists mainly of young professionals living in cities.",
+          "exampleJa": "当社の対象市場は、主に都市に住む若い社会人だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:multiyear",
+      "headword": "multiyear",
+      "kind": "word",
+      "ipa": "/ˌmʌltiˈjɪr/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "複数年にわたる",
+          "example": "The two firms signed a multiyear agreement covering maintenance and support.",
+          "exampleJa": "両社は保守とサポートを対象とする複数年契約を結んだ。"
+        }
+      ],
+      "note": "multi-year とも書く。"
+    },
+    {
+      "id": "toeic800:pressing",
+      "headword": "pressing",
+      "kind": "word",
+      "ipa": "/ˈpresɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "差し迫った、緊急の",
+          "example": "The most pressing issue is the delay in delivering parts to the factory.",
+          "exampleJa": "最も差し迫った問題は、工場への部品納入の遅れだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:earnings",
+      "headword": "earnings",
+      "kind": "word",
+      "ipa": "/ˈɜːrnɪŋz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（企業の）収益、利益",
+          "example": "The company's quarterly earnings were much higher than analysts had expected.",
+          "exampleJa": "その会社の四半期収益は、アナリストの予想を大きく上回った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（個人の）所得、稼ぎ",
+          "example": "Her annual earnings increased after she was promoted to manager.",
+          "exampleJa": "彼女の年間所得は、マネージャーに昇進してから増えた。"
+        }
+      ],
+      "note": "常に複数形で使う。"
+    },
+    {
+      "id": "toeic800:stockout",
+      "headword": "stockout",
+      "kind": "word",
+      "ipa": "/ˈstɑːkaʊt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "在庫切れ、品切れ",
+          "example": "Better demand forecasting helped the store reduce stockouts during the holiday season.",
+          "exampleJa": "需要予測の精度が上がり、その店は休暇シーズンの品切れを減らせた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:following",
+      "headword": "following",
+      "kind": "word",
+      "ipa": "/ˈfɑːloʊɪŋ/",
+      "senses": [
+        {
+          "pos": "前置詞",
+          "meaning": "〜の後で、〜に続いて",
+          "example": "Following the merger, several departments were combined into one.",
+          "exampleJa": "合併の後、いくつかの部署が1つに統合された。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "次の、以下の",
+          "example": "Please submit the following documents by the end of the month.",
+          "exampleJa": "月末までに以下の書類を提出してください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "支持者、ファン層",
+          "example": "The brand has a loyal following among young professionals.",
+          "exampleJa": "そのブランドは若い社会人の間に熱心なファン層を持っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:a-win-win-situation",
+      "headword": "a win-win situation",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "双方に利益のある状況",
+          "example": "Sharing the warehouse would be a win-win situation for both companies.",
+          "exampleJa": "倉庫を共有すれば、両社にとって双方に得のある状況になるだろう。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:fallback",
+      "headword": "fallback",
+      "kind": "word",
+      "ipa": "/ˈfɔːlbæk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "代替案、予備の手段",
+          "example": "If the supplier cannot deliver on time, we have a local manufacturer as a fallback.",
+          "exampleJa": "供給業者が期限に間に合わない場合に備え、代わりの地元メーカーを確保している。"
+        }
+      ],
+      "note": "fallback plan（代替案）のように名詞の前でも使う。"
+    },
+    {
+      "id": "toeic800:engaging",
+      "headword": "engaging",
+      "kind": "word",
+      "ipa": "/ɪnˈɡeɪdʒɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "人を引きつける、魅力的な",
+          "example": "The speaker gave an engaging presentation that kept everyone's attention.",
+          "exampleJa": "講演者は、全員の関心を最後まで引きつける魅力的な発表をした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:adequacy",
+      "headword": "adequacy",
+      "kind": "word",
+      "ipa": "/ˈædɪkwəsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "十分さ、妥当性",
+          "example": "The auditors questioned the adequacy of the company's financial controls.",
+          "exampleJa": "監査人は、その会社の財務管理が十分かどうかを疑問視した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:disallow",
+      "headword": "disallow",
+      "kind": "word",
+      "ipa": "/ˌdɪsəˈlaʊ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を認めない、却下する",
+          "example": "The tax office disallowed several of the expenses claimed on the return.",
+          "exampleJa": "税務署は申告書で計上された経費のいくつかを認めなかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:notary",
+      "headword": "notary",
+      "kind": "word",
+      "ipa": "/ˈnoʊtəri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "公証人",
+          "example": "The contract must be signed in the presence of a notary.",
+          "exampleJa": "その契約書は公証人の立ち会いのもとで署名しなければならない。"
+        }
+      ],
+      "note": "notary public とも言う。"
+    },
+    {
+      "id": "toeic800:put-a-to-a-vote",
+      "headword": "put A to a vote",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aを採決にかける",
+          "example": "The chair put the proposal to a vote at the end of the meeting.",
+          "exampleJa": "議長は会議の最後にその提案を採決にかけた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:title",
+      "headword": "title",
+      "kind": "word",
+      "ipa": "/ˈtaɪtl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "肩書き、役職名",
+          "example": "Please include your full name and job title on the registration form.",
+          "exampleJa": "登録用紙には氏名と役職名を記入してください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（財産の）所有権",
+          "example": "The seller must transfer title to the property once payment is complete.",
+          "exampleJa": "支払いが完了したら、売り手は物件の所有権を移転しなければならない。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "題名、タイトル",
+          "example": "The title of the report should clearly describe its main topic.",
+          "exampleJa": "報告書の題名は、主な内容をはっきり示すものにすべきだ。"
+        }
+      ],
+      "note": "job title（役職名）。所有権の意味では a/the を付けないことが多い。"
+    },
+    {
+      "id": "toeic800:self-assessment",
+      "headword": "self-assessment",
+      "kind": "word",
+      "ipa": "/ˌself əˈsesmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "自己評価",
+          "example": "All staff must complete a self-assessment before their annual performance review.",
+          "exampleJa": "全職員は年次の人事評価の前に自己評価を済ませなければならない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:updated",
+      "headword": "updated",
+      "kind": "word",
+      "ipa": "/ʌpˈdeɪtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "最新の、更新された",
+          "example": "Please refer to the updated schedule attached to this email.",
+          "exampleJa": "このメールに添付した最新の予定表をご参照ください。"
+        }
+      ],
+      "note": "update（〜を更新する）は高校3年生レベルで既出。"
+    },
+    {
+      "id": "toeic800:accrual",
+      "headword": "accrual",
+      "kind": "word",
+      "ipa": "/əˈkruːəl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（利息などの）累積、発生",
+          "example": "The accrual of interest begins on the first day of the loan period.",
+          "exampleJa": "利息の発生は融資期間の初日から始まる。"
+        }
+      ],
+      "note": "会計では accrual basis（発生主義）のように使う。"
+    },
+    {
+      "id": "toeic800:assembler",
+      "headword": "assembler",
+      "kind": "word",
+      "ipa": "/əˈsemblər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "組立工、組立業者",
+          "example": "The factory is hiring experienced assemblers for its new production line.",
+          "exampleJa": "その工場は新しい生産ラインのために経験のある組立工を募集している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:from-the-outset",
+      "headword": "from the outset",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "最初から",
+          "example": "From the outset, the team agreed to share all test data with the client.",
+          "exampleJa": "チームは当初から、すべての試験データを顧客と共有することで合意していた。"
+        }
+      ],
+      "note": "outset（初め）は英検準1級レベルで既出。from the start とほぼ同じ意味。"
+    },
+    {
+      "id": "toeic800:untested",
+      "headword": "untested",
+      "kind": "word",
+      "ipa": "/ʌnˈtestɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "試されていない、実績のない",
+          "example": "Investors were reluctant to fund an untested product from a new company.",
+          "exampleJa": "投資家たちは、新しい会社の実績のない製品に資金を出すのをためらった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:licensee",
+      "headword": "licensee",
+      "kind": "word",
+      "ipa": "/ˌlaɪsnˈsiː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ライセンス取得者、使用許諾を受けた者",
+          "example": "Each licensee must pay an annual fee to use the brand name.",
+          "exampleJa": "各ライセンス取得者は、ブランド名を使うために年間使用料を払わなければならない。"
+        }
+      ],
+      "note": "許諾する側は licensor。"
+    },
+    {
+      "id": "toeic800:inoperable",
+      "headword": "inoperable",
+      "kind": "word",
+      "ipa": "/ɪnˈɑːpərəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "使用できない、作動しない",
+          "example": "The elevator will remain inoperable until the replacement parts arrive.",
+          "exampleJa": "交換部品が届くまで、エレベーターは使用できない状態が続く。"
+        }
+      ],
+      "note": "医療では「手術できない」の意味でも使う。"
+    },
+    {
+      "id": "toeic800:comptroller",
+      "headword": "comptroller",
+      "kind": "word",
+      "ipa": "/kənˈtroʊlər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "会計検査官、経理責任者",
+          "example": "The comptroller reviewed the budget report before it was sent to the board.",
+          "exampleJa": "予算報告書は取締役会に送られる前に経理責任者が確認した。"
+        }
+      ],
+      "note": "controller と同じ意味で、発音もほぼ同じ。"
+    },
+    {
+      "id": "toeic800:gain-momentum",
+      "headword": "gain momentum",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "勢いを増す",
+          "example": "Online sales gained momentum after the company launched its mobile app.",
+          "exampleJa": "その会社がスマホアプリを公開してから、オンライン販売に勢いがついた。"
+        }
+      ],
+      "note": "momentum（勢い）は大学受験レベルで既出。"
+    },
+    {
+      "id": "toeic800:scalable",
+      "headword": "scalable",
+      "kind": "word",
+      "ipa": "/ˈskeɪləbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（規模に応じて）拡張可能な",
+          "example": "We need a scalable system that can handle more customers as we grow.",
+          "exampleJa": "事業の成長に合わせて、より多くの顧客に対応できる拡張可能なシステムが必要だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:consignee",
+      "headword": "consignee",
+      "kind": "word",
+      "ipa": "/ˌkɑːnsaɪˈniː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "荷受人",
+          "example": "The consignee must sign for the package when it is delivered.",
+          "exampleJa": "荷物が届いたら、荷受人は受領の署名をしなければならない。"
+        }
+      ],
+      "note": "発送する側は consignor（荷送人）。"
+    },
+    {
+      "id": "toeic800:payoff",
+      "headword": "payoff",
+      "kind": "word",
+      "ipa": "/ˈpeɪɔːf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "成果、見返り",
+          "example": "The payoff from the new marketing strategy was greater than we expected.",
+          "exampleJa": "新しいマーケティング戦略の成果は、予想以上に大きかった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（借金の）完済",
+          "example": "The bank offers a small discount for early payoff of the loan.",
+          "exampleJa": "その銀行は、ローンを早期に完済すると少し割り引いてくれる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:coauthor",
+      "headword": "coauthor",
+      "kind": "word",
+      "ipa": "/koʊˈɔːθər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "共著者",
+          "example": "She is a coauthor of the industry report released last month.",
+          "exampleJa": "彼女は先月発表された業界報告書の共著者の一人だ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を共同執筆する",
+          "example": "The two economists coauthored a book on global trade and supply chains.",
+          "exampleJa": "その2人の経済学者は、世界貿易とサプライチェーンに関する本を共同で執筆した。"
+        }
+      ],
+      "note": "co-author とも書く。"
+    },
+    {
+      "id": "toeic800:underbid",
+      "headword": "underbid",
+      "kind": "word",
+      "ipa": "/ˌʌndərˈbɪd/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（競争相手）より安い値で入札する",
+          "example": "A rival contractor underbid us by nearly ten thousand dollars.",
+          "exampleJa": "競合する請負業者が、当社より1万ドル近く安い値で入札した。"
+        }
+      ],
+      "note": "過去形・過去分詞も underbid。"
+    },
+    {
+      "id": "toeic800:unless-otherwise-noted",
+      "headword": "unless otherwise noted",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "特に記載のない限り",
+          "example": "Unless otherwise noted, all prices on this page include tax.",
+          "exampleJa": "特に記載のない限り、このページの価格はすべて税込みです。"
+        }
+      ],
+      "note": "unless otherwise stated / specified も同じ意味。"
+    },
+    {
+      "id": "toeic800:adjournment",
+      "headword": "adjournment",
+      "kind": "word",
+      "ipa": "/əˈdʒɜːrnmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（会議の）休会、閉会、延期",
+          "example": "After the adjournment, board members stayed to discuss the budget informally.",
+          "exampleJa": "閉会後、取締役たちは残って予算について非公式に話し合った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:refinance",
+      "headword": "refinance",
+      "kind": "word",
+      "ipa": "/ˌriːˈfaɪnæns/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（ローンなど）を借り換える",
+          "example": "Many homeowners refinanced their mortgages when interest rates dropped.",
+          "exampleJa": "金利が下がると、多くの住宅所有者が住宅ローンを借り換えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:interdepartmental",
+      "headword": "interdepartmental",
+      "kind": "word",
+      "ipa": "/ˌɪntərˌdiːpɑːrtˈmentl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "部門間の",
+          "example": "An interdepartmental meeting will be held to coordinate the product launch.",
+          "exampleJa": "製品発売の調整のため、部門間の会議が開かれる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:tax-deductible",
+      "headword": "tax-deductible",
+      "kind": "word",
+      "ipa": "/ˌtæks dɪˈdʌktəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "税控除の対象となる",
+          "example": "Some business travel expenses are tax-deductible if you keep the receipts.",
+          "exampleJa": "領収書を保管しておけば、出張費の一部は税控除の対象になる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:amount",
+      "headword": "amount",
+      "kind": "word",
+      "ipa": "/əˈmaʊnt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（amount to で）結局〜に等しい、〜も同然である",
+          "example": "Their failure to reply to our offer amounts to a rejection.",
+          "exampleJa": "当社の申し出に返事をしないのは、断ったも同然だ。"
+        }
+      ],
+      "note": "基本の意味（量、額）と amount to（総計〜になる）は高校1年生レベルで既出。"
+    },
+    {
+      "id": "toeic800:go-into-effect",
+      "headword": "go into effect",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（法律・規則などが）発効する、実施される",
+          "example": "The new travel policy will go into effect on the first of next month.",
+          "exampleJa": "新しい出張規定は来月1日から実施される。"
+        }
+      ],
+      "note": "take effect（高校3年生レベル）、come into effect（難関大受験レベル）とほぼ同じ意味。"
+    },
+    {
+      "id": "toeic800:briefing",
+      "headword": "briefing",
+      "kind": "word",
+      "ipa": "/ˈbriːfɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（事前の）説明会、状況説明",
+          "example": "All volunteers must attend a short safety briefing before the event begins.",
+          "exampleJa": "ボランティアは全員、イベント開始前の短い安全説明会に出席しなければならない。"
+        }
+      ],
+      "note": "brief（〜に要点を説明する）は TOEIC700点レベルで既出。"
+    },
+    {
+      "id": "toeic800:appointment",
+      "headword": "appointment",
+      "kind": "word",
+      "ipa": "/əˈpɔɪntmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "任命、任用",
+          "example": "The board approved the appointment of a new chief financial officer.",
+          "exampleJa": "取締役会は新しい最高財務責任者の任命を承認した。"
+        }
+      ],
+      "note": "基本の意味（面会の約束、予約）は高校2年生レベルで既出。動詞は appoint（〜を任命する）。"
+    },
+    {
+      "id": "toeic800:write-down",
+      "headword": "write-down",
+      "kind": "word",
+      "ipa": "/ˈraɪtdaʊn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（資産の）評価減、帳簿価格の切り下げ",
+          "example": "The company took a large write-down on its unsold inventory last quarter.",
+          "exampleJa": "その会社は前四半期、売れ残り在庫について大きな評価減を計上した。"
+        }
+      ],
+      "note": "動詞句 write down（書き留める）は高校1年生レベルで既出。"
+    },
+    {
+      "id": "toeic800:eligibility",
+      "headword": "eligibility",
+      "kind": "word",
+      "ipa": "/ˌelɪdʒəˈbɪləti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "資格、適格性",
+          "example": "Please read the eligibility requirements carefully before applying for the grant.",
+          "exampleJa": "助成金に申し込む前に、応募資格の要件をよく読んでください。"
+        }
+      ],
+      "note": "eligible（資格のある）は大学受験レベルで既出。"
+    },
+    {
+      "id": "toeic800:report",
+      "headword": "report",
+      "kind": "word",
+      "ipa": "/rɪˈpɔːrt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（report to で）〜の直属である",
+          "example": "In your new role, you will report directly to the sales director.",
+          "exampleJa": "新しい役職では、営業部長の直属となります。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（report to で）〜に出向く、出勤する",
+          "example": "New employees should report to the front desk at nine on Monday morning.",
+          "exampleJa": "新入社員は月曜日の朝9時に受付へ来てください。"
+        }
+      ],
+      "note": "基本の意味（報告、報告する）は高校1年生レベルで既出。"
+    },
+    {
+      "id": "toeic800:below-cost",
+      "headword": "below cost",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "原価割れで、原価以下で",
+          "example": "The store sold the old models below cost to make room for new stock.",
+          "exampleJa": "その店は新しい商品の場所を空けるため、旧モデルを原価割れで売った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:breakeven",
+      "headword": "breakeven",
+      "kind": "word",
+      "ipa": "/ˌbreɪkˈiːvn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "損益分岐点",
+          "example": "The new branch is expected to reach breakeven within two years.",
+          "exampleJa": "新しい支店は2年以内に損益分岐点に達する見込みだ。"
+        }
+      ],
+      "note": "break-even とも書く。breakeven point（損益分岐点）。動詞句 break even は英検準1級レベルで既出。"
+    },
+    {
+      "id": "toeic800:brick-and-mortar",
+      "headword": "brick-and-mortar",
+      "kind": "word",
+      "ipa": "/ˌbrɪk ən ˈmɔːrtər/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（ネットではなく）実店舗の",
+          "example": "Many shoppers still prefer brick-and-mortar stores when buying clothes.",
+          "exampleJa": "服を買うときは、今でも実店舗を好む買い物客が多い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:treasurer",
+      "headword": "treasurer",
+      "kind": "word",
+      "ipa": "/ˈtreʒərər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "会計係、財務担当役員",
+          "example": "The association's treasurer presented the annual financial report at the meeting.",
+          "exampleJa": "協会の会計係が、会議で年次の財務報告を発表した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:emerging",
+      "headword": "emerging",
+      "kind": "word",
+      "ipa": "/ɪˈmɜːrdʒɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "新興の、新たに台頭している",
+          "example": "The firm plans to expand into emerging markets in Africa and Asia.",
+          "exampleJa": "その会社はアフリカやアジアの新興市場に進出する計画だ。"
+        }
+      ],
+      "note": "emerging markets（新興市場）、emerging technologies（新しい技術）。"
+    },
+    {
+      "id": "toeic800:ergonomics",
+      "headword": "ergonomics",
+      "kind": "word",
+      "ipa": "/ˌɜːrɡəˈnɑːmɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "人間工学",
+          "example": "The new office furniture was designed with ergonomics in mind.",
+          "exampleJa": "新しいオフィス家具は人間工学を考慮して設計された。"
+        }
+      ],
+      "note": "形容詞は ergonomic（人間工学に基づいた）。"
+    },
+    {
+      "id": "toeic800:feel-free-to-contact",
+      "headword": "feel free to contact",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "遠慮なく〜に連絡する",
+          "example": "Please feel free to contact me if you have any further questions.",
+          "exampleJa": "ほかにご質問があれば、遠慮なくご連絡ください。"
+        }
+      ],
+      "note": "feel free to do（遠慮なく〜する）の形で、メールの結びの定型表現。"
+    },
+    {
+      "id": "toeic800:accountancy",
+      "headword": "accountancy",
+      "kind": "word",
+      "ipa": "/əˈkaʊntənsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "会計（学）、会計の仕事",
+          "example": "He studied accountancy before joining a large auditing firm.",
+          "exampleJa": "彼は大手の監査法人に入る前に会計学を学んだ。"
+        }
+      ],
+      "note": "主にイギリス英語。アメリカ英語では accounting が普通。"
+    },
+    {
+      "id": "toeic800:timeliness",
+      "headword": "timeliness",
+      "kind": "word",
+      "ipa": "/ˈtaɪmlinəs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "期限を守ること、適時性",
+          "example": "Customers praised the timeliness of our deliveries in the recent survey.",
+          "exampleJa": "最近の調査で、顧客は当社の配送が時間どおりであることを高く評価した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:know-how",
+      "headword": "know-how",
+      "kind": "word",
+      "ipa": "/ˈnoʊhaʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "専門知識、ノウハウ",
+          "example": "We lack the technical know-how to build the app ourselves.",
+          "exampleJa": "当社には、そのアプリを自社で作るための技術的なノウハウがない。"
+        }
+      ],
+      "note": "数えられない名詞。"
+    },
+    {
+      "id": "toeic800:incoming",
+      "headword": "incoming",
+      "kind": "word",
+      "ipa": "/ˈɪnkʌmɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "入ってくる、受信の",
+          "example": "Please forward all incoming calls to my mobile phone this afternoon.",
+          "exampleJa": "今日の午後は、かかってきた電話をすべて私の携帯に転送してください。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "新任の、後任の",
+          "example": "The incoming president will take office at the beginning of July.",
+          "exampleJa": "新しい社長は7月初めに就任する。"
+        }
+      ],
+      "note": "反対は outgoing（出ていく、退任する）。"
+    },
+    {
+      "id": "toeic800:regrettably",
+      "headword": "regrettably",
+      "kind": "word",
+      "ipa": "/rɪˈɡretəbli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "残念ながら",
+          "example": "Regrettably, we are unable to accept your proposal at this time.",
+          "exampleJa": "残念ながら、今回はご提案をお受けすることができません。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:upon-completion-of",
+      "headword": "upon completion of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "前置詞句",
+          "meaning": "〜の完了時に、〜が済み次第",
+          "example": "Full payment will be made upon completion of the renovation work.",
+          "exampleJa": "改装工事の完了時に全額をお支払いします。"
+        }
+      ],
+      "note": "on completion of とも言う。"
+    },
+    {
+      "id": "toeic800:preceding",
+      "headword": "preceding",
+      "kind": "word",
+      "ipa": "/prɪˈsiːdɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "前の、先行する",
+          "example": "Sales this quarter were higher than in the preceding three months.",
+          "exampleJa": "今四半期の売り上げは、その前の3か月を上回った。"
+        }
+      ],
+      "note": "precede（〜に先行する）は大学受験レベルで既出。"
+    },
+    {
+      "id": "toeic800:attribute",
+      "headword": "attribute",
+      "kind": "word",
+      "ipa": "/əˈtrɪbjuːt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（attribute A to B で）AをBのおかげ・せいとする",
+          "example": "The manager attributed the drop in sales to the unusually bad weather.",
+          "exampleJa": "部長は売り上げの減少を、例年にない悪天候のせいだとした。"
+        }
+      ],
+      "note": "名詞（属性）と動詞 attribute A to B は大学レベル、熟語 attribute A to B は高校3年生レベルで既出。名詞の発音は /ˈætrɪbjuːt/。"
+    },
+    {
+      "id": "toeic800:responsiveness",
+      "headword": "responsiveness",
+      "kind": "word",
+      "ipa": "/rɪˈspɑːnsɪvnəs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "対応の速さ、反応のよさ",
+          "example": "Clients appreciate the responsiveness of our customer support team.",
+          "exampleJa": "顧客は当社のサポートチームの対応の速さを評価している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:accompanying",
+      "headword": "accompanying",
+      "kind": "word",
+      "ipa": "/əˈkʌmpəniɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "添付の、付随する",
+          "example": "Please read the accompanying instructions before installing the software.",
+          "exampleJa": "ソフトウェアをインストールする前に、付属の説明書をお読みください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:underwriter",
+      "headword": "underwriter",
+      "kind": "word",
+      "ipa": "/ˈʌndərraɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "保険引受業者",
+          "example": "The underwriter reviewed the building's safety records before approving the policy.",
+          "exampleJa": "保険引受業者は、契約を承認する前に建物の安全記録を確認した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（証券の）引受業者",
+          "example": "An investment bank acted as the underwriter for the company's stock offering.",
+          "exampleJa": "投資銀行がその会社の株式公開の引受業者を務めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:go-to-great-lengths-to-do",
+      "headword": "go to great lengths to do",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜するためにあらゆる手を尽くす",
+          "example": "Our staff go to great lengths to make every guest feel welcome.",
+          "exampleJa": "当社のスタッフは、すべてのお客様に心地よく過ごしていただくため、あらゆる努力をしています。"
+        }
+      ],
+      "note": "go to great lengths（あらゆる手を尽くす）は大学受験レベルで既出。to do を続けて目的を示す形。"
+    },
+    {
+      "id": "toeic800:demanding",
+      "headword": "demanding",
+      "kind": "word",
+      "ipa": "/dɪˈmændɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（仕事などが）きつい、負担の大きい",
+          "example": "The position is demanding, but it offers excellent opportunities for growth.",
+          "exampleJa": "その職は大変だが、成長の機会に大いに恵まれている。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（人が）要求の厳しい",
+          "example": "Our most demanding clients expect a reply within one hour.",
+          "exampleJa": "当社で最も要求の厳しい顧客は、1時間以内の返信を求めてくる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:rewarding",
+      "headword": "rewarding",
+      "kind": "word",
+      "ipa": "/rɪˈwɔːrdɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "やりがいのある",
+          "example": "Many senior staff say that training new employees is a rewarding experience.",
+          "exampleJa": "多くのベテラン社員が、新入社員の指導はやりがいのある経験だと言う。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:demographics",
+      "headword": "demographics",
+      "kind": "word",
+      "ipa": "/ˌdeməˈɡræfɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "人口統計（データ）、（顧客などの）属性の構成",
+          "example": "We analyzed customer demographics before choosing a location for the new store.",
+          "exampleJa": "新店舗の場所を決める前に、顧客の年齢や性別などの構成を分析した。"
+        }
+      ],
+      "note": "demographic（人口統計の、層）は大学受験レベルで既出。複数形 demographics でデータ全体を指す。"
+    },
+    {
+      "id": "toeic800:pass",
+      "headword": "pass",
+      "kind": "word",
+      "ipa": "/pæs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（入場・搭乗などの）許可証、パス",
+          "example": "Visitors must wear a pass at all times while inside the factory.",
+          "exampleJa": "工場内にいる間、訪問者は常に通行証を身に着けていなければならない。"
+        }
+      ],
+      "note": "動詞の意味（合格する、手渡す、可決する など）は高校1年生レベルで既出。boarding pass（搭乗券）、visitor's pass（来訪者用通行証）。"
+    },
+    {
+      "id": "toeic800:misquote",
+      "headword": "misquote",
+      "kind": "word",
+      "ipa": "/ˌmɪsˈkwoʊt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜（の言葉）を誤って引用する",
+          "example": "The spokesperson said the newspaper had misquoted the CEO's comments.",
+          "exampleJa": "広報担当者は、新聞がCEOの発言を誤って引用したと述べた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（値段）を誤って見積もる",
+          "example": "The contractor misquoted the price, so we were charged more than expected.",
+          "exampleJa": "業者が値段を誤って見積もったため、予想より多く請求された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:at-one-s-own-expense",
+      "headword": "at one's own expense",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "自費で",
+          "example": "Employees who choose business class must pay the difference at their own expense.",
+          "exampleJa": "ビジネスクラスを選ぶ社員は、差額を自費で払わなければならない。"
+        }
+      ],
+      "note": "at the expense of（〜を犠牲にして）は大学受験レベルで既出で、意味が違う。"
+    },
+    {
+      "id": "toeic800:starting",
+      "headword": "starting",
+      "kind": "word",
+      "ipa": "/ˈstɑːrtɪŋ/",
+      "senses": [
+        {
+          "pos": "前置詞",
+          "meaning": "〜から（開始して）",
+          "example": "Starting next Monday, the cafeteria will open at seven in the morning.",
+          "exampleJa": "来週の月曜日から、社員食堂は朝7時に開く。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "最初の、初任の",
+          "example": "The starting salary for this position is higher than the industry average.",
+          "exampleJa": "この職の初任給は業界平均より高い。"
+        }
+      ],
+      "note": "starting salary（初任給）、starting point（出発点）。"
+    },
+    {
+      "id": "toeic800:discounted",
+      "headword": "discounted",
+      "kind": "word",
+      "ipa": "/ˈdɪskaʊntɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "割引された",
+          "example": "Members can purchase tickets at a discounted rate until Friday.",
+          "exampleJa": "会員は金曜日まで割引料金でチケットを購入できる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:disapprove",
+      "headword": "disapprove",
+      "kind": "word",
+      "ipa": "/ˌdɪsəˈpruːv/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（disapprove of で）〜に反対する、よく思わない",
+          "example": "Several shareholders disapproved of the plan to sell the factory.",
+          "exampleJa": "数人の株主が工場売却の計画に反対した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を承認しない、却下する",
+          "example": "The committee disapproved the request for additional funding last week.",
+          "exampleJa": "委員会は先週、追加資金の要請を却下した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:profitability",
+      "headword": "profitability",
+      "kind": "word",
+      "ipa": "/ˌprɑːfɪtəˈbɪləti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "収益性",
+          "example": "The new manager focused on improving the profitability of each store.",
+          "exampleJa": "新しいマネージャーは各店舗の収益性の改善に力を注いだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:go-ahead-with",
+      "headword": "go ahead with",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜を進める、実行に移す",
+          "example": "The company decided to go ahead with the expansion despite rising costs.",
+          "exampleJa": "コストの上昇にもかかわらず、会社は拡張計画を進めることにした。"
+        }
+      ],
+      "note": "go ahead（進める、どうぞ）は高校2年生レベルで既出。with の後に進める対象を置く。"
+    }
+  ]
+}

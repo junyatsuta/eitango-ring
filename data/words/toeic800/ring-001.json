@@ -1,0 +1,1585 @@
+{
+  "levelId": "toeic800",
+  "ring": 1,
+  "title": null,
+  "words": [
+    {
+      "id": "toeic800:repackage",
+      "headword": "repackage",
+      "kind": "word",
+      "ipa": "/ˌriːˈpækɪdʒ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を包装し直す、詰め替える",
+          "example": "The damaged items were repackaged before being shipped to the retail stores.",
+          "exampleJa": "破損した商品は小売店へ発送される前に包装し直された。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を（見せ方を変えて）売り出し直す",
+          "example": "The company repackaged its basic plan to attract more small businesses.",
+          "exampleJa": "その会社は、より多くの中小企業を引きつけるため基本プランを見直して売り出した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:unscheduled",
+      "headword": "unscheduled",
+      "kind": "word",
+      "ipa": "/ʌnˈskedʒuːld/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "予定外の、臨時の",
+          "example": "The factory was closed for two hours due to unscheduled maintenance.",
+          "exampleJa": "工場は予定外の保守作業のため2時間閉鎖された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:around-the-clock",
+      "headword": "around-the-clock",
+      "kind": "word",
+      "ipa": "/əˌraʊnd ðə ˈklɑːk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "24時間体制の、昼夜兼行の",
+          "example": "Our technical support team provides around-the-clock assistance to all premium customers.",
+          "exampleJa": "当社の技術サポートチームは、すべてのプレミアム顧客に24時間体制で対応します。"
+        }
+      ],
+      "note": "名詞の前に置く形容詞。副詞として使う around the clock（ハイフンなし）もある"
+    },
+    {
+      "id": "toeic800:overpayment",
+      "headword": "overpayment",
+      "kind": "word",
+      "ipa": "/ˌoʊvərˈpeɪmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "過払い、払い過ぎ（の額）",
+          "example": "Any overpayment will be refunded to your account within ten business days.",
+          "exampleJa": "過払い分は10営業日以内にお客様の口座へ返金されます。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:relaunch",
+      "headword": "relaunch",
+      "kind": "word",
+      "ipa": "/ˌriːˈlɔːntʃ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を再発売する、再開する",
+          "example": "The brand plans to relaunch its classic sneaker line next spring.",
+          "exampleJa": "そのブランドは来春、定番スニーカーのシリーズを再発売する予定だ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "再発売、再開",
+          "example": "The website relaunch attracted twice as many visitors as expected.",
+          "exampleJa": "ウェブサイトのリニューアル公開には予想の2倍の訪問者が集まった。"
+        }
+      ],
+      "note": "名詞は /ˈriːlɔːntʃ/ と前に強勢を置くことが多い"
+    },
+    {
+      "id": "toeic800:send-a-for-repair",
+      "headword": "send A for repair",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aを修理に出す",
+          "example": "We had to send the projector for repair after it stopped working.",
+          "exampleJa": "プロジェクターが動かなくなったので、修理に出さなければならなかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:incomplete",
+      "headword": "incomplete",
+      "kind": "word",
+      "ipa": "/ˌɪnkəmˈpliːt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "不完全な、未完成の",
+          "example": "Incomplete application forms will not be processed, so please check every section.",
+          "exampleJa": "不備のある申込書は処理されませんので、すべての欄をご確認ください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:setup",
+      "headword": "setup",
+      "kind": "word",
+      "ipa": "/ˈsetʌp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "設定、準備、組み立て",
+          "example": "The technician will handle the setup of the new printers on Monday.",
+          "exampleJa": "新しいプリンターの設定は月曜日に技術者が行います。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（機器・組織などの）構成、配置",
+          "example": "The current office setup makes it hard for teams to collaborate.",
+          "exampleJa": "現在のオフィスの配置では、チーム同士が協力しにくい。"
+        }
+      ],
+      "note": "動詞は2語の set up"
+    },
+    {
+      "id": "toeic800:on-call",
+      "headword": "on-call",
+      "kind": "word",
+      "ipa": "/ˌɑːn ˈkɔːl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（呼び出しに備えて）待機中の、当番の",
+          "example": "An on-call engineer is available on weekends to fix urgent system problems.",
+          "exampleJa": "緊急のシステム障害に対応するため、週末は待機中の技術者がいる。"
+        }
+      ],
+      "note": "名詞の前に置く形容詞。叙述的には be on call の形が多い"
+    },
+    {
+      "id": "toeic800:debriefing",
+      "headword": "debriefing",
+      "kind": "word",
+      "ipa": "/ˌdiːˈbriːfɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（任務・業務後の）報告会、事後報告",
+          "example": "The sales team held a short debriefing after the client meeting.",
+          "exampleJa": "営業チームは顧客との打ち合わせの後、短い報告会を開いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:preview",
+      "headword": "preview",
+      "kind": "word",
+      "ipa": "/ˈpriːvjuː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "下見、内覧、試写",
+          "example": "Members are invited to a special preview of the new collection on Friday.",
+          "exampleJa": "会員の皆様を金曜日の新コレクション特別内覧会にご招待します。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を下見する、事前に見る",
+          "example": "You can preview the document before sending it to the printer.",
+          "exampleJa": "印刷する前に文書をプレビューできます。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:field-questions",
+      "headword": "field questions",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（次々に出る）質問に答える、さばく",
+          "example": "After the presentation, the CEO fielded questions from reporters for twenty minutes.",
+          "exampleJa": "プレゼンの後、CEOは記者からの質問に20分間答えた。"
+        }
+      ],
+      "note": "field は「（質問・電話など）にうまく対応する」という動詞"
+    },
+    {
+      "id": "toeic800:negotiable",
+      "headword": "negotiable",
+      "kind": "word",
+      "ipa": "/nɪˈɡoʊʃiəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "交渉の余地がある、相談に応じる",
+          "example": "The salary for this position is negotiable depending on experience.",
+          "exampleJa": "この職の給与は経験に応じて相談可能です。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:achievable",
+      "headword": "achievable",
+      "kind": "word",
+      "ipa": "/əˈtʃiːvəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "達成可能な",
+          "example": "Managers should set clear and achievable goals for each quarter.",
+          "exampleJa": "管理職は四半期ごとに明確で達成可能な目標を設定すべきだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:trade-in",
+      "headword": "trade-in",
+      "kind": "word",
+      "ipa": "/ˈtreɪdɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "下取り（品）",
+          "example": "Customers can receive a discount on a new phone with a trade-in of their old one.",
+          "exampleJa": "古い電話を下取りに出すと、新しい電話が割引になります。"
+        }
+      ],
+      "note": "動詞は2語の trade in"
+    },
+    {
+      "id": "toeic800:self-employed",
+      "headword": "self-employed",
+      "kind": "word",
+      "ipa": "/ˌself ɪmˈplɔɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "自営業の、個人事業の",
+          "example": "Self-employed workers must file their own tax returns every year.",
+          "exampleJa": "自営業者は毎年自分で確定申告をしなければならない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:mid-level",
+      "headword": "mid-level",
+      "kind": "word",
+      "ipa": "/ˈmɪdlevl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "中堅の、中間レベルの",
+          "example": "The company is hiring several mid-level managers for its new branch.",
+          "exampleJa": "その会社は新支店のために中堅の管理職を数名採用している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:turn-down-a-request",
+      "headword": "turn down a request",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "依頼を断る",
+          "example": "The manager turned down the request for additional staff due to budget limits.",
+          "exampleJa": "部長は予算の制約から、増員の依頼を断った。"
+        }
+      ],
+      "note": "turn down（〜を断る）の典型的な組み合わせ"
+    },
+    {
+      "id": "toeic800:familiarize",
+      "headword": "familiarize",
+      "kind": "word",
+      "ipa": "/fəˈmɪliəraɪz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を慣れさせる、精通させる",
+          "example": "New employees should familiarize themselves with the safety procedures.",
+          "exampleJa": "新入社員は安全手順をよく理解しておくべきだ。"
+        }
+      ],
+      "note": "familiarize oneself with A（Aに慣れる、Aをよく知る）の形が多い"
+    },
+    {
+      "id": "toeic800:custom-made",
+      "headword": "custom-made",
+      "kind": "word",
+      "ipa": "/ˌkʌstəm ˈmeɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "特注の、オーダーメイドの",
+          "example": "The hotel lobby features custom-made furniture designed by a local artist.",
+          "exampleJa": "そのホテルのロビーには地元の芸術家がデザインした特注家具がある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:unlabeled",
+      "headword": "unlabeled",
+      "kind": "word",
+      "ipa": "/ʌnˈleɪbld/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ラベルの貼られていない",
+          "example": "Please do not store chemicals in unlabeled containers in the lab.",
+          "exampleJa": "研究室ではラベルのない容器に薬品を保管しないでください。"
+        }
+      ],
+      "note": "イギリス英語のつづりは unlabelled"
+    },
+    {
+      "id": "toeic800:misunderstanding",
+      "headword": "misunderstanding",
+      "kind": "word",
+      "ipa": "/ˌmɪsʌndərˈstændɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "誤解、行き違い",
+          "example": "We apologize for any misunderstanding caused by the error in our last email.",
+          "exampleJa": "前回のメールの誤りで生じた誤解についてお詫び申し上げます。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:logbook",
+      "headword": "logbook",
+      "kind": "word",
+      "ipa": "/ˈlɔːɡbʊk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "記録簿、日誌",
+          "example": "Drivers must record their mileage in the logbook at the end of each trip.",
+          "exampleJa": "運転手は各運行の終わりに走行距離を記録簿に記入しなければならない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:keep-a-in-stock",
+      "headword": "keep A in stock",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aの在庫を置いておく",
+          "example": "We keep the most popular sizes in stock at all times.",
+          "exampleJa": "人気のサイズは常に在庫を置いています。"
+        }
+      ],
+      "note": "in stock（在庫があって）を使った表現"
+    },
+    {
+      "id": "toeic800:reachable",
+      "headword": "reachable",
+      "kind": "word",
+      "ipa": "/ˈriːtʃəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "連絡がつく",
+          "example": "I will be reachable by phone while I am traveling next week.",
+          "exampleJa": "来週の出張中も電話で連絡がつきます。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（場所に）行くことができる、到達できる",
+          "example": "The conference center is easily reachable by train from the airport.",
+          "exampleJa": "会議場へは空港から電車で簡単に行ける。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:interoffice",
+      "headword": "interoffice",
+      "kind": "word",
+      "ipa": "/ˌɪntərˈɔːfɪs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "社内の、部署間の",
+          "example": "Please send the signed forms to the finance department by interoffice mail.",
+          "exampleJa": "署名済みの書類は社内便で経理部へ送ってください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:nonessential",
+      "headword": "nonessential",
+      "kind": "word",
+      "ipa": "/ˌnɑːnɪˈsenʃl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "必須でない、重要でない",
+          "example": "All nonessential travel has been postponed until the end of the fiscal year.",
+          "exampleJa": "必須でない出張はすべて年度末まで延期された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:businessperson",
+      "headword": "businessperson",
+      "kind": "word",
+      "ipa": "/ˈbɪznəspɜːrsn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "実業家、ビジネスパーソン",
+          "example": "As an experienced businessperson, she knows how to negotiate a fair deal.",
+          "exampleJa": "経験豊富な実業家として、彼女は公正な取引の交渉の仕方を心得ている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:kickoff",
+      "headword": "kickoff",
+      "kind": "word",
+      "ipa": "/ˈkɪkɔːf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "開始、（企画などの）始動",
+          "example": "The project kickoff meeting is scheduled for nine o'clock on Monday.",
+          "exampleJa": "プロジェクトの始動会議は月曜日の9時に予定されている。"
+        }
+      ],
+      "note": "動詞は2語の kick off"
+    },
+    {
+      "id": "toeic800:cash-flow",
+      "headword": "cash flow",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "資金繰り、キャッシュフロー",
+          "example": "Late payments from clients have caused serious cash flow problems for the firm.",
+          "exampleJa": "顧客からの支払いの遅れが、その会社に深刻な資金繰りの問題をもたらした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:overbook",
+      "headword": "overbook",
+      "kind": "word",
+      "ipa": "/ˌoʊvərˈbʊk/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（便・部屋など）に定員以上の予約を受ける",
+          "example": "The airline overbooked the flight, so some passengers were offered vouchers.",
+          "exampleJa": "航空会社がその便に定員を超える予約を受け付けていたため、一部の乗客に利用券が提示された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:longtime",
+      "headword": "longtime",
+      "kind": "word",
+      "ipa": "/ˈlɔːŋtaɪm/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "長年の",
+          "example": "We would like to thank our longtime customers for their continued support.",
+          "exampleJa": "長年のお客様の変わらぬご愛顧に感謝いたします。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:displeased",
+      "headword": "displeased",
+      "kind": "word",
+      "ipa": "/dɪsˈpliːzd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "不満な、不機嫌な",
+          "example": "The client was displeased with the delay and asked for a partial refund.",
+          "exampleJa": "顧客は遅れに不満で、一部返金を求めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:senior-level",
+      "headword": "senior-level",
+      "kind": "word",
+      "ipa": "/ˈsiːnjər ˌlevl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "上級の、幹部レベルの",
+          "example": "Only senior-level staff can approve expenses over five thousand dollars.",
+          "exampleJa": "5,000ドルを超える経費を承認できるのは上級職員だけだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:award-winning",
+      "headword": "award-winning",
+      "kind": "word",
+      "ipa": "/əˈwɔːrd ˌwɪnɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "受賞歴のある、賞を取った",
+          "example": "The resort is famous for its award-winning restaurant and ocean views.",
+          "exampleJa": "そのリゾートは受賞歴のあるレストランと海の眺めで有名だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:quality-assurance",
+      "headword": "quality assurance",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "品質保証",
+          "example": "Every product goes through quality assurance before it leaves the factory.",
+          "exampleJa": "すべての製品は工場を出る前に品質保証の検査を受ける。"
+        }
+      ],
+      "note": "QA と略す"
+    },
+    {
+      "id": "toeic800:timeframe",
+      "headword": "timeframe",
+      "kind": "word",
+      "ipa": "/ˈtaɪmfreɪm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（作業などの）期間、日程の枠",
+          "example": "Can the renovation be completed within the timeframe we discussed?",
+          "exampleJa": "改装は話し合った期間内に終えられますか。"
+        }
+      ],
+      "note": "time frame と2語でも書く"
+    },
+    {
+      "id": "toeic800:last-minute",
+      "headword": "last-minute",
+      "kind": "word",
+      "ipa": "/ˌlæst ˈmɪnɪt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "直前の、土壇場の",
+          "example": "There were a few last-minute changes to the conference schedule.",
+          "exampleJa": "会議の日程に直前の変更がいくつかあった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:reallocate",
+      "headword": "reallocate",
+      "kind": "word",
+      "ipa": "/ˌriːˈæləkeɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を再配分する、配置し直す",
+          "example": "The board decided to reallocate funds from advertising to research.",
+          "exampleJa": "取締役会は広告費の資金を研究に再配分することを決めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:reexamine",
+      "headword": "reexamine",
+      "kind": "word",
+      "ipa": "/ˌriːɪɡˈzæmɪn/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を再検討する、再調査する",
+          "example": "We need to reexamine our pricing strategy in light of the new competition.",
+          "exampleJa": "新たな競争を踏まえて、価格戦略を再検討する必要がある。"
+        }
+      ],
+      "note": "re-examine とも書く"
+    },
+    {
+      "id": "toeic800:prepaid",
+      "headword": "prepaid",
+      "kind": "word",
+      "ipa": "/ˌpriːˈpeɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "前払いの、料金前納の",
+          "example": "A prepaid envelope is included for returning the signed contract.",
+          "exampleJa": "署名した契約書の返送用に、料金前納の封筒を同封しています。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:in-exchange-for",
+      "headword": "in exchange for",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "前置詞句",
+          "meaning": "〜と引き換えに、〜の見返りに",
+          "example": "Participants will receive a gift card in exchange for completing the survey.",
+          "exampleJa": "参加者には、アンケートへの回答と引き換えにギフトカードが贈られます。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:homemade",
+      "headword": "homemade",
+      "kind": "word",
+      "ipa": "/ˌhoʊmˈmeɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "自家製の、手作りの",
+          "example": "The café is known for its homemade bread and fresh salads.",
+          "exampleJa": "そのカフェは自家製パンと新鮮なサラダで知られている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:outflow",
+      "headword": "outflow",
+      "kind": "word",
+      "ipa": "/ˈaʊtfloʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（資金などの）流出",
+          "example": "The company reduced its cash outflow by renegotiating supplier contracts.",
+          "exampleJa": "その会社は仕入れ先との契約を見直して資金の流出を減らした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:unconfirmed",
+      "headword": "unconfirmed",
+      "kind": "word",
+      "ipa": "/ˌʌnkənˈfɜːrmd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "未確認の、確定していない",
+          "example": "Reservations that remain unconfirmed after Friday will be canceled.",
+          "exampleJa": "金曜日以降も未確定の予約は取り消されます。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:unattended",
+      "headword": "unattended",
+      "kind": "word",
+      "ipa": "/ˌʌnəˈtendɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "放置された、付き添いのない",
+          "example": "Please do not leave your luggage unattended in the terminal.",
+          "exampleJa": "ターミナル内で荷物を放置しないでください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:tryout",
+      "headword": "tryout",
+      "kind": "word",
+      "ipa": "/ˈtraɪaʊt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "試用、試験的な実施",
+          "example": "The new scheduling software will have a two-week tryout in the sales department.",
+          "exampleJa": "新しい日程管理ソフトは営業部で2週間試験的に使われる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（選手・出演者の）選考テスト",
+          "example": "Tryouts for the company soccer team will be held next Saturday.",
+          "exampleJa": "社内サッカーチームの選考テストは来週の土曜日に行われる。"
+        }
+      ],
+      "note": "動詞は2語の try out"
+    },
+    {
+      "id": "toeic800:go-public",
+      "headword": "go public",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "株式を公開する、上場する",
+          "example": "The tech startup plans to go public on the stock exchange next year.",
+          "exampleJa": "そのIT系新興企業は来年株式を上場する予定だ。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（秘密などを）公表する",
+          "example": "The employee decided to go public with concerns about product safety.",
+          "exampleJa": "その社員は製品の安全性への懸念を公表することにした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:fortnight",
+      "headword": "fortnight",
+      "kind": "word",
+      "ipa": "/ˈfɔːrtnaɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "2週間",
+          "example": "The new manager will join our team in a fortnight.",
+          "exampleJa": "新しいマネージャーは2週間後にチームに加わる。"
+        }
+      ],
+      "note": "主にイギリス英語"
+    },
+    {
+      "id": "toeic800:well-attended",
+      "headword": "well-attended",
+      "kind": "word",
+      "ipa": "/ˌwel əˈtendɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "参加者の多い、盛況な",
+          "example": "The product launch event was well-attended by journalists and industry experts.",
+          "exampleJa": "製品発表会には記者や業界の専門家が大勢参加した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:retest",
+      "headword": "retest",
+      "kind": "word",
+      "ipa": "/ˌriːˈtest/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を再検査する、再試験する",
+          "example": "The lab will retest the samples to make sure the results are accurate.",
+          "exampleJa": "研究所は結果が正確か確かめるため、サンプルを再検査する。"
+        }
+      ],
+      "note": "名詞は /ˈriːtest/"
+    },
+    {
+      "id": "toeic800:roadblock",
+      "headword": "roadblock",
+      "kind": "word",
+      "ipa": "/ˈroʊdblɑːk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "障害、妨げ",
+          "example": "Lack of funding is the biggest roadblock to expanding our services.",
+          "exampleJa": "資金不足がサービス拡大の最大の障害だ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（道路の）検問所、通行止め",
+          "example": "Police set up a roadblock near the bridge during the parade.",
+          "exampleJa": "パレードの間、警察は橋の近くに通行止めを設けた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:lead-time",
+      "headword": "lead time",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（発注から納品までの）所要期間、リードタイム",
+          "example": "Custom orders require a lead time of at least three weeks.",
+          "exampleJa": "特注品の注文には少なくとも3週間の納品期間が必要です。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:reinstall",
+      "headword": "reinstall",
+      "kind": "word",
+      "ipa": "/ˌriːɪnˈstɔːl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を再インストールする、取り付け直す",
+          "example": "If the program keeps crashing, try to uninstall and reinstall it.",
+          "exampleJa": "プログラムが何度も止まる場合は、アンインストールして再インストールしてみてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:off-site",
+      "headword": "off-site",
+      "kind": "word",
+      "ipa": "/ˌɔːf ˈsaɪt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "社外の、現場以外の",
+          "example": "All backup data is stored at a secure off-site location.",
+          "exampleJa": "すべてのバックアップデータは安全な社外の場所に保管されている。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "社外で、現場から離れて",
+          "example": "The management team will meet off-site to plan next year's budget.",
+          "exampleJa": "経営陣は来年度の予算を立てるため社外で会議を開く。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:multipurpose",
+      "headword": "multipurpose",
+      "kind": "word",
+      "ipa": "/ˌmʌltiˈpɜːrpəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "多目的の",
+          "example": "The building has a multipurpose room that can be used for meetings or events.",
+          "exampleJa": "その建物には会議にも催しにも使える多目的室がある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:holdup",
+      "headword": "holdup",
+      "kind": "word",
+      "ipa": "/ˈhoʊldʌp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "遅れ、停滞",
+          "example": "There was a holdup at customs, so the shipment will arrive late.",
+          "exampleJa": "税関で遅れが生じたため、荷物の到着が遅れる。"
+        }
+      ],
+      "note": "動詞は2語の hold up"
+    },
+    {
+      "id": "toeic800:shortcut",
+      "headword": "shortcut",
+      "kind": "word",
+      "ipa": "/ˈʃɔːrtkʌt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "近道、手っ取り早い方法",
+          "example": "There is no shortcut to building strong relationships with clients.",
+          "exampleJa": "顧客と強い関係を築くのに近道はない。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（パソコンの）ショートカット",
+          "example": "Use this keyboard shortcut to save the file quickly.",
+          "exampleJa": "このキーボードショートカットを使えばファイルをすばやく保存できます。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:file-a-lawsuit",
+      "headword": "file a lawsuit",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "訴訟を起こす",
+          "example": "The supplier filed a lawsuit against the company for unpaid invoices.",
+          "exampleJa": "その納入業者は未払いの請求書をめぐってその会社を訴えた。"
+        }
+      ],
+      "note": "file a lawsuit against A（Aを相手取って訴訟を起こす）"
+    },
+    {
+      "id": "toeic800:eye-catching",
+      "headword": "eye-catching",
+      "kind": "word",
+      "ipa": "/ˈaɪ ˌkætʃɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "人目を引く",
+          "example": "The designer created an eye-catching poster for the summer sale.",
+          "exampleJa": "デザイナーは夏のセールのために人目を引くポスターを作った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:reintroduce",
+      "headword": "reintroduce",
+      "kind": "word",
+      "ipa": "/ˌriːɪntrəˈduːs/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を再導入する、再び取り入れる",
+          "example": "The restaurant will reintroduce its popular lunch special next month.",
+          "exampleJa": "そのレストランは来月、人気のランチ特別メニューを復活させる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:cleanup",
+      "headword": "cleanup",
+      "kind": "word",
+      "ipa": "/ˈkliːnʌp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "清掃、片付け",
+          "example": "Volunteers are needed for the park cleanup this Sunday morning.",
+          "exampleJa": "今週の日曜の朝の公園清掃にボランティアを募集しています。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（データなどの）整理",
+          "example": "The IT team is doing a cleanup of old files on the shared server.",
+          "exampleJa": "IT部は共有サーバー上の古いファイルを整理している。"
+        }
+      ],
+      "note": "動詞は2語の clean up"
+    },
+    {
+      "id": "toeic800:unoccupied",
+      "headword": "unoccupied",
+      "kind": "word",
+      "ipa": "/ʌnˈɑːkjəpaɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "空いている、使用されていない",
+          "example": "The third floor of the building has been unoccupied since the tenant moved out.",
+          "exampleJa": "テナントが退去して以来、その建物の3階は空いたままだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:workaround",
+      "headword": "workaround",
+      "kind": "word",
+      "ipa": "/ˈwɜːrkəraʊnd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "回避策、応急の解決法",
+          "example": "Until the bug is fixed, the IT team has suggested a temporary workaround.",
+          "exampleJa": "バグが修正されるまで、IT部は一時的な回避策を提案した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:turn-a-profit",
+      "headword": "turn a profit",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "利益を出す、黒字になる",
+          "example": "The new store is expected to turn a profit within its first year.",
+          "exampleJa": "新店舗は1年目のうちに黒字になると見込まれている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:fuel-efficient",
+      "headword": "fuel-efficient",
+      "kind": "word",
+      "ipa": "/ˈfjuːəl ɪˌfɪʃnt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "燃費の良い",
+          "example": "The delivery company is replacing its trucks with more fuel-efficient models.",
+          "exampleJa": "その配送会社はトラックをより燃費の良い車種に入れ替えている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:copay",
+      "headword": "copay",
+      "kind": "word",
+      "ipa": "/ˈkoʊpeɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（医療費の）自己負担額",
+          "example": "With our health plan, the copay for a regular doctor visit is twenty dollars.",
+          "exampleJa": "当社の医療保険では、通常の診察の自己負担額は20ドルです。"
+        }
+      ],
+      "note": "主にアメリカ英語。co-payment とも言う"
+    },
+    {
+      "id": "toeic800:well-received",
+      "headword": "well-received",
+      "kind": "word",
+      "ipa": "/ˌwel rɪˈsiːvd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "好評の、評判の良い",
+          "example": "The new menu items have been well-received by our regular customers.",
+          "exampleJa": "新メニューは常連客に好評だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:family-owned",
+      "headword": "family-owned",
+      "kind": "word",
+      "ipa": "/ˈfæməli ˌoʊnd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "家族経営の、同族所有の",
+          "example": "The bakery has been a family-owned business for three generations.",
+          "exampleJa": "そのパン屋は3代続く家族経営の店だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:sought-after",
+      "headword": "sought-after",
+      "kind": "word",
+      "ipa": "/ˈsɔːt ˌæftər/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "需要の多い、引っ張りだこの",
+          "example": "Data analysts are among the most sought-after professionals in the job market.",
+          "exampleJa": "データアナリストは求人市場で最も引く手あまたの専門職の一つだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:public-relations",
+      "headword": "public relations",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "広報（活動）",
+          "example": "She has worked in public relations for a major airline for ten years.",
+          "exampleJa": "彼女は大手航空会社の広報で10年間働いている。"
+        }
+      ],
+      "note": "PR と略す"
+    },
+    {
+      "id": "toeic800:payout",
+      "headword": "payout",
+      "kind": "word",
+      "ipa": "/ˈpeɪaʊt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "支払金、（保険金・配当などの）支払い",
+          "example": "Shareholders will receive a larger dividend payout this year.",
+          "exampleJa": "株主は今年、より多くの配当金を受け取る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:cordless",
+      "headword": "cordless",
+      "kind": "word",
+      "ipa": "/ˈkɔːrdləs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "コードレスの",
+          "example": "The cordless vacuum cleaner is light and easy to carry upstairs.",
+          "exampleJa": "そのコードレス掃除機は軽くて2階へも運びやすい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:unanswered",
+      "headword": "unanswered",
+      "kind": "word",
+      "ipa": "/ʌnˈænsərd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "返事のない、未回答の",
+          "example": "Several customer emails remained unanswered over the holiday weekend.",
+          "exampleJa": "連休の間、顧客からのメールがいくつか未回答のままだった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:nonperishable",
+      "headword": "nonperishable",
+      "kind": "word",
+      "ipa": "/ˌnɑːnˈperɪʃəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "腐りにくい、長期保存できる",
+          "example": "The food bank is collecting canned goods and other nonperishable items.",
+          "exampleJa": "フードバンクは缶詰などの長期保存できる食品を集めている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:labor-saving",
+      "headword": "labor-saving",
+      "kind": "word",
+      "ipa": "/ˈleɪbər ˌseɪvɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "省力化の、手間を省く",
+          "example": "The factory introduced labor-saving machines to reduce production costs.",
+          "exampleJa": "工場は生産コストを減らすため省力化の機械を導入した。"
+        }
+      ],
+      "note": "イギリス英語のつづりは labour-saving"
+    },
+    {
+      "id": "toeic800:branch-out-into",
+      "headword": "branch out into",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（新分野）に進出する、手を広げる",
+          "example": "The publisher is branching out into online education and video courses.",
+          "exampleJa": "その出版社はオンライン教育や動画講座に進出している。"
+        }
+      ],
+      "note": "branch out（新分野に手を広げる）に進出先を示す into を付けた形"
+    },
+    {
+      "id": "toeic800:unaccompanied",
+      "headword": "unaccompanied",
+      "kind": "word",
+      "ipa": "/ˌʌnəˈkʌmpənid/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "同伴者のいない、付き添いのない",
+          "example": "Unaccompanied children under twelve are not allowed in the pool area.",
+          "exampleJa": "12歳未満の子どもは付き添いなしでプールに入れません。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:profitable",
+      "headword": "profitable",
+      "kind": "word",
+      "ipa": "/ˈprɑːfɪtəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "利益になる、もうかる",
+          "example": "The online store has become the most profitable part of our business.",
+          "exampleJa": "オンラインストアは当社の事業で最も利益の出る部門になった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:teamwork",
+      "headword": "teamwork",
+      "kind": "word",
+      "ipa": "/ˈtiːmwɜːrk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "チームワーク、協力",
+          "example": "The project was finished early thanks to excellent teamwork across departments.",
+          "exampleJa": "部署を越えた優れたチームワークのおかげで、プロジェクトは早く終わった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:multistory",
+      "headword": "multistory",
+      "kind": "word",
+      "ipa": "/ˌmʌltiˈstɔːri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "多層階の、高層の",
+          "example": "Visitors can park in the multistory garage next to the convention center.",
+          "exampleJa": "来場者は会議場の隣の立体駐車場に車を止められる。"
+        }
+      ],
+      "note": "イギリス英語では multistorey"
+    },
+    {
+      "id": "toeic800:reprint",
+      "headword": "reprint",
+      "kind": "word",
+      "ipa": "/ˌriːˈprɪnt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を増刷する、刷り直す",
+          "example": "The brochures had to be reprinted because the phone number was wrong.",
+          "exampleJa": "電話番号が間違っていたので、パンフレットを刷り直さなければならなかった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "増刷、再版",
+          "example": "The book sold so well that the publisher ordered a second reprint.",
+          "exampleJa": "その本はよく売れたので、出版社は2度目の増刷を指示した。"
+        }
+      ],
+      "note": "名詞は /ˈriːprɪnt/"
+    },
+    {
+      "id": "toeic800:at-one-s-convenience",
+      "headword": "at one's convenience",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "都合のよいときに",
+          "example": "Please review the attached report and reply at your convenience.",
+          "exampleJa": "添付の報告書をご確認のうえ、ご都合のよいときにご返信ください。"
+        }
+      ],
+      "note": "at your earliest convenience（ご都合がつき次第早く）の形でメールによく使う"
+    },
+    {
+      "id": "toeic800:redo",
+      "headword": "redo",
+      "kind": "word",
+      "ipa": "/ˌriːˈduː/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をやり直す",
+          "example": "The printer made an error, so we had to redo the entire order.",
+          "exampleJa": "印刷業者がミスをしたので、注文全体をやり直さなければならなかった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を改装する、模様替えする",
+          "example": "The hotel is redoing all of its guest rooms this winter.",
+          "exampleJa": "そのホテルはこの冬、全客室を改装している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:rewrite",
+      "headword": "rewrite",
+      "kind": "word",
+      "ipa": "/ˌriːˈraɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を書き直す",
+          "example": "Please rewrite the introduction so that it is shorter and clearer.",
+          "exampleJa": "導入部分をもっと短く分かりやすく書き直してください。"
+        }
+      ],
+      "note": "名詞は /ˈriːraɪt/"
+    },
+    {
+      "id": "toeic800:mix-up",
+      "headword": "mix-up",
+      "kind": "word",
+      "ipa": "/ˈmɪksʌp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（手違いによる）混乱、取り違え",
+          "example": "Due to a mix-up in the shipping department, you received the wrong item.",
+          "exampleJa": "発送部門の手違いにより、お客様に誤った商品が届きました。"
+        }
+      ],
+      "note": "動詞は2語の mix up"
+    },
+    {
+      "id": "toeic800:unwrap",
+      "headword": "unwrap",
+      "kind": "word",
+      "ipa": "/ʌnˈræp/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜の包みを開ける",
+          "example": "Please unwrap the device carefully and check that all parts are included.",
+          "exampleJa": "機器の包装を丁寧に開け、部品がすべてそろっているか確認してください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:wrap-up",
+      "headword": "wrap-up",
+      "kind": "word",
+      "ipa": "/ˈræpʌp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "まとめ、締めくくり",
+          "example": "The director will give a brief wrap-up at the end of the meeting.",
+          "exampleJa": "会議の最後に部長が簡単なまとめを話す。"
+        }
+      ],
+      "note": "動詞は2語の wrap up"
+    },
+    {
+      "id": "toeic800:sell-off",
+      "headword": "sell off",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜を売り払う、（安値で）処分する",
+          "example": "The company sold off its oldest factory to reduce costs.",
+          "exampleJa": "その会社はコスト削減のために最も古い工場を売却した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:cashless",
+      "headword": "cashless",
+      "kind": "word",
+      "ipa": "/ˈkæʃləs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "キャッシュレスの、現金を使わない",
+          "example": "The stadium became completely cashless, so visitors must pay by card or phone.",
+          "exampleJa": "スタジアムは完全にキャッシュレスになったので、来場者はカードか携帯で支払う必要がある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:citywide",
+      "headword": "citywide",
+      "kind": "word",
+      "ipa": "/ˌsɪtiˈwaɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "市全体の、全市的な",
+          "example": "The city launched a citywide campaign to encourage recycling.",
+          "exampleJa": "市はリサイクルを促す全市的なキャンペーンを始めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:toll-free",
+      "headword": "toll-free",
+      "kind": "word",
+      "ipa": "/ˌtoʊl ˈfriː/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（電話が）フリーダイヤルの、通話料無料の",
+          "example": "For questions about your order, call our toll-free number at any time.",
+          "exampleJa": "ご注文についてのご質問は、いつでもフリーダイヤルにお電話ください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:nonrefundable",
+      "headword": "nonrefundable",
+      "kind": "word",
+      "ipa": "/ˌnɑːnrɪˈfʌndəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "払い戻し不可の",
+          "example": "The registration fee is nonrefundable, even if you cannot attend.",
+          "exampleJa": "参加できなくなっても登録料は払い戻しできません。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:up-to-date",
+      "headword": "up-to-date",
+      "kind": "word",
+      "ipa": "/ˌʌp tə ˈdeɪt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "最新の",
+          "example": "Please check the up-to-date price list on our website before placing an order.",
+          "exampleJa": "ご注文の前に、当社ウェブサイトの最新の価格表をご確認ください。"
+        }
+      ],
+      "note": "名詞の前ではハイフン付きで書く。補語の位置では up to date と書くことが多い"
+    },
+    {
+      "id": "toeic800:reach-a-settlement",
+      "headword": "reach a settlement",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "和解に達する、示談が成立する",
+          "example": "The two companies reached a settlement before the case went to court.",
+          "exampleJa": "両社は裁判になる前に和解に達した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:door-to-door",
+      "headword": "door-to-door",
+      "kind": "word",
+      "ipa": "/ˌdɔːr tə ˈdɔːr/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "戸別訪問の、戸口から戸口への",
+          "example": "The company offers door-to-door delivery for all large furniture orders.",
+          "exampleJa": "その会社は大型家具の注文すべてに戸口までの配送を行っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:brand-new",
+      "headword": "brand-new",
+      "kind": "word",
+      "ipa": "/ˌbrænd ˈnuː/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "真新しい、新品の",
+          "example": "All employees will receive brand-new laptops when we move to the new office.",
+          "exampleJa": "新オフィスへの移転時に、全社員に新品のノートパソコンが支給される。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:legwork",
+      "headword": "legwork",
+      "kind": "word",
+      "ipa": "/ˈleɡwɜːrk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（地道な）下調べ、足を使う仕事",
+          "example": "My assistant did most of the legwork for the market research report.",
+          "exampleJa": "市場調査報告書の下調べの大半はアシスタントがやってくれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:nonsmoking",
+      "headword": "nonsmoking",
+      "kind": "word",
+      "ipa": "/ˌnɑːnˈsmoʊkɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "禁煙の",
+          "example": "All of our guest rooms are nonsmoking, including the balconies.",
+          "exampleJa": "当ホテルの客室はバルコニーも含めすべて禁煙です。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:lag-behind",
+      "headword": "lag behind",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜に遅れをとる",
+          "example": "Our online sales still lag behind those of our main competitors.",
+          "exampleJa": "当社のオンライン売上は依然として主な競合他社に遅れをとっている。"
+        }
+      ],
+      "note": "lag（遅れる）の代表的な形"
+    }
+  ]
+}
