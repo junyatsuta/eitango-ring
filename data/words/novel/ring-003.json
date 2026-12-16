@@ -1,0 +1,1771 @@
+{
+  "levelId": "novel",
+  "ring": 3,
+  "title": null,
+  "words": [
+    {
+      "id": "novel:faithful",
+      "headword": "faithful",
+      "kind": "word",
+      "ipa": "/ˈfeɪθfl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "忠実な、誠実な",
+          "example": "The faithful old dog waited by the gate every evening for its master.",
+          "exampleJa": "その忠実な老犬は、毎晩門のそばで主人を待っていた。"
+        }
+      ],
+      "note": "be faithful to A（Aに忠実である）の形でよく使う。"
+    },
+    {
+      "id": "novel:king",
+      "headword": "king",
+      "kind": "word",
+      "ipa": "/kɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "王、国王",
+          "example": "The old king sat alone in the great hall, staring into the fire.",
+          "exampleJa": "年老いた王は大広間にひとり座り、炎をじっと見つめていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:laugh",
+      "headword": "laugh",
+      "kind": "word",
+      "ipa": "/læf/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（声を立てて）笑う",
+          "example": "She threw back her head and laughed until tears ran down her face.",
+          "exampleJa": "彼女は頭をのけぞらせ、涙が顔を伝うまで笑った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "笑い、笑い声",
+          "example": "His deep laugh echoed through the empty corridor of the old house.",
+          "exampleJa": "彼の低い笑い声が、古い屋敷のがらんとした廊下に響いた。"
+        }
+      ],
+      "note": "laugh at A（Aを見て笑う、Aをあざ笑う）。"
+    },
+    {
+      "id": "novel:sink-into-a-chair",
+      "headword": "sink into a chair",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "椅子に身を沈める、どさりと座り込む",
+          "example": "Exhausted, he sank into a chair by the window and closed his eyes.",
+          "exampleJa": "疲れ果てて、彼は窓辺の椅子に身を沈め、目を閉じた。"
+        }
+      ],
+      "note": "疲れ・落胆を表す描写。sink の過去形は sank。sink into an armchair / the sofa などとも言う。"
+    },
+    {
+      "id": "novel:sequin",
+      "headword": "sequin",
+      "kind": "word",
+      "ipa": "/ˈsiːkwɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スパンコール",
+          "example": "Her dress was covered in tiny silver sequins that sparkled under the lights.",
+          "exampleJa": "彼女のドレスは、明かりの下できらめく小さな銀のスパンコールで覆われていた。"
+        }
+      ],
+      "note": "ふつう複数形 sequins で使う。"
+    },
+    {
+      "id": "novel:duke",
+      "headword": "duke",
+      "kind": "word",
+      "ipa": "/duːk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "公爵",
+          "example": "The duke rode out at dawn with a dozen of his finest knights.",
+          "exampleJa": "公爵は夜明けに、選りすぐりの騎士12人を連れて馬で出発した。"
+        }
+      ],
+      "note": "女性形・夫人は duchess。"
+    },
+    {
+      "id": "novel:ogre",
+      "headword": "ogre",
+      "kind": "word",
+      "ipa": "/ˈoʊɡər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（おとぎ話の）人食い鬼",
+          "example": "In the story, a hungry ogre lived in a cave beneath the mountain.",
+          "exampleJa": "その物語では、腹をすかせた人食い鬼が山のふもとの洞窟に住んでいた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "鬼のように恐ろしい人",
+          "example": "The children thought their new teacher was an ogre, but she was actually kind.",
+          "exampleJa": "子どもたちは新しい先生を鬼のような人だと思っていたが、実は優しい人だった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:pudding",
+      "headword": "pudding",
+      "kind": "word",
+      "ipa": "/ˈpʊdɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "プディング（柔らかい甘い菓子）",
+          "example": "After dinner, Grandmother brought out a warm bread pudding with cream.",
+          "exampleJa": "夕食の後、祖母がクリームを添えた温かいパンプディングを出してくれた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（食後の）デザート",
+          "example": "The children were told there would be no pudding until they finished their vegetables.",
+          "exampleJa": "子どもたちは、野菜を食べ終えるまでデザートはなしだと言われた。"
+        }
+      ],
+      "note": "「デザート」の意味は主にイギリス英語。"
+    },
+    {
+      "id": "novel:stepbrother",
+      "headword": "stepbrother",
+      "kind": "word",
+      "ipa": "/ˈstepbrʌðər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "義理の兄弟（親の再婚相手の息子）",
+          "example": "Her stepbrother barely spoke to her during the first year they lived together.",
+          "exampleJa": "一緒に暮らし始めた最初の1年、義理の兄弟は彼女とほとんど口をきかなかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:wool",
+      "headword": "wool",
+      "kind": "word",
+      "ipa": "/wʊl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "羊毛、毛糸、ウール",
+          "example": "She sat by the fire, knitting a scarf from thick red wool.",
+          "exampleJa": "彼女は暖炉のそばに座り、太い赤の毛糸でマフラーを編んでいた。"
+        }
+      ],
+      "note": "a wool coat（ウールのコート）のように名詞の前でも使う。"
+    },
+    {
+      "id": "novel:fight-back-tears",
+      "headword": "fight back tears",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "涙をこらえる",
+          "example": "She fought back tears as the train pulled away from the station.",
+          "exampleJa": "列車が駅を離れていくとき、彼女は涙をこらえた。"
+        }
+      ],
+      "note": "hold back tears もほぼ同じ意味。"
+    },
+    {
+      "id": "novel:lick",
+      "headword": "lick",
+      "kind": "word",
+      "ipa": "/lɪk/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をなめる",
+          "example": "The puppy licked the boy's face, and he burst out laughing.",
+          "exampleJa": "子犬が少年の顔をなめると、少年はぷっと吹き出した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（炎が）〜をなめるように広がる",
+          "example": "Flames licked the walls of the old barn as the villagers watched helplessly.",
+          "exampleJa": "村人たちがなすすべもなく見守る中、炎が古い納屋の壁をなめるように広がった。"
+        }
+      ],
+      "note": "lick one's lips（唇をなめる、舌なめずりする）。"
+    },
+    {
+      "id": "novel:sniffle",
+      "headword": "sniffle",
+      "kind": "word",
+      "ipa": "/ˈsnɪfl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "鼻をすする、すすり泣く",
+          "example": "The little girl sniffled and wiped her nose on her sleeve.",
+          "exampleJa": "少女は鼻をすすり、袖で鼻をぬぐった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "鼻をすすること（音）",
+          "example": "From the back of the room came a quiet sniffle.",
+          "exampleJa": "部屋の奥から、小さく鼻をすする音が聞こえた。"
+        }
+      ],
+      "note": "the sniffles で「鼻かぜ」の意味にもなる。"
+    },
+    {
+      "id": "novel:mustache",
+      "headword": "mustache",
+      "kind": "word",
+      "ipa": "/ˈmʌstæʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "口ひげ",
+          "example": "The old man twisted the end of his gray mustache as he thought.",
+          "exampleJa": "老人は考えながら、白髪まじりの口ひげの先をひねった。"
+        }
+      ],
+      "note": "イギリス英語では moustache とつづる。/məˈstæʃ/ とも発音する。"
+    },
+    {
+      "id": "novel:merry",
+      "headword": "merry",
+      "kind": "word",
+      "ipa": "/ˈmeri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "陽気な、楽しげな",
+          "example": "A merry crowd gathered in the square, singing and dancing late into the night.",
+          "exampleJa": "陽気な人々が広場に集まり、夜遅くまで歌い踊った。"
+        }
+      ],
+      "note": "Merry Christmas の merry。やや古風・文語的な響きがある。"
+    },
+    {
+      "id": "novel:duchess",
+      "headword": "duchess",
+      "kind": "word",
+      "ipa": "/ˈdʌtʃəs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "公爵夫人、女公爵",
+          "example": "The duchess swept into the ballroom in a gown of deep blue silk.",
+          "exampleJa": "公爵夫人は濃紺の絹のドレス姿で、舞踏室に颯爽と入ってきた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:skinny",
+      "headword": "skinny",
+      "kind": "word",
+      "ipa": "/ˈskɪni/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "やせっぽちの、ひょろりとした",
+          "example": "A skinny boy with messy hair stood shivering at the door.",
+          "exampleJa": "髪がぼさぼさのやせっぽちの少年が、戸口で震えながら立っていた。"
+        }
+      ],
+      "note": "thin より「やせすぎ」という否定的な響きになることが多い。"
+    },
+    {
+      "id": "novel:back-to-back",
+      "headword": "back to back",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "背中合わせに",
+          "example": "The two soldiers stood back to back, swords raised against the enemy.",
+          "exampleJa": "2人の兵士は背中合わせに立ち、敵に向かって剣を構えた。"
+        },
+        {
+          "pos": "副詞句",
+          "meaning": "続けざまに、連続して",
+          "example": "She worked two long shifts back to back and could barely stand.",
+          "exampleJa": "彼女は長いシフトを2回続けて働き、ほとんど立っていられなかった。"
+        }
+      ],
+      "note": "名詞の前では back-to-back とハイフンでつなぐ。"
+    },
+    {
+      "id": "novel:whoosh",
+      "headword": "whoosh",
+      "kind": "word",
+      "ipa": "/wuːʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ヒュー、シュッ（勢いよく動く音）",
+          "example": "With a whoosh, the flames leapt up the side of the curtain.",
+          "exampleJa": "ゴーッという音とともに、炎がカーテンを駆け上がった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "ヒューと音を立てて動く",
+          "example": "A train whooshed past, shaking the windows of the little station.",
+          "exampleJa": "列車がゴーッと通り過ぎ、小さな駅の窓を揺らした。"
+        }
+      ],
+      "note": "/wʊʃ/ とも発音する。"
+    },
+    {
+      "id": "novel:crackle",
+      "headword": "crackle",
+      "kind": "word",
+      "ipa": "/ˈkrækl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "パチパチ音を立てる",
+          "example": "A cheerful fire crackled in the fireplace while the snow fell outside.",
+          "exampleJa": "外で雪が降る中、暖炉では火が楽しげにパチパチと音を立てていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "パチパチいう音",
+          "example": "She could hear the crackle of dry leaves under her boots.",
+          "exampleJa": "ブーツの下で枯れ葉がカサカサと鳴る音が聞こえた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:torch",
+      "headword": "torch",
+      "kind": "word",
+      "ipa": "/tɔːrtʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "たいまつ",
+          "example": "The guards carried flaming torches as they climbed the dark stone stairs.",
+          "exampleJa": "衛兵たちは燃えるたいまつを手に、暗い石段を上っていった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "懐中電灯",
+          "example": "He switched on his torch and stepped carefully into the cellar.",
+          "exampleJa": "彼は懐中電灯をつけ、慎重に地下室へ足を踏み入れた。"
+        }
+      ],
+      "note": "「懐中電灯」はイギリス英語。アメリカ英語では flashlight。"
+    },
+    {
+      "id": "novel:terrified",
+      "headword": "terrified",
+      "kind": "word",
+      "ipa": "/ˈterəfaɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ひどくおびえた",
+          "example": "The terrified child hid under the bed and refused to come out.",
+          "exampleJa": "おびえきった子どもはベッドの下に隠れ、出てこようとしなかった。"
+        }
+      ],
+      "note": "be terrified of A（Aがひどく怖い）。"
+    },
+    {
+      "id": "novel:villain",
+      "headword": "villain",
+      "kind": "word",
+      "ipa": "/ˈvɪlən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（物語の）悪役、悪党",
+          "example": "In the final chapter, the villain is finally caught and thrown into prison.",
+          "exampleJa": "最終章で、悪役はついに捕まり、牢に入れられる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:whack",
+      "headword": "whack",
+      "kind": "word",
+      "ipa": "/wæk/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をバシッとたたく",
+          "example": "He whacked the side of the old radio until it began to work.",
+          "exampleJa": "彼は古いラジオの側面を、動き出すまでバシッとたたいた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "バシッ（強く打つこと・音）",
+          "example": "The heavy book hit the floor with a loud whack.",
+          "exampleJa": "重い本がバシッと大きな音を立てて床に落ちた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:freckle",
+      "headword": "freckle",
+      "kind": "word",
+      "ipa": "/ˈfrekl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "そばかす",
+          "example": "She had red hair and a face covered in freckles.",
+          "exampleJa": "彼女は赤毛で、顔じゅうにそばかすがあった。"
+        }
+      ],
+      "note": "ふつう複数形 freckles で使う。"
+    },
+    {
+      "id": "novel:fall-silent",
+      "headword": "fall silent",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "黙り込む、静まり返る",
+          "example": "The room fell silent when the stranger walked through the door.",
+          "exampleJa": "見知らぬ男が戸口から入ってくると、部屋は静まり返った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:riverside",
+      "headword": "riverside",
+      "kind": "word",
+      "ipa": "/ˈrɪvərsaɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "川岸、川辺",
+          "example": "They walked slowly along the riverside, watching the boats drift by.",
+          "exampleJa": "彼らは船が流れていくのを眺めながら、川辺をゆっくり歩いた。"
+        }
+      ],
+      "note": "a riverside inn（川辺の宿）のように名詞の前でも使う。"
+    },
+    {
+      "id": "novel:sky-blue",
+      "headword": "sky-blue",
+      "kind": "word",
+      "ipa": "/ˌskaɪˈbluː/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "空色の",
+          "example": "She wore a sky-blue dress that matched the color of her eyes.",
+          "exampleJa": "彼女は瞳の色に合った空色のドレスを着ていた。"
+        }
+      ],
+      "note": "名詞「空色」は sky blue と2語で書くことが多い。"
+    },
+    {
+      "id": "novel:sickle",
+      "headword": "sickle",
+      "kind": "word",
+      "ipa": "/ˈsɪkl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（草刈り用の）鎌",
+          "example": "The old farmer cut the tall grass with a rusty sickle.",
+          "exampleJa": "年老いた農夫は、さびた鎌で背の高い草を刈った。"
+        }
+      ],
+      "note": "a sickle moon（三日月）のように形のたとえにも使う。"
+    },
+    {
+      "id": "novel:tinkle",
+      "headword": "tinkle",
+      "kind": "word",
+      "ipa": "/ˈtɪŋkl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "チリンチリンと鳴る",
+          "example": "A small bell tinkled as she pushed open the door of the shop.",
+          "exampleJa": "彼女が店のドアを押し開けると、小さな鈴がチリンと鳴った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "チリンという音",
+          "example": "He heard the soft tinkle of ice cubes in her glass.",
+          "exampleJa": "彼女のグラスの中で氷がカランと鳴るかすかな音が聞こえた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:canoe",
+      "headword": "canoe",
+      "kind": "word",
+      "ipa": "/kəˈnuː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カヌー",
+          "example": "They paddled the canoe silently across the misty lake at dawn.",
+          "exampleJa": "夜明けに、彼らは霧の立ちこめる湖を静かにカヌーでこいで渡った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:crumb",
+      "headword": "crumb",
+      "kind": "word",
+      "ipa": "/krʌm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（パンなどの）くず、かけら",
+          "example": "She brushed the crumbs from her lap and stood up.",
+          "exampleJa": "彼女はひざのパンくずを払って立ち上がった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "わずか、ほんの少し",
+          "example": "He clung to a crumb of hope that his brother was still alive.",
+          "exampleJa": "彼は兄がまだ生きているという、わずかな望みにすがった。"
+        }
+      ],
+      "note": "a crumb of A（ほんのわずかなA）。"
+    },
+    {
+      "id": "novel:shift-one-s-weight",
+      "headword": "shift one's weight",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "体重を（片足から片足へ）移し替える",
+          "example": "He shifted his weight from one foot to the other, waiting nervously.",
+          "exampleJa": "彼は片足からもう一方の足へと体重を移しながら、そわそわと待った。"
+        }
+      ],
+      "note": "落ち着かない・気まずい様子の描写によく使う。"
+    },
+    {
+      "id": "novel:lady",
+      "headword": "lady",
+      "kind": "word",
+      "ipa": "/ˈleɪdi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "婦人、女の方（丁寧な言い方）",
+          "example": "An elderly lady in a black hat sat quietly on the bench.",
+          "exampleJa": "黒い帽子をかぶった年配の婦人が、ベンチに静かに座っていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "淑女、貴婦人",
+          "example": "She was raised to behave like a lady at all times.",
+          "exampleJa": "彼女は、いつも淑女らしくふるまうように育てられた。"
+        }
+      ],
+      "note": "Lady をつけて貴族の女性の称号としても使う。"
+    },
+    {
+      "id": "novel:loneliness",
+      "headword": "loneliness",
+      "kind": "word",
+      "ipa": "/ˈloʊnlinəs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "孤独、寂しさ",
+          "example": "After his wife died, a deep loneliness settled over the house.",
+          "exampleJa": "妻が亡くなってから、深い寂しさが家を覆った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:shadowy",
+      "headword": "shadowy",
+      "kind": "word",
+      "ipa": "/ˈʃædoʊi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "薄暗い、影の多い",
+          "example": "They crept down a shadowy corridor lit only by a single candle.",
+          "exampleJa": "彼らはろうそく1本だけが灯る薄暗い廊下を、忍び足で進んだ。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（姿が）ぼんやりした、正体の知れない",
+          "example": "A shadowy figure stood at the far end of the bridge.",
+          "exampleJa": "橋の向こう端に、ぼんやりとした人影が立っていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:beep",
+      "headword": "beep",
+      "kind": "word",
+      "ipa": "/biːp/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "ピーッと鳴る",
+          "example": "The machine beside her bed beeped steadily through the night.",
+          "exampleJa": "彼女のベッドの脇の機械は、一晩中規則正しくピッピッと鳴っていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ピーッという音、電子音",
+          "example": "With a short beep, the heavy door unlocked and swung open.",
+          "exampleJa": "短いピッという音とともに、重い扉の鍵が開き、さっと開いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:breathless",
+      "headword": "breathless",
+      "kind": "word",
+      "ipa": "/ˈbreθləs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "息を切らした",
+          "example": "She arrived at the top of the hill, breathless and red in the face.",
+          "exampleJa": "彼女は息を切らし、顔を赤くして丘の上に着いた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（期待・緊張で）息をのむような",
+          "example": "The audience waited in breathless silence for her answer.",
+          "exampleJa": "聴衆は息をのんで静まり返り、彼女の答えを待った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:prince",
+      "headword": "prince",
+      "kind": "word",
+      "ipa": "/prɪns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "王子",
+          "example": "The young prince longed to leave the castle and see the world.",
+          "exampleJa": "若い王子は、城を出て世界を見てみたいと願っていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:at-the-crack-of-dawn",
+      "headword": "at the crack of dawn",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "夜明けに、朝早くに",
+          "example": "We set off at the crack of dawn to reach the village before noon.",
+          "exampleJa": "昼前に村に着くため、私たちは夜明けとともに出発した。"
+        }
+      ],
+      "note": "dawn（夜明け）は hs3 に収録。"
+    },
+    {
+      "id": "novel:slime",
+      "headword": "slime",
+      "kind": "word",
+      "ipa": "/slaɪm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ぬるぬるした物、ねばねばした物",
+          "example": "Green slime covered the stones at the bottom of the old well.",
+          "exampleJa": "古井戸の底の石は、緑色のぬめりで覆われていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:soft",
+      "headword": "soft",
+      "kind": "word",
+      "ipa": "/sɔːft/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "柔らかい",
+          "example": "The kitten's fur was soft and warm against her cheek.",
+          "exampleJa": "子猫の毛は、彼女のほおに柔らかく温かかった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（音・光が）穏やかな、静かな",
+          "example": "A soft voice called her name from the darkness.",
+          "exampleJa": "暗闇から、静かな声が彼女の名前を呼んだ。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "優しい、情にもろい",
+          "example": "He had a soft heart and could never refuse a friend in need.",
+          "exampleJa": "彼は情にもろく、困っている友人を断ることができなかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:beard",
+      "headword": "beard",
+      "kind": "word",
+      "ipa": "/bɪrd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "あごひげ",
+          "example": "The old sailor stroked his long white beard and smiled.",
+          "exampleJa": "年老いた船乗りは、長く白いあごひげをなでてほほえんだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:plough",
+      "headword": "plough",
+      "kind": "word",
+      "ipa": "/plaʊ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（雪・人混みなどを）かき分けて進む",
+          "example": "The old truck ploughed through the deep snow toward the farmhouse.",
+          "exampleJa": "古いトラックは、深い雪をかき分けて農家へと進んだ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（車などが）〜に突っ込む",
+          "example": "The car skidded on the ice and ploughed into a fence.",
+          "exampleJa": "車は氷の上でスリップし、柵に突っ込んだ。"
+        }
+      ],
+      "note": "plow のイギリス式つづり。「すき・耕す」の意味は plow（eiken-p1）を参照。plough through / plough into の形で使う。"
+    },
+    {
+      "id": "novel:anklet",
+      "headword": "anklet",
+      "kind": "word",
+      "ipa": "/ˈæŋklət/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "アンクレット、足首飾り",
+          "example": "A thin silver anklet jingled softly as she walked across the room.",
+          "exampleJa": "彼女が部屋を横切ると、細い銀のアンクレットがかすかにチリンと鳴った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:gauntlet",
+      "headword": "gauntlet",
+      "kind": "word",
+      "ipa": "/ˈɡɔːntlət/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（よろいの）こて、長手袋",
+          "example": "The knight pulled off his iron gauntlet and offered his hand.",
+          "exampleJa": "騎士は鉄のこてを外し、手を差し出した。"
+        }
+      ],
+      "note": "throw down the gauntlet（挑戦する）、run the gauntlet（厳しい非難・危険にさらされる）。"
+    },
+    {
+      "id": "novel:by-candlelight",
+      "headword": "by candlelight",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "ろうそくの明かりで",
+          "example": "She sat up late, reading his old letters by candlelight.",
+          "exampleJa": "彼女は夜遅くまで起きて、ろうそくの明かりで彼の古い手紙を読んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:honk",
+      "headword": "honk",
+      "kind": "word",
+      "ipa": "/hɑːŋk/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（クラクションを）鳴らす",
+          "example": "A driver honked his horn impatiently as she crossed the street.",
+          "exampleJa": "彼女が通りを渡っていると、運転手がいらいらとクラクションを鳴らした。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（ガンなどが）ガーガー鳴く",
+          "example": "Geese honked overhead as they flew south for the winter.",
+          "exampleJa": "冬を越すため南へ飛んでいくガンが、頭上でガーガー鳴いた。"
+        }
+      ],
+      "note": "/hɔːŋk/ とも発音する。"
+    },
+    {
+      "id": "novel:toss",
+      "headword": "toss",
+      "kind": "word",
+      "ipa": "/tɔːs/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を（ひょいと）放る、投げる",
+          "example": "He tossed the letter into the fire without reading it.",
+          "exampleJa": "彼はその手紙を読みもせずに火の中へ放り込んだ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（頭を）つんと反らす",
+          "example": "She tossed her head and walked away without a word.",
+          "exampleJa": "彼女はつんと頭を反らし、一言も言わずに立ち去った。"
+        }
+      ],
+      "note": "toss and turn（寝返りばかり打つ、寝つけない）。"
+    },
+    {
+      "id": "novel:throne",
+      "headword": "throne",
+      "kind": "word",
+      "ipa": "/θroʊn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "王座、玉座",
+          "example": "The queen sat on a golden throne at the end of the hall.",
+          "exampleJa": "女王は広間の奥の黄金の玉座に座っていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "王位",
+          "example": "When the old king died, his son took the throne.",
+          "exampleJa": "老王が亡くなると、その息子が王位に就いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:seasick",
+      "headword": "seasick",
+      "kind": "word",
+      "ipa": "/ˈsiːsɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "船酔いした",
+          "example": "By the second day of the voyage, half the passengers were seasick.",
+          "exampleJa": "航海の2日目には、乗客の半数が船酔いしていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:jam",
+      "headword": "jam",
+      "kind": "word",
+      "ipa": "/dʒæm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ジャム",
+          "example": "She spread strawberry jam thickly on a slice of warm toast.",
+          "exampleJa": "彼女は温かいトーストにイチゴジャムをたっぷり塗った。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を押し込む、突っ込む",
+          "example": "He jammed his hands into his pockets and stared at the ground.",
+          "exampleJa": "彼は両手をポケットに突っ込み、地面をにらんだ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（戸・機械が）動かなくなる",
+          "example": "The door had jammed, and no matter how hard she pushed, it wouldn't open.",
+          "exampleJa": "扉が引っかかって動かず、どれほど強く押しても開かなかった。"
+        }
+      ],
+      "note": "traffic jam（交通渋滞）は genre に収録。"
+    },
+    {
+      "id": "novel:coo",
+      "headword": "coo",
+      "kind": "word",
+      "ipa": "/kuː/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（ハトが）クークー鳴く",
+          "example": "Pigeons cooed softly on the roof above the bedroom window.",
+          "exampleJa": "寝室の窓の上の屋根で、ハトが静かにクークー鳴いていた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "優しくささやく",
+          "example": "The mother cooed to her baby until he fell asleep.",
+          "exampleJa": "母親は赤ん坊が眠るまで、優しく話しかけた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:hold-a-s-gaze",
+      "headword": "hold A's gaze",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aの視線を受け止める、目をそらさず見返す",
+          "example": "She held his gaze for a long moment before finally looking away.",
+          "exampleJa": "彼女は長いあいだ彼の視線を受け止めていたが、やがて目をそらした。"
+        }
+      ],
+      "note": "gaze（視線）は hs3 に収録。反対は avoid A's gaze。"
+    },
+    {
+      "id": "novel:anger",
+      "headword": "anger",
+      "kind": "word",
+      "ipa": "/ˈæŋɡər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "怒り",
+          "example": "His face turned red with anger as he read the letter.",
+          "exampleJa": "手紙を読むうちに、彼の顔は怒りで赤くなった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を怒らせる",
+          "example": "Her cold reply angered him more than any insult could have.",
+          "exampleJa": "彼女の冷たい返事は、どんな侮辱よりも彼を怒らせた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:kiss",
+      "headword": "kiss",
+      "kind": "word",
+      "ipa": "/kɪs/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜にキスする",
+          "example": "She kissed her son on the forehead and turned out the light.",
+          "exampleJa": "彼女は息子の額にキスをして、明かりを消した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "キス、口づけ",
+          "example": "He gave her a quick kiss on the cheek and hurried out.",
+          "exampleJa": "彼は彼女のほおに軽くキスをして、急いで出ていった。"
+        }
+      ],
+      "note": "kiss A on the cheek（Aのほおにキスする）のように体の部分は on で示す。"
+    },
+    {
+      "id": "novel:circus",
+      "headword": "circus",
+      "kind": "word",
+      "ipa": "/ˈsɜːrkəs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サーカス",
+          "example": "When the circus came to town, the children ran to see the elephants.",
+          "exampleJa": "サーカスが町にやって来ると、子どもたちはゾウを見に駆けていった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:tug",
+      "headword": "tug",
+      "kind": "word",
+      "ipa": "/tʌɡ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（〜を）ぐいと引っ張る",
+          "example": "The little boy tugged at his mother's sleeve and pointed at the sky.",
+          "exampleJa": "小さな男の子は母親の袖をぐいと引っ張り、空を指さした。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ぐいと引くこと、（心を）引かれる思い",
+          "example": "She felt a sudden tug at her heart as she watched them leave.",
+          "exampleJa": "彼らが去っていくのを見て、彼女は急に胸が締めつけられる思いがした。"
+        }
+      ],
+      "note": "tug at A（Aをぐいと引く）。"
+    },
+    {
+      "id": "novel:lollipop",
+      "headword": "lollipop",
+      "kind": "word",
+      "ipa": "/ˈlɑːlipɑːp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "棒付きキャンディー",
+          "example": "The child sat on the step, happily sucking a red lollipop.",
+          "exampleJa": "その子は階段に座り、うれしそうに赤い棒付きキャンディーをなめていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:hug",
+      "headword": "hug",
+      "kind": "word",
+      "ipa": "/hʌɡ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を抱きしめる",
+          "example": "She hugged her knees to her chest and stared at the rain.",
+          "exampleJa": "彼女はひざを胸に抱え込み、雨をじっと見つめた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "抱擁",
+          "example": "He wrapped his arms around her in a warm hug.",
+          "exampleJa": "彼は彼女を両腕で温かく抱きしめた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:turn-on-one-s-heel",
+      "headword": "turn on one's heel",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "くるりと背を向ける（怒って立ち去る）",
+          "example": "Without another word, she turned on her heel and left the room.",
+          "exampleJa": "それ以上何も言わずに、彼女はくるりと背を向けて部屋を出ていった。"
+        }
+      ],
+      "note": "怒り・不満から急に立ち去る場面で使う。heel（かかと）は genre に収録。"
+    },
+    {
+      "id": "novel:darken",
+      "headword": "darken",
+      "kind": "word",
+      "ipa": "/ˈdɑːrkn/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "暗くなる、〜を暗くする",
+          "example": "The sky darkened as heavy clouds rolled in from the sea.",
+          "exampleJa": "海から厚い雲が押し寄せ、空が暗くなった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（表情が）曇る、険しくなる",
+          "example": "His face darkened when he heard his brother's name.",
+          "exampleJa": "兄の名前を聞くと、彼の表情が曇った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:heroine",
+      "headword": "heroine",
+      "kind": "word",
+      "ipa": "/ˈheroʊɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（物語の）女主人公、ヒロイン",
+          "example": "The heroine of the novel is a young woman who runs away from home.",
+          "exampleJa": "その小説のヒロインは、家出をする若い女性だ。"
+        }
+      ],
+      "note": "女性の英雄の意味もある。heroin（ヘロイン）と同じ発音。"
+    },
+    {
+      "id": "novel:teddy",
+      "headword": "teddy",
+      "kind": "word",
+      "ipa": "/ˈtedi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "クマのぬいぐるみ、テディベア",
+          "example": "The little girl fell asleep clutching her old teddy.",
+          "exampleJa": "少女は古いクマのぬいぐるみを抱きしめたまま眠りに落ちた。"
+        }
+      ],
+      "note": "teddy bear とも言う。"
+    },
+    {
+      "id": "novel:messenger",
+      "headword": "messenger",
+      "kind": "word",
+      "ipa": "/ˈmesɪndʒər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "使者、伝令",
+          "example": "A messenger arrived at midnight with urgent news from the king.",
+          "exampleJa": "真夜中に、王からの急ぎの知らせを携えた使者が到着した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:medal",
+      "headword": "medal",
+      "kind": "word",
+      "ipa": "/ˈmedl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "メダル、勲章",
+          "example": "The old soldier wore his medal proudly on his chest.",
+          "exampleJa": "老兵は勲章を誇らしげに胸につけていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:hop",
+      "headword": "hop",
+      "kind": "word",
+      "ipa": "/hɑːp/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "ぴょんと跳ぶ、ぴょんぴょん跳ねる",
+          "example": "A small bird hopped along the windowsill, looking for crumbs.",
+          "exampleJa": "小鳥がパンくずを探して、窓台の上をぴょんぴょん跳ねていった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（乗り物などに）ひょいと乗る",
+          "example": "He hopped into the car and drove off without looking back.",
+          "exampleJa": "彼はひょいと車に乗り込み、振り返りもせずに走り去った。"
+        }
+      ],
+      "note": "片足で跳ぶ場合にも使う。"
+    },
+    {
+      "id": "novel:avoid-a-s-gaze",
+      "headword": "avoid A's gaze",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aと目を合わせないようにする",
+          "example": "The boy avoided his father's gaze and stared at his shoes.",
+          "exampleJa": "少年は父親と目を合わせず、自分の靴を見つめた。"
+        }
+      ],
+      "note": "後ろめたさ・気まずさを表す描写。反対は hold A's gaze。"
+    },
+    {
+      "id": "novel:seafront",
+      "headword": "seafront",
+      "kind": "word",
+      "ipa": "/ˈsiːfrʌnt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "海岸通り、海沿いの地区",
+          "example": "We strolled along the seafront as the sun sank into the sea.",
+          "exampleJa": "夕日が海に沈むなか、私たちは海岸通りをぶらぶら歩いた。"
+        }
+      ],
+      "note": "主にイギリス英語。"
+    },
+    {
+      "id": "novel:ghostly",
+      "headword": "ghostly",
+      "kind": "word",
+      "ipa": "/ˈɡoʊstli/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "幽霊のような、ぼんやりと青白い",
+          "example": "A ghostly light flickered in the window of the empty house.",
+          "exampleJa": "空き家の窓に、幽霊のような光がちらついた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:thither",
+      "headword": "thither",
+      "kind": "word",
+      "ipa": "/ˈðɪðər/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "あちらへ、そこへ",
+          "example": "They wandered hither and thither through the dark forest, hopelessly lost.",
+          "exampleJa": "彼らはすっかり道に迷い、暗い森の中をあちらこちらとさまよった。"
+        }
+      ],
+      "note": "古風な文語。hither and thither（あちこちへ）の形で使うことが多い。/ˈθɪðər/ とも発音する。"
+    },
+    {
+      "id": "novel:chubby",
+      "headword": "chubby",
+      "kind": "word",
+      "ipa": "/ˈtʃʌbi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ぽっちゃりした、丸々とした",
+          "example": "The baby reached out with chubby little hands for the bright toy.",
+          "exampleJa": "赤ん坊は、まるまるとした小さな手を色鮮やかなおもちゃへ伸ばした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:horrify",
+      "headword": "horrify",
+      "kind": "word",
+      "ipa": "/ˈhɔːrɪfaɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をぞっとさせる、愕然とさせる",
+          "example": "The sight of the burned village horrified the weary travelers on the road.",
+          "exampleJa": "焼け落ちた村の光景に、疲れた旅人たちはぞっとした。"
+        }
+      ],
+      "note": "be horrified at / by A（Aにぞっとする）の受け身でよく使う。"
+    },
+    {
+      "id": "novel:poke",
+      "headword": "poke",
+      "kind": "word",
+      "ipa": "/poʊk/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をつつく、突く",
+          "example": "She poked the fire with a stick, sending sparks into the air.",
+          "exampleJa": "彼女が棒で火をつつくと、火の粉が宙に舞った。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "突き出る、のぞく",
+          "example": "A small face poked out from behind the curtain.",
+          "exampleJa": "カーテンの陰から、小さな顔がひょいとのぞいた。"
+        }
+      ],
+      "note": "poke one's head（頭をひょいと突き出す）。"
+    },
+    {
+      "id": "novel:furry",
+      "headword": "furry",
+      "kind": "word",
+      "ipa": "/ˈfɜːri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "毛でおおわれた、ふわふわの",
+          "example": "A small furry creature darted across the path and into the bushes.",
+          "exampleJa": "毛むくじゃらの小さな生き物が、小道を横切ってやぶに飛び込んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:raise-one-s-voice",
+      "headword": "raise one's voice",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "声を荒らげる、声を張り上げる",
+          "example": "In all the years I knew him, he never once raised his voice.",
+          "exampleJa": "私が彼を知っていた長い年月、彼は一度も声を荒らげなかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:cart",
+      "headword": "cart",
+      "kind": "word",
+      "ipa": "/kɑːrt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "荷車、荷馬車",
+          "example": "An old horse pulled a cart full of hay down the muddy lane.",
+          "exampleJa": "年老いた馬が、干し草を満載した荷車を引いてぬかるんだ小道を下っていった。"
+        }
+      ],
+      "note": "アメリカ英語では買い物用の「カート」も cart と言う。"
+    },
+    {
+      "id": "novel:teardrop",
+      "headword": "teardrop",
+      "kind": "word",
+      "ipa": "/ˈtɪrdrɑːp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "涙のしずく",
+          "example": "A single teardrop rolled down her cheek and fell onto the letter.",
+          "exampleJa": "ひとしずくの涙が彼女のほおを伝い、手紙の上に落ちた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:twinkle",
+      "headword": "twinkle",
+      "kind": "word",
+      "ipa": "/ˈtwɪŋkl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "きらきら光る、またたく",
+          "example": "Stars twinkled above the quiet village as the last lights went out.",
+          "exampleJa": "最後の明かりが消えると、静かな村の上で星がまたたいた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（目の）輝き、きらめき",
+          "example": "There was a mischievous twinkle in the old man's eyes.",
+          "exampleJa": "老人の目には、いたずらっぽい輝きがあった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:lantern",
+      "headword": "lantern",
+      "kind": "word",
+      "ipa": "/ˈlæntərn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ランタン、手提げランプ、ちょうちん",
+          "example": "He lifted the lantern high and peered into the darkness of the cave.",
+          "exampleJa": "彼はランタンを高く掲げ、洞窟の暗闇をのぞき込んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:irritation",
+      "headword": "irritation",
+      "kind": "word",
+      "ipa": "/ˌɪrɪˈteɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "いらだち",
+          "example": "She sighed with irritation as the phone rang for the third time.",
+          "exampleJa": "電話が3度目に鳴ると、彼女はいらだってため息をついた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（皮膚などの）炎症、ひりひりすること",
+          "example": "The rough wool caused some irritation on the baby's tender skin.",
+          "exampleJa": "目の粗いウールが、赤ん坊の柔らかい肌に炎症を起こした。"
+        }
+      ],
+      "note": "動詞 irritate は exam に収録。"
+    },
+    {
+      "id": "novel:cheery",
+      "headword": "cheery",
+      "kind": "word",
+      "ipa": "/ˈtʃɪri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "陽気な、明るい",
+          "example": "She gave us a cheery wave from the other side of the street.",
+          "exampleJa": "彼女は通りの向こうから、私たちに明るく手を振った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:hang-one-s-head",
+      "headword": "hang one's head",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（恥・落胆で）うなだれる",
+          "example": "The boy hung his head in shame as his mother scolded him.",
+          "exampleJa": "母親に叱られて、少年は恥ずかしそうにうなだれた。"
+        }
+      ],
+      "note": "この意味では hang の過去形は hung。"
+    },
+    {
+      "id": "novel:box",
+      "headword": "box",
+      "kind": "word",
+      "ipa": "/bɑːks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "箱、ケース",
+          "example": "She kept his letters in a small wooden box under her bed.",
+          "exampleJa": "彼女は彼からの手紙を、ベッドの下の小さな木箱にしまっていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（劇場の）ボックス席、桟敷",
+          "example": "From their box above the stage, they could see the whole audience.",
+          "exampleJa": "舞台を見下ろすボックス席から、彼らには観客全体が見渡せた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "ボクシングをする",
+          "example": "He had boxed in his youth and still had a crooked nose.",
+          "exampleJa": "彼は若い頃ボクシングをしていて、今も鼻が曲がっていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:sleigh",
+      "headword": "sleigh",
+      "kind": "word",
+      "ipa": "/sleɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（馬やトナカイが引く）そり",
+          "example": "Bells jingled as the sleigh glided across the frozen fields.",
+          "exampleJa": "そりが凍った野原を滑っていくと、鈴がシャンシャンと鳴った。"
+        }
+      ],
+      "note": "slay（殺す）と同じ発音。"
+    },
+    {
+      "id": "novel:starry",
+      "headword": "starry",
+      "kind": "word",
+      "ipa": "/ˈstɑːri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "星をちりばめた、星明かりの",
+          "example": "They lay on the grass and gazed up at the starry sky.",
+          "exampleJa": "彼らは草の上に寝転がり、星空を見上げた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:cobweb",
+      "headword": "cobweb",
+      "kind": "word",
+      "ipa": "/ˈkɑːbweb/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "クモの巣",
+          "example": "Thick cobwebs hung from the ceiling of the abandoned attic.",
+          "exampleJa": "打ち捨てられた屋根裏部屋の天井から、分厚いクモの巣が垂れ下がっていた。"
+        }
+      ],
+      "note": "古く使われていない場所の描写によく使う。"
+    },
+    {
+      "id": "novel:cry",
+      "headword": "cry",
+      "kind": "word",
+      "ipa": "/kraɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "泣く",
+          "example": "She cried herself to sleep the night her father left.",
+          "exampleJa": "父親が出ていった夜、彼女は泣きながら眠りについた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "叫ぶ、大声で言う",
+          "example": "\"Look out!\" he cried, pulling her away from the edge.",
+          "exampleJa": "「危ない！」と彼は叫び、彼女を縁から引き離した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "叫び声、泣き声",
+          "example": "A sharp cry rang out from somewhere deep in the forest.",
+          "exampleJa": "森の奥のどこかから、鋭い叫び声が響いた。"
+        }
+      ],
+      "note": "小説では「〜と叫んだ」の意味で発言の後によく使う。"
+    },
+    {
+      "id": "novel:shield",
+      "headword": "shield",
+      "kind": "word",
+      "ipa": "/ʃiːld/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "盾",
+          "example": "The warrior raised his shield just as the arrow struck.",
+          "exampleJa": "矢が当たる瞬間、戦士は盾を掲げた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を守る、かばう",
+          "example": "She shielded her eyes from the sun and looked toward the hills.",
+          "exampleJa": "彼女は日差しをさえぎるように目に手をかざし、丘のほうを見た。"
+        }
+      ],
+      "note": "shield A from B（AをBから守る）。"
+    },
+    {
+      "id": "novel:catch-one-s-breath",
+      "headword": "catch one's breath",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "息を整える、一息つく",
+          "example": "He leaned against the wall to catch his breath after the long climb.",
+          "exampleJa": "長い上り坂の後、彼は壁にもたれて息を整えた。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（驚き・感動で）息をのむ",
+          "example": "She caught her breath at the sight of the snowy mountains.",
+          "exampleJa": "雪をかぶった山々を目にして、彼女は息をのんだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:cherish",
+      "headword": "cherish",
+      "kind": "word",
+      "ipa": "/ˈtʃerɪʃ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を大切にする、（思い出などを）胸に抱く",
+          "example": "She cherished the memory of that last summer with her grandmother.",
+          "exampleJa": "彼女は祖母と過ごしたあの最後の夏の思い出を、大切に胸にしまっていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:chime",
+      "headword": "chime",
+      "kind": "word",
+      "ipa": "/tʃaɪm/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（鐘・時計が）鳴る、（時を）告げる",
+          "example": "The church clock chimed midnight as she reached the gate.",
+          "exampleJa": "彼女が門にたどり着いたとき、教会の時計が真夜中を告げた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "鐘の音、チャイム",
+          "example": "The soft chime of a doorbell broke the silence.",
+          "exampleJa": "玄関のチャイムのやわらかな音が静けさを破った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:bald",
+      "headword": "bald",
+      "kind": "word",
+      "ipa": "/bɔːld/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "はげた、頭髪のない",
+          "example": "A bald man with thick glasses opened the door and frowned at us.",
+          "exampleJa": "分厚い眼鏡をかけたはげ頭の男がドアを開け、私たちに顔をしかめた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:tickle",
+      "headword": "tickle",
+      "kind": "word",
+      "ipa": "/ˈtɪkl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をくすぐる",
+          "example": "He tickled the baby until she squealed with laughter.",
+          "exampleJa": "彼は赤ん坊がキャッキャと笑うまでくすぐった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜をむずむずさせる",
+          "example": "The dust tickled her nose, and she sneezed loudly.",
+          "exampleJa": "ほこりで鼻がむずむずして、彼女は大きなくしゃみをした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:annoyance",
+      "headword": "annoyance",
+      "kind": "word",
+      "ipa": "/əˈnɔɪəns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "いらだち、不快感",
+          "example": "He frowned in annoyance as the dog began barking again.",
+          "exampleJa": "犬がまた吠え始めると、彼はいらだって顔をしかめた。"
+        }
+      ],
+      "note": "動詞 annoy は hs2 に収録。"
+    },
+    {
+      "id": "novel:tiptoe",
+      "headword": "tiptoe",
+      "kind": "word",
+      "ipa": "/ˈtɪptoʊ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "つま先立ちで歩く、忍び足で歩く",
+          "example": "She tiptoed past her parents' bedroom and slipped out the back door.",
+          "exampleJa": "彼女は両親の寝室の前を忍び足で通り過ぎ、裏口からそっと抜け出した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "つま先立ち",
+          "example": "He stood on tiptoe to see over the heads of the crowd.",
+          "exampleJa": "彼は人々の頭越しに見ようと、つま先立ちになった。"
+        }
+      ],
+      "note": "名詞は on tiptoe（つま先立ちで）の形で使う。"
+    },
+    {
+      "id": "novel:turn-one-s-back-on-a",
+      "headword": "turn one's back on A",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aに背を向ける",
+          "example": "She turned her back on him and stared out of the window.",
+          "exampleJa": "彼女は彼に背を向け、窓の外を見つめた。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "Aを見捨てる、Aから手を引く",
+          "example": "He would never turn his back on a friend in trouble.",
+          "exampleJa": "彼は困っている友人を決して見捨てなかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:doorstep",
+      "headword": "doorstep",
+      "kind": "word",
+      "ipa": "/ˈdɔːrstep/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "戸口の上がり段、玄関先",
+          "example": "When she opened the door, she found a basket on the doorstep.",
+          "exampleJa": "ドアを開けると、玄関先にかごが置いてあった。"
+        }
+      ],
+      "note": "on one's doorstep（すぐ近くに）。"
+    },
+    {
+      "id": "novel:footstep",
+      "headword": "footstep",
+      "kind": "word",
+      "ipa": "/ˈfʊtstep/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "足音",
+          "example": "She heard heavy footsteps coming slowly up the stairs.",
+          "exampleJa": "重い足音がゆっくりと階段を上ってくるのが聞こえた。"
+        }
+      ],
+      "note": "follow in A's footsteps（Aの跡を継ぐ、Aにならう）。"
+    },
+    {
+      "id": "novel:cufflink",
+      "headword": "cufflink",
+      "kind": "word",
+      "ipa": "/ˈkʌflɪŋk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カフスボタン",
+          "example": "He fastened his gold cufflinks and checked his reflection in the mirror.",
+          "exampleJa": "彼は金のカフスボタンを留め、鏡に映った自分の姿を確かめた。"
+        }
+      ],
+      "note": "ふつう複数形 cufflinks で使う。"
+    }
+  ]
+}
