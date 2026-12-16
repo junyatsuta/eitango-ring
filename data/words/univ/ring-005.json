@@ -1,0 +1,1639 @@
+{
+  "levelId": "univ",
+  "ring": 5,
+  "title": null,
+  "words": [
+    {
+      "id": "univ:comprehensible",
+      "headword": "comprehensible",
+      "kind": "word",
+      "ipa": "/ˌkɑːmprɪˈhensəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "理解できる、分かりやすい",
+          "example": "The professor made complex theories comprehensible to first-year students.",
+          "exampleJa": "教授は複雑な理論を1年生にも理解できるものにした。"
+        }
+      ],
+      "note": "反意語は incomprehensible（理解できない）"
+    },
+    {
+      "id": "univ:counterargument",
+      "headword": "counterargument",
+      "kind": "word",
+      "ipa": "/ˈkaʊntərˌɑːrɡjəmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "反論",
+          "example": "A strong essay should address the most obvious counterargument to its main claim.",
+          "exampleJa": "説得力のある小論文は、主張に対する最も明白な反論にも触れるべきだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:dissolution",
+      "headword": "dissolution",
+      "kind": "word",
+      "ipa": "/ˌdɪsəˈluːʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（組織・関係などの）解体、解散",
+          "example": "The dissolution of the empire led to the creation of several new states.",
+          "exampleJa": "帝国の解体により、いくつかの新しい国家が誕生した。"
+        }
+      ],
+      "note": "dissolution of marriage（婚姻の解消）、dissolution of parliament（議会の解散）"
+    },
+    {
+      "id": "univ:liberalization",
+      "headword": "liberalization",
+      "kind": "word",
+      "ipa": "/ˌlɪbrələˈzeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "自由化、規制緩和",
+          "example": "Trade liberalization lowered prices but also put pressure on local farmers.",
+          "exampleJa": "貿易の自由化は物価を下げたが、地元の農家にも圧力をかけた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:auditory",
+      "headword": "auditory",
+      "kind": "word",
+      "ipa": "/ˈɔːdətɔːri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "聴覚の",
+          "example": "Some learners rely more on auditory information than on written text.",
+          "exampleJa": "書かれた文章より聴覚からの情報に頼る学習者もいる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:framing",
+      "headword": "framing",
+      "kind": "word",
+      "ipa": "/ˈfreɪmɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（問題などの）枠組み、提示の仕方",
+          "example": "The framing of a survey question can strongly influence how people answer.",
+          "exampleJa": "調査の質問の示し方は、人々の答え方に強く影響しうる。"
+        }
+      ],
+      "note": "framing effect（フレーミング効果）"
+    },
+    {
+      "id": "univ:vice-versa",
+      "headword": "vice versa",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "逆もまた同様",
+          "example": "According to many linguists, society shapes the way we speak, and vice versa.",
+          "exampleJa": "多くの言語学者によれば、社会は私たちの話し方を形作り、その逆もまた同様だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:decency",
+      "headword": "decency",
+      "kind": "word",
+      "ipa": "/ˈdiːsnsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "良識、品位、礼儀正しさ",
+          "example": "Basic human decency requires that we treat refugees with respect.",
+          "exampleJa": "人としての基本的な良識からすれば、難民には敬意を持って接するべきだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:practitioner",
+      "headword": "practitioner",
+      "kind": "word",
+      "ipa": "/prækˈtɪʃənər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（医師・弁護士などの）開業者、実務家",
+          "example": "Researchers and practitioners often disagree about how theory applies in real classrooms.",
+          "exampleJa": "研究者と現場の実務家は、理論が実際の教室でどう生きるかについてしばしば意見が分かれる。"
+        }
+      ],
+      "note": "general practitioner（一般開業医）"
+    },
+    {
+      "id": "univ:transcript",
+      "headword": "transcript",
+      "kind": "word",
+      "ipa": "/ˈtrænskrɪpt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（発言などの）書き起こし、記録",
+          "example": "The researcher read the interview transcripts several times before analyzing the data.",
+          "exampleJa": "研究者はデータを分析する前に、インタビューの書き起こしを何度も読んだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "成績証明書",
+          "example": "Applicants must submit an official transcript from every university they have attended.",
+          "exampleJa": "志願者は在籍したすべての大学の正式な成績証明書を提出しなければならない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:regenerate",
+      "headword": "regenerate",
+      "kind": "word",
+      "ipa": "/rɪˈdʒenəreɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を再生させる、（地域など）を再建する",
+          "example": "The government invested heavily to regenerate the old industrial areas of the city.",
+          "exampleJa": "政府は市の古い工業地域を再生させるために多額の投資をした。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（体の組織・細胞などが）再生する",
+          "example": "Unlike skin cells, most human nerve cells regenerate very slowly after damage.",
+          "exampleJa": "皮膚の細胞と違い、人間の神経細胞の多くは損傷後ごくゆっくりとしか再生しない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:legislative",
+      "headword": "legislative",
+      "kind": "word",
+      "ipa": "/ˈledʒɪsleɪtɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "立法の、立法府の",
+          "example": "The legislative branch makes laws, while the courts interpret them.",
+          "exampleJa": "立法府が法律を作り、裁判所がそれを解釈する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:evasion",
+      "headword": "evasion",
+      "kind": "word",
+      "ipa": "/ɪˈveɪʒn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（義務・責任などの）回避、逃れること",
+          "example": "Tax evasion deprives governments of money needed for public services.",
+          "exampleJa": "脱税は、公共サービスに必要な資金を政府から奪う。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "言い逃れ、はぐらかし",
+          "example": "The minister's answer was seen as a clear evasion of the question.",
+          "exampleJa": "大臣の答えは、質問に対する明らかなはぐらかしと受け取られた。"
+        }
+      ],
+      "note": "tax evasion（脱税）"
+    },
+    {
+      "id": "univ:per-capita",
+      "headword": "per capita",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "1人当たり",
+          "example": "Rich nations consume far more energy per capita than poor ones.",
+          "exampleJa": "豊かな国は貧しい国よりも1人当たりはるかに多くのエネルギーを消費する。"
+        }
+      ],
+      "note": "per capita income（1人当たり所得）のように名詞の前でも使う"
+    },
+    {
+      "id": "univ:multiculturalism",
+      "headword": "multiculturalism",
+      "kind": "word",
+      "ipa": "/ˌmʌltiˈkʌltʃərəlɪzəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "多文化主義",
+          "example": "Supporters of multiculturalism argue that cultural diversity strengthens a society.",
+          "exampleJa": "多文化主義を支持する人々は、文化の多様性が社会を強くすると主張する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:commonwealth",
+      "headword": "commonwealth",
+      "kind": "word",
+      "ipa": "/ˈkɑːmənwelθ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "連邦、共同体",
+          "example": "After independence, the former colonies formed a loose commonwealth of nations.",
+          "exampleJa": "独立後、旧植民地はゆるやかな国家の連合体を形成した。"
+        }
+      ],
+      "note": "the Commonwealth は「英連邦」を指す"
+    },
+    {
+      "id": "univ:chronology",
+      "headword": "chronology",
+      "kind": "word",
+      "ipa": "/krəˈnɑːlədʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（出来事の）年代順、年表",
+          "example": "Historians are still debating the exact chronology of these ancient events.",
+          "exampleJa": "歴史家たちは、これらの古代の出来事の正確な年代順を今も議論している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:transformation",
+      "headword": "transformation",
+      "kind": "word",
+      "ipa": "/ˌtrænsfərˈmeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（大きな）変化、変革",
+          "example": "The digital revolution brought about a fundamental transformation in how we work.",
+          "exampleJa": "デジタル革命は、私たちの働き方に根本的な変化をもたらした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:inception",
+      "headword": "inception",
+      "kind": "word",
+      "ipa": "/ɪnˈsepʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "始まり、発足",
+          "example": "Since its inception in the 1990s, the program has supported thousands of students.",
+          "exampleJa": "1990年代の発足以来、その制度は何千人もの学生を支援してきた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:status-quo",
+      "headword": "status quo",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "現状",
+          "example": "Powerful groups often resist reform because they benefit from the status quo.",
+          "exampleJa": "有力な集団は現状から利益を得ているため、しばしば改革に抵抗する。"
+        }
+      ],
+      "note": "maintain the status quo（現状を維持する）"
+    },
+    {
+      "id": "univ:intrusion",
+      "headword": "intrusion",
+      "kind": "word",
+      "ipa": "/ɪnˈtruːʒn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "侵入、（私生活などへの）侵害",
+          "example": "Many citizens see constant surveillance as an intrusion into their private lives.",
+          "exampleJa": "多くの市民は、絶え間ない監視を私生活への侵害だと考えている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:explanatory",
+      "headword": "explanatory",
+      "kind": "word",
+      "ipa": "/ɪkˈsplænətɔːri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "説明の、説明に役立つ",
+          "example": "The theory has great explanatory power for understanding economic crises.",
+          "exampleJa": "その理論は、経済危機を理解するうえで大きな説明力を持つ。"
+        }
+      ],
+      "note": "explanatory power（説明力）、explanatory notes（注釈）"
+    },
+    {
+      "id": "univ:deprivation",
+      "headword": "deprivation",
+      "kind": "word",
+      "ipa": "/ˌdeprɪˈveɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（必要なものの）欠乏、剥奪",
+          "example": "Long-term sleep deprivation can seriously affect memory and concentration.",
+          "exampleJa": "長期的な睡眠不足は、記憶力や集中力に深刻な影響を与えうる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "貧困、困窮",
+          "example": "Children growing up in deprivation often have fewer educational opportunities.",
+          "exampleJa": "貧困の中で育つ子どもは、教育の機会が少ないことが多い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:contraction",
+      "headword": "contraction",
+      "kind": "word",
+      "ipa": "/kənˈtrækʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（経済などの）縮小、収縮",
+          "example": "The economy experienced a sharp contraction after the financial crisis.",
+          "exampleJa": "金融危機の後、経済は急激に縮小した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "短縮形",
+          "example": "In formal academic writing, contractions like don't and can't are usually avoided.",
+          "exampleJa": "正式な学術的文章では、don't や can't のような短縮形はふつう避けられる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:regulatory",
+      "headword": "regulatory",
+      "kind": "word",
+      "ipa": "/ˈreɡjələtɔːri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "規制の、規制する",
+          "example": "New regulatory agencies were created to monitor the financial industry.",
+          "exampleJa": "金融業界を監視するために、新しい規制機関が設立された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:compartmentalize",
+      "headword": "compartmentalize",
+      "kind": "word",
+      "ipa": "/kəmˌpɑːrtˈmentəlaɪz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を区分する、切り分けて考える",
+          "example": "Universities tend to compartmentalize knowledge into separate academic departments.",
+          "exampleJa": "大学は知識を別々の学部に区分する傾向がある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:by-definition",
+      "headword": "by definition",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "定義上、当然のことながら",
+          "example": "A monopoly, by definition, faces no direct competition in its market.",
+          "exampleJa": "独占企業は、定義上、市場で直接の競争相手を持たない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:bloc",
+      "headword": "bloc",
+      "kind": "word",
+      "ipa": "/blɑːk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（国家・政党などの）連合、圏",
+          "example": "The trade bloc removed tariffs among its member countries.",
+          "exampleJa": "その貿易圏は加盟国間の関税を撤廃した。"
+        }
+      ],
+      "note": "block と同じ発音。voting bloc（投票ブロック）"
+    },
+    {
+      "id": "univ:prominence",
+      "headword": "prominence",
+      "kind": "word",
+      "ipa": "/ˈprɑːmɪnəns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "目立つこと、重要性、名声",
+          "example": "The issue of climate change gained prominence in the late twentieth century.",
+          "exampleJa": "気候変動の問題は20世紀後半に注目を集めるようになった。"
+        }
+      ],
+      "note": "rise to prominence（有名になる、頭角を現す）"
+    },
+    {
+      "id": "univ:lateral",
+      "headword": "lateral",
+      "kind": "word",
+      "ipa": "/ˈlætərəl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "横の、側面の、横方向の",
+          "example": "Engineers added steel supports to protect the bridge against lateral forces such as strong winds.",
+          "exampleJa": "技術者たちは、強風などの横方向の力から橋を守るために鋼鉄の支えを加えた。"
+        }
+      ],
+      "note": "lateral thinking（水平思考）"
+    },
+    {
+      "id": "univ:inaction",
+      "headword": "inaction",
+      "kind": "word",
+      "ipa": "/ɪnˈækʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "何もしないこと、無策",
+          "example": "Critics blamed government inaction for the worsening housing crisis.",
+          "exampleJa": "批判者たちは、深刻化する住宅危機を政府の無策のせいにした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:oversimplify",
+      "headword": "oversimplify",
+      "kind": "word",
+      "ipa": "/ˌoʊvərˈsɪmplɪfaɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を単純化しすぎる",
+          "example": "Textbooks sometimes oversimplify historical events to make them easier to teach.",
+          "exampleJa": "教科書は教えやすくするために歴史上の出来事を単純化しすぎることがある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:objectivity",
+      "headword": "objectivity",
+      "kind": "word",
+      "ipa": "/ˌɑːbdʒekˈtɪvəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "客観性",
+          "example": "Journalists are expected to maintain objectivity when reporting on political issues.",
+          "exampleJa": "記者は政治問題を報道する際、客観性を保つことが求められる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:by-extension",
+      "headword": "by extension",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "ひいては、さらに言えば",
+          "example": "Poor education harms individuals and, by extension, the whole economy.",
+          "exampleJa": "不十分な教育は個人を害し、ひいては経済全体を害する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:theoretically",
+      "headword": "theoretically",
+      "kind": "word",
+      "ipa": "/ˌθiːəˈretɪkli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "理論上は",
+          "example": "Theoretically, the new engine could run for years without maintenance.",
+          "exampleJa": "理論上は、その新しいエンジンは整備なしで何年も動くはずだ。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "理論的に",
+          "example": "The study is theoretically important even though its practical uses are limited.",
+          "exampleJa": "その研究は、実用面は限られているものの、理論的には重要だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:foundational",
+      "headword": "foundational",
+      "kind": "word",
+      "ipa": "/faʊnˈdeɪʃənl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "基礎となる、根本的な",
+          "example": "This course covers the foundational concepts of modern economics.",
+          "exampleJa": "この講座では現代経済学の基礎となる概念を扱う。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:diaspora",
+      "headword": "diaspora",
+      "kind": "word",
+      "ipa": "/daɪˈæspərə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（故国を離れて暮らす）離散民、ディアスポラ",
+          "example": "The diaspora has kept its language and traditions alive for generations abroad.",
+          "exampleJa": "その離散民の集団は、何世代にもわたり国外で言語と伝統を守ってきた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:theology",
+      "headword": "theology",
+      "kind": "word",
+      "ipa": "/θiˈɑːlədʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "神学",
+          "example": "She studied theology to understand how religious ideas developed over time.",
+          "exampleJa": "彼女は宗教思想がどのように発展してきたかを理解するために神学を学んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:administrative",
+      "headword": "administrative",
+      "kind": "word",
+      "ipa": "/ədˈmɪnɪstreɪtɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "管理の、事務の、行政の",
+          "example": "Professors complain that administrative work leaves them little time for research.",
+          "exampleJa": "教授たちは、事務作業のせいで研究の時間がほとんどないとこぼす。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:by-analogy",
+      "headword": "by analogy",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "類推によって",
+          "example": "By analogy with the human brain, early computers were called electronic brains.",
+          "exampleJa": "人間の脳からの類推で、初期のコンピューターは電子頭脳と呼ばれた。"
+        }
+      ],
+      "note": "by analogy with A（A からの類推で）"
+    },
+    {
+      "id": "univ:subjectivity",
+      "headword": "subjectivity",
+      "kind": "word",
+      "ipa": "/ˌsʌbdʒekˈtɪvəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "主観性",
+          "example": "Some degree of subjectivity is unavoidable when teachers grade written essays.",
+          "exampleJa": "教師が小論文を採点するとき、ある程度の主観性は避けられない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:keystone",
+      "headword": "keystone",
+      "kind": "word",
+      "ipa": "/ˈkiːstoʊn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "要（かなめ）、根幹",
+          "example": "Free speech is often described as the keystone of a democratic society.",
+          "exampleJa": "言論の自由は、しばしば民主社会の要と言われる。"
+        }
+      ],
+      "note": "もとはアーチの「要石」。keystone species（キーストーン種）"
+    },
+    {
+      "id": "univ:systematically",
+      "headword": "systematically",
+      "kind": "word",
+      "ipa": "/ˌsɪstəˈmætɪkli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "体系的に、組織的に",
+          "example": "The researchers systematically reviewed every study published on the topic.",
+          "exampleJa": "研究者たちは、そのテーマで発表されたすべての研究を体系的に検討した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:contradictory",
+      "headword": "contradictory",
+      "kind": "word",
+      "ipa": "/ˌkɑːntrəˈdɪktəri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "矛盾する、相反する",
+          "example": "The witnesses gave contradictory accounts of what had happened.",
+          "exampleJa": "目撃者たちは、起きたことについて食い違う説明をした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:credibility",
+      "headword": "credibility",
+      "kind": "word",
+      "ipa": "/ˌkredəˈbɪləti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "信頼性、信用",
+          "example": "The scandal seriously damaged the credibility of the research institute.",
+          "exampleJa": "その不祥事は研究所の信頼性を大きく損なった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:problematic",
+      "headword": "problematic",
+      "kind": "word",
+      "ipa": "/ˌprɑːbləˈmætɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "問題のある、疑問の残る",
+          "example": "Using a single test score to judge intelligence is highly problematic.",
+          "exampleJa": "1回の試験の点数で知能を判断することには大いに問題がある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:in-full",
+      "headword": "in full",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "省略せずに、全部",
+          "example": "The title of each article must be given in full in the reference list.",
+          "exampleJa": "参考文献一覧では、各論文の題名を省略せずに書かなければならない。"
+        },
+        {
+          "pos": "副詞句",
+          "meaning": "全額で",
+          "example": "The loan must be paid in full within five years.",
+          "exampleJa": "そのローンは5年以内に全額返済しなければならない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:scripture",
+      "headword": "scripture",
+      "kind": "word",
+      "ipa": "/ˈskrɪptʃər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "聖典、経典",
+          "example": "Scholars compared different translations of the ancient scripture.",
+          "exampleJa": "学者たちはその古代の経典のさまざまな翻訳を比較した。"
+        }
+      ],
+      "note": "the Scriptures は「聖書」を指す"
+    },
+    {
+      "id": "univ:deterioration",
+      "headword": "deterioration",
+      "kind": "word",
+      "ipa": "/dɪˌtɪriəˈreɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "悪化、劣化",
+          "example": "The report warned of a steady deterioration in air quality across the region.",
+          "exampleJa": "報告書は地域全体で大気の質が着実に悪化していると警告した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:quantifiable",
+      "headword": "quantifiable",
+      "kind": "word",
+      "ipa": "/ˈkwɑːntɪfaɪəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "数量化できる",
+          "example": "Happiness is not easily quantifiable, which makes it hard to study.",
+          "exampleJa": "幸福は簡単には数量化できないので、研究するのが難しい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:philanthropic",
+      "headword": "philanthropic",
+      "kind": "word",
+      "ipa": "/ˌfɪlənˈθrɑːpɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "慈善の、博愛の",
+          "example": "Many universities depend on philanthropic donations to fund scholarships.",
+          "exampleJa": "多くの大学は奨学金の財源を慈善寄付に頼っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:circulation",
+      "headword": "circulation",
+      "kind": "word",
+      "ipa": "/ˌsɜːrkjəˈleɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（血液などの）循環",
+          "example": "Regular exercise improves blood circulation and lowers the risk of heart disease.",
+          "exampleJa": "定期的な運動は血行を良くし、心臓病のリスクを下げる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "流通、出回ること",
+          "example": "False information can stay in circulation long after it has been corrected.",
+          "exampleJa": "誤った情報は、訂正された後も長く出回り続けることがある。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（新聞・雑誌の）発行部数",
+          "example": "The newspaper's circulation has fallen sharply since readers moved online.",
+          "exampleJa": "読者がネットに移ってから、その新聞の発行部数は急激に落ちた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:autocratic",
+      "headword": "autocratic",
+      "kind": "word",
+      "ipa": "/ˌɔːtəˈkrætɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "独裁的な、専制的な",
+          "example": "Autocratic leaders often control the media to silence their critics.",
+          "exampleJa": "独裁的な指導者は、批判者を黙らせるためにしばしばメディアを支配する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:in-its-entirety",
+      "headword": "in its entirety",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "全体を、そっくりそのまま",
+          "example": "The committee read the report in its entirety before making a decision.",
+          "exampleJa": "委員会は決定を下す前に報告書を全部読んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:longitudinal",
+      "headword": "longitudinal",
+      "kind": "word",
+      "ipa": "/ˌlɑːndʒəˈtuːdnl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "長期にわたる、縦断的な",
+          "example": "A longitudinal study followed the same children from birth to adulthood.",
+          "exampleJa": "ある縦断研究は、同じ子どもたちを誕生から成人まで追跡した。"
+        }
+      ],
+      "note": "longitudinal study（縦断研究）。「経度の」の意味もある"
+    },
+    {
+      "id": "univ:compilation",
+      "headword": "compilation",
+      "kind": "word",
+      "ipa": "/ˌkɑːmpɪˈleɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "編集、収集",
+          "example": "The compilation of accurate national statistics takes several years.",
+          "exampleJa": "正確な国家統計をまとめるには数年かかる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "編集したもの、選集",
+          "example": "The book is a compilation of essays written by leading historians.",
+          "exampleJa": "その本は一流の歴史家たちが書いた論文を集めたものだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:determinism",
+      "headword": "determinism",
+      "kind": "word",
+      "ipa": "/dɪˈtɜːrmɪnɪzəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "決定論",
+          "example": "Critics argue that genetic determinism ignores the influence of environment.",
+          "exampleJa": "批判者たちは、遺伝決定論が環境の影響を無視していると主張する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:relativism",
+      "headword": "relativism",
+      "kind": "word",
+      "ipa": "/ˈrelətɪvɪzəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "相対主義",
+          "example": "Cultural relativism asks us to judge practices within their own cultural context.",
+          "exampleJa": "文化相対主義は、慣習をその文化の文脈の中で判断するよう求める。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:inferiority",
+      "headword": "inferiority",
+      "kind": "word",
+      "ipa": "/ɪnˌfɪriˈɔːrəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "劣っていること、劣等",
+          "example": "Constant comparison with others can create a sense of inferiority.",
+          "exampleJa": "他人と絶えず比べていると、劣等感が生まれることがある。"
+        }
+      ],
+      "note": "inferiority complex（劣等感、劣等コンプレックス）"
+    },
+    {
+      "id": "univ:in-the-first-instance",
+      "headword": "in the first instance",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "まず最初に、手始めに",
+          "example": "Complaints should be sent to the department office in the first instance.",
+          "exampleJa": "苦情はまず学部事務室に送ってください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:proclamation",
+      "headword": "proclamation",
+      "kind": "word",
+      "ipa": "/ˌprɑːkləˈmeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "宣言、布告",
+          "example": "The king issued a proclamation declaring a national day of mourning.",
+          "exampleJa": "国王は国民の服喪の日を定める布告を出した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:differentiation",
+      "headword": "differentiation",
+      "kind": "word",
+      "ipa": "/ˌdɪfəˌrenʃiˈeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "区別、差別化",
+          "example": "Product differentiation helps companies stand out in a crowded market.",
+          "exampleJa": "製品の差別化は、競争の激しい市場で企業が目立つ助けになる。"
+        }
+      ],
+      "note": "生物学では「（細胞の）分化」の意味でも使う"
+    },
+    {
+      "id": "univ:forgery",
+      "headword": "forgery",
+      "kind": "word",
+      "ipa": "/ˈfɔːrdʒəri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "偽造品、偽造",
+          "example": "Experts proved that the famous painting was a clever forgery.",
+          "exampleJa": "専門家たちは、その有名な絵画が巧妙な偽物であることを証明した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:humanism",
+      "headword": "humanism",
+      "kind": "word",
+      "ipa": "/ˈhjuːmənɪzəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "人文主義、人間中心主義",
+          "example": "Humanism placed human reason and dignity at the center of philosophy.",
+          "exampleJa": "人文主義は、人間の理性と尊厳を哲学の中心に据えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:convention",
+      "headword": "convention",
+      "kind": "word",
+      "ipa": "/kənˈvenʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "慣習、しきたり",
+          "example": "Academic writing follows certain conventions about citation and structure.",
+          "exampleJa": "学術的な文章は、引用や構成に関して一定の慣習に従う。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（国際的な）協定、条約",
+          "example": "Most countries have signed the convention protecting the rights of children.",
+          "exampleJa": "ほとんどの国が子どもの権利を守るその条約に署名している。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（大規模な）大会、集会",
+          "example": "Thousands of researchers attended the annual convention in the capital.",
+          "exampleJa": "何千人もの研究者が首都で開かれた年次大会に参加した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:denominator",
+      "headword": "denominator",
+      "kind": "word",
+      "ipa": "/dɪˈnɑːmɪneɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "分母",
+          "example": "To add these fractions, you first need to find a common denominator.",
+          "exampleJa": "これらの分数を足すには、まず公分母を見つける必要がある。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "共通点、共通項",
+          "example": "Fear of change was the common denominator among the opposing groups.",
+          "exampleJa": "変化への恐れが、反対する各グループの共通点だった。"
+        }
+      ],
+      "note": "common denominator（公分母／共通点）"
+    },
+    {
+      "id": "univ:on-closer-inspection",
+      "headword": "on closer inspection",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "よく調べてみると",
+          "example": "On closer inspection, the data revealed several serious errors.",
+          "exampleJa": "よく調べてみると、そのデータにはいくつか重大な誤りがあった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:multilateral",
+      "headword": "multilateral",
+      "kind": "word",
+      "ipa": "/ˌmʌltiˈlætərəl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "多国間の",
+          "example": "Climate change requires multilateral cooperation rather than action by single nations.",
+          "exampleJa": "気候変動には、一国だけの行動ではなく多国間の協力が必要だ。"
+        }
+      ],
+      "note": "bilateral（二国間の）、unilateral（一方的な）"
+    },
+    {
+      "id": "univ:generalization",
+      "headword": "generalization",
+      "kind": "word",
+      "ipa": "/ˌdʒenrələˈzeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "一般化、概括",
+          "example": "It is dangerous to make generalizations about a whole culture from one visit.",
+          "exampleJa": "一度訪れただけで、その文化全体について一般化するのは危険だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:determinant",
+      "headword": "determinant",
+      "kind": "word",
+      "ipa": "/dɪˈtɜːrmɪnənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "決定要因",
+          "example": "Income is one of the strongest determinants of health in modern societies.",
+          "exampleJa": "現代社会において、所得は健康を左右する最も強い要因の1つだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:mitigation",
+      "headword": "mitigation",
+      "kind": "word",
+      "ipa": "/ˌmɪtɪˈɡeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "緩和、軽減",
+          "example": "Climate policy combines the mitigation of greenhouse gas emissions with adaptation to rising temperatures.",
+          "exampleJa": "気候政策は、温室効果ガス排出の抑制と気温上昇への適応を組み合わせたものだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:afflict",
+      "headword": "afflict",
+      "kind": "word",
+      "ipa": "/əˈflɪkt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を苦しめる、悩ます",
+          "example": "Poverty and disease continue to afflict millions of people worldwide.",
+          "exampleJa": "貧困と病気は今も世界中の何百万人もの人々を苦しめている。"
+        }
+      ],
+      "note": "be afflicted with A（A に苦しむ）"
+    },
+    {
+      "id": "univ:implementation",
+      "headword": "implementation",
+      "kind": "word",
+      "ipa": "/ˌɪmplɪmenˈteɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "実行、実施",
+          "example": "The policy looked good on paper, but its implementation was poorly managed.",
+          "exampleJa": "その政策は書類上は良く見えたが、実施の管理がずさんだった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:on-reflection",
+      "headword": "on reflection",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "よく考えてみると",
+          "example": "On reflection, I think my first interpretation of the poem was too simple.",
+          "exampleJa": "よく考えてみると、その詩についての最初の解釈は単純すぎたと思う。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:adoption",
+      "headword": "adoption",
+      "kind": "word",
+      "ipa": "/əˈdɑːpʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "採用、導入",
+          "example": "The rapid adoption of smartphones changed how young people communicate.",
+          "exampleJa": "スマートフォンの急速な普及は、若者の意思疎通の仕方を変えた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "養子縁組",
+          "example": "International adoption raises difficult questions about identity and culture.",
+          "exampleJa": "国際養子縁組は、アイデンティティや文化に関する難しい問題を提起する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:nobility",
+      "headword": "nobility",
+      "kind": "word",
+      "ipa": "/noʊˈbɪləti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "貴族（階級）",
+          "example": "Before the revolution, the nobility owned most of the country's land.",
+          "exampleJa": "革命以前は、貴族がその国の土地の大半を所有していた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "気高さ、高潔さ",
+          "example": "The novel celebrates the nobility of ordinary people who help strangers.",
+          "exampleJa": "その小説は、見知らぬ人を助ける普通の人々の気高さをたたえている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:consequential",
+      "headword": "consequential",
+      "kind": "word",
+      "ipa": "/ˌkɑːnsəˈkwenʃl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "重大な、重要な結果をもたらす",
+          "example": "Choosing a major is one of the most consequential decisions students make.",
+          "exampleJa": "専攻の選択は、学生が下す最も重大な決断の1つだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:psyche",
+      "headword": "psyche",
+      "kind": "word",
+      "ipa": "/ˈsaɪki/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "精神、心",
+          "example": "Long wars can leave deep scars on the psyche of an entire nation.",
+          "exampleJa": "長い戦争は、国民全体の精神に深い傷を残しうる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:demography",
+      "headword": "demography",
+      "kind": "word",
+      "ipa": "/dɪˈmɑːɡrəfi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "人口構成、人口統計学",
+          "example": "Changes in demography, such as an aging population, affect pension systems.",
+          "exampleJa": "高齢化のような人口構成の変化は、年金制度に影響を与える。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:to-name-but-a-few",
+      "headword": "to name but a few",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "ほんの数例を挙げると",
+          "example": "Plastics, metals, and glass, to name but a few, can all be recycled.",
+          "exampleJa": "ほんの数例を挙げれば、プラスチック、金属、ガラスはどれもリサイクルできる。"
+        }
+      ],
+      "note": "to name a few とも言う"
+    },
+    {
+      "id": "univ:commissioner",
+      "headword": "commissioner",
+      "kind": "word",
+      "ipa": "/kəˈmɪʃənər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（委員会の）委員、（官庁の）長官",
+          "example": "The commissioner announced a full investigation into the police department.",
+          "exampleJa": "長官は警察署に対する全面的な調査を発表した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:separatist",
+      "headword": "separatist",
+      "kind": "word",
+      "ipa": "/ˈsepərətɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "分離独立主義者",
+          "example": "Separatists in the northern region demanded independence from the central government.",
+          "exampleJa": "北部地域の分離独立派は、中央政府からの独立を要求した。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "分離独立主義の",
+          "example": "The separatist movement grew stronger after the economic crisis.",
+          "exampleJa": "経済危機の後、分離独立運動はさらに強まった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:repression",
+      "headword": "repression",
+      "kind": "word",
+      "ipa": "/rɪˈpreʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "弾圧、抑圧",
+          "example": "Political repression forced many writers to leave the country.",
+          "exampleJa": "政治的な弾圧により、多くの作家が国を去らざるをえなかった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（感情・記憶の）抑圧",
+          "example": "Some psychologists believe that the repression of painful memories causes anxiety.",
+          "exampleJa": "つらい記憶の抑圧が不安を引き起こすと考える心理学者もいる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:skepticism",
+      "headword": "skepticism",
+      "kind": "word",
+      "ipa": "/ˈskeptɪsɪzəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "懐疑、疑い",
+          "example": "Scientists greeted the surprising results with a healthy degree of skepticism.",
+          "exampleJa": "科学者たちはその驚くべき結果を、健全な懐疑心をもって受け止めた。"
+        }
+      ],
+      "note": "イギリス式のつづりは scepticism"
+    },
+    {
+      "id": "univ:verifiable",
+      "headword": "verifiable",
+      "kind": "word",
+      "ipa": "/ˈverɪfaɪəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "検証可能な、確かめられる",
+          "example": "A scientific claim must be based on verifiable evidence.",
+          "exampleJa": "科学的な主張は、検証可能な証拠に基づいていなければならない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:entitlement",
+      "headword": "entitlement",
+      "kind": "word",
+      "ipa": "/ɪnˈtaɪtlmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（受け取る）権利、受給資格",
+          "example": "Workers may lose their pension entitlement if they change jobs too often.",
+          "exampleJa": "転職を繰り返すと、労働者は年金の受給資格を失うことがある。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "特権意識",
+          "example": "Some critics say that a sense of entitlement is growing among young people.",
+          "exampleJa": "若者の間で特権意識が強まっていると言う批評家もいる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:or-otherwise",
+      "headword": "or otherwise",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "〜であれ、そうでないものであれ",
+          "example": "All forms of discrimination, racial or otherwise, are prohibited at this university.",
+          "exampleJa": "人種的なものであれそれ以外であれ、この大学ではあらゆる差別が禁止されている。"
+        }
+      ],
+      "note": "A or otherwise の形で「A かそうでないか（を問わず）」"
+    },
+    {
+      "id": "univ:redistribution",
+      "headword": "redistribution",
+      "kind": "word",
+      "ipa": "/ˌriːdɪstrɪˈbjuːʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "再分配",
+          "example": "Progressive taxes are one tool for the redistribution of wealth.",
+          "exampleJa": "累進課税は、富の再分配のための手段の1つだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:identification",
+      "headword": "identification",
+      "kind": "word",
+      "ipa": "/aɪˌdentɪfɪˈkeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "特定、識別",
+          "example": "Early identification of learning difficulties allows teachers to provide support.",
+          "exampleJa": "学習上の困難を早期に特定すれば、教師は支援を行える。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "身分証明（書）",
+          "example": "Voters must show identification before they receive a ballot.",
+          "exampleJa": "投票者は投票用紙を受け取る前に身分証明書を見せなければならない。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "一体感、共感",
+          "example": "Strong identification with a group can shape a person's political views.",
+          "exampleJa": "集団への強い一体感は、人の政治的な見方を形作ることがある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:elective",
+      "headword": "elective",
+      "kind": "word",
+      "ipa": "/ɪˈlektɪv/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "選択科目",
+          "example": "Students can choose one elective from philosophy, art history, or economics.",
+          "exampleJa": "学生は哲学、美術史、経済学から選択科目を1つ選べる。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "選挙で選ばれる",
+          "example": "Women were not allowed to hold elective office until the early twentieth century.",
+          "exampleJa": "女性は20世紀初めまで、選挙で選ばれる公職に就くことを認められていなかった。"
+        }
+      ],
+      "note": "elective surgery（緊急でない、予定された手術）"
+    },
+    {
+      "id": "univ:signatory",
+      "headword": "signatory",
+      "kind": "word",
+      "ipa": "/ˈsɪɡnətɔːri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "署名者、調印国",
+          "example": "All signatories to the treaty agreed to reduce their emissions.",
+          "exampleJa": "条約のすべての調印国が排出量の削減に同意した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:disenchanted",
+      "headword": "disenchanted",
+      "kind": "word",
+      "ipa": "/ˌdɪsɪnˈtʃæntɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "幻滅した",
+          "example": "Many young voters have become disenchanted with traditional political parties.",
+          "exampleJa": "多くの若い有権者は従来の政党に幻滅している。"
+        }
+      ],
+      "note": "be disenchanted with A（A に幻滅している）"
+    },
+    {
+      "id": "univ:reinstate",
+      "headword": "reinstate",
+      "kind": "word",
+      "ipa": "/ˌriːɪnˈsteɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を復職させる、（制度など）を復活させる",
+          "example": "The court ordered the company to reinstate the workers it had unfairly dismissed.",
+          "exampleJa": "裁判所は会社に、不当に解雇した労働者を復職させるよう命じた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:if-at-all",
+      "headword": "if at all",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "たとえあるとしても",
+          "example": "Such severe weather occurs rarely, if at all, in this region.",
+          "exampleJa": "この地域では、そのような激しい天候はあるとしてもめったに起こらない。"
+        }
+      ],
+      "note": "rarely, if at all / little, if at all の形でよく使う"
+    },
+    {
+      "id": "univ:augmentation",
+      "headword": "augmentation",
+      "kind": "word",
+      "ipa": "/ˌɔːɡmenˈteɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "増強、増大",
+          "example": "The study examined the augmentation of human memory through digital tools.",
+          "exampleJa": "その研究は、デジタル機器による人間の記憶力の増強を調べた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:alignment",
+      "headword": "alignment",
+      "kind": "word",
+      "ipa": "/əˈlaɪnmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "一致、整合",
+          "example": "The university reviewed its courses to ensure alignment with industry needs.",
+          "exampleJa": "大学は産業界のニーズとの整合性を確保するため、授業科目を見直した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（国・集団間の）連携、提携",
+          "example": "Political alignments among nations shifted dramatically after the end of the war.",
+          "exampleJa": "戦争の終結後、国家間の政治的な連携は劇的に変化した。"
+        }
+      ],
+      "note": "in alignment with A（A と一致して）"
+    },
+    {
+      "id": "univ:proportionate",
+      "headword": "proportionate",
+      "kind": "word",
+      "ipa": "/prəˈpɔːrʃənət/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "釣り合った、比例した",
+          "example": "Punishment should be proportionate to the seriousness of the crime.",
+          "exampleJa": "刑罰は犯罪の重大さに釣り合ったものであるべきだ。"
+        }
+      ],
+      "note": "be proportionate to A（A に釣り合っている）"
+    },
+    {
+      "id": "univ:preexisting",
+      "headword": "preexisting",
+      "kind": "word",
+      "ipa": "/ˌpriːɪɡˈzɪstɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "以前から存在する、既存の",
+          "example": "Patients with preexisting conditions may face higher insurance costs.",
+          "exampleJa": "持病のある患者は、より高い保険料を求められることがある。"
+        }
+      ],
+      "note": "pre-existing ともつづる。preexisting condition（既往症、持病）"
+    },
+    {
+      "id": "univ:multifaceted",
+      "headword": "multifaceted",
+      "kind": "word",
+      "ipa": "/ˌmʌltiˈfæsɪtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "多面的な",
+          "example": "Poverty is a multifaceted problem that cannot be solved by money alone.",
+          "exampleJa": "貧困はお金だけでは解決できない多面的な問題だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:on-the-margins-of",
+      "headword": "on the margins of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "前置詞句",
+          "meaning": "〜の片隅に、〜の周縁に",
+          "example": "Many immigrants live on the margins of society without access to basic services.",
+          "exampleJa": "多くの移民が、基本的なサービスを受けられないまま社会の片隅で暮らしている。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}
