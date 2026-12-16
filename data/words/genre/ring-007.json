@@ -1,0 +1,793 @@
+{
+  "levelId": "genre",
+  "ring": 7,
+  "title": "動物",
+  "words": [
+    {
+      "id": "genre:puppy",
+      "headword": "puppy",
+      "kind": "word",
+      "ipa": "/ˈpʌpi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "子犬",
+          "example": "Our new puppy chews on everything, including my shoes.",
+          "exampleJa": "うちの新しい子犬は、私の靴も含めて何でもかじる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:kitten",
+      "headword": "kitten",
+      "kind": "word",
+      "ipa": "/ˈkɪtn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "子猫",
+          "example": "The kitten fell asleep on my lap after playing with the string.",
+          "exampleJa": "子猫はひもで遊んだあと、私のひざの上で眠ってしまった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hamster",
+      "headword": "hamster",
+      "kind": "word",
+      "ipa": "/ˈhæmstər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ハムスター",
+          "example": "My little brother keeps a hamster in a cage in his room.",
+          "exampleJa": "弟は自分の部屋のケージでハムスターを飼っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:guinea-pig",
+      "headword": "guinea pig",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "モルモット",
+          "example": "Guinea pigs make cute little squeaking sounds when they are hungry.",
+          "exampleJa": "モルモットはおなかがすくと、かわいい小さな鳴き声を出す。"
+        },
+        {
+          "pos": "名詞句",
+          "meaning": "実験台（になる人）",
+          "example": "I don't want to be a guinea pig for your new recipe.",
+          "exampleJa": "君の新しいレシピの実験台にはなりたくないよ。"
+        }
+      ],
+      "note": "「実験台」の意味は比喩的な用法"
+    },
+    {
+      "id": "genre:squirrel",
+      "headword": "squirrel",
+      "kind": "word",
+      "ipa": "/ˈskwɜːrəl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "リス",
+          "example": "A squirrel ran up the tree with a nut in its mouth.",
+          "exampleJa": "リスが木の実をくわえて木を駆け上がった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:mouse",
+      "headword": "mouse",
+      "kind": "word",
+      "ipa": "/maʊs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ネズミ（小型の）、ハツカネズミ",
+          "example": "We heard a mouse moving around in the kitchen last night.",
+          "exampleJa": "昨夜、台所でネズミが動き回る音が聞こえた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（パソコンの）マウス",
+          "example": "Click the left button of the mouse to open the file.",
+          "exampleJa": "マウスの左ボタンをクリックしてファイルを開いてください。"
+        }
+      ],
+      "note": "複数形は mice（パソコンのマウスは mouses とも言うが、mice が一般的）"
+    },
+    {
+      "id": "genre:rat",
+      "headword": "rat",
+      "kind": "word",
+      "ipa": "/ræt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ネズミ（大型の）、ドブネズミ",
+          "example": "We saw a big rat near the trash cans behind the restaurant.",
+          "exampleJa": "レストランの裏のごみ箱の近くで大きなネズミを見た。"
+        }
+      ],
+      "note": "mouse より大きいネズミを指す"
+    },
+    {
+      "id": "genre:fox",
+      "headword": "fox",
+      "kind": "word",
+      "ipa": "/fɑːks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "キツネ",
+          "example": "A fox crossed the road in front of our car at night.",
+          "exampleJa": "夜、キツネが私たちの車の前を横切った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:wolf",
+      "headword": "wolf",
+      "kind": "word",
+      "ipa": "/wʊlf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "オオカミ",
+          "example": "We could hear wolves howling in the distance from our tent.",
+          "exampleJa": "テントから遠くでオオカミが遠ぼえするのが聞こえた。"
+        }
+      ],
+      "note": "複数形は wolves"
+    },
+    {
+      "id": "genre:deer",
+      "headword": "deer",
+      "kind": "word",
+      "ipa": "/dɪr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "シカ",
+          "example": "Many deer walk freely around the park, and visitors feed them.",
+          "exampleJa": "その公園では多くのシカが自由に歩き回り、観光客がえさをあげている。"
+        }
+      ],
+      "note": "単数と複数が同じ形（a deer / two deer）"
+    },
+    {
+      "id": "genre:raccoon",
+      "headword": "raccoon",
+      "kind": "word",
+      "ipa": "/ræˈkuːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "アライグマ",
+          "example": "A raccoon opened our trash can and spread garbage everywhere.",
+          "exampleJa": "アライグマがうちのごみ箱を開けて、ごみをあちこちに散らかした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:skunk",
+      "headword": "skunk",
+      "kind": "word",
+      "ipa": "/skʌŋk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スカンク",
+          "example": "Our dog came home smelling terrible after meeting a skunk.",
+          "exampleJa": "うちの犬はスカンクに出くわして、ひどいにおいで帰ってきた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hedgehog",
+      "headword": "hedgehog",
+      "kind": "word",
+      "ipa": "/ˈhedʒhɔːɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ハリネズミ",
+          "example": "The hedgehog rolled into a ball when I tried to pick it up.",
+          "exampleJa": "抱き上げようとすると、ハリネズミは丸まってボールのようになった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:mole",
+      "headword": "mole",
+      "kind": "word",
+      "ipa": "/moʊl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "モグラ",
+          "example": "A mole has been digging holes all over our backyard.",
+          "exampleJa": "モグラが裏庭のあちこちに穴を掘っている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ほくろ",
+          "example": "She has a small mole on her left cheek.",
+          "exampleJa": "彼女は左のほおに小さなほくろがある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:bat",
+      "headword": "bat",
+      "kind": "word",
+      "ipa": "/bæt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コウモリ",
+          "example": "Bats fly out of the cave just after the sun goes down.",
+          "exampleJa": "日が沈むとすぐに、コウモリが洞窟から飛び出してくる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（野球などの）バット",
+          "example": "He swung the bat hard and hit the ball over the fence.",
+          "exampleJa": "彼はバットを強く振り、ボールをフェンスの向こうへ打った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:gorilla",
+      "headword": "gorilla",
+      "kind": "word",
+      "ipa": "/ɡəˈrɪlə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ゴリラ",
+          "example": "The gorilla at the zoo was sitting quietly and eating leaves.",
+          "exampleJa": "動物園のゴリラは静かに座って葉っぱを食べていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:chimpanzee",
+      "headword": "chimpanzee",
+      "kind": "word",
+      "ipa": "/ˌtʃɪmpænˈziː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "チンパンジー",
+          "example": "The chimpanzee used a stick to get food out of the box.",
+          "exampleJa": "チンパンジーは棒を使って箱からえさを取り出した。"
+        }
+      ],
+      "note": "口語では chimp とも言う"
+    },
+    {
+      "id": "genre:orangutan",
+      "headword": "orangutan",
+      "kind": "word",
+      "ipa": "/əˈræŋətæn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "オランウータン",
+          "example": "An orangutan was swinging slowly from branch to branch.",
+          "exampleJa": "オランウータンが枝から枝へとゆっくり移っていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:lion",
+      "headword": "lion",
+      "kind": "word",
+      "ipa": "/ˈlaɪən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ライオン",
+          "example": "The lion lay in the shade and yawned at the visitors.",
+          "exampleJa": "ライオンは日陰で寝そべって、見物客に向かってあくびをした。"
+        }
+      ],
+      "note": "雌は lioness"
+    },
+    {
+      "id": "genre:tiger",
+      "headword": "tiger",
+      "kind": "word",
+      "ipa": "/ˈtaɪɡər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "トラ",
+          "example": "The tiger walked back and forth along the edge of its cage.",
+          "exampleJa": "トラはおりの端を行ったり来たりしていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:leopard",
+      "headword": "leopard",
+      "kind": "word",
+      "ipa": "/ˈlepərd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ヒョウ",
+          "example": "We saw a leopard resting on a tree branch during the safari.",
+          "exampleJa": "サファリの途中で、木の枝で休んでいるヒョウを見た。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cheetah",
+      "headword": "cheetah",
+      "kind": "word",
+      "ipa": "/ˈtʃiːtə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "チーター",
+          "example": "A cheetah can run faster than any other animal on land.",
+          "exampleJa": "チーターは陸上のどの動物よりも速く走ることができる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:giraffe",
+      "headword": "giraffe",
+      "kind": "word",
+      "ipa": "/dʒəˈræf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "キリン",
+          "example": "The giraffe stretched its long neck to eat leaves from the top of the tree.",
+          "exampleJa": "キリンは長い首を伸ばして、木のてっぺんの葉を食べた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:zebra",
+      "headword": "zebra",
+      "kind": "word",
+      "ipa": "/ˈziːbrə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "シマウマ",
+          "example": "No two zebras have exactly the same pattern of stripes.",
+          "exampleJa": "しま模様がまったく同じシマウマは2頭といない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hippo",
+      "headword": "hippo",
+      "kind": "word",
+      "ipa": "/ˈhɪpoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カバ",
+          "example": "The hippo stayed under the water with only its eyes showing.",
+          "exampleJa": "カバは目だけを出して水の中にじっとしていた。"
+        }
+      ],
+      "note": "hippopotamus の短縮形で、会話ではこちらが一般的"
+    },
+    {
+      "id": "genre:rhino",
+      "headword": "rhino",
+      "kind": "word",
+      "ipa": "/ˈraɪnoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サイ",
+          "example": "A rhino has very thick skin and one or two horns on its nose.",
+          "exampleJa": "サイは皮膚が厚く、鼻の上に1本か2本の角がある。"
+        }
+      ],
+      "note": "rhinoceros の短縮形で、会話ではこちらが一般的"
+    },
+    {
+      "id": "genre:kangaroo",
+      "headword": "kangaroo",
+      "kind": "word",
+      "ipa": "/ˌkæŋɡəˈruː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カンガルー",
+          "example": "A baby kangaroo was looking out of its mother's pouch.",
+          "exampleJa": "カンガルーの赤ちゃんが母親の袋から顔を出していた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:koala",
+      "headword": "koala",
+      "kind": "word",
+      "ipa": "/koʊˈɑːlə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コアラ",
+          "example": "The koala slept in the tree for most of the afternoon.",
+          "exampleJa": "コアラは午後のほとんどを木の上で眠って過ごした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:panda",
+      "headword": "panda",
+      "kind": "word",
+      "ipa": "/ˈpændə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パンダ",
+          "example": "We waited in line for an hour to see the baby panda.",
+          "exampleJa": "赤ちゃんパンダを見るために、1時間列に並んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:camel",
+      "headword": "camel",
+      "kind": "word",
+      "ipa": "/ˈkæml/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ラクダ",
+          "example": "We rode camels across the desert to watch the sunset.",
+          "exampleJa": "私たちはラクダに乗って砂漠を渡り、夕日を見に行った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:llama",
+      "headword": "llama",
+      "kind": "word",
+      "ipa": "/ˈlɑːmə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ラマ（リャマ）",
+          "example": "The llama at the farm was friendly and let the children pet it.",
+          "exampleJa": "牧場のラマは人なつっこく、子どもたちになでさせてくれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:goat",
+      "headword": "goat",
+      "kind": "word",
+      "ipa": "/ɡoʊt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ヤギ",
+          "example": "The farm sells cheese made from goat milk.",
+          "exampleJa": "その農場ではヤギの乳から作ったチーズを売っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:lamb",
+      "headword": "lamb",
+      "kind": "word",
+      "ipa": "/læm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "子羊",
+          "example": "In spring, the lambs follow their mothers around the field.",
+          "exampleJa": "春になると、子羊たちが母親のあとをついて野原を歩き回る。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "子羊の肉、ラム肉",
+          "example": "I ordered the grilled lamb with potatoes for dinner.",
+          "exampleJa": "夕食にラム肉のグリルとジャガイモを注文した。"
+        }
+      ],
+      "note": "b は発音しない。親羊は sheep"
+    },
+    {
+      "id": "genre:bull",
+      "headword": "bull",
+      "kind": "word",
+      "ipa": "/bʊl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "雄牛",
+          "example": "The bull stood alone in the field, watching us carefully.",
+          "exampleJa": "雄牛は野原にぽつんと立ち、私たちをじっと見ていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:calf",
+      "headword": "calf",
+      "kind": "word",
+      "ipa": "/kæf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "子牛",
+          "example": "The calf stayed close to its mother in the barn.",
+          "exampleJa": "子牛は牛小屋で母牛のそばを離れなかった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ふくらはぎ",
+          "example": "My calves were sore after hiking up the mountain.",
+          "exampleJa": "山を登ったあと、ふくらはぎが痛くなった。"
+        }
+      ],
+      "note": "複数形は calves"
+    },
+    {
+      "id": "genre:ox",
+      "headword": "ox",
+      "kind": "word",
+      "ipa": "/ɑːks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（去勢した）雄牛、（荷車などを引く）役牛",
+          "example": "In the old days, farmers used an ox to pull the cart.",
+          "exampleJa": "昔、農家は荷車を引かせるのに牛を使った。"
+        }
+      ],
+      "note": "複数形は oxen"
+    },
+    {
+      "id": "genre:pig",
+      "headword": "pig",
+      "kind": "word",
+      "ipa": "/pɪɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ブタ",
+          "example": "The pigs on the farm were rolling in the mud to stay cool.",
+          "exampleJa": "農場のブタたちは、涼むために泥の中を転げ回っていた。"
+        }
+      ],
+      "note": "豚肉は pork"
+    },
+    {
+      "id": "genre:pony",
+      "headword": "pony",
+      "kind": "word",
+      "ipa": "/ˈpoʊni/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ポニー（小型の馬）",
+          "example": "The kids took turns riding a pony at the farm.",
+          "exampleJa": "子どもたちは牧場で順番にポニーに乗った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:donkey",
+      "headword": "donkey",
+      "kind": "word",
+      "ipa": "/ˈdɑːŋki/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ロバ",
+          "example": "The donkey carried heavy bags up the narrow mountain path.",
+          "exampleJa": "ロバは重い荷物を背負って、狭い山道を登っていった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:mule",
+      "headword": "mule",
+      "kind": "word",
+      "ipa": "/mjuːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ラバ",
+          "example": "Tourists can ride a mule down to the bottom of the canyon.",
+          "exampleJa": "観光客はラバに乗って峡谷の底まで降りることができる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:crocodile",
+      "headword": "crocodile",
+      "kind": "word",
+      "ipa": "/ˈkrɑːkədaɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ワニ（クロコダイル）",
+          "example": "A crocodile was lying still on the riverbank with its mouth open.",
+          "exampleJa": "ワニが口を開けたまま川岸でじっと横たわっていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:alligator",
+      "headword": "alligator",
+      "kind": "word",
+      "ipa": "/ˈælɪɡeɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ワニ（アリゲーター）",
+          "example": "Visitors should not feed the alligators in the lake.",
+          "exampleJa": "観光客は湖のワニにえさをやってはいけない。"
+        }
+      ],
+      "note": "crocodile より口先が丸く幅広い"
+    },
+    {
+      "id": "genre:lizard",
+      "headword": "lizard",
+      "kind": "word",
+      "ipa": "/ˈlɪzərd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "トカゲ",
+          "example": "A small lizard was sitting on the warm rock in the sun.",
+          "exampleJa": "小さなトカゲが日なたの温かい岩の上にじっとしていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:snake",
+      "headword": "snake",
+      "kind": "word",
+      "ipa": "/sneɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ヘビ",
+          "example": "Be careful where you step, because there are snakes in the grass.",
+          "exampleJa": "草むらにヘビがいるから、足元に気をつけて。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:turtle",
+      "headword": "turtle",
+      "kind": "word",
+      "ipa": "/ˈtɜːrtl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カメ（主に水中・海にすむもの）",
+          "example": "We watched a sea turtle swim slowly past our boat.",
+          "exampleJa": "ウミガメがボートの横をゆっくり泳いでいくのを見た。"
+        }
+      ],
+      "note": "アメリカ英語では陸ガメを含めてカメ全般に使うことが多い"
+    },
+    {
+      "id": "genre:tortoise",
+      "headword": "tortoise",
+      "kind": "word",
+      "ipa": "/ˈtɔːrtəs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "リクガメ",
+          "example": "The old tortoise at the zoo is said to be over a hundred years old.",
+          "exampleJa": "動物園の年老いたリクガメは100歳を超えているそうだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:frog",
+      "headword": "frog",
+      "kind": "word",
+      "ipa": "/frɔːɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カエル",
+          "example": "We could hear frogs calling from the rice fields all night.",
+          "exampleJa": "一晩中、田んぼからカエルの鳴き声が聞こえた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:toad",
+      "headword": "toad",
+      "kind": "word",
+      "ipa": "/toʊd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ヒキガエル",
+          "example": "A big toad jumped out from under the flowerpot in the garden.",
+          "exampleJa": "庭の植木鉢の下から大きなヒキガエルが跳び出してきた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:gecko",
+      "headword": "gecko",
+      "kind": "word",
+      "ipa": "/ˈɡekoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ヤモリ",
+          "example": "A gecko was clinging to the window, waiting for insects.",
+          "exampleJa": "ヤモリが窓に張りついて、虫を待っていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:otter",
+      "headword": "otter",
+      "kind": "word",
+      "ipa": "/ˈɑːtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カワウソ",
+          "example": "The otters at the aquarium were playing with a ball in the water.",
+          "exampleJa": "水族館のカワウソたちが水の中でボールで遊んでいた。"
+        }
+      ],
+      "note": "ラッコは sea otter"
+    }
+  ]
+}

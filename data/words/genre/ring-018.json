@@ -1,0 +1,805 @@
+{
+  "levelId": "genre",
+  "ring": 18,
+  "title": "天気・季節・自然",
+  "words": [
+    {
+      "id": "genre:sunny",
+      "headword": "sunny",
+      "kind": "word",
+      "ipa": "/ˈsʌni/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "晴れた、日当たりのよい",
+          "example": "It's going to be sunny all weekend, so let's go to the beach.",
+          "exampleJa": "週末はずっと晴れるそうだから、海に行こうよ。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（性格が）明るい、陽気な",
+          "example": "She has a sunny personality and always makes people around her smile.",
+          "exampleJa": "彼女は明るい性格で、いつも周りの人を笑顔にする。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cloudy",
+      "headword": "cloudy",
+      "kind": "word",
+      "ipa": "/ˈklaʊdi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "曇った",
+          "example": "It was cloudy in the morning, but the sun came out in the afternoon.",
+          "exampleJa": "朝は曇っていたが、午後には日が差してきた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（液体が）濁った",
+          "example": "The water in the pond looked cloudy after the heavy rain.",
+          "exampleJa": "大雨のあと、池の水は濁って見えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:rainy",
+      "headword": "rainy",
+      "kind": "word",
+      "ipa": "/ˈreɪni/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "雨の、雨の多い",
+          "example": "On rainy days, we usually stay home and watch movies together.",
+          "exampleJa": "雨の日は、たいてい家にいて一緒に映画を見る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:snowy",
+      "headword": "snowy",
+      "kind": "word",
+      "ipa": "/ˈsnoʊi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "雪の降る、雪の積もった",
+          "example": "We drove carefully along the snowy mountain road to the hot spring.",
+          "exampleJa": "私たちは雪の積もった山道を、温泉まで慎重に運転した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:windy",
+      "headword": "windy",
+      "kind": "word",
+      "ipa": "/ˈwɪndi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "風の強い",
+          "example": "It's too windy to use an umbrella today, so wear a raincoat.",
+          "exampleJa": "今日は風が強すぎて傘が使えないから、レインコートを着ていきなさい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:freezing",
+      "headword": "freezing",
+      "kind": "word",
+      "ipa": "/ˈfriːzɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "凍えるほど寒い",
+          "example": "It's freezing outside, so don't forget your gloves and scarf.",
+          "exampleJa": "外は凍えるほど寒いから、手袋とマフラーを忘れないでね。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "氷点（0℃）",
+          "example": "The temperature dropped below freezing last night, and the roads were icy.",
+          "exampleJa": "昨夜は気温が氷点下まで下がり、道路が凍っていた。"
+        }
+      ],
+      "note": "freezing cold（ものすごく寒い）の形でもよく使う。「氷点下」は below freezing"
+    },
+    {
+      "id": "genre:heavy-rain",
+      "headword": "heavy rain",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "大雨",
+          "example": "The train stopped for an hour because of heavy rain.",
+          "exampleJa": "大雨のため、電車が1時間止まった。"
+        }
+      ],
+      "note": "「強い雨」は strong rain より heavy rain が普通"
+    },
+    {
+      "id": "genre:hurricane",
+      "headword": "hurricane",
+      "kind": "word",
+      "ipa": "/ˈhɜːrəkeɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ハリケーン",
+          "example": "The hurricane hit the coast, and many flights were canceled.",
+          "exampleJa": "ハリケーンが沿岸を直撃し、多くの便が欠航になった。"
+        }
+      ],
+      "note": "大西洋や北東太平洋で発生する強い熱帯低気圧。北西太平洋のものは typhoon（台風）"
+    },
+    {
+      "id": "genre:blizzard",
+      "headword": "blizzard",
+      "kind": "word",
+      "ipa": "/ˈblɪzərd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "猛吹雪、ブリザード",
+          "example": "The blizzard was so bad that we couldn't see the car in front of us.",
+          "exampleJa": "猛吹雪がひどくて、前の車も見えなかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hail",
+      "headword": "hail",
+      "kind": "word",
+      "ipa": "/heɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ひょう",
+          "example": "Hail the size of small stones fell during the afternoon storm.",
+          "exampleJa": "午後の嵐の間に、小石ほどの大きさのひょうが降った。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "ひょうが降る",
+          "example": "It hailed for about ten minutes, and the ground turned white.",
+          "exampleJa": "10分ほどひょうが降り、地面が白くなった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（タクシー）を呼び止める",
+          "example": "It started to rain, so we hailed a taxi outside the station.",
+          "exampleJa": "雨が降り出したので、駅の外でタクシーを呼び止めた。"
+        }
+      ],
+      "note": "「ひょうが降る」は it を主語にして It hails. の形で使う"
+    },
+    {
+      "id": "genre:rainbow",
+      "headword": "rainbow",
+      "kind": "word",
+      "ipa": "/ˈreɪnboʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "虹",
+          "example": "After the rain stopped, a beautiful rainbow appeared over the river.",
+          "exampleJa": "雨がやむと、川の上にきれいな虹がかかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:weather-forecast",
+      "headword": "weather forecast",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "天気予報",
+          "example": "According to the weather forecast, it will snow tomorrow night.",
+          "exampleJa": "天気予報によると、明日の夜は雪が降るそうだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:rainy-season",
+      "headword": "rainy season",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "雨季、梅雨",
+          "example": "The rainy season in Japan usually starts in early June.",
+          "exampleJa": "日本の梅雨はたいてい6月上旬に始まる。"
+        }
+      ],
+      "note": "日本の「梅雨」は the rainy season で表すのが一般的"
+    },
+    {
+      "id": "genre:heat-wave",
+      "headword": "heat wave",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "熱波、猛暑",
+          "example": "During the heat wave, many people stayed indoors with the air conditioner on.",
+          "exampleJa": "猛暑の間、多くの人がエアコンをつけて屋内で過ごした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cold-snap",
+      "headword": "cold snap",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（短期間の急な）寒波、冷え込み",
+          "example": "A sudden cold snap killed many of the flowers in our garden.",
+          "exampleJa": "急な寒波で、うちの庭の花がたくさん枯れてしまった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:spring",
+      "headword": "spring",
+      "kind": "word",
+      "ipa": "/sprɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "春",
+          "example": "The cherry trees in this park bloom in early spring.",
+          "exampleJa": "この公園の桜は春の初めに咲く。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "泉、（hot spring で）温泉",
+          "example": "We stayed at a small inn with a hot spring in the mountains.",
+          "exampleJa": "私たちは山の中にある温泉付きの小さな宿に泊まった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ばね",
+          "example": "The old sofa has a broken spring, so it's uncomfortable to sit on.",
+          "exampleJa": "その古いソファはばねが壊れていて、座り心地が悪い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:summer",
+      "headword": "summer",
+      "kind": "word",
+      "ipa": "/ˈsʌmər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "夏",
+          "example": "We usually go camping by the lake every summer.",
+          "exampleJa": "私たちは毎年夏になると、たいてい湖のそばでキャンプをする。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:autumn",
+      "headword": "autumn",
+      "kind": "word",
+      "ipa": "/ˈɔːtəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "秋",
+          "example": "The trees on the mountain turn red and yellow in autumn.",
+          "exampleJa": "秋になると、山の木々は赤や黄色に色づく。"
+        }
+      ],
+      "note": "アメリカでは fall がよく使われる"
+    },
+    {
+      "id": "genre:winter",
+      "headword": "winter",
+      "kind": "word",
+      "ipa": "/ˈwɪntər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "冬",
+          "example": "In winter, the lake freezes and people skate on it.",
+          "exampleJa": "冬になると湖が凍り、人々がその上でスケートをする。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:autumn-leaves",
+      "headword": "autumn leaves",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "紅葉、色づいた葉",
+          "example": "Many tourists visit this temple in November to see the autumn leaves.",
+          "exampleJa": "多くの観光客が紅葉を見に、11月にこのお寺を訪れる。"
+        }
+      ],
+      "note": "アメリカでは fall colors / fall foliage ともいう"
+    },
+    {
+      "id": "genre:snowflake",
+      "headword": "snowflake",
+      "kind": "word",
+      "ipa": "/ˈsnoʊfleɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "雪片、雪の結晶",
+          "example": "A snowflake landed on her glove, and she looked closely at its shape.",
+          "exampleJa": "雪のひとひらが彼女の手袋に落ち、彼女はその形をじっと見た。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:snowman",
+      "headword": "snowman",
+      "kind": "word",
+      "ipa": "/ˈsnoʊmæn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "雪だるま",
+          "example": "The kids built a snowman with a carrot for its nose.",
+          "exampleJa": "子どもたちはニンジンを鼻にした雪だるまを作った。"
+        }
+      ],
+      "note": "複数形は snowmen"
+    },
+    {
+      "id": "genre:icicle",
+      "headword": "icicle",
+      "kind": "word",
+      "ipa": "/ˈaɪsɪkl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "つらら",
+          "example": "Long icicles were hanging from the roof after the cold night.",
+          "exampleJa": "寒い夜が明けると、屋根から長いつららが下がっていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:puddle",
+      "headword": "puddle",
+      "kind": "word",
+      "ipa": "/ˈpʌdl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "水たまり",
+          "example": "The little boy jumped into every puddle on the way home.",
+          "exampleJa": "その小さな男の子は、帰り道で水たまりがあるたびに飛び込んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:sunrise",
+      "headword": "sunrise",
+      "kind": "word",
+      "ipa": "/ˈsʌnraɪz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "日の出",
+          "example": "We climbed the mountain early to watch the sunrise from the top.",
+          "exampleJa": "私たちは山頂から日の出を見るため、早朝に山に登った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:sunset",
+      "headword": "sunset",
+      "kind": "word",
+      "ipa": "/ˈsʌnset/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "日没、夕焼け",
+          "example": "The sunset over the ocean was so beautiful that everyone took photos.",
+          "exampleJa": "海に沈む夕日がとても美しく、みんなが写真を撮った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:twilight",
+      "headword": "twilight",
+      "kind": "word",
+      "ipa": "/ˈtwaɪlaɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "夕暮れ、たそがれ（日没後の薄明かり）",
+          "example": "We took a quiet walk along the beach in the twilight after dinner.",
+          "exampleJa": "夕食のあと、私たちは夕暮れの浜辺を静かに散歩した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:moonlight",
+      "headword": "moonlight",
+      "kind": "word",
+      "ipa": "/ˈmuːnlaɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "月明かり、月光",
+          "example": "The quiet lake was shining softly in the bright moonlight.",
+          "exampleJa": "静かな湖が明るい月明かりの中でやわらかく輝いていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:full-moon",
+      "headword": "full moon",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "満月",
+          "example": "There will be a full moon tonight, so the sky will be bright.",
+          "exampleJa": "今夜は満月だから、空が明るいだろう。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:crescent-moon",
+      "headword": "crescent moon",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "三日月",
+          "example": "A thin crescent moon hung low in the western sky.",
+          "exampleJa": "細い三日月が西の空の低いところに浮かんでいた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:starry-sky",
+      "headword": "starry sky",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "星空",
+          "example": "Away from the city lights, we lay on the grass and looked up at the starry sky.",
+          "exampleJa": "街の明かりから離れ、私たちは草の上に寝転んで星空を見上げた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:partly-cloudy",
+      "headword": "partly cloudy",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "一部曇りの、晴れ時々曇りの",
+          "example": "Tomorrow will be partly cloudy with a high of 25 degrees.",
+          "exampleJa": "明日は晴れ時々曇りで、最高気温は25度でしょう。"
+        }
+      ],
+      "note": "天気予報でよく使う表現"
+    },
+    {
+      "id": "genre:clear-sky",
+      "headword": "clear sky",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "晴れ渡った空、晴天",
+          "example": "Under a clear sky, we could see the mountains far away.",
+          "exampleJa": "晴れ渡った空の下、遠くの山々まで見えた。"
+        }
+      ],
+      "note": "天気予報では clear skies と複数形でもよく使う"
+    },
+    {
+      "id": "genre:sunshine",
+      "headword": "sunshine",
+      "kind": "word",
+      "ipa": "/ˈsʌnʃaɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "日光、日差し",
+          "example": "Let's eat lunch outside and enjoy the warm sunshine.",
+          "exampleJa": "外でお昼を食べて、暖かい日差しを楽しもうよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:heavy-snow",
+      "headword": "heavy snow",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "大雪",
+          "example": "Heavy snow closed the highway, so we had to stay another night.",
+          "exampleJa": "大雪で高速道路が通行止めになり、もう1泊しなければならなかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:snowstorm",
+      "headword": "snowstorm",
+      "kind": "word",
+      "ipa": "/ˈsnoʊstɔːrm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "吹雪、暴風雪",
+          "example": "Our flight was delayed for five hours because of a snowstorm.",
+          "exampleJa": "吹雪のせいで、私たちの便は5時間遅れた。"
+        }
+      ],
+      "note": "特に激しく視界が悪くなるものは blizzard という"
+    },
+    {
+      "id": "genre:raindrop",
+      "headword": "raindrop",
+      "kind": "word",
+      "ipa": "/ˈreɪndrɑːp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "雨粒",
+          "example": "I felt a few raindrops on my face, so I opened my umbrella.",
+          "exampleJa": "顔に雨粒が少し当たったので、傘を開いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:sun-shower",
+      "headword": "sun shower",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "天気雨",
+          "example": "We had a sun shower this afternoon, and a rainbow appeared over the town.",
+          "exampleJa": "今日の午後は天気雨が降り、町の上に虹が出た。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:light-rain",
+      "headword": "light rain",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "小雨",
+          "example": "There was only light rain, so we kept playing tennis.",
+          "exampleJa": "小雨程度だったので、私たちはテニスを続けた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:chance-of-rain",
+      "headword": "chance of rain",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "降水確率、雨の可能性",
+          "example": "The forecast says there's a 70 percent chance of rain this afternoon.",
+          "exampleJa": "予報によると、今日の午後の降水確率は70％だ。"
+        }
+      ],
+      "note": "a 70 percent chance of rain のように数字と一緒に使うことが多い"
+    },
+    {
+      "id": "genre:high-pressure",
+      "headword": "high pressure",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "高気圧",
+          "example": "An area of high pressure will bring sunny weather through the weekend.",
+          "exampleJa": "高気圧の影響で、週末にかけて晴れの天気が続くでしょう。"
+        }
+      ],
+      "note": "an area of high pressure / a high-pressure system の形でよく使う"
+    },
+    {
+      "id": "genre:low-pressure",
+      "headword": "low pressure",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "低気圧",
+          "example": "An area of low pressure is moving in, so expect rain tonight.",
+          "exampleJa": "低気圧が近づいているので、今夜は雨になりそうだ。"
+        }
+      ],
+      "note": "an area of low pressure / a low-pressure system の形でよく使う"
+    },
+    {
+      "id": "genre:cold-front",
+      "headword": "cold front",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "寒冷前線",
+          "example": "A cold front will pass through tonight, bringing strong winds and rain.",
+          "exampleJa": "今夜は寒冷前線が通過し、強い風と雨をもたらすでしょう。"
+        }
+      ],
+      "note": "「温暖前線」は warm front"
+    },
+    {
+      "id": "genre:scorching",
+      "headword": "scorching",
+      "kind": "word",
+      "ipa": "/ˈskɔːrtʃɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "焼けつくように暑い",
+          "example": "It was a scorching day, so we spent the afternoon at the pool.",
+          "exampleJa": "焼けつくように暑い日だったので、午後はプールで過ごした。"
+        }
+      ],
+      "note": "scorching hot の形でもよく使う"
+    },
+    {
+      "id": "genre:first-snow",
+      "headword": "first snow",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "初雪",
+          "example": "The first snow of the year fell last night, and the whole town looked white.",
+          "exampleJa": "昨夜その年の初雪が降り、町じゅうが白く見えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:windstorm",
+      "headword": "windstorm",
+      "kind": "word",
+      "ipa": "/ˈwɪndstɔːrm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "暴風",
+          "example": "The windstorm knocked down several trees in our neighborhood.",
+          "exampleJa": "暴風で近所の木が何本も倒れた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:sandstorm",
+      "headword": "sandstorm",
+      "kind": "word",
+      "ipa": "/ˈsændstɔːrm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "砂嵐",
+          "example": "During our desert tour, a sandstorm suddenly hit and we had to wait on the bus.",
+          "exampleJa": "砂漠ツアーの途中で急に砂嵐が来て、私たちはバスの中で待たなければならなかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:uv-rays",
+      "headword": "UV rays",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "紫外線",
+          "example": "Wear sunscreen and a hat to protect your skin from UV rays.",
+          "exampleJa": "紫外線から肌を守るため、日焼け止めを塗って帽子をかぶりなさい。"
+        }
+      ],
+      "note": "UV は ultraviolet（紫外線の）の略。読みは /ˌjuː ˈviː/"
+    },
+    {
+      "id": "genre:monsoon",
+      "headword": "monsoon",
+      "kind": "word",
+      "ipa": "/mɑːnˈsuːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（南アジアなどの）雨季、雨季の大雨",
+          "example": "Many roads were flooded during the monsoon last summer.",
+          "exampleJa": "去年の夏の雨季には、多くの道路が冠水した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "季節風、モンスーン",
+          "example": "In summer, the monsoon brings wet air from the ocean to the land.",
+          "exampleJa": "夏には、季節風が海から陸へ湿った空気を運んでくる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:dew",
+      "headword": "dew",
+      "kind": "word",
+      "ipa": "/duː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "露",
+          "example": "In the early morning, the grass in the park was wet with dew.",
+          "exampleJa": "早朝、公園の草は露で濡れていた。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,769 @@
+{
+  "levelId": "genre",
+  "ring": 4,
+  "title": "料理・食べ物",
+  "words": [
+    {
+      "id": "genre:omelet",
+      "headword": "omelet",
+      "kind": "word",
+      "ipa": "/ˈɑːmlət/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "オムレツ",
+          "example": "My father makes a cheese omelet for breakfast every Sunday.",
+          "exampleJa": "父は毎週日曜日、朝食にチーズオムレツを作ってくれる。"
+        }
+      ],
+      "note": "イギリス英語では omelette と綴る"
+    },
+    {
+      "id": "genre:pancake",
+      "headword": "pancake",
+      "kind": "word",
+      "ipa": "/ˈpænkeɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パンケーキ、ホットケーキ",
+          "example": "We had pancakes with butter and maple syrup this morning.",
+          "exampleJa": "今朝はバターとメープルシロップをかけたパンケーキを食べた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:waffle",
+      "headword": "waffle",
+      "kind": "word",
+      "ipa": "/ˈwɑːfl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ワッフル",
+          "example": "This café serves warm waffles topped with fresh strawberries and cream.",
+          "exampleJa": "このカフェでは、新鮮なイチゴとクリームをのせた温かいワッフルが食べられる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:oatmeal",
+      "headword": "oatmeal",
+      "kind": "word",
+      "ipa": "/ˈoʊtmiːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "オートミール（オート麦のかゆ）",
+          "example": "I eat a bowl of oatmeal with banana slices before work.",
+          "exampleJa": "仕事の前に、バナナの薄切りを入れたオートミールを1杯食べる。"
+        }
+      ],
+      "note": "数えられない名詞"
+    },
+    {
+      "id": "genre:bagel",
+      "headword": "bagel",
+      "kind": "word",
+      "ipa": "/ˈbeɪɡl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ベーグル",
+          "example": "She ordered a toasted bagel with cream cheese and a coffee.",
+          "exampleJa": "彼女はクリームチーズを塗った焼きベーグルとコーヒーを注文した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:croissant",
+      "headword": "croissant",
+      "kind": "word",
+      "ipa": "/krəˈsɑːnt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "クロワッサン",
+          "example": "The croissants at this bakery are so buttery that they sell out early.",
+          "exampleJa": "このパン屋のクロワッサンはバターたっぷりで、早く売り切れてしまう。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:muffin",
+      "headword": "muffin",
+      "kind": "word",
+      "ipa": "/ˈmʌfɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "マフィン",
+          "example": "I grabbed a blueberry muffin at the station on my way to school.",
+          "exampleJa": "学校へ行く途中、駅でブルーベリーマフィンを買った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:doughnut",
+      "headword": "doughnut",
+      "kind": "word",
+      "ipa": "/ˈdoʊnʌt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ドーナツ",
+          "example": "He bought a box of doughnuts to share with his coworkers.",
+          "exampleJa": "彼は同僚と分けるためにドーナツを1箱買った。"
+        }
+      ],
+      "note": "アメリカ英語では donut とも綴る"
+    },
+    {
+      "id": "genre:sandwich",
+      "headword": "sandwich",
+      "kind": "word",
+      "ipa": "/ˈsænwɪtʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サンドイッチ",
+          "example": "I made a tuna sandwich and an apple for my lunch box.",
+          "exampleJa": "お弁当にツナサンドとリンゴを用意した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を（間に）挟む",
+          "example": "Our small house is sandwiched between two tall buildings.",
+          "exampleJa": "うちの小さな家は2つの高い建物に挟まれている。"
+        }
+      ],
+      "note": "動詞は be sandwiched between A and B（AとBに挟まれている）の形でよく使う"
+    },
+    {
+      "id": "genre:hamburger",
+      "headword": "hamburger",
+      "kind": "word",
+      "ipa": "/ˈhæmbɜːrɡər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ハンバーガー",
+          "example": "We stopped for hamburgers and milkshakes on the drive home.",
+          "exampleJa": "車で帰る途中、ハンバーガーとミルクシェイクを食べに寄った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "牛ひき肉",
+          "example": "Brown the hamburger in a pan before adding the tomato sauce.",
+          "exampleJa": "トマトソースを加える前に、牛ひき肉をフライパンで炒めて色をつけて。"
+        }
+      ],
+      "note": "牛ひき肉の意味はアメリカ英語。日本の「ハンバーグ」は hamburger steak などと言う"
+    },
+    {
+      "id": "genre:hot-dog",
+      "headword": "hot dog",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ホットドッグ",
+          "example": "We bought hot dogs and soda at the baseball game.",
+          "exampleJa": "野球の試合で、ホットドッグと炭酸飲料を買った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:french-fries",
+      "headword": "french fries",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "フライドポテト",
+          "example": "Would you like french fries or a salad with your burger?",
+          "exampleJa": "バーガーにはフライドポテトとサラダのどちらをお付けしますか。"
+        }
+      ],
+      "note": "通例複数形。「フライドポテト」は和製英語。イギリス英語では chips"
+    },
+    {
+      "id": "genre:fried-chicken",
+      "headword": "fried chicken",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "フライドチキン、鶏のから揚げ",
+          "example": "We ordered a big box of fried chicken for the party.",
+          "exampleJa": "パーティー用に、フライドチキンを大きな箱で注文した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:steak",
+      "headword": "steak",
+      "kind": "word",
+      "ipa": "/steɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ステーキ",
+          "example": "How would you like your steak cooked, medium or well-done?",
+          "exampleJa": "ステーキの焼き加減は、ミディアムとウェルダンのどちらにしますか。"
+        }
+      ],
+      "note": "焼き加減は rare / medium / well-done などで答える"
+    },
+    {
+      "id": "genre:bacon",
+      "headword": "bacon",
+      "kind": "word",
+      "ipa": "/ˈbeɪkən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ベーコン",
+          "example": "The smell of bacon and eggs woke me up this morning.",
+          "exampleJa": "今朝はベーコンエッグのにおいで目が覚めた。"
+        }
+      ],
+      "note": "数えられない名詞。1枚は a slice of bacon"
+    },
+    {
+      "id": "genre:ham",
+      "headword": "ham",
+      "kind": "word",
+      "ipa": "/hæm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ハム",
+          "example": "I made a ham and cheese sandwich for lunch.",
+          "exampleJa": "昼食にハムとチーズのサンドイッチを作った。"
+        }
+      ],
+      "note": "数えられない名詞"
+    },
+    {
+      "id": "genre:sausage",
+      "headword": "sausage",
+      "kind": "word",
+      "ipa": "/ˈsɔːsɪdʒ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ソーセージ",
+          "example": "We grilled sausages and corn at the campsite last night.",
+          "exampleJa": "昨夜、キャンプ場でソーセージとトウモロコシを焼いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:meatball",
+      "headword": "meatball",
+      "kind": "word",
+      "ipa": "/ˈmiːtbɔːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ミートボール、肉団子",
+          "example": "My kids love spaghetti with meatballs in tomato sauce.",
+          "exampleJa": "うちの子どもたちは、トマトソースのミートボールスパゲッティが大好きだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:noodle",
+      "headword": "noodle",
+      "kind": "word",
+      "ipa": "/ˈnuːdl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "麺",
+          "example": "I usually have a bowl of hot noodles on cold winter days.",
+          "exampleJa": "寒い冬の日は、たいてい温かい麺を1杯食べる。"
+        }
+      ],
+      "note": "通例複数形 noodles で使う"
+    },
+    {
+      "id": "genre:spaghetti",
+      "headword": "spaghetti",
+      "kind": "word",
+      "ipa": "/spəˈɡeti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スパゲッティ",
+          "example": "She cooked spaghetti with garlic, olive oil, and a little chili.",
+          "exampleJa": "彼女はニンニクとオリーブオイル、少しの唐辛子でスパゲッティを作った。"
+        }
+      ],
+      "note": "数えられない名詞"
+    },
+    {
+      "id": "genre:pasta",
+      "headword": "pasta",
+      "kind": "word",
+      "ipa": "/ˈpɑːstə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パスタ",
+          "example": "Boil the pasta in salted water for about ten minutes.",
+          "exampleJa": "パスタを塩を入れたお湯で10分ほどゆでてください。"
+        }
+      ],
+      "note": "数えられない名詞"
+    },
+    {
+      "id": "genre:lasagna",
+      "headword": "lasagna",
+      "kind": "word",
+      "ipa": "/ləˈzɑːnjə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ラザニア",
+          "example": "My grandmother bakes a big pan of lasagna for family gatherings.",
+          "exampleJa": "祖母は家族が集まるときに、大きな型でラザニアを焼いてくれる。"
+        }
+      ],
+      "note": "lasagne とも綴る"
+    },
+    {
+      "id": "genre:pizza",
+      "headword": "pizza",
+      "kind": "word",
+      "ipa": "/ˈpiːtsə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ピザ",
+          "example": "Let's order a large pizza and watch a movie tonight.",
+          "exampleJa": "今夜はLサイズのピザを頼んで映画を見よう。"
+        }
+      ],
+      "note": "1切れは a slice of pizza"
+    },
+    {
+      "id": "genre:curry-and-rice",
+      "headword": "curry and rice",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "カレーライス",
+          "example": "Curry and rice is one of the most popular home dishes in Japan.",
+          "exampleJa": "カレーライスは日本で最も人気のある家庭料理の一つだ。"
+        }
+      ],
+      "note": "英語では単に curry と言うのが普通"
+    },
+    {
+      "id": "genre:fried-rice",
+      "headword": "fried rice",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "チャーハン、焼き飯",
+          "example": "I made fried rice with leftover rice, eggs, and green onions.",
+          "exampleJa": "残りご飯と卵とネギでチャーハンを作った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:rice-ball",
+      "headword": "rice ball",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "おにぎり",
+          "example": "I picked up two rice balls at the convenience store for lunch.",
+          "exampleJa": "昼食用に、コンビニでおにぎりを2個買った。"
+        }
+      ],
+      "note": "onigiri と言っても通じることが増えている"
+    },
+    {
+      "id": "genre:sushi",
+      "headword": "sushi",
+      "kind": "word",
+      "ipa": "/ˈsuːʃi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "寿司",
+          "example": "My friend from abroad tried sushi for the first time and loved it.",
+          "exampleJa": "海外から来た友人は初めて寿司を食べて、とても気に入った。"
+        }
+      ],
+      "note": "数えられない名詞"
+    },
+    {
+      "id": "genre:tempura",
+      "headword": "tempura",
+      "kind": "word",
+      "ipa": "/temˈpʊrə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "天ぷら",
+          "example": "The shrimp tempura at this restaurant is light and crispy.",
+          "exampleJa": "この店のエビの天ぷらは軽くてサクサクしている。"
+        }
+      ],
+      "note": "数えられない名詞"
+    },
+    {
+      "id": "genre:ramen",
+      "headword": "ramen",
+      "kind": "word",
+      "ipa": "/ˈrɑːmən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ラーメン",
+          "example": "There is always a long line outside the ramen shop near the station.",
+          "exampleJa": "駅の近くのラーメン屋の前にはいつも長い行列ができている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:dumpling",
+      "headword": "dumpling",
+      "kind": "word",
+      "ipa": "/ˈdʌmplɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "餃子など、皮で具を包んだ料理",
+          "example": "We made pork dumplings together and steamed them for dinner.",
+          "exampleJa": "夕食に、みんなで豚肉の餃子を作って蒸した。"
+        }
+      ],
+      "note": "焼き餃子は pot sticker とも言う。煮込み料理に入れる小麦粉の団子も指す"
+    },
+    {
+      "id": "genre:spring-roll",
+      "headword": "spring roll",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "春巻き",
+          "example": "The spring rolls were crispy outside and filled with vegetables and shrimp.",
+          "exampleJa": "春巻きは外がパリッとしていて、中に野菜とエビが入っていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:salad",
+      "headword": "salad",
+      "kind": "word",
+      "ipa": "/ˈsæləd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サラダ",
+          "example": "I'll have a green salad with the dressing on the side.",
+          "exampleJa": "ドレッシングを別添えにしたグリーンサラダをお願いします。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:sashimi",
+      "headword": "sashimi",
+      "kind": "word",
+      "ipa": "/sɑːˈʃiːmi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "刺身",
+          "example": "The chef sliced fresh tuna and salmon for the sashimi.",
+          "exampleJa": "料理人は刺身用に新鮮なマグロとサーモンを切った。"
+        }
+      ],
+      "note": "数えられない名詞"
+    },
+    {
+      "id": "genre:tofu",
+      "headword": "tofu",
+      "kind": "word",
+      "ipa": "/ˈtoʊfuː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "豆腐",
+          "example": "She stir-fried tofu with ground pork and a spicy sauce.",
+          "exampleJa": "彼女は豆腐を豚ひき肉と辛いソースで炒めた。"
+        }
+      ],
+      "note": "数えられない名詞。1丁は a block of tofu"
+    },
+    {
+      "id": "genre:natto",
+      "headword": "natto",
+      "kind": "word",
+      "ipa": "/ˈnɑːtoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "納豆",
+          "example": "Many visitors find the smell and sticky texture of natto hard to enjoy.",
+          "exampleJa": "多くの旅行者は、納豆のにおいとねばねばした食感が苦手だと感じる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:pork-cutlet",
+      "headword": "pork cutlet",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "豚カツ",
+          "example": "I had a pork cutlet with shredded cabbage and rice at lunch.",
+          "exampleJa": "昼食に、千切りキャベツとご飯付きの豚カツを食べた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:grilled-fish",
+      "headword": "grilled fish",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "焼き魚",
+          "example": "A traditional Japanese breakfast often includes grilled fish, rice, and soup.",
+          "exampleJa": "伝統的な和朝食には、焼き魚、ご飯、汁物がよく含まれる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:beef-bowl",
+      "headword": "beef bowl",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "牛丼",
+          "example": "The beef bowl shop near my office is cheap, fast, and open all night.",
+          "exampleJa": "会社の近くの牛丼屋は、安くて早くて一晩中開いている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hot-pot",
+      "headword": "hot pot",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "鍋料理",
+          "example": "In winter, our family sits around the table and shares a hot pot.",
+          "exampleJa": "冬になると、家族で食卓を囲んで鍋をつつく。"
+        }
+      ],
+      "note": "hotpot と1語で書くこともある"
+    },
+    {
+      "id": "genre:miso-soup",
+      "headword": "miso soup",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "みそ汁",
+          "example": "My mother makes miso soup with tofu and seaweed every morning.",
+          "exampleJa": "母は毎朝、豆腐とわかめのみそ汁を作る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:pickles",
+      "headword": "pickles",
+      "kind": "word",
+      "ipa": "/ˈpɪklz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ピクルス、漬物",
+          "example": "Japanese meals are often served with a small dish of pickles.",
+          "exampleJa": "和食にはよく、小皿に入った漬物が添えられる。"
+        }
+      ],
+      "note": "単数形 pickle はキュウリのピクルス1本などを指す"
+    },
+    {
+      "id": "genre:porridge",
+      "headword": "porridge",
+      "kind": "word",
+      "ipa": "/ˈpɔːrɪdʒ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "おかゆ、ポリッジ",
+          "example": "When I had a cold, my mother made me rice porridge.",
+          "exampleJa": "私が風邪をひいたとき、母はおかゆを作ってくれた。"
+        }
+      ],
+      "note": "数えられない名詞。英米では主にオートミールのかゆを指し、米のかゆは rice porridge と言う"
+    },
+    {
+      "id": "genre:risotto",
+      "headword": "risotto",
+      "kind": "word",
+      "ipa": "/rɪˈsɔːtoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "リゾット",
+          "example": "The mushroom risotto at that restaurant was creamy and full of flavor.",
+          "exampleJa": "あのレストランのキノコのリゾットは、クリーミーで風味豊かだった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:taco",
+      "headword": "taco",
+      "kind": "word",
+      "ipa": "/ˈtɑːkoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "タコス",
+          "example": "We ate fish tacos from a food truck near the beach.",
+          "exampleJa": "ビーチの近くのキッチンカーで、魚のタコスを食べた。"
+        }
+      ],
+      "note": "日本語の「タコス」は複数形 tacos から"
+    },
+    {
+      "id": "genre:burrito",
+      "headword": "burrito",
+      "kind": "word",
+      "ipa": "/bəˈriːtoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ブリトー",
+          "example": "He ordered a big burrito filled with beans, rice, and grilled chicken.",
+          "exampleJa": "彼は豆とご飯と焼いた鶏肉が入った大きなブリトーを注文した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:nacho",
+      "headword": "nacho",
+      "kind": "word",
+      "ipa": "/ˈnɑːtʃoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ナチョス",
+          "example": "We shared a plate of nachos with melted cheese while watching the game.",
+          "exampleJa": "試合を見ながら、溶けたチーズをかけたナチョスを1皿分け合った。"
+        }
+      ],
+      "note": "通例複数形 nachos で使う"
+    },
+    {
+      "id": "genre:quesadilla",
+      "headword": "quesadilla",
+      "kind": "word",
+      "ipa": "/ˌkeɪsəˈdiːə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ケサディーヤ（チーズ入りの焼きトルティーヤ）",
+          "example": "I made a quick quesadilla with tortillas, cheese, and leftover chicken.",
+          "exampleJa": "トルティーヤとチーズと残りの鶏肉で、手早くケサディーヤを作った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:kebab",
+      "headword": "kebab",
+      "kind": "word",
+      "ipa": "/kəˈbɑːb/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ケバブ（肉の串焼きなど）",
+          "example": "We bought lamb kebabs from a street stall during our trip.",
+          "exampleJa": "旅行中、屋台でラム肉のケバブを買った。"
+        }
+      ],
+      "note": "アメリカ英語では kabob とも綴る"
+    },
+    {
+      "id": "genre:stir-fried-vegetables",
+      "headword": "stir-fried vegetables",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "野菜炒め",
+          "example": "For dinner, I made stir-fried vegetables with a little soy sauce.",
+          "exampleJa": "夕食に、しょうゆを少し使って野菜炒めを作った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:scrambled-eggs",
+      "headword": "scrambled eggs",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "スクランブルエッグ、いり卵",
+          "example": "I made scrambled eggs and toast for breakfast.",
+          "exampleJa": "朝食にスクランブルエッグとトーストを作った。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}

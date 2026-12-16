@@ -1,0 +1,805 @@
+{
+  "levelId": "genre",
+  "ring": 2,
+  "title": "果物・ナッツ",
+  "words": [
+    {
+      "id": "genre:strawberry",
+      "headword": "strawberry",
+      "kind": "word",
+      "ipa": "/ˈstrɔːberi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "イチゴ",
+          "example": "We picked fresh strawberries at a farm near the beach last spring.",
+          "exampleJa": "去年の春、海辺近くの農園で新鮮なイチゴを摘んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:grape",
+      "headword": "grape",
+      "kind": "word",
+      "ipa": "/ɡreɪp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ブドウ（の実）",
+          "example": "Could you wash this bunch of grapes before we eat them?",
+          "exampleJa": "食べる前に、このブドウを一房洗ってくれる？"
+        }
+      ],
+      "note": "1房は a bunch of grapes。1粒が a grape"
+    },
+    {
+      "id": "genre:peach",
+      "headword": "peach",
+      "kind": "word",
+      "ipa": "/piːtʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "モモ",
+          "example": "This peach is so ripe and juicy that the juice runs down my chin.",
+          "exampleJa": "このモモはとても熟していて果汁が多いので、汁があごまで垂れてくる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:pear",
+      "headword": "pear",
+      "kind": "word",
+      "ipa": "/per/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "洋ナシ、ナシ",
+          "example": "I sliced a pear and put it on top of my yogurt.",
+          "exampleJa": "洋ナシを薄切りにして、ヨーグルトの上にのせた。"
+        }
+      ],
+      "note": "pair（組）と同じ発音。日本のナシは Asian pear とも言う"
+    },
+    {
+      "id": "genre:cherry",
+      "headword": "cherry",
+      "kind": "word",
+      "ipa": "/ˈtʃeri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サクランボ",
+          "example": "She put a red cherry on top of each cupcake.",
+          "exampleJa": "彼女はカップケーキの一つ一つに赤いサクランボをのせた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "桜（の木）",
+          "example": "The cherry trees along the river bloom in early April.",
+          "exampleJa": "川沿いの桜は4月の初めに咲く。"
+        }
+      ],
+      "note": "桜の花は cherry blossoms"
+    },
+    {
+      "id": "genre:melon",
+      "headword": "melon",
+      "kind": "word",
+      "ipa": "/ˈmelən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "メロン",
+          "example": "My grandmother cut a big melon into slices for dessert.",
+          "exampleJa": "祖母がデザートに大きなメロンを切り分けてくれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:watermelon",
+      "headword": "watermelon",
+      "kind": "word",
+      "ipa": "/ˈwɔːtərmelən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スイカ",
+          "example": "On hot summer days, we love eating cold watermelon on the porch.",
+          "exampleJa": "暑い夏の日は、家の前のポーチで冷えたスイカを食べるのが大好きだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:pineapple",
+      "headword": "pineapple",
+      "kind": "word",
+      "ipa": "/ˈpaɪnæpl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パイナップル",
+          "example": "Would you like some pineapple on your pizza?",
+          "exampleJa": "ピザにパイナップルをのせますか？"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:mango",
+      "headword": "mango",
+      "kind": "word",
+      "ipa": "/ˈmæŋɡoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "マンゴー",
+          "example": "The mangoes at the night market were sweet and very cheap.",
+          "exampleJa": "夜市のマンゴーは甘くて、とても安かった。"
+        }
+      ],
+      "note": "複数形は mangoes / mangos"
+    },
+    {
+      "id": "genre:kiwi",
+      "headword": "kiwi",
+      "kind": "word",
+      "ipa": "/ˈkiːwi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "キウイ（フルーツ）",
+          "example": "Cut the kiwi in half and scoop out the inside with a spoon.",
+          "exampleJa": "キウイを半分に切って、中身をスプーンですくってください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "キーウィ（ニュージーランドの鳥）",
+          "example": "The kiwi is a bird from New Zealand that cannot fly.",
+          "exampleJa": "キーウィはニュージーランドにすむ飛べない鳥だ。"
+        }
+      ],
+      "note": "果物は kiwi fruit とも言う"
+    },
+    {
+      "id": "genre:persimmon",
+      "headword": "persimmon",
+      "kind": "word",
+      "ipa": "/pərˈsɪmən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "柿",
+          "example": "My neighbor gave us a bag of persimmons from her garden.",
+          "exampleJa": "近所の人が庭で採れた柿を一袋くれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:grapefruit",
+      "headword": "grapefruit",
+      "kind": "word",
+      "ipa": "/ˈɡreɪpfruːt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "グレープフルーツ",
+          "example": "He eats half a grapefruit with breakfast every morning.",
+          "exampleJa": "彼は毎朝、朝食にグレープフルーツを半分食べる。"
+        }
+      ],
+      "note": "複数形は grapefruit のままのことも多い"
+    },
+    {
+      "id": "genre:tangerine",
+      "headword": "tangerine",
+      "kind": "word",
+      "ipa": "/ˌtændʒəˈriːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（皮のむきやすい）ミカン類",
+          "example": "Tangerines are easy to peel, so they make a good snack.",
+          "exampleJa": "ミカンは皮がむきやすいので、ちょうどいいおやつになる。"
+        }
+      ],
+      "note": "日本のミカンに近い。mandarin とも言う"
+    },
+    {
+      "id": "genre:mandarin-orange",
+      "headword": "mandarin orange",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ミカン、マンダリン（オレンジ）",
+          "example": "We sat at the table eating mandarin oranges and watching TV.",
+          "exampleJa": "私たちはテーブルに座って、ミカンを食べながらテレビを見た。"
+        }
+      ],
+      "note": "単に mandarin とも言う"
+    },
+    {
+      "id": "genre:plum",
+      "headword": "plum",
+      "kind": "word",
+      "ipa": "/plʌm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スモモ、プラム",
+          "example": "These plums are a little sour, but they taste great in jam.",
+          "exampleJa": "このスモモは少し酸っぱいが、ジャムにするととてもおいしい。"
+        }
+      ],
+      "note": "日本の梅は Japanese plum / ume と呼ばれることが多い"
+    },
+    {
+      "id": "genre:apricot",
+      "headword": "apricot",
+      "kind": "word",
+      "ipa": "/ˈæprɪkɑːt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "アンズ、アプリコット",
+          "example": "She bought a jar of apricot jam at the local market.",
+          "exampleJa": "彼女は地元の市場でアンズのジャムを一瓶買った。"
+        }
+      ],
+      "note": "/ˈeɪprɪkɑːt/ とも発音する"
+    },
+    {
+      "id": "genre:blueberry",
+      "headword": "blueberry",
+      "kind": "word",
+      "ipa": "/ˈbluːberi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ブルーベリー",
+          "example": "I make blueberry pancakes for my kids on Sunday mornings.",
+          "exampleJa": "日曜の朝は子どもたちにブルーベリーのパンケーキを作る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:raspberry",
+      "headword": "raspberry",
+      "kind": "word",
+      "ipa": "/ˈræzberi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ラズベリー、キイチゴ",
+          "example": "The cake was decorated with fresh raspberries and cream.",
+          "exampleJa": "ケーキは新鮮なラズベリーとクリームで飾られていた。"
+        }
+      ],
+      "note": "p は発音しない"
+    },
+    {
+      "id": "genre:blackberry",
+      "headword": "blackberry",
+      "kind": "word",
+      "ipa": "/ˈblækberi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ブラックベリー",
+          "example": "We found wild blackberries growing along the path in the woods.",
+          "exampleJa": "森の小道沿いに野生のブラックベリーが生えているのを見つけた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cranberry",
+      "headword": "cranberry",
+      "kind": "word",
+      "ipa": "/ˈkrænberi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "クランベリー",
+          "example": "Would you like cranberry juice or orange juice with your meal?",
+          "exampleJa": "お食事にはクランベリージュースとオレンジジュース、どちらになさいますか？"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:fig",
+      "headword": "fig",
+      "kind": "word",
+      "ipa": "/fɪɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "イチジク",
+          "example": "I tried dried figs for the first time, and they were really sweet.",
+          "exampleJa": "初めて干しイチジクを食べたが、とても甘かった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:papaya",
+      "headword": "papaya",
+      "kind": "word",
+      "ipa": "/pəˈpaɪə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パパイヤ",
+          "example": "Our hotel served fresh papaya and mango at breakfast every day.",
+          "exampleJa": "ホテルでは毎日、朝食に新鮮なパパイヤとマンゴーが出た。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:coconut",
+      "headword": "coconut",
+      "kind": "word",
+      "ipa": "/ˈkoʊkənʌt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ココナッツ、ヤシの実",
+          "example": "On the beach, we drank coconut water straight from the shell.",
+          "exampleJa": "浜辺で、殻から直接ココナッツウォーターを飲んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:avocado",
+      "headword": "avocado",
+      "kind": "word",
+      "ipa": "/ˌævəˈkɑːdoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "アボカド",
+          "example": "This avocado is still hard, so let's wait a few days.",
+          "exampleJa": "このアボカドはまだ硬いから、数日待とう。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:pomegranate",
+      "headword": "pomegranate",
+      "kind": "word",
+      "ipa": "/ˈpɑːmɪɡrænɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ザクロ",
+          "example": "Getting the seeds out of a pomegranate can be a bit messy.",
+          "exampleJa": "ザクロから種を取り出すのは、少し手が汚れることがある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:lychee",
+      "headword": "lychee",
+      "kind": "word",
+      "ipa": "/ˈliːtʃiː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ライチ",
+          "example": "She peeled a lychee and popped the white fruit into her mouth.",
+          "exampleJa": "彼女はライチの皮をむいて、白い実を口に放り込んだ。"
+        }
+      ],
+      "note": "/ˈlaɪtʃiː/ とも発音する。litchi ともつづる"
+    },
+    {
+      "id": "genre:date",
+      "headword": "date",
+      "kind": "word",
+      "ipa": "/deɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ナツメヤシの実、デーツ",
+          "example": "Dates are very sweet, so I use them instead of sugar in snacks.",
+          "exampleJa": "デーツはとても甘いので、おやつに砂糖の代わりに使う。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "日付",
+          "example": "Please write today's date at the top of the form.",
+          "exampleJa": "用紙の一番上に今日の日付を書いてください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "デート",
+          "example": "They went to a movie on their first date.",
+          "exampleJa": "二人は初デートで映画を見に行った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:raisin",
+      "headword": "raisin",
+      "kind": "word",
+      "ipa": "/ˈreɪzn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "レーズン、干しブドウ",
+          "example": "My mom always puts raisins in her homemade bread.",
+          "exampleJa": "母はいつも手作りのパンにレーズンを入れる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:lime",
+      "headword": "lime",
+      "kind": "word",
+      "ipa": "/laɪm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ライム",
+          "example": "Squeeze a little lime over the fish before you eat it.",
+          "exampleJa": "食べる前に、魚にライムを少し搾ってください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:nectarine",
+      "headword": "nectarine",
+      "kind": "word",
+      "ipa": "/ˌnektəˈriːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ネクタリン",
+          "example": "A nectarine looks like a peach, but its skin is smooth.",
+          "exampleJa": "ネクタリンはモモに似ているが、皮がつるつるしている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:dragon-fruit",
+      "headword": "dragon fruit",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ドラゴンフルーツ",
+          "example": "Have you ever tried dragon fruit? It's pink outside and white inside.",
+          "exampleJa": "ドラゴンフルーツを食べたことある？外はピンクで中は白いんだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:passion-fruit",
+      "headword": "passion fruit",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "パッションフルーツ",
+          "example": "I added passion fruit to my yogurt to give it a sour taste.",
+          "exampleJa": "酸味を足すために、ヨーグルトにパッションフルーツを加えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:guava",
+      "headword": "guava",
+      "kind": "word",
+      "ipa": "/ˈɡwɑːvə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "グアバ",
+          "example": "We bought guava juice at a small shop near the hotel.",
+          "exampleJa": "ホテル近くの小さな店でグアバジュースを買った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:citrus",
+      "headword": "citrus",
+      "kind": "word",
+      "ipa": "/ˈsɪtrəs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "柑橘類",
+          "example": "Oranges, lemons, and other citrus fruits are full of vitamin C.",
+          "exampleJa": "オレンジやレモンなどの柑橘類はビタミンCが豊富だ。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "柑橘類の",
+          "example": "This tea has a fresh citrus scent that wakes me up.",
+          "exampleJa": "この紅茶は柑橘系のさわやかな香りがして、目が覚める。"
+        }
+      ],
+      "note": "citrus fruit(s) の形でもよく使う"
+    },
+    {
+      "id": "genre:yuzu",
+      "headword": "yuzu",
+      "kind": "word",
+      "ipa": "/ˈjuːzuː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ゆず",
+          "example": "The restaurant served a light yuzu sauce with the grilled fish.",
+          "exampleJa": "その店は焼き魚に軽いゆずのソースを添えて出した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:chestnut",
+      "headword": "chestnut",
+      "kind": "word",
+      "ipa": "/ˈtʃesnʌt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "栗（の実）",
+          "example": "In autumn, you can smell roasted chestnuts on the street corners.",
+          "exampleJa": "秋には、街角で焼き栗のにおいがする。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "栗色の",
+          "example": "The little girl in the photo has long, wavy chestnut hair.",
+          "exampleJa": "写真の女の子は、長くてウェーブのかかった栗色の髪をしている。"
+        }
+      ],
+      "note": "t は発音しないことが多い"
+    },
+    {
+      "id": "genre:walnut",
+      "headword": "walnut",
+      "kind": "word",
+      "ipa": "/ˈwɔːlnʌt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "クルミ",
+          "example": "I added some chopped walnuts to the salad for extra crunch.",
+          "exampleJa": "歯ごたえを出すために、刻んだクルミをサラダに加えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:almond",
+      "headword": "almond",
+      "kind": "word",
+      "ipa": "/ˈɑːmənd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "アーモンド",
+          "example": "She keeps a small bag of almonds in her desk for a healthy snack.",
+          "exampleJa": "彼女は健康的なおやつとして、机にアーモンドの小袋を置いている。"
+        }
+      ],
+      "note": "/ˈæmənd/ /ˈɑːlmənd/ とも発音する"
+    },
+    {
+      "id": "genre:peanut",
+      "headword": "peanut",
+      "kind": "word",
+      "ipa": "/ˈpiːnʌt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ピーナッツ、落花生",
+          "example": "Excuse me, does this dish have any peanuts in it?",
+          "exampleJa": "すみません、この料理にピーナッツは入っていますか？"
+        }
+      ],
+      "note": "peanut butter（ピーナッツバター）、peanut allergy（ピーナッツアレルギー）"
+    },
+    {
+      "id": "genre:cashew",
+      "headword": "cashew",
+      "kind": "word",
+      "ipa": "/ˈkæʃuː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カシューナッツ",
+          "example": "The chicken was cooked with vegetables and roasted cashews.",
+          "exampleJa": "鶏肉は野菜と炒ったカシューナッツと一緒に調理されていた。"
+        }
+      ],
+      "note": "cashew nut とも言う"
+    },
+    {
+      "id": "genre:pistachio",
+      "headword": "pistachio",
+      "kind": "word",
+      "ipa": "/pɪˈstæʃioʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ピスタチオ",
+          "example": "Pistachio ice cream is my favorite flavor at this shop.",
+          "exampleJa": "この店ではピスタチオのアイスがいちばん好きな味だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hazelnut",
+      "headword": "hazelnut",
+      "kind": "word",
+      "ipa": "/ˈheɪzlnʌt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ヘーゼルナッツ",
+          "example": "I'd like a hazelnut latte with less sugar, please.",
+          "exampleJa": "砂糖少なめのヘーゼルナッツラテをお願いします。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:macadamia-nut",
+      "headword": "macadamia nut",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "マカダミアナッツ",
+          "example": "We bought chocolate-covered macadamia nuts as gifts for our friends.",
+          "exampleJa": "友達へのお土産に、チョコレートがけのマカダミアナッツを買った。"
+        }
+      ],
+      "note": "単に macadamia とも言う"
+    },
+    {
+      "id": "genre:pecan",
+      "headword": "pecan",
+      "kind": "word",
+      "ipa": "/pɪˈkɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ペカン（ピーカンナッツ）",
+          "example": "My aunt bakes a pecan pie every year for the holidays.",
+          "exampleJa": "おばは毎年、年末のホリデーシーズンにペカンパイを焼く。"
+        }
+      ],
+      "note": "/ˈpiːkæn/ とも発音する"
+    },
+    {
+      "id": "genre:acorn",
+      "headword": "acorn",
+      "kind": "word",
+      "ipa": "/ˈeɪkɔːrn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "どんぐり",
+          "example": "The children collected acorns in the park and brought them home.",
+          "exampleJa": "子どもたちは公園でどんぐりを拾って家に持ち帰った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:sesame",
+      "headword": "sesame",
+      "kind": "word",
+      "ipa": "/ˈsesəmi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ゴマ",
+          "example": "Sprinkle some sesame seeds on the rice before serving.",
+          "exampleJa": "出す前に、ご飯にゴマを少し振りかけてください。"
+        }
+      ],
+      "note": "sesame oil（ごま油）、sesame seeds（ゴマの粒）"
+    },
+    {
+      "id": "genre:sunflower-seeds",
+      "headword": "sunflower seeds",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ヒマワリの種",
+          "example": "He always snacks on sunflower seeds while watching baseball games.",
+          "exampleJa": "彼は野球の試合を見ながら、いつもヒマワリの種をつまむ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:pumpkin-seeds",
+      "headword": "pumpkin seeds",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "カボチャの種",
+          "example": "Roasted pumpkin seeds make a tasty and healthy snack.",
+          "exampleJa": "炒ったカボチャの種はおいしくて健康的なおやつになる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:dried-fruit",
+      "headword": "dried fruit",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ドライフルーツ、干した果物",
+          "example": "I always take nuts and dried fruit with me on long hikes.",
+          "exampleJa": "長いハイキングには、いつもナッツとドライフルーツを持っていく。"
+        }
+      ],
+      "note": "数えられない名詞として使うことが多い"
+    },
+    {
+      "id": "genre:peel",
+      "headword": "peel",
+      "kind": "word",
+      "ipa": "/piːl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜の皮をむく",
+          "example": "Could you peel the apples while I make the pie crust?",
+          "exampleJa": "パイ生地を作っている間に、リンゴの皮をむいてくれる？"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（果物・野菜の）皮",
+          "example": "Add a little lemon peel to the cake for a fresh flavor.",
+          "exampleJa": "さわやかな風味を出すために、ケーキにレモンの皮を少し加えて。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（皮・塗装などが）はがれる",
+          "example": "After a day at the beach, the skin on my nose started to peel.",
+          "exampleJa": "海で一日過ごした後、鼻の皮がむけ始めた。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}

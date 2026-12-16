@@ -1,0 +1,811 @@
+{
+  "levelId": "genre",
+  "ring": 13,
+  "title": "衣服・ファッション・アクセサリー",
+  "words": [
+    {
+      "id": "genre:t-shirt",
+      "headword": "t-shirt",
+      "kind": "word",
+      "ipa": "/ˈtiːʃɜːrt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "Tシャツ",
+          "example": "It was so hot that I changed into a T-shirt and shorts.",
+          "exampleJa": "とても暑かったので、Tシャツと短パンに着替えた。"
+        }
+      ],
+      "note": "文中では T-shirt と大文字で書くことが多い"
+    },
+    {
+      "id": "genre:sweater",
+      "headword": "sweater",
+      "kind": "word",
+      "ipa": "/ˈswetər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "セーター",
+          "example": "My grandmother knitted this wool sweater for me last winter.",
+          "exampleJa": "祖母が去年の冬、このウールのセーターを編んでくれた。"
+        }
+      ],
+      "note": "イギリス英語では jumper とも言う"
+    },
+    {
+      "id": "genre:cardigan",
+      "headword": "cardigan",
+      "kind": "word",
+      "ipa": "/ˈkɑːrdɪɡən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カーディガン",
+          "example": "Bring a cardigan; the air conditioning makes the office really cold.",
+          "exampleJa": "カーディガンを持ってきてね。オフィスは冷房でかなり寒いから。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hoodie",
+      "headword": "hoodie",
+      "kind": "word",
+      "ipa": "/ˈhʊdi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パーカー（フード付きの上着）",
+          "example": "He wore a gray hoodie with the hood up in the rain.",
+          "exampleJa": "彼は雨の中、グレーのパーカーのフードをかぶっていた。"
+        }
+      ],
+      "note": "日本語の「パーカー」は英語では hoodie が普通。parka は防寒用の厚いコートを指す"
+    },
+    {
+      "id": "genre:sweatshirt",
+      "headword": "sweatshirt",
+      "kind": "word",
+      "ipa": "/ˈswetʃɜːrt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "トレーナー、スウェットシャツ",
+          "example": "I usually wear a sweatshirt and jeans on weekends.",
+          "exampleJa": "週末はたいていトレーナーとジーンズを着ている。"
+        }
+      ],
+      "note": "日本語の「トレーナー」は和製英語で、英語では sweatshirt"
+    },
+    {
+      "id": "genre:blouse",
+      "headword": "blouse",
+      "kind": "word",
+      "ipa": "/blaʊs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ブラウス",
+          "example": "She wore a white blouse and a navy skirt to the interview.",
+          "exampleJa": "彼女は面接に白いブラウスと紺のスカートを着ていった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:coat",
+      "headword": "coat",
+      "kind": "word",
+      "ipa": "/koʊt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コート、外套",
+          "example": "Take off your coat and hang it by the door.",
+          "exampleJa": "コートを脱いで、ドアのそばに掛けてください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（ペンキなどの）塗り、層",
+          "example": "The fence needs another coat of paint before winter.",
+          "exampleJa": "冬が来る前に、その柵はもう一度ペンキを塗る必要がある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:down-jacket",
+      "headword": "down jacket",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ダウンジャケット",
+          "example": "A warm down jacket is a must if you visit in January.",
+          "exampleJa": "1月に訪れるなら、暖かいダウンジャケットは必需品だ。"
+        }
+      ],
+      "note": "down は「（鳥の）綿毛、羽毛」の意味"
+    },
+    {
+      "id": "genre:dress",
+      "headword": "dress",
+      "kind": "word",
+      "ipa": "/dres/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ドレス、ワンピース",
+          "example": "She bought a long blue dress for her friend's wedding.",
+          "exampleJa": "彼女は友人の結婚式のために長い青のドレスを買った。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "服を着る、〜に服を着せる",
+          "example": "I need ten minutes to shower and get dressed.",
+          "exampleJa": "シャワーを浴びて服を着るのに10分かかる。"
+        }
+      ],
+      "note": "日本語の「ワンピース」は英語では dress。「服を着る」は get dressed の形でよく使う"
+    },
+    {
+      "id": "genre:skirt",
+      "headword": "skirt",
+      "kind": "word",
+      "ipa": "/skɜːrt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スカート",
+          "example": "Her school uniform has a pleated skirt and a dark jacket.",
+          "exampleJa": "彼女の学校の制服は、プリーツスカートと濃い色のジャケットだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:jeans",
+      "headword": "jeans",
+      "kind": "word",
+      "ipa": "/dʒiːnz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ジーンズ、ジーパン",
+          "example": "These jeans are a little tight around the waist.",
+          "exampleJa": "このジーンズはウエストが少しきつい。"
+        }
+      ],
+      "note": "常に複数形。数えるときは a pair of jeans"
+    },
+    {
+      "id": "genre:pants",
+      "headword": "pants",
+      "kind": "word",
+      "ipa": "/pænts/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ズボン、パンツ",
+          "example": "I spilled coffee on my pants right before the meeting.",
+          "exampleJa": "会議の直前にズボンにコーヒーをこぼしてしまった。"
+        }
+      ],
+      "note": "アメリカ英語で「ズボン」。イギリス英語では「下着のパンツ」を指すので注意。数えるときは a pair of pants"
+    },
+    {
+      "id": "genre:trousers",
+      "headword": "trousers",
+      "kind": "word",
+      "ipa": "/ˈtraʊzərz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ズボン、スラックス",
+          "example": "He ironed his trousers carefully before the job interview.",
+          "exampleJa": "彼は就職の面接の前に、ズボンに丁寧にアイロンをかけた。"
+        }
+      ],
+      "note": "主にイギリス英語。アメリカ英語では pants が普通"
+    },
+    {
+      "id": "genre:shorts",
+      "headword": "shorts",
+      "kind": "word",
+      "ipa": "/ʃɔːrts/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "半ズボン、短パン",
+          "example": "The kids ran to the beach in shorts and sandals.",
+          "exampleJa": "子どもたちは短パンとサンダルでビーチへ走っていった。"
+        }
+      ],
+      "note": "常に複数形。アメリカ英語では男性用の下着（boxer shorts など）を指すこともある"
+    },
+    {
+      "id": "genre:leggings",
+      "headword": "leggings",
+      "kind": "word",
+      "ipa": "/ˈleɡɪŋz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "レギンス、スパッツ",
+          "example": "She wears leggings and a long T-shirt to yoga class.",
+          "exampleJa": "彼女はヨガのクラスにレギンスと長めのTシャツを着ていく。"
+        }
+      ],
+      "note": "常に複数形"
+    },
+    {
+      "id": "genre:tights",
+      "headword": "tights",
+      "kind": "word",
+      "ipa": "/taɪts/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "タイツ",
+          "example": "It's cold today, so I'm wearing thick black tights under my skirt.",
+          "exampleJa": "今日は寒いので、スカートの下に厚手の黒いタイツをはいている。"
+        }
+      ],
+      "note": "常に複数形。アメリカ英語では薄手のものを pantyhose とも言う"
+    },
+    {
+      "id": "genre:socks",
+      "headword": "socks",
+      "kind": "word",
+      "ipa": "/sɑːks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "靴下、ソックス",
+          "example": "I can never find a matching pair of socks in the morning.",
+          "exampleJa": "朝になると、そろいの靴下がどうしても見つからない。"
+        }
+      ],
+      "note": "単数形は sock。数えるときは a pair of socks"
+    },
+    {
+      "id": "genre:stockings",
+      "headword": "stockings",
+      "kind": "word",
+      "ipa": "/ˈstɑːkɪŋz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ストッキング",
+          "example": "She got a run in her stockings on the way to work.",
+          "exampleJa": "彼女は通勤途中でストッキングが伝線してしまった。"
+        }
+      ],
+      "note": "単数形は stocking。「伝線」は run（イギリス英語では ladder）"
+    },
+    {
+      "id": "genre:pajamas",
+      "headword": "pajamas",
+      "kind": "word",
+      "ipa": "/pəˈdʒɑːməz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パジャマ",
+          "example": "On Sunday mornings, I stay in my pajamas until noon.",
+          "exampleJa": "日曜の朝は、昼までパジャマのままで過ごす。"
+        }
+      ],
+      "note": "常に複数形。イギリス英語のつづりは pyjamas。/pəˈdʒæməz/ とも発音する"
+    },
+    {
+      "id": "genre:underwear",
+      "headword": "underwear",
+      "kind": "word",
+      "ipa": "/ˈʌndərwer/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "下着、肌着",
+          "example": "Pack enough underwear and socks for a five-day trip.",
+          "exampleJa": "5日間の旅行に足りるだけの下着と靴下を詰めなさい。"
+        }
+      ],
+      "note": "数えられない名詞"
+    },
+    {
+      "id": "genre:bra",
+      "headword": "bra",
+      "kind": "word",
+      "ipa": "/brɑː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ブラジャー",
+          "example": "The store sells bras and other underwear on the second floor.",
+          "exampleJa": "その店では2階でブラジャーなどの下着を売っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:swimsuit",
+      "headword": "swimsuit",
+      "kind": "word",
+      "ipa": "/ˈswɪmsuːt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "水着",
+          "example": "Don't forget your swimsuit; the hotel has a big pool.",
+          "exampleJa": "水着を忘れないで。ホテルに大きなプールがあるから。"
+        }
+      ],
+      "note": "swimming suit, bathing suit とも言う。男性用の海水パンツは swim trunks"
+    },
+    {
+      "id": "genre:kimono",
+      "headword": "kimono",
+      "kind": "word",
+      "ipa": "/kɪˈmoʊnoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "着物",
+          "example": "My sister wore a kimono to her coming-of-age ceremony.",
+          "exampleJa": "姉は成人式に着物を着た。"
+        }
+      ],
+      "note": "/kəˈmoʊnə/ とも発音する"
+    },
+    {
+      "id": "genre:tuxedo",
+      "headword": "tuxedo",
+      "kind": "word",
+      "ipa": "/tʌkˈsiːdoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "タキシード",
+          "example": "The groom looked nervous in his black tuxedo.",
+          "exampleJa": "新郎は黒いタキシード姿で緊張しているように見えた。"
+        }
+      ],
+      "note": "くだけた言い方は tux。イギリス英語では dinner jacket とも言う"
+    },
+    {
+      "id": "genre:sneakers",
+      "headword": "sneakers",
+      "kind": "word",
+      "ipa": "/ˈsniːkərz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スニーカー、運動靴",
+          "example": "I always wear comfortable sneakers when I travel.",
+          "exampleJa": "旅行のときはいつも履きやすいスニーカーを履く。"
+        }
+      ],
+      "note": "単数形は sneaker。イギリス英語では trainers が普通"
+    },
+    {
+      "id": "genre:boots",
+      "headword": "boots",
+      "kind": "word",
+      "ipa": "/buːts/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ブーツ、長靴",
+          "example": "You'll need waterproof boots if you go hiking after the rain.",
+          "exampleJa": "雨のあとにハイキングに行くなら、防水のブーツが必要だ。"
+        }
+      ],
+      "note": "単数形は boot。boot はイギリス英語で「車のトランク」の意味もある"
+    },
+    {
+      "id": "genre:sandals",
+      "headword": "sandals",
+      "kind": "word",
+      "ipa": "/ˈsændlz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サンダル",
+          "example": "My feet got sunburned because I wore sandals all day.",
+          "exampleJa": "一日中サンダルをはいていたので、足が日焼けした。"
+        }
+      ],
+      "note": "単数形は sandal"
+    },
+    {
+      "id": "genre:slippers",
+      "headword": "slippers",
+      "kind": "word",
+      "ipa": "/ˈslɪpərz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "室内履き、スリッパ",
+          "example": "Please take off your shoes and put on these slippers.",
+          "exampleJa": "靴を脱いで、このスリッパを履いてください。"
+        }
+      ],
+      "note": "単数形は slipper。かかとを覆う室内履きも含む"
+    },
+    {
+      "id": "genre:high-heels",
+      "headword": "high heels",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ハイヒール",
+          "example": "My feet were sore after walking around all night in high heels.",
+          "exampleJa": "ハイヒールで一晩中歩き回ったので、足が痛くなった。"
+        }
+      ],
+      "note": "単に heels とも言う"
+    },
+    {
+      "id": "genre:flip-flops",
+      "headword": "flip-flops",
+      "kind": "word",
+      "ipa": "/ˈflɪpflɑːps/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ビーチサンダル、ゴム草履",
+          "example": "I left my flip-flops by the pool and someone took them.",
+          "exampleJa": "プールのそばにビーチサンダルを置いておいたら、誰かに持っていかれた。"
+        }
+      ],
+      "note": "単数形は flip-flop。イギリス英語・オーストラリア英語では thongs とも言う"
+    },
+    {
+      "id": "genre:loafers",
+      "headword": "loafers",
+      "kind": "word",
+      "ipa": "/ˈloʊfərz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ローファー（ひものない革靴）",
+          "example": "He wears brown loafers with jeans on casual Fridays.",
+          "exampleJa": "カジュアルな金曜日には、彼はジーンズに茶色のローファーを合わせる。"
+        }
+      ],
+      "note": "単数形は loafer"
+    },
+    {
+      "id": "genre:cap",
+      "headword": "cap",
+      "kind": "word",
+      "ipa": "/kæp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（野球帽などの）帽子、キャップ",
+          "example": "He wore a baseball cap to keep the sun out of his eyes.",
+          "exampleJa": "彼は日差しをさえぎるために野球帽をかぶっていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（びんなどの）ふた、キャップ",
+          "example": "Put the cap back on the bottle so it doesn't spill.",
+          "exampleJa": "こぼれないように、びんのキャップを閉めておいて。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hat",
+      "headword": "hat",
+      "kind": "word",
+      "ipa": "/hæt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（縁のある）帽子",
+          "example": "Wear a hat at the beach to protect your face from the sun.",
+          "exampleJa": "日差しから顔を守るため、ビーチでは帽子をかぶりなさい。"
+        }
+      ],
+      "note": "縁（brim）が一周ある帽子が典型だが、帽子全般にも使う"
+    },
+    {
+      "id": "genre:beanie",
+      "headword": "beanie",
+      "kind": "word",
+      "ipa": "/ˈbiːni/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ニット帽",
+          "example": "She pulled her wool beanie down over her ears in the snow.",
+          "exampleJa": "彼女は雪の中、ウールのニット帽を耳まで引き下げた。"
+        }
+      ],
+      "note": "イギリス英語では woolly hat とも言う"
+    },
+    {
+      "id": "genre:scarf",
+      "headword": "scarf",
+      "kind": "word",
+      "ipa": "/skɑːrf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "マフラー、スカーフ",
+          "example": "Wrap a scarf around your neck; it's freezing outside.",
+          "exampleJa": "首にマフラーを巻きなさい。外はすごく寒いよ。"
+        }
+      ],
+      "note": "複数形は scarves または scarfs。首に巻く防寒用のものも、薄手のスカーフも指す"
+    },
+    {
+      "id": "genre:muffler",
+      "headword": "muffler",
+      "kind": "word",
+      "ipa": "/ˈmʌflər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "マフラー、えり巻き",
+          "example": "He wrapped a thick muffler around his neck before going out.",
+          "exampleJa": "彼は出かける前に、厚いマフラーを首に巻いた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（車の）消音器、マフラー",
+          "example": "My old car is really loud because the muffler is broken.",
+          "exampleJa": "マフラーが壊れているので、私の古い車はとてもうるさい。"
+        }
+      ],
+      "note": "防寒用の「マフラー」はやや古い言い方で、ふつうは scarf と言う。アメリカ英語では車の消音器の意味でよく使う"
+    },
+    {
+      "id": "genre:gloves",
+      "headword": "gloves",
+      "kind": "word",
+      "ipa": "/ɡlʌvz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "手袋",
+          "example": "I lost one of my leather gloves on the train.",
+          "exampleJa": "電車で革の手袋を片方なくしてしまった。"
+        }
+      ],
+      "note": "単数形は glove。指が5本に分かれた手袋。数えるときは a pair of gloves"
+    },
+    {
+      "id": "genre:mittens",
+      "headword": "mittens",
+      "kind": "word",
+      "ipa": "/ˈmɪtnz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ミトン（親指だけ分かれた手袋）",
+          "example": "Children usually wear mittens when they play in the snow.",
+          "exampleJa": "子どもたちは雪遊びのとき、たいていミトンをはめている。"
+        }
+      ],
+      "note": "単数形は mitten。台所の「鍋つかみ」は oven mitt"
+    },
+    {
+      "id": "genre:belt",
+      "headword": "belt",
+      "kind": "word",
+      "ipa": "/belt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ベルト",
+          "example": "These pants are a bit loose, so I need a belt.",
+          "exampleJa": "このズボンは少しゆるいので、ベルトが必要だ。"
+        }
+      ],
+      "note": "「シートベルト」は seat belt"
+    },
+    {
+      "id": "genre:suspenders",
+      "headword": "suspenders",
+      "kind": "word",
+      "ipa": "/səˈspendərz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サスペンダー、ズボンつり",
+          "example": "My grandfather always wore suspenders instead of a belt.",
+          "exampleJa": "祖父はいつもベルトではなくサスペンダーをしていた。"
+        }
+      ],
+      "note": "アメリカ英語。イギリス英語では braces と言い、suspenders は「靴下どめ」を指す"
+    },
+    {
+      "id": "genre:necklace",
+      "headword": "necklace",
+      "kind": "word",
+      "ipa": "/ˈnekləs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ネックレス、首飾り",
+          "example": "He gave his wife a silver necklace for their anniversary.",
+          "exampleJa": "彼は結婚記念日に妻へ銀のネックレスを贈った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:earring",
+      "headword": "earring",
+      "kind": "word",
+      "ipa": "/ˈɪrɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "イヤリング、ピアス",
+          "example": "She lost an earring somewhere between the station and the office.",
+          "exampleJa": "彼女は駅から会社までのどこかでイヤリングを片方なくした。"
+        }
+      ],
+      "note": "耳に穴をあけるタイプも含めて earring と言う。英語の pierce は「穴をあける」という動詞"
+    },
+    {
+      "id": "genre:bracelet",
+      "headword": "bracelet",
+      "kind": "word",
+      "ipa": "/ˈbreɪslət/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ブレスレット、腕輪",
+          "example": "She wore a thin gold bracelet on her left wrist.",
+          "exampleJa": "彼女は左の手首に細い金のブレスレットをしていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:ring",
+      "headword": "ring",
+      "kind": "word",
+      "ipa": "/rɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "指輪",
+          "example": "He took a ring out of his pocket and asked her to marry him.",
+          "exampleJa": "彼はポケットから指輪を取り出して、彼女に結婚を申し込んだ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（ベル・電話などが）鳴る",
+          "example": "My phone rang just as the movie was starting.",
+          "exampleJa": "映画が始まろうとしたちょうどそのとき、私の電話が鳴った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "輪、円",
+          "example": "We sat in a ring around the campfire and sang songs.",
+          "exampleJa": "私たちはキャンプファイヤーを囲んで輪になって座り、歌を歌った。"
+        }
+      ],
+      "note": "「鳴る」の意味の活用は ring - rang - rung。「婚約指輪」は engagement ring"
+    },
+    {
+      "id": "genre:brooch",
+      "headword": "brooch",
+      "kind": "word",
+      "ipa": "/broʊtʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ブローチ",
+          "example": "She pinned a small flower brooch to her jacket.",
+          "exampleJa": "彼女は上着に小さな花のブローチを留めた。"
+        }
+      ],
+      "note": "つづりに注意。/bruːtʃ/ とも発音する"
+    },
+    {
+      "id": "genre:watch",
+      "headword": "watch",
+      "kind": "word",
+      "ipa": "/wɑːtʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "腕時計",
+          "example": "My watch is five minutes fast, so I'm never late.",
+          "exampleJa": "私の腕時計は5分進んでいるので、遅刻することはない。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜をじっと見る、見守る",
+          "example": "We watched the sunset from the hotel balcony.",
+          "exampleJa": "私たちはホテルのバルコニーから夕日を眺めた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜に気をつける",
+          "example": "Watch your step; the floor is wet near the entrance.",
+          "exampleJa": "足元に気をつけて。入口の近くは床がぬれているよ。"
+        }
+      ],
+      "note": "壁や机に置く時計は clock"
+    },
+    {
+      "id": "genre:sunglasses",
+      "headword": "sunglasses",
+      "kind": "word",
+      "ipa": "/ˈsʌnɡlæsɪz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サングラス",
+          "example": "I always keep a pair of sunglasses in the car.",
+          "exampleJa": "車にはいつもサングラスを1つ置いている。"
+        }
+      ],
+      "note": "常に複数形。数えるときは a pair of sunglasses"
+    },
+    {
+      "id": "genre:handbag",
+      "headword": "handbag",
+      "kind": "word",
+      "ipa": "/ˈhændbæɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ハンドバッグ",
+          "example": "She searched her handbag for her keys at the front door.",
+          "exampleJa": "彼女は玄関で、ハンドバッグの中の鍵を探した。"
+        }
+      ],
+      "note": "アメリカ英語では purse と言うことが多い"
+    },
+    {
+      "id": "genre:purse",
+      "headword": "purse",
+      "kind": "word",
+      "ipa": "/pɜːrs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ハンドバッグ",
+          "example": "She keeps her phone, wallet, and makeup in her purse.",
+          "exampleJa": "彼女はハンドバッグに携帯電話と財布と化粧品を入れている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（主に女性用の）財布、小銭入れ",
+          "example": "She took a few coins out of her purse to pay for the bus.",
+          "exampleJa": "彼女はバス代を払うため、財布から小銭を何枚か取り出した。"
+        }
+      ],
+      "note": "アメリカ英語では主に「ハンドバッグ」、イギリス英語では主に「（女性用の）財布」を指す。男性用の財布は wallet"
+    },
+    {
+      "id": "genre:backpack",
+      "headword": "backpack",
+      "kind": "word",
+      "ipa": "/ˈbækpæk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "リュックサック、バックパック",
+          "example": "He carried a heavy backpack full of books to school.",
+          "exampleJa": "彼は本でいっぱいの重いリュックを背負って学校へ行った。"
+        }
+      ],
+      "note": "イギリス英語では rucksack とも言う"
+    }
+  ]
+}

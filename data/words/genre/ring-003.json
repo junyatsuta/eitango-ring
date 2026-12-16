@@ -1,0 +1,802 @@
+{
+  "levelId": "genre",
+  "ring": 3,
+  "title": "調味料・調理法",
+  "words": [
+    {
+      "id": "genre:soy-sauce",
+      "headword": "soy sauce",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "しょうゆ",
+          "example": "Could you pass me the soy sauce for my fried rice?",
+          "exampleJa": "チャーハンにかけたいので、しょうゆを取ってもらえますか。"
+        }
+      ],
+      "note": "数えられない名詞。イギリス英語では soya sauce とも"
+    },
+    {
+      "id": "genre:vinegar",
+      "headword": "vinegar",
+      "kind": "word",
+      "ipa": "/ˈvɪnɪɡər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "酢",
+          "example": "Mix the rice with a little vinegar and sugar to make sushi rice.",
+          "exampleJa": "ご飯に少量の酢と砂糖を混ぜて、すし飯を作ります。"
+        }
+      ],
+      "note": "数えられない名詞。rice vinegar（米酢）"
+    },
+    {
+      "id": "genre:ketchup",
+      "headword": "ketchup",
+      "kind": "word",
+      "ipa": "/ˈketʃəp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ケチャップ",
+          "example": "My little brother puts ketchup on almost everything he eats.",
+          "exampleJa": "弟は食べるものほとんど全部にケチャップをかける。"
+        }
+      ],
+      "note": "数えられない名詞"
+    },
+    {
+      "id": "genre:mayonnaise",
+      "headword": "mayonnaise",
+      "kind": "word",
+      "ipa": "/ˈmeɪəneɪz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "マヨネーズ",
+          "example": "I spread a thin layer of mayonnaise on the bread first.",
+          "exampleJa": "まずパンにマヨネーズを薄く塗った。"
+        }
+      ],
+      "note": "数えられない名詞。口語では mayo"
+    },
+    {
+      "id": "genre:mustard",
+      "headword": "mustard",
+      "kind": "word",
+      "ipa": "/ˈmʌstərd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "からし、マスタード",
+          "example": "Would you like mustard or ketchup on your hot dog?",
+          "exampleJa": "ホットドッグにはマスタードとケチャップのどちらをかけますか。"
+        }
+      ],
+      "note": "数えられない名詞"
+    },
+    {
+      "id": "genre:syrup",
+      "headword": "syrup",
+      "kind": "word",
+      "ipa": "/ˈsɪrəp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "シロップ",
+          "example": "She poured warm syrup over the stack of pancakes.",
+          "exampleJa": "彼女は重ねたパンケーキに温かいシロップをかけた。"
+        }
+      ],
+      "note": "/ˈsɜːrəp/ とも発音する。cough syrup（せき止めシロップ）"
+    },
+    {
+      "id": "genre:maple-syrup",
+      "headword": "maple syrup",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "メープルシロップ",
+          "example": "We had waffles with butter and maple syrup for breakfast.",
+          "exampleJa": "朝食に、バターとメープルシロップをかけたワッフルを食べた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:olive-oil",
+      "headword": "olive oil",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "オリーブオイル",
+          "example": "Heat a spoonful of olive oil in the pan before adding the garlic.",
+          "exampleJa": "ニンニクを入れる前に、フライパンでオリーブオイルをスプーン1杯温めます。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:salad-dressing",
+      "headword": "salad dressing",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（サラダ用の）ドレッシング",
+          "example": "This salad dressing is made with lemon juice, oil, and honey.",
+          "exampleJa": "このドレッシングは、レモン汁と油とはちみつで作られている。"
+        }
+      ],
+      "note": "単に dressing とも言う"
+    },
+    {
+      "id": "genre:black-pepper",
+      "headword": "black pepper",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "黒こしょう",
+          "example": "Season the steak with salt and freshly ground black pepper.",
+          "exampleJa": "ステーキに塩とひきたての黒こしょうで下味をつけます。"
+        }
+      ],
+      "note": "salt and pepper（塩こしょう）"
+    },
+    {
+      "id": "genre:cinnamon",
+      "headword": "cinnamon",
+      "kind": "word",
+      "ipa": "/ˈsɪnəmən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "シナモン",
+          "example": "I like to sprinkle a little cinnamon on my hot apple pie.",
+          "exampleJa": "温かいアップルパイにシナモンを少しふりかけるのが好きだ。"
+        }
+      ],
+      "note": "cinnamon roll（シナモンロール）"
+    },
+    {
+      "id": "genre:curry-powder",
+      "headword": "curry powder",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "カレー粉",
+          "example": "Add a teaspoon of curry powder to give the soup more flavor.",
+          "exampleJa": "スープの風味を増すために、カレー粉を小さじ1杯加えてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:chili-sauce",
+      "headword": "chili sauce",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "チリソース",
+          "example": "Be careful, this chili sauce is much hotter than it looks.",
+          "exampleJa": "気をつけて、このチリソースは見た目よりずっと辛いよ。"
+        }
+      ],
+      "note": "chilli sauce とも書く"
+    },
+    {
+      "id": "genre:miso",
+      "headword": "miso",
+      "kind": "word",
+      "ipa": "/ˈmiːsoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "みそ",
+          "example": "My host family loved the miso soup I made for them.",
+          "exampleJa": "ホストファミリーは、私が作ったみそ汁をとても気に入ってくれた。"
+        }
+      ],
+      "note": "miso soup（みそ汁）"
+    },
+    {
+      "id": "genre:sesame-oil",
+      "headword": "sesame oil",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ごま油",
+          "example": "A few drops of sesame oil make the dish smell wonderful.",
+          "exampleJa": "ごま油を数滴たらすと、料理がとてもいい香りになる。"
+        }
+      ],
+      "note": "sesame は /ˈsesəmi/"
+    },
+    {
+      "id": "genre:broth",
+      "headword": "broth",
+      "kind": "word",
+      "ipa": "/brɔːθ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "だし汁、スープ",
+          "example": "The noodles are served in a hot chicken broth with green onions.",
+          "exampleJa": "その麺は、ネギの入った熱い鶏がらスープで出される。"
+        }
+      ],
+      "note": "肉・魚・野菜を煮出した汁。stock とほぼ同じ意味で使われる"
+    },
+    {
+      "id": "genre:gravy",
+      "headword": "gravy",
+      "kind": "word",
+      "ipa": "/ˈɡreɪvi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "グレービーソース（肉汁のソース）",
+          "example": "He poured plenty of gravy over his mashed potatoes and turkey.",
+          "exampleJa": "彼はマッシュポテトと七面鳥にグレービーソースをたっぷりかけた。"
+        }
+      ],
+      "note": "数えられない名詞"
+    },
+    {
+      "id": "genre:marinade",
+      "headword": "marinade",
+      "kind": "word",
+      "ipa": "/ˌmærɪˈneɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "マリネ液、漬け汁",
+          "example": "Leave the chicken in the marinade for at least two hours.",
+          "exampleJa": "鶏肉を少なくとも2時間、漬け汁に漬けておいてください。"
+        }
+      ],
+      "note": "動詞は marinate（〜を漬け込む）"
+    },
+    {
+      "id": "genre:seasoning",
+      "headword": "seasoning",
+      "kind": "word",
+      "ipa": "/ˈsiːznɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "調味料、味付け",
+          "example": "Taste the soup and add more seasoning if it needs it.",
+          "exampleJa": "スープの味見をして、足りなければ調味料を足してください。"
+        }
+      ],
+      "note": "動詞 season（〜に味付けする）から"
+    },
+    {
+      "id": "genre:paprika",
+      "headword": "paprika",
+      "kind": "word",
+      "ipa": "/pəˈpriːkə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パプリカ（香辛料）",
+          "example": "She sprinkled some paprika on the eggs to add color.",
+          "exampleJa": "彼女は彩りを添えるため、卵にパプリカを少しふりかけた。"
+        }
+      ],
+      "note": "粉末の香辛料を指す。野菜のパプリカは英語では bell pepper"
+    },
+    {
+      "id": "genre:nutmeg",
+      "headword": "nutmeg",
+      "kind": "word",
+      "ipa": "/ˈnʌtmeɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ナツメグ",
+          "example": "A pinch of nutmeg makes the hamburger steak taste even better.",
+          "exampleJa": "ナツメグをひとつまみ入れると、ハンバーグがさらにおいしくなる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:vanilla",
+      "headword": "vanilla",
+      "kind": "word",
+      "ipa": "/vəˈnɪlə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "バニラ",
+          "example": "Add a few drops of vanilla to the cake batter.",
+          "exampleJa": "ケーキの生地にバニラを数滴加えてください。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "バニラ味の",
+          "example": "I'll have two scoops of vanilla ice cream in a cup, please.",
+          "exampleJa": "バニラアイスを2すくい、カップでお願いします。"
+        }
+      ],
+      "note": "vanilla extract（バニラエッセンス）"
+    },
+    {
+      "id": "genre:oregano",
+      "headword": "oregano",
+      "kind": "word",
+      "ipa": "/əˈreɡənoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "オレガノ（ハーブ）",
+          "example": "This tomato sauce tastes great with a little dried oregano.",
+          "exampleJa": "このトマトソースは、乾燥オレガノを少し入れるととてもおいしい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:thyme",
+      "headword": "thyme",
+      "kind": "word",
+      "ipa": "/taɪm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "タイム（ハーブ）",
+          "example": "Put a few sprigs of thyme on the chicken before roasting it.",
+          "exampleJa": "鶏肉を焼く前に、タイムの小枝を数本のせてください。"
+        }
+      ],
+      "note": "th は /t/ と発音し、time と同じ音"
+    },
+    {
+      "id": "genre:rosemary",
+      "headword": "rosemary",
+      "kind": "word",
+      "ipa": "/ˈroʊzmeri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ローズマリー（ハーブ）",
+          "example": "The roasted potatoes were seasoned with garlic and fresh rosemary.",
+          "exampleJa": "そのローストポテトは、ニンニクと生のローズマリーで味付けされていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:garlic-powder",
+      "headword": "garlic powder",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ガーリックパウダー",
+          "example": "If you don't have fresh garlic, you can use garlic powder instead.",
+          "exampleJa": "生のニンニクがなければ、代わりにガーリックパウダーを使ってもいい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:sea-salt",
+      "headword": "sea salt",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "海塩",
+          "example": "The chef finished the dish with a pinch of sea salt.",
+          "exampleJa": "シェフは仕上げに海塩をひとつまみ振った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:brown-sugar",
+      "headword": "brown sugar",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ブラウンシュガー（茶色い砂糖）",
+          "example": "These cookies taste richer when you use brown sugar instead of white.",
+          "exampleJa": "このクッキーは、白砂糖の代わりにブラウンシュガーを使うとコクが出る。"
+        }
+      ],
+      "note": "糖蜜の風味がある茶色い砂糖。日本の黒砂糖とは少し異なる"
+    },
+    {
+      "id": "genre:powdered-sugar",
+      "headword": "powdered sugar",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "粉砂糖",
+          "example": "Dust the top of the cake with powdered sugar just before serving.",
+          "exampleJa": "出す直前に、ケーキの上に粉砂糖をふりかけてください。"
+        }
+      ],
+      "note": "イギリス英語では icing sugar"
+    },
+    {
+      "id": "genre:flour",
+      "headword": "flour",
+      "kind": "word",
+      "ipa": "/ˈflaʊər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "小麦粉、粉",
+          "example": "You need two cups of flour and one egg to make this bread.",
+          "exampleJa": "このパンを作るには、小麦粉2カップと卵1個が必要です。"
+        }
+      ],
+      "note": "数えられない名詞。flower（花）と同じ発音"
+    },
+    {
+      "id": "genre:cornstarch",
+      "headword": "cornstarch",
+      "kind": "word",
+      "ipa": "/ˈkɔːrnstɑːrtʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コーンスターチ（トウモロコシのでんぷん）",
+          "example": "Mix a little cornstarch with water to thicken the sauce.",
+          "exampleJa": "ソースにとろみをつけるため、コーンスターチを少量の水で溶いてください。"
+        }
+      ],
+      "note": "片栗粉のようにとろみ付けに使う。イギリス英語では cornflour"
+    },
+    {
+      "id": "genre:baking-powder",
+      "headword": "baking powder",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ベーキングパウダー",
+          "example": "The muffins didn't rise because I forgot the baking powder.",
+          "exampleJa": "ベーキングパウダーを入れ忘れたので、マフィンがふくらまなかった。"
+        }
+      ],
+      "note": "baking soda（重曹）とは別物"
+    },
+    {
+      "id": "genre:yeast",
+      "headword": "yeast",
+      "kind": "word",
+      "ipa": "/jiːst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "イースト、酵母",
+          "example": "Add the yeast to warm water and wait about ten minutes.",
+          "exampleJa": "イーストをぬるま湯に入れて、10分ほど待ってください。"
+        }
+      ],
+      "note": "数えられない名詞"
+    },
+    {
+      "id": "genre:fry",
+      "headword": "fry",
+      "kind": "word",
+      "ipa": "/fraɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を油で焼く、炒める、揚げる",
+          "example": "My dad fried some eggs and bacon for breakfast this morning.",
+          "exampleJa": "今朝、父が朝食に卵とベーコンを焼いてくれた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（複数形 fries で）フライドポテト",
+          "example": "Can I get a cheeseburger and a large order of fries?",
+          "exampleJa": "チーズバーガーと、フライドポテトのLをください。"
+        }
+      ],
+      "note": "少量の油で焼くことも、たっぷりの油で揚げることも指す。fried egg（目玉焼き）、french fries（フライドポテト）"
+    },
+    {
+      "id": "genre:deep-fry",
+      "headword": "deep-fry",
+      "kind": "word",
+      "ipa": "/ˌdiːpˈfraɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を（たっぷりの油で）揚げる",
+          "example": "We deep-fried the shrimp until they turned golden brown.",
+          "exampleJa": "エビをきつね色になるまで揚げた。"
+        }
+      ],
+      "note": "fry より「揚げる」の意味がはっきりする。deep-fried shrimp（エビフライ）"
+    },
+    {
+      "id": "genre:stir-fry",
+      "headword": "stir-fry",
+      "kind": "word",
+      "ipa": "/ˈstɜːrfraɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を（かき混ぜながら）炒める",
+          "example": "Stir-fry the vegetables quickly over high heat so they stay crisp.",
+          "exampleJa": "シャキッとした食感が残るように、野菜を強火で手早く炒めてください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "炒め物",
+          "example": "I made a quick beef and vegetable stir-fry for dinner.",
+          "exampleJa": "夕食に、牛肉と野菜の炒め物を手早く作った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:grill",
+      "headword": "grill",
+      "kind": "word",
+      "ipa": "/ɡrɪl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を網焼きにする、直火で焼く",
+          "example": "We grilled fish and corn at the campsite last weekend.",
+          "exampleJa": "先週末、キャンプ場で魚とトウモロコシを網で焼いた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "焼き網、グリル",
+          "example": "Put the steaks on the grill and turn them after five minutes.",
+          "exampleJa": "ステーキをグリルにのせ、5分たったら裏返してください。"
+        }
+      ],
+      "note": "アメリカ英語では主に屋外のグリルで焼くこと。上火で焼く意味ではイギリス英語の grill がアメリカ英語の broil に当たる"
+    },
+    {
+      "id": "genre:stew",
+      "headword": "stew",
+      "kind": "word",
+      "ipa": "/stuː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "シチュー、煮込み料理",
+          "example": "On cold nights, my mother often makes a big pot of beef stew.",
+          "exampleJa": "寒い夜には、母はよく大鍋でビーフシチューを作る。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜をとろ火で煮込む",
+          "example": "Stew the apples with a little sugar until they are soft.",
+          "exampleJa": "リンゴが柔らかくなるまで、砂糖を少し加えて煮込んでください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:saute",
+      "headword": "saute",
+      "kind": "word",
+      "ipa": "/soʊˈteɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を（少量の油で）さっと炒める、ソテーする",
+          "example": "Saute the onions in butter until they are soft and clear.",
+          "exampleJa": "玉ねぎが柔らかく透き通るまで、バターでさっと炒めてください。"
+        }
+      ],
+      "note": "sauté とも書く。過去形は sauteed / sautéed"
+    },
+    {
+      "id": "genre:broil",
+      "headword": "broil",
+      "kind": "word",
+      "ipa": "/brɔɪl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を（オーブンなどで）上火で焼く",
+          "example": "Broil the salmon for about eight minutes until the top is brown.",
+          "exampleJa": "表面に焼き色がつくまで、サーモンを8分ほど上火で焼いてください。"
+        }
+      ],
+      "note": "主にアメリカ英語。イギリス英語では grill"
+    },
+    {
+      "id": "genre:toast",
+      "headword": "toast",
+      "kind": "word",
+      "ipa": "/toʊst/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をこんがり焼く、あぶる",
+          "example": "Toast the sesame seeds in a dry pan for a minute or two.",
+          "exampleJa": "ごまを油をひかないフライパンで1〜2分いってください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "トースト",
+          "example": "I usually have toast and coffee for breakfast on weekdays.",
+          "exampleJa": "平日の朝食は、たいていトーストとコーヒーだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "乾杯",
+          "example": "Let's make a toast to the happy couple!",
+          "exampleJa": "幸せな二人に乾杯しましょう！"
+        }
+      ],
+      "note": "「トースト」の意味では数えられない名詞（a slice of toast）"
+    },
+    {
+      "id": "genre:dice",
+      "headword": "dice",
+      "kind": "word",
+      "ipa": "/daɪs/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をさいの目に切る",
+          "example": "Dice the carrots and potatoes into small pieces for the curry.",
+          "exampleJa": "カレー用に、ニンジンとジャガイモを小さくさいの目に切ってください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "さいころ",
+          "example": "It's your turn, so roll the dice and move your piece.",
+          "exampleJa": "君の番だよ。さいころを振って、コマを進めて。"
+        }
+      ],
+      "note": "さいころの意味では dice が複数形（単数形は die だが、口語では1個でも dice と言うことが多い）"
+    },
+    {
+      "id": "genre:mash",
+      "headword": "mash",
+      "kind": "word",
+      "ipa": "/mæʃ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をすりつぶす、つぶす",
+          "example": "Mash the boiled potatoes with a fork while they are still hot.",
+          "exampleJa": "ゆでたジャガイモを、熱いうちにフォークでつぶしてください。"
+        }
+      ],
+      "note": "mashed potatoes（マッシュポテト）"
+    },
+    {
+      "id": "genre:whisk",
+      "headword": "whisk",
+      "kind": "word",
+      "ipa": "/wɪsk/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を泡立てる、かき混ぜる",
+          "example": "Whisk the eggs and milk together in a large bowl.",
+          "exampleJa": "大きなボウルで、卵と牛乳をよく混ぜ合わせてください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "泡立て器",
+          "example": "I can't find the whisk, so I'll just use a fork.",
+          "exampleJa": "泡立て器が見つからないから、フォークで代用するよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:marinate",
+      "headword": "marinate",
+      "kind": "word",
+      "ipa": "/ˈmærɪneɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を（漬け汁に）漬け込む",
+          "example": "Marinate the pork in soy sauce and ginger overnight.",
+          "exampleJa": "豚肉をしょうゆとショウガに一晩漬け込んでください。"
+        }
+      ],
+      "note": "名詞は marinade（漬け汁）"
+    },
+    {
+      "id": "genre:thaw",
+      "headword": "thaw",
+      "kind": "word",
+      "ipa": "/θɔː/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（冷凍食品を・が）解凍する、解ける",
+          "example": "Take the meat out of the freezer and let it thaw in the fridge.",
+          "exampleJa": "肉を冷凍庫から出して、冷蔵庫で解凍してください。"
+        }
+      ],
+      "note": "自然に解けるのを待つ場合によく使う。defrost は電子レンジなどでの解凍にもよく使う"
+    },
+    {
+      "id": "genre:defrost",
+      "headword": "defrost",
+      "kind": "word",
+      "ipa": "/ˌdiːˈfrɔːst/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を解凍する",
+          "example": "I forgot to defrost the chicken, so I used the microwave.",
+          "exampleJa": "鶏肉を解凍するのを忘れたので、電子レンジを使った。"
+        }
+      ],
+      "note": "thaw とほぼ同じ意味。冷凍庫・車の窓の霜取りの意味もある"
+    },
+    {
+      "id": "genre:rinse",
+      "headword": "rinse",
+      "kind": "word",
+      "ipa": "/rɪns/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を（水で）すすぐ、さっと洗う",
+          "example": "Rinse the rice two or three times before you cook it.",
+          "exampleJa": "炊く前に、お米を2〜3回すすいでください。"
+        }
+      ],
+      "note": "洗剤などを洗い流す意味でも使う"
+    },
+    {
+      "id": "genre:garnish",
+      "headword": "garnish",
+      "kind": "word",
+      "ipa": "/ˈɡɑːrnɪʃ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜に（飾りの食材を）添える、飾る",
+          "example": "Garnish the soup with some chopped parsley before serving.",
+          "exampleJa": "出す前に、スープに刻んだパセリを散らしてください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（料理の）つま、付け合わせの飾り",
+          "example": "The fish came with a slice of lemon as a garnish.",
+          "exampleJa": "その魚料理には、飾りとしてレモンの薄切りが添えられていた。"
+        }
+      ],
+      "note": "garnish A with B（AにBを添える）"
+    }
+  ]
+}

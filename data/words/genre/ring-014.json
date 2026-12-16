@@ -1,0 +1,829 @@
+{
+  "levelId": "genre",
+  "ring": 14,
+  "title": "家・部屋・家具",
+  "words": [
+    {
+      "id": "genre:living-room",
+      "headword": "living room",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "居間、リビング",
+          "example": "We usually watch TV together in the living room after dinner.",
+          "exampleJa": "私たちは夕食後、たいていリビングで一緒にテレビを見る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:bedroom",
+      "headword": "bedroom",
+      "kind": "word",
+      "ipa": "/ˈbedruːm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "寝室",
+          "example": "My apartment has two bedrooms and a small kitchen.",
+          "exampleJa": "私のアパートには寝室が2つと小さな台所がある。"
+        }
+      ],
+      "note": "a two-bedroom apartment（寝室2つのアパート）のように住まいの広さを表すのにも使う"
+    },
+    {
+      "id": "genre:dining-room",
+      "headword": "dining room",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ダイニング、食堂（家の）",
+          "example": "We eat in the dining room when guests come over.",
+          "exampleJa": "お客さんが来るときは、ダイニングで食事をする。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:bathroom",
+      "headword": "bathroom",
+      "kind": "word",
+      "ipa": "/ˈbæθruːm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "浴室",
+          "example": "The bathroom has a big window, so it's bright in the morning.",
+          "exampleJa": "浴室には大きな窓があるので、朝は明るい。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（アメリカ英語で）トイレ",
+          "example": "Excuse me, could you tell me where the bathroom is?",
+          "exampleJa": "すみません、お手洗いはどこか教えていただけますか。"
+        }
+      ],
+      "note": "アメリカでは家や店のトイレを遠回しに bathroom と言うことが多い"
+    },
+    {
+      "id": "genre:toilet",
+      "headword": "toilet",
+      "kind": "word",
+      "ipa": "/ˈtɔɪlət/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "便器",
+          "example": "Please don't flush paper towels down the toilet.",
+          "exampleJa": "ペーパータオルをトイレに流さないでください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（イギリス英語で）トイレ、化粧室",
+          "example": "Is there a toilet on this floor of the building?",
+          "exampleJa": "この建物のこの階にトイレはありますか。"
+        }
+      ],
+      "note": "アメリカ英語では部屋としてのトイレは bathroom や restroom と言うのが普通"
+    },
+    {
+      "id": "genre:study",
+      "headword": "study",
+      "kind": "word",
+      "ipa": "/ˈstʌdi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "書斎、勉強部屋",
+          "example": "My father keeps all his books in the study upstairs.",
+          "exampleJa": "父は本をすべて2階の書斎に置いている。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を勉強する",
+          "example": "She studies English for an hour every night before bed.",
+          "exampleJa": "彼女は毎晩寝る前に1時間英語を勉強する。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "研究、調査",
+          "example": "A recent study shows that sleep affects memory.",
+          "exampleJa": "最近の研究によると、睡眠は記憶に影響する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:basement",
+      "headword": "basement",
+      "kind": "word",
+      "ipa": "/ˈbeɪsmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "地下室",
+          "example": "We keep old boxes and tools in the basement.",
+          "exampleJa": "古い箱や道具は地下室にしまってある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:closet",
+      "headword": "closet",
+      "kind": "word",
+      "ipa": "/ˈklɑːzət/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "クローゼット、押し入れ",
+          "example": "Hang your coat in the closet by the front door.",
+          "exampleJa": "コートは玄関のそばのクローゼットに掛けてください。"
+        }
+      ],
+      "note": "イギリス英語では衣類用は wardrobe と言うことが多い"
+    },
+    {
+      "id": "genre:wall",
+      "headword": "wall",
+      "kind": "word",
+      "ipa": "/wɔːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "壁",
+          "example": "We hung a family photo on the wall of the living room.",
+          "exampleJa": "リビングの壁に家族の写真を掛けた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "塀、城壁",
+          "example": "A low stone wall runs around the garden.",
+          "exampleJa": "庭の周りには低い石の塀がめぐらされている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:chimney",
+      "headword": "chimney",
+      "kind": "word",
+      "ipa": "/ˈtʃɪmni/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "煙突",
+          "example": "Smoke was rising from the chimney of the old house.",
+          "exampleJa": "古い家の煙突から煙が上がっていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:doorknob",
+      "headword": "doorknob",
+      "kind": "word",
+      "ipa": "/ˈdɔːrnɑːb/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ドアノブ",
+          "example": "I turned the doorknob slowly so I wouldn't wake the baby.",
+          "exampleJa": "赤ちゃんを起こさないように、ドアノブをゆっくり回した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:front-door",
+      "headword": "front door",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "玄関のドア、正面の入口",
+          "example": "I think someone is knocking on the front door.",
+          "exampleJa": "誰かが玄関のドアをノックしているみたいだ。"
+        }
+      ],
+      "note": "裏口は back door"
+    },
+    {
+      "id": "genre:carpet",
+      "headword": "carpet",
+      "kind": "word",
+      "ipa": "/ˈkɑːrpɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "じゅうたん、カーペット（床一面に敷くもの）",
+          "example": "The bedroom has a soft blue carpet that covers the whole floor.",
+          "exampleJa": "寝室には床全体を覆う柔らかい青いカーペットが敷いてある。"
+        }
+      ],
+      "note": "部分的に敷く小さめの敷物は rug"
+    },
+    {
+      "id": "genre:rug",
+      "headword": "rug",
+      "kind": "word",
+      "ipa": "/rʌɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（部分的に敷く）敷物、ラグ",
+          "example": "We put a small rug in front of the sofa.",
+          "exampleJa": "ソファの前に小さなラグを敷いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:mat",
+      "headword": "mat",
+      "kind": "word",
+      "ipa": "/mæt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "マット、小さな敷物",
+          "example": "Please wipe your feet on the mat before you come in.",
+          "exampleJa": "入る前にマットで足をふいてください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（ヨガなどの）マット",
+          "example": "She rolled out her yoga mat on the living room floor.",
+          "exampleJa": "彼女はリビングの床にヨガマットを広げた。"
+        }
+      ],
+      "note": "玄関マットは doormat、浴室用は bath mat"
+    },
+    {
+      "id": "genre:tatami",
+      "headword": "tatami",
+      "kind": "word",
+      "ipa": "/təˈtɑːmi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "畳",
+          "example": "The guest room has tatami mats instead of a wooden floor.",
+          "exampleJa": "客間はフローリングではなく畳敷きだ。"
+        }
+      ],
+      "note": "tatami mat(s) の形でもよく使う"
+    },
+    {
+      "id": "genre:sofa",
+      "headword": "sofa",
+      "kind": "word",
+      "ipa": "/ˈsoʊfə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ソファ",
+          "example": "He fell asleep on the sofa while watching a movie.",
+          "exampleJa": "彼は映画を見ながらソファで寝てしまった。"
+        }
+      ],
+      "note": "couch もほぼ同じ意味"
+    },
+    {
+      "id": "genre:armchair",
+      "headword": "armchair",
+      "kind": "word",
+      "ipa": "/ˈɑːrmtʃer/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ひじ掛けいす",
+          "example": "My grandfather likes to read the newspaper in his armchair.",
+          "exampleJa": "祖父はひじ掛けいすで新聞を読むのが好きだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:desk",
+      "headword": "desk",
+      "kind": "word",
+      "ipa": "/desk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "机",
+          "example": "I moved my desk closer to the window for more light.",
+          "exampleJa": "明るくするために机を窓の近くに移した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（ホテルなどの）受付、カウンター",
+          "example": "Please leave your key at the front desk when you go out.",
+          "exampleJa": "外出の際は鍵をフロントに預けてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:stool",
+      "headword": "stool",
+      "kind": "word",
+      "ipa": "/stuːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（背もたれのない）腰掛け、スツール",
+          "example": "She stood on a stool to reach the top shelf.",
+          "exampleJa": "彼女は一番上の棚に手が届くように腰掛けの上に立った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:bookshelf",
+      "headword": "bookshelf",
+      "kind": "word",
+      "ipa": "/ˈbʊkʃelf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "本棚",
+          "example": "The bookshelf in my room is full of old comics.",
+          "exampleJa": "私の部屋の本棚は古い漫画でいっぱいだ。"
+        }
+      ],
+      "note": "複数形は bookshelves"
+    },
+    {
+      "id": "genre:dresser",
+      "headword": "dresser",
+      "kind": "word",
+      "ipa": "/ˈdresər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（アメリカ英語で）整理だんす",
+          "example": "I keep my socks and T-shirts in the top drawer of the dresser.",
+          "exampleJa": "靴下とTシャツはたんすの一番上の引き出しに入れている。"
+        }
+      ],
+      "note": "鏡付きのものを指すことも多い。イギリス英語では食器を並べる棚付きの戸棚を指す"
+    },
+    {
+      "id": "genre:chest-of-drawers",
+      "headword": "chest of drawers",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "整理だんす",
+          "example": "There's a chest of drawers next to the bed for my clothes.",
+          "exampleJa": "ベッドの横に服を入れる整理だんすがある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:wardrobe",
+      "headword": "wardrobe",
+      "kind": "word",
+      "ipa": "/ˈwɔːrdroʊb/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "洋服だんす、衣装戸棚",
+          "example": "My wardrobe is too small for all my winter coats.",
+          "exampleJa": "私の洋服だんすは冬のコートを全部入れるには小さすぎる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（個人の）持ち衣装",
+          "example": "She bought some new clothes to update her wardrobe.",
+          "exampleJa": "彼女は手持ちの服を一新しようと、新しい服を何着か買った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:bunk-bed",
+      "headword": "bunk bed",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "二段ベッド",
+          "example": "My brother and I slept in a bunk bed when we were kids.",
+          "exampleJa": "子どもの頃、兄と私は二段ベッドで寝ていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:mattress",
+      "headword": "mattress",
+      "kind": "word",
+      "ipa": "/ˈmætrəs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "マットレス",
+          "example": "This mattress is too hard, so I can't sleep well.",
+          "exampleJa": "このマットレスは硬すぎて、よく眠れない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:pillow",
+      "headword": "pillow",
+      "kind": "word",
+      "ipa": "/ˈpɪloʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "枕",
+          "example": "I can't sleep well without my own pillow.",
+          "exampleJa": "自分の枕がないとよく眠れない。"
+        }
+      ],
+      "note": "枕カバーは pillowcase"
+    },
+    {
+      "id": "genre:futon",
+      "headword": "futon",
+      "kind": "word",
+      "ipa": "/ˈfuːtɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "布団",
+          "example": "Every morning, we fold the futon and put it in the closet.",
+          "exampleJa": "毎朝、布団をたたんで押し入れにしまう。"
+        }
+      ],
+      "note": "欧米では折りたたみ式のソファベッドを指すこともある"
+    },
+    {
+      "id": "genre:lamp",
+      "headword": "lamp",
+      "kind": "word",
+      "ipa": "/læmp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "電気スタンド、明かり",
+          "example": "Could you turn on the lamp by the bed?",
+          "exampleJa": "ベッドのそばの電気スタンドをつけてくれる？"
+        }
+      ],
+      "note": "a desk lamp（机用スタンド）、a floor lamp（フロアスタンド）"
+    },
+    {
+      "id": "genre:light-bulb",
+      "headword": "light bulb",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "電球",
+          "example": "The light bulb in the hallway burned out last night.",
+          "exampleJa": "ゆうべ廊下の電球が切れた。"
+        }
+      ],
+      "note": "bulb だけでも使う"
+    },
+    {
+      "id": "genre:air-conditioner",
+      "headword": "air conditioner",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "エアコン、冷房装置",
+          "example": "It's really hot today. Let's turn on the air conditioner.",
+          "exampleJa": "今日は本当に暑いね。エアコンをつけよう。"
+        }
+      ],
+      "note": "会話では AC とも言う"
+    },
+    {
+      "id": "genre:fan",
+      "headword": "fan",
+      "kind": "word",
+      "ipa": "/fæn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "扇風機、換気扇",
+          "example": "I sleep with a fan on during the summer.",
+          "exampleJa": "夏は扇風機をつけたまま寝ている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（スポーツ・芸能などの）ファン",
+          "example": "He has been a big baseball fan since he was a child.",
+          "exampleJa": "彼は子どもの頃から大の野球ファンだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "うちわ、扇子",
+          "example": "She cooled herself with a paper fan at the festival.",
+          "exampleJa": "彼女はお祭りでうちわであおいで涼んだ。"
+        }
+      ],
+      "note": "換気扇は exhaust fan とも言う"
+    },
+    {
+      "id": "genre:bathtub",
+      "headword": "bathtub",
+      "kind": "word",
+      "ipa": "/ˈbæθtʌb/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "浴槽、湯船",
+          "example": "I like to relax in a hot bathtub after a long day.",
+          "exampleJa": "長い一日の後は、熱いお風呂でくつろぐのが好きだ。"
+        }
+      ],
+      "note": "tub だけでも使う"
+    },
+    {
+      "id": "genre:shower",
+      "headword": "shower",
+      "kind": "word",
+      "ipa": "/ˈʃaʊər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "シャワー",
+          "example": "I take a quick shower every morning before work.",
+          "exampleJa": "毎朝、仕事の前にさっとシャワーを浴びる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "にわか雨",
+          "example": "The weather report says there will be showers this afternoon.",
+          "exampleJa": "天気予報によると、今日の午後はにわか雨があるそうだ。"
+        }
+      ],
+      "note": "take a shower（米）/ have a shower（英）"
+    },
+    {
+      "id": "genre:washbasin",
+      "headword": "washbasin",
+      "kind": "word",
+      "ipa": "/ˈwɑːʃbeɪsn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "洗面台、洗面器",
+          "example": "There's a mirror above the washbasin in the bathroom.",
+          "exampleJa": "浴室の洗面台の上に鏡がある。"
+        }
+      ],
+      "note": "アメリカ英語では sink と言うことが多い"
+    },
+    {
+      "id": "genre:garden",
+      "headword": "garden",
+      "kind": "word",
+      "ipa": "/ˈɡɑːrdn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "庭、（花や野菜の）畑",
+          "example": "We grow tomatoes and herbs in our small garden.",
+          "exampleJa": "うちの小さな庭でトマトとハーブを育てている。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "庭いじりをする、園芸をする",
+          "example": "My mother loves to garden on sunny weekends.",
+          "exampleJa": "母は晴れた週末に庭いじりをするのが大好きだ。"
+        }
+      ],
+      "note": "アメリカ英語では家の周りの芝生の庭は yard と言うことが多い"
+    },
+    {
+      "id": "genre:guest-room",
+      "headword": "guest room",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "客用の寝室、客間",
+          "example": "You can stay in our guest room when you visit.",
+          "exampleJa": "遊びに来たら、うちの客用の部屋に泊まっていいよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:spare-room",
+      "headword": "spare room",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "空き部屋、予備の部屋",
+          "example": "We turned the spare room into a small home office.",
+          "exampleJa": "空き部屋を小さな仕事部屋に変えた。"
+        }
+      ],
+      "note": "客の宿泊用に使うことも多い"
+    },
+    {
+      "id": "genre:walk-in-closet",
+      "headword": "walk-in closet",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ウォークインクローゼット",
+          "example": "The master bedroom has a large walk-in closet.",
+          "exampleJa": "主寝室には大きなウォークインクローゼットがある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:laundry-room",
+      "headword": "laundry room",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "洗濯室、ランドリールーム",
+          "example": "The washing machine and dryer are in the laundry room.",
+          "exampleJa": "洗濯機と乾燥機は洗濯室にある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:utility-room",
+      "headword": "utility room",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "家事室（洗濯機などを置く部屋）",
+          "example": "We keep the vacuum cleaner and mops in the utility room.",
+          "exampleJa": "掃除機とモップは家事室に置いている。"
+        }
+      ],
+      "note": "洗濯機や掃除道具などを置く部屋。laundry room とほぼ同じ意味で使うこともある"
+    },
+    {
+      "id": "genre:shoe-rack",
+      "headword": "shoe rack",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "靴棚、靴置きラック",
+          "example": "Please put your shoes on the shoe rack by the door.",
+          "exampleJa": "靴はドアのそばの靴棚に置いてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:shoe-cupboard",
+      "headword": "shoe cupboard",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "下駄箱、靴箱",
+          "example": "Our shoe cupboard is so full that the door won't close.",
+          "exampleJa": "うちの下駄箱はいっぱいで扉が閉まらない。"
+        }
+      ],
+      "note": "主にイギリス英語。アメリカ英語では shoe cabinet と言うことが多い"
+    },
+    {
+      "id": "genre:coat-rack",
+      "headword": "coat rack",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "コート掛け",
+          "example": "Feel free to hang your jacket on the coat rack.",
+          "exampleJa": "ジャケットはご自由にコート掛けに掛けてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:umbrella-stand",
+      "headword": "umbrella stand",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "傘立て",
+          "example": "Leave your wet umbrella in the umbrella stand at the entrance.",
+          "exampleJa": "ぬれた傘は入口の傘立てに置いてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:coffee-table",
+      "headword": "coffee table",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（ソファの前に置く）低いテーブル、ローテーブル",
+          "example": "She put a cup of tea on the coffee table.",
+          "exampleJa": "彼女はソファの前のローテーブルに紅茶を一杯置いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:side-table",
+      "headword": "side table",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "サイドテーブル、脇机",
+          "example": "I keep a lamp and a book on the side table next to the sofa.",
+          "exampleJa": "ソファの横のサイドテーブルに、スタンドと本を置いている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:dining-table",
+      "headword": "dining table",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "食卓、ダイニングテーブル",
+          "example": "The whole family sat around the dining table for dinner.",
+          "exampleJa": "家族全員が夕食のために食卓を囲んで座った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:bedside-table",
+      "headword": "bedside table",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ベッド脇の小机、ナイトテーブル",
+          "example": "I always put my phone on the bedside table before I sleep.",
+          "exampleJa": "寝る前はいつもスマホをベッド脇の小机に置く。"
+        }
+      ],
+      "note": "アメリカ英語では nightstand とも言う"
+    },
+    {
+      "id": "genre:double-bed",
+      "headword": "double bed",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ダブルベッド",
+          "example": "The hotel room had a double bed and a small desk.",
+          "exampleJa": "そのホテルの部屋にはダブルベッドと小さな机があった。"
+        }
+      ],
+      "note": "1人用は single bed"
+    }
+  ]
+}

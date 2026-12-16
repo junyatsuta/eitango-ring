@@ -1,0 +1,1030 @@
+{
+  "levelId": "genre",
+  "ring": 17,
+  "title": "色・形・模様",
+  "words": [
+    {
+      "id": "genre:red",
+      "headword": "red",
+      "kind": "word",
+      "ipa": "/red/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "赤い、赤色の",
+          "example": "She bought a red umbrella so she could find it easily.",
+          "exampleJa": "彼女は見つけやすいように赤い傘を買った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "赤、赤色",
+          "example": "Red is a popular color for cars in this town.",
+          "exampleJa": "この町では赤は車の人気の色だ。"
+        }
+      ],
+      "note": "turn red で「（顔が）赤くなる」"
+    },
+    {
+      "id": "genre:blue",
+      "headword": "blue",
+      "kind": "word",
+      "ipa": "/bluː/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "青い、青色の",
+          "example": "The water around the island was clear and bright blue.",
+          "exampleJa": "島の周りの海は澄んでいて、鮮やかな青色だった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "青、青色",
+          "example": "I usually choose blue when I buy a new shirt.",
+          "exampleJa": "新しいシャツを買うときは、たいてい青を選ぶ。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "憂うつな、気分が沈んだ",
+          "example": "I always feel a little blue on rainy Monday mornings.",
+          "exampleJa": "雨の月曜の朝はいつも少し憂うつになる。"
+        }
+      ],
+      "note": "「憂うつな」は口語的。feel blue の形でよく使う"
+    },
+    {
+      "id": "genre:yellow",
+      "headword": "yellow",
+      "kind": "word",
+      "ipa": "/ˈjeloʊ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "黄色い、黄色の",
+          "example": "The kids at the crosswalk were wearing yellow hats.",
+          "exampleJa": "横断歩道の子どもたちは黄色い帽子をかぶっていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "黄色",
+          "example": "The walls are painted in bright yellow, so the room feels warm.",
+          "exampleJa": "壁が明るい黄色に塗られているので、部屋が暖かく感じる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:green",
+      "headword": "green",
+      "kind": "word",
+      "ipa": "/ɡriːn/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "緑の、緑色の",
+          "example": "The hills were green and beautiful after the spring rain.",
+          "exampleJa": "春の雨の後、丘は緑に覆われて美しかった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "緑、緑色",
+          "example": "Green is my favorite color, so my room is full of it.",
+          "exampleJa": "緑が大好きな色なので、私の部屋は緑だらけだ。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "環境に優しい",
+          "example": "This hotel uses green energy from its own solar panels.",
+          "exampleJa": "このホテルは自前の太陽光パネルによる環境に優しい電力を使っている。"
+        }
+      ],
+      "note": "信号の「青」は英語では green (light)"
+    },
+    {
+      "id": "genre:purple",
+      "headword": "purple",
+      "kind": "word",
+      "ipa": "/ˈpɜːrpl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "紫の、紫色の",
+          "example": "My grandmother loves purple flowers, so I bought her some.",
+          "exampleJa": "祖母は紫の花が大好きなので、いくつか買ってあげた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "紫、紫色",
+          "example": "Purple was once a color that only kings and queens could wear.",
+          "exampleJa": "紫はかつて王や女王しか身につけられない色だった。"
+        }
+      ],
+      "note": "薄紫は lavender などと言う"
+    },
+    {
+      "id": "genre:orange",
+      "headword": "orange",
+      "kind": "word",
+      "ipa": "/ˈɔːrɪndʒ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "オレンジ色の",
+          "example": "The workers on the road were wearing bright orange vests.",
+          "exampleJa": "道路の作業員たちは鮮やかなオレンジ色のベストを着ていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "オレンジ色",
+          "example": "Orange is a bright, cheerful color that looks great in summer.",
+          "exampleJa": "オレンジ色は明るく元気な色で、夏によく映える。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "オレンジ（果物）",
+          "example": "I had a glass of fresh orange juice with breakfast.",
+          "exampleJa": "朝食と一緒に搾りたてのオレンジジュースを1杯飲んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:pink",
+      "headword": "pink",
+      "kind": "word",
+      "ipa": "/pɪŋk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ピンクの、桃色の",
+          "example": "The park looks lovely when the trees are covered in pink flowers.",
+          "exampleJa": "木々がピンクの花で覆われると、公園はとてもきれいだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ピンク、桃色",
+          "example": "She painted her daughter's bedroom a soft pink.",
+          "exampleJa": "彼女は娘の寝室を淡いピンクに塗った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:brown",
+      "headword": "brown",
+      "kind": "word",
+      "ipa": "/braʊn/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "茶色の",
+          "example": "He was wearing brown shoes with his dark suit.",
+          "exampleJa": "彼は濃い色のスーツに茶色の靴を合わせていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "茶色",
+          "example": "I want a bag in brown or black for work.",
+          "exampleJa": "仕事用に茶色か黒のかばんが欲しい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:gray",
+      "headword": "gray",
+      "kind": "word",
+      "ipa": "/ɡreɪ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "灰色の、グレーの",
+          "example": "The sky was gray all day, but it never rained.",
+          "exampleJa": "一日中空はどんよりと灰色だったが、雨は降らなかった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "灰色、グレー",
+          "example": "Do you have this sweater in gray instead of black?",
+          "exampleJa": "このセーター、黒ではなくグレーはありますか。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "白髪まじりの、白髪の",
+          "example": "My father's hair started going gray in his forties.",
+          "exampleJa": "父の髪は40代で白髪まじりになり始めた。"
+        }
+      ],
+      "note": "イギリス綴りは grey"
+    },
+    {
+      "id": "genre:beige",
+      "headword": "beige",
+      "kind": "word",
+      "ipa": "/beɪʒ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ベージュの",
+          "example": "She wore a beige coat that matched her brown boots.",
+          "exampleJa": "彼女は茶色のブーツに合うベージュのコートを着ていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ベージュ",
+          "example": "The walls of the hotel room were painted a light beige.",
+          "exampleJa": "ホテルの部屋の壁は薄いベージュに塗られていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:navy",
+      "headword": "navy",
+      "kind": "word",
+      "ipa": "/ˈneɪvi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "紺色、濃紺",
+          "example": "The school uniform is navy with a white shirt.",
+          "exampleJa": "その学校の制服は紺色で、白いシャツを合わせる。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "紺色の",
+          "example": "I'm looking for a navy jacket for job interviews.",
+          "exampleJa": "就職の面接用に紺色のジャケットを探している。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "海軍",
+          "example": "Her brother joined the navy after high school.",
+          "exampleJa": "彼女の兄は高校卒業後、海軍に入った。"
+        }
+      ],
+      "note": "色は navy blue とも言う"
+    },
+    {
+      "id": "genre:light-blue",
+      "headword": "light blue",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "水色の、薄い青の",
+          "example": "The baby was wrapped in a soft light blue blanket.",
+          "exampleJa": "赤ちゃんは柔らかい水色の毛布にくるまれていた。"
+        },
+        {
+          "pos": "名詞句",
+          "meaning": "水色、薄い青",
+          "example": "Light blue is a nice color for a summer shirt.",
+          "exampleJa": "水色は夏のシャツにいい色だ。"
+        }
+      ],
+      "note": "light の代わりに pale も使う。逆の「濃い青」は dark blue"
+    },
+    {
+      "id": "genre:dark-green",
+      "headword": "dark green",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "深緑の、濃い緑の",
+          "example": "The mountain was covered with dark green forests.",
+          "exampleJa": "その山は深緑の森に覆われていた。"
+        },
+        {
+          "pos": "名詞句",
+          "meaning": "深緑、濃い緑",
+          "example": "Dark green is a popular color for front doors in this area.",
+          "exampleJa": "この地域では、深緑は玄関ドアによく使われる色だ。"
+        }
+      ],
+      "note": "dark ＋色名で「濃い〜色」。dark brown, dark gray なども同じ"
+    },
+    {
+      "id": "genre:turquoise",
+      "headword": "turquoise",
+      "kind": "word",
+      "ipa": "/ˈtɜːrkwɔɪz/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "青緑色の、ターコイズブルーの",
+          "example": "We swam in the turquoise water near the beach.",
+          "exampleJa": "私たちは浜辺近くの青緑色の海で泳いだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "トルコ石",
+          "example": "She wore a silver ring with a small turquoise in it.",
+          "exampleJa": "彼女は小さなトルコ石のついた銀の指輪をしていた。"
+        }
+      ],
+      "note": "色の名前としても名詞で使う（in turquoise）"
+    },
+    {
+      "id": "genre:gold",
+      "headword": "gold",
+      "kind": "word",
+      "ipa": "/ɡoʊld/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "金色の、金の",
+          "example": "The gift was wrapped in red paper with a gold ribbon.",
+          "exampleJa": "その贈り物は赤い紙で包まれ、金色のリボンがかけられていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "金、金色",
+          "example": "The necklace she got from her grandmother is made of real gold.",
+          "exampleJa": "彼女が祖母からもらったネックレスは本物の金でできている。"
+        }
+      ],
+      "note": "「金色の」は golden も使う"
+    },
+    {
+      "id": "genre:silver",
+      "headword": "silver",
+      "kind": "word",
+      "ipa": "/ˈsɪlvər/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "銀色の、銀の",
+          "example": "My new phone is silver, so it looks very clean.",
+          "exampleJa": "新しいスマホは銀色なので、とてもすっきりして見える。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "銀、銀色",
+          "example": "These earrings are made of silver, not white gold.",
+          "exampleJa": "このイヤリングはホワイトゴールドではなく銀でできている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cream",
+      "headword": "cream",
+      "kind": "word",
+      "ipa": "/kriːm/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "クリーム色の",
+          "example": "We chose cream curtains to make the room feel brighter.",
+          "exampleJa": "部屋が明るく感じられるよう、クリーム色のカーテンを選んだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "クリーム（乳製品）",
+          "example": "Would you like some cream and sugar in your coffee?",
+          "exampleJa": "コーヒーにクリームと砂糖を入れますか。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（塗る）クリーム",
+          "example": "Put some of this cream on your hands before bed.",
+          "exampleJa": "寝る前に、このクリームを手に少し塗ってね。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:ivory",
+      "headword": "ivory",
+      "kind": "word",
+      "ipa": "/ˈaɪvəri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "アイボリーの、象牙色の",
+          "example": "The bride wore an ivory dress instead of a pure white one.",
+          "exampleJa": "花嫁は真っ白ではなくアイボリーのドレスを着ていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "象牙",
+          "example": "Selling ivory is now against the law in many countries.",
+          "exampleJa": "象牙の販売は、今では多くの国で法律で禁止されている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:khaki",
+      "headword": "khaki",
+      "kind": "word",
+      "ipa": "/ˈkæki/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "カーキ色の",
+          "example": "He wore khaki pants and a white T-shirt to the barbecue.",
+          "exampleJa": "彼はバーベキューにカーキ色のズボンと白いTシャツで来た。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "カーキ色",
+          "example": "This jacket also comes in khaki and black.",
+          "exampleJa": "このジャケットはカーキと黒もあります。"
+        }
+      ],
+      "note": "複数形 khakis で「カーキ色の綿ズボン」の意味にもなる"
+    },
+    {
+      "id": "genre:crimson",
+      "headword": "crimson",
+      "kind": "word",
+      "ipa": "/ˈkrɪmzn/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "深紅の、真っ赤な",
+          "example": "By November, the maple trees were covered in crimson leaves.",
+          "exampleJa": "11月には、カエデの木々は深紅の葉で覆われていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "深紅色",
+          "example": "The theater was decorated in crimson and gold for the holidays.",
+          "exampleJa": "劇場は休暇シーズンに向けて深紅と金色で飾られていた。"
+        }
+      ],
+      "note": "turn crimson で「（顔が）真っ赤になる」"
+    },
+    {
+      "id": "genre:scarlet",
+      "headword": "scarlet",
+      "kind": "word",
+      "ipa": "/ˈskɑːrlət/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "緋色の、鮮やかな赤の",
+          "example": "She looked elegant in a long scarlet dress at the party.",
+          "exampleJa": "パーティーで彼女は長い緋色のドレスを着て上品に見えた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "緋色、鮮やかな赤",
+          "example": "The school colors are scarlet and gray, so the uniforms are bright.",
+          "exampleJa": "その学校のカラーは緋色とグレーなので、ユニフォームが目立つ。"
+        }
+      ],
+      "note": "crimson より明るく、オレンジ寄りの赤"
+    },
+    {
+      "id": "genre:pastel",
+      "headword": "pastel",
+      "kind": "word",
+      "ipa": "/pæˈstel/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "パステルカラーの、淡い色の",
+          "example": "The baby's room was painted in soft pastel colors.",
+          "exampleJa": "赤ちゃんの部屋は柔らかいパステルカラーで塗られていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "パステル（画材）",
+          "example": "My daughter likes drawing flowers and animals with her pastels.",
+          "exampleJa": "娘は自分のパステルで花や動物を描くのが好きだ。"
+        }
+      ],
+      "note": "色は pastel colors / pastel pink などの形でよく使う"
+    },
+    {
+      "id": "genre:colorful",
+      "headword": "colorful",
+      "kind": "word",
+      "ipa": "/ˈkʌlərfl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "色とりどりの、カラフルな",
+          "example": "The market was full of colorful fruit and flowers.",
+          "exampleJa": "市場は色とりどりの果物や花であふれていた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（人・話などが）個性的な、生き生きした",
+          "example": "Our tour guide was a colorful man with lots of funny stories.",
+          "exampleJa": "私たちのツアーガイドは面白い話をたくさん知っている個性的な人だった。"
+        }
+      ],
+      "note": "イギリス綴りは colourful"
+    },
+    {
+      "id": "genre:faded",
+      "headword": "faded",
+      "kind": "word",
+      "ipa": "/ˈfeɪdɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "色あせた",
+          "example": "He always wears the same pair of faded blue jeans.",
+          "exampleJa": "彼はいつも同じ色あせたブルージーンズをはいている。"
+        }
+      ],
+      "note": "動詞 fade（色があせる）の過去分詞から。動詞 fade は既出"
+    },
+    {
+      "id": "genre:triangle",
+      "headword": "triangle",
+      "kind": "word",
+      "ipa": "/ˈtraɪæŋɡl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "三角形",
+          "example": "She cut the sandwiches into small triangles for the picnic.",
+          "exampleJa": "彼女はピクニック用にサンドイッチを小さな三角形に切った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "トライアングル（楽器）",
+          "example": "My son played the triangle in the school concert.",
+          "exampleJa": "息子は学校の演奏会でトライアングルを担当した。"
+        }
+      ],
+      "note": "形容詞は triangular（三角形の）"
+    },
+    {
+      "id": "genre:square",
+      "headword": "square",
+      "kind": "word",
+      "ipa": "/skwer/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "正方形、四角",
+          "example": "Draw a square on the paper and color it in.",
+          "exampleJa": "紙に正方形を描いて、中を塗りつぶしてください。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "正方形の、四角い",
+          "example": "We bought a square table for our small kitchen.",
+          "exampleJa": "狭い台所用に四角いテーブルを買った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（四角い）広場",
+          "example": "There is a nice cafe on the main square of the old town.",
+          "exampleJa": "旧市街の中央広場に素敵なカフェがある。"
+        }
+      ],
+      "note": "数学では「2乗」の意味もある"
+    },
+    {
+      "id": "genre:rectangle",
+      "headword": "rectangle",
+      "kind": "word",
+      "ipa": "/ˈrektæŋɡl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "長方形",
+          "example": "The rug in the living room is a long rectangle.",
+          "exampleJa": "居間のじゅうたんは細長い長方形だ。"
+        }
+      ],
+      "note": "形容詞は rectangular（長方形の）"
+    },
+    {
+      "id": "genre:oval",
+      "headword": "oval",
+      "kind": "word",
+      "ipa": "/ˈoʊvl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "楕円形の、卵形の",
+          "example": "We sat around a large oval table in the dining room.",
+          "exampleJa": "私たちは食堂の大きな楕円形のテーブルを囲んで座った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "楕円形、卵形",
+          "example": "The running track behind the school is shaped like an oval.",
+          "exampleJa": "学校の裏にある陸上トラックは楕円形をしている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:diamond",
+      "headword": "diamond",
+      "kind": "word",
+      "ipa": "/ˈdaɪəmənd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ひし形",
+          "example": "The kite was shaped like a diamond with a long tail.",
+          "exampleJa": "その凧は長い尾のついたひし形だった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ダイヤモンド",
+          "example": "He gave her a ring with a small diamond.",
+          "exampleJa": "彼は彼女に小さなダイヤモンドのついた指輪を贈った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（トランプの）ダイヤ",
+          "example": "I need the queen of diamonds to win this game.",
+          "exampleJa": "このゲームに勝つにはダイヤのクイーンが必要だ。"
+        }
+      ],
+      "note": "発音は /ˈdaɪmənd/ とも"
+    },
+    {
+      "id": "genre:star",
+      "headword": "star",
+      "kind": "word",
+      "ipa": "/stɑːr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "星形",
+          "example": "The cookies were cut into stars and hearts for the party.",
+          "exampleJa": "パーティー用にクッキーを星形とハート形に型抜きした。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "星",
+          "example": "We could see many stars from the top of the mountain.",
+          "exampleJa": "山頂からはたくさんの星が見えた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "人気者、スター",
+          "example": "She became a big star after her first movie.",
+          "exampleJa": "彼女は最初の映画の後、大スターになった。"
+        }
+      ],
+      "note": "a five-star hotel（五つ星ホテル）のように評価の「星」にも使う"
+    },
+    {
+      "id": "genre:cube",
+      "headword": "cube",
+      "kind": "word",
+      "ipa": "/kjuːb/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "立方体",
+          "example": "The box is a perfect cube, about thirty centimeters on each side.",
+          "exampleJa": "その箱は一辺約30センチのきれいな立方体だ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "角切りにしたもの、（氷などの）角",
+          "example": "Could I have a few ice cubes in my drink?",
+          "exampleJa": "飲み物に氷を少し入れてもらえますか。"
+        }
+      ],
+      "note": "数学では「3乗」の意味もある"
+    },
+    {
+      "id": "genre:cylinder",
+      "headword": "cylinder",
+      "kind": "word",
+      "ipa": "/ˈsɪlɪndər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "円柱、円筒",
+          "example": "The tea comes in a metal cylinder with a tight lid.",
+          "exampleJa": "その紅茶はしっかりふたの閉まる金属の円筒に入っている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（ガスなどの）ボンベ",
+          "example": "We need a new gas cylinder for the camping stove.",
+          "exampleJa": "キャンプ用コンロの新しいガスボンベが必要だ。"
+        }
+      ],
+      "note": "形容詞は cylindrical（円柱形の）"
+    },
+    {
+      "id": "genre:pyramid",
+      "headword": "pyramid",
+      "kind": "word",
+      "ipa": "/ˈpɪrəmɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "角錐、ピラミッド形",
+          "example": "The oranges were stacked in a neat pyramid at the market.",
+          "exampleJa": "市場ではオレンジがきれいなピラミッド形に積まれていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ピラミッド（建造物）",
+          "example": "We took a camel ride near the pyramids on our trip.",
+          "exampleJa": "旅行中、ピラミッドの近くでラクダに乗った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hexagon",
+      "headword": "hexagon",
+      "kind": "word",
+      "ipa": "/ˈheksəɡɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "六角形",
+          "example": "The floor of the bathroom is covered with small white hexagons.",
+          "exampleJa": "浴室の床は白い小さな六角形のタイルで覆われている。"
+        }
+      ],
+      "note": "形容詞は hexagonal（六角形の）"
+    },
+    {
+      "id": "genre:pentagon",
+      "headword": "pentagon",
+      "kind": "word",
+      "ipa": "/ˈpentəɡɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "五角形",
+          "example": "A soccer ball has black pentagons and white hexagons on it.",
+          "exampleJa": "サッカーボールには黒い五角形と白い六角形がある。"
+        }
+      ],
+      "note": "the Pentagon は米国防総省（の建物）"
+    },
+    {
+      "id": "genre:octagon",
+      "headword": "octagon",
+      "kind": "word",
+      "ipa": "/ˈɑːktəɡɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "八角形",
+          "example": "In the United States, a stop sign is a red octagon.",
+          "exampleJa": "アメリカでは、一時停止の標識は赤い八角形だ。"
+        }
+      ],
+      "note": "形容詞は octagonal（八角形の）"
+    },
+    {
+      "id": "genre:semicircle",
+      "headword": "semicircle",
+      "kind": "word",
+      "ipa": "/ˈsemisɜːrkl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "半円",
+          "example": "The children sat in a semicircle around the teacher.",
+          "exampleJa": "子どもたちは先生の周りに半円形に座った。"
+        }
+      ],
+      "note": "in a semicircle（半円形に）の形でよく使う"
+    },
+    {
+      "id": "genre:spiral",
+      "headword": "spiral",
+      "kind": "word",
+      "ipa": "/ˈspaɪrəl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "らせん、渦巻き",
+          "example": "The snail's shell has a beautiful spiral pattern.",
+          "exampleJa": "そのカタツムリの殻にはきれいな渦巻き模様がある。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "らせん状の、渦巻き状の",
+          "example": "We climbed a narrow spiral staircase to the top of the tower.",
+          "exampleJa": "私たちは狭いらせん階段を上って塔のてっぺんまで行った。"
+        }
+      ],
+      "note": "spiral notebook は「リング綴じのノート」"
+    },
+    {
+      "id": "genre:crescent",
+      "headword": "crescent",
+      "kind": "word",
+      "ipa": "/ˈkresnt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "三日月形",
+          "example": "Tonight the moon is only a thin crescent above the hills.",
+          "exampleJa": "今夜の月は、丘の上に浮かぶ細い三日月の形をしている。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "三日月形の",
+          "example": "The hotel stands on a crescent beach with soft white sand.",
+          "exampleJa": "そのホテルは柔らかな白砂の三日月形の浜辺に建っている。"
+        }
+      ],
+      "note": "「三日月」そのものは crescent moon とも言う"
+    },
+    {
+      "id": "genre:striped",
+      "headword": "striped",
+      "kind": "word",
+      "ipa": "/straɪpt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "しま模様の、ストライプの",
+          "example": "He was wearing a blue and white striped shirt.",
+          "exampleJa": "彼は青と白のしま模様のシャツを着ていた。"
+        }
+      ],
+      "note": "名詞 stripe（しま）は既出"
+    },
+    {
+      "id": "genre:polka-dots",
+      "headword": "polka dots",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "水玉模様",
+          "example": "My sister's favorite dress is red with white polka dots.",
+          "exampleJa": "姉のお気に入りのワンピースは赤地に白の水玉模様だ。"
+        }
+      ],
+      "note": "形容詞的には polka-dot (dress) のように単数形でハイフンを付ける"
+    },
+    {
+      "id": "genre:checkered",
+      "headword": "checkered",
+      "kind": "word",
+      "ipa": "/ˈtʃekərd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "市松模様の、チェックの",
+          "example": "The little cafe had red and white checkered tablecloths.",
+          "exampleJa": "その小さなカフェには赤と白のチェックのテーブルクロスがあった。"
+        }
+      ],
+      "note": "イギリス英語では chequered。checked も同じ意味で使う"
+    },
+    {
+      "id": "genre:plaid",
+      "headword": "plaid",
+      "kind": "word",
+      "ipa": "/plæd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "格子縞、タータンチェック",
+          "example": "He wears plaid almost every day when the weather gets cold.",
+          "exampleJa": "彼は寒くなると、ほとんど毎日チェック柄の服を着ている。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "格子縞の、チェック柄の",
+          "example": "She bought a warm plaid scarf at the winter market.",
+          "exampleJa": "彼女は冬の市場で暖かいチェック柄のマフラーを買った。"
+        }
+      ],
+      "note": "主にアメリカ英語。イギリス英語では tartan が一般的"
+    },
+    {
+      "id": "genre:floral",
+      "headword": "floral",
+      "kind": "word",
+      "ipa": "/ˈflɔːrəl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "花柄の",
+          "example": "She wore a light floral dress to the garden party.",
+          "exampleJa": "彼女はガーデンパーティーに軽やかな花柄のワンピースを着ていった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "花の、花の香りの",
+          "example": "I like this shampoo because it has a sweet floral smell.",
+          "exampleJa": "このシャンプーは甘い花の香りがするので気に入っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:zigzag",
+      "headword": "zigzag",
+      "kind": "word",
+      "ipa": "/ˈzɪɡzæɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ジグザグ、稲妻形",
+          "example": "The sweater has a black zigzag across the front.",
+          "exampleJa": "そのセーターは前面に黒いジグザグ模様がある。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "ジグザグに進む",
+          "example": "The mountain road zigzags up to a small village.",
+          "exampleJa": "山道はジグザグに曲がりながら小さな村まで上っている。"
+        }
+      ],
+      "note": "形容詞的にも使う（a zigzag line）。過去形は zigzagged"
+    },
+    {
+      "id": "genre:dotted",
+      "headword": "dotted",
+      "kind": "word",
+      "ipa": "/ˈdɑːtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "点線の、点々のある",
+          "example": "Please write your name on the dotted line.",
+          "exampleJa": "点線の上にお名前をお書きください。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（〜が）点在する",
+          "example": "The hills are dotted with small farms and old houses.",
+          "exampleJa": "丘には小さな農場や古い家が点在している。"
+        }
+      ],
+      "note": "「点在する」は be dotted with 〜 の形で使う"
+    },
+    {
+      "id": "genre:wavy",
+      "headword": "wavy",
+      "kind": "word",
+      "ipa": "/ˈweɪvi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（髪が）ウェーブのかかった",
+          "example": "She has long wavy hair that she usually ties back.",
+          "exampleJa": "彼女は長いウェーブのかかった髪を、たいてい後ろで束ねている。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "波形の、波打った",
+          "example": "Draw a wavy line under the words you don't know.",
+          "exampleJa": "知らない単語の下に波線を引いてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:curved",
+      "headword": "curved",
+      "kind": "word",
+      "ipa": "/kɜːrvd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "曲がった、曲線の",
+          "example": "The bridge has a gently curved shape over the river.",
+          "exampleJa": "その橋は川の上にゆるやかな曲線を描いている。"
+        }
+      ],
+      "note": "名詞・動詞の curve は既出"
+    },
+    {
+      "id": "genre:pointed",
+      "headword": "pointed",
+      "kind": "word",
+      "ipa": "/ˈpɔɪntɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "先のとがった",
+          "example": "The old church has a tall pointed roof.",
+          "exampleJa": "その古い教会には高いとがった屋根がある。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（発言などが）辛辣な、あてつけの",
+          "example": "She made a pointed comment about his being late again.",
+          "exampleJa": "彼女は彼がまた遅刻したことについて、あてつけがましいことを言った。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}

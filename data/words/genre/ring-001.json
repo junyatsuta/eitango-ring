@@ -116,12 +116,12 @@
       "senses": [
         {
           "pos": "名詞句",
-          "meaning": "長ネギ、青ネギ",
+          "meaning": "ネギ、青ネギ",
           "example": "Sprinkle some chopped green onion on top of the noodles.",
           "exampleJa": "刻んだネギを麺の上に散らしてください。"
         }
       ],
-      "note": "scallion とも言う"
+      "note": "scallion とも言う。日本の太い長ネギは Japanese leek とも呼ぶ"
     },
     {
       "id": "genre:radish",
@@ -152,6 +152,618 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "genre:broccoli",
+      "headword": "broccoli",
+      "kind": "word",
+      "ipa": "/ˈbrɑːkəli/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ブロッコリー",
+          "example": "Steam the broccoli for about three minutes so it stays bright green.",
+          "exampleJa": "ブロッコリーは鮮やかな緑色を保つように3分ほど蒸してください。"
+        }
+      ],
+      "note": "数えられない名詞。1房は a floret of broccoli"
+    },
+    {
+      "id": "genre:cauliflower",
+      "headword": "cauliflower",
+      "kind": "word",
+      "ipa": "/ˈkɔːliflaʊər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カリフラワー",
+          "example": "We roasted the cauliflower with olive oil and a little salt.",
+          "exampleJa": "カリフラワーをオリーブオイルと少しの塩でローストした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:celery",
+      "headword": "celery",
+      "kind": "word",
+      "ipa": "/ˈseləri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "セロリ",
+          "example": "My kids eat celery sticks with peanut butter as a snack.",
+          "exampleJa": "うちの子どもたちはおやつにセロリスティックをピーナッツバターにつけて食べる。"
+        }
+      ],
+      "note": "1本は a stalk of celery"
+    },
+    {
+      "id": "genre:asparagus",
+      "headword": "asparagus",
+      "kind": "word",
+      "ipa": "/əˈspærəɡəs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "アスパラガス",
+          "example": "Wrap each piece of asparagus in bacon and grill it for a few minutes.",
+          "exampleJa": "アスパラガスを1本ずつベーコンで巻いて、数分焼いてください。"
+        }
+      ],
+      "note": "ふつう数えられない名詞。1本は a spear of asparagus"
+    },
+    {
+      "id": "genre:zucchini",
+      "headword": "zucchini",
+      "kind": "word",
+      "ipa": "/zuˈkiːni/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ズッキーニ",
+          "example": "She sliced a zucchini and added it to the pasta sauce.",
+          "exampleJa": "彼女はズッキーニを薄切りにしてパスタソースに加えた。"
+        }
+      ],
+      "note": "イギリス英語では courgette"
+    },
+    {
+      "id": "genre:okra",
+      "headword": "okra",
+      "kind": "word",
+      "ipa": "/ˈoʊkrə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "オクラ",
+          "example": "Okra gets sticky when you cut it, and some people love that texture.",
+          "exampleJa": "オクラは切るとねばねばして、その食感が大好きな人もいる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:kale",
+      "headword": "kale",
+      "kind": "word",
+      "ipa": "/keɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ケール",
+          "example": "I put a handful of kale in my smoothie every morning.",
+          "exampleJa": "毎朝スムージーにケールをひとつかみ入れている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:leek",
+      "headword": "leek",
+      "kind": "word",
+      "ipa": "/liːk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "リーキ、西洋ネギ",
+          "example": "Leeks give this potato soup a mild, sweet flavor.",
+          "exampleJa": "リーキはこのジャガイモのスープにまろやかで甘い風味を与える。"
+        }
+      ],
+      "note": "日本の長ネギより太く、甘みがある"
+    },
+    {
+      "id": "genre:ginger",
+      "headword": "ginger",
+      "kind": "word",
+      "ipa": "/ˈdʒɪndʒər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ショウガ",
+          "example": "Grate a little fresh ginger and add it to the stir-fry.",
+          "exampleJa": "生のショウガを少しすりおろして、炒め物に加えてください。"
+        }
+      ],
+      "note": "ginger ale（ジンジャーエール）"
+    },
+    {
+      "id": "genre:turnip",
+      "headword": "turnip",
+      "kind": "word",
+      "ipa": "/ˈtɜːrnɪp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カブ",
+          "example": "We pickled the turnips with salt and a little vinegar.",
+          "exampleJa": "カブを塩と少しの酢で漬けた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:beet",
+      "headword": "beet",
+      "kind": "word",
+      "ipa": "/biːt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ビーツ、テンサイ",
+          "example": "The beets turned the whole salad a deep red color.",
+          "exampleJa": "ビーツのせいでサラダ全体が濃い赤色になった。"
+        }
+      ],
+      "note": "イギリス英語では beetroot"
+    },
+    {
+      "id": "genre:yam",
+      "headword": "yam",
+      "kind": "word",
+      "ipa": "/jæm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ヤムイモ、ヤマイモ",
+          "example": "Grated Japanese yam is often served over hot rice.",
+          "exampleJa": "すりおろした長芋は、よく温かいご飯にかけて出される。"
+        }
+      ],
+      "note": "アメリカではサツマイモを yam と呼ぶこともある。日本の長芋は Japanese yam"
+    },
+    {
+      "id": "genre:sweet-potato",
+      "headword": "sweet potato",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "サツマイモ",
+          "example": "On cold days, we buy a hot roasted sweet potato from the truck.",
+          "exampleJa": "寒い日には、移動販売車で熱い焼き芋を買う。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:bean-sprouts",
+      "headword": "bean sprouts",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "もやし",
+          "example": "Add the bean sprouts at the end so they stay crunchy.",
+          "exampleJa": "シャキシャキ感が残るように、もやしは最後に入れてください。"
+        }
+      ],
+      "note": "ふつう複数形で使う"
+    },
+    {
+      "id": "genre:lotus-root",
+      "headword": "lotus root",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "レンコン",
+          "example": "Slices of lotus root have pretty holes, so they look nice in a bento.",
+          "exampleJa": "レンコンの薄切りはきれいな穴があるので、弁当に入れると見栄えがよい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:burdock",
+      "headword": "burdock",
+      "kind": "word",
+      "ipa": "/ˈbɜːrdɑːk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ゴボウ",
+          "example": "My mother cooks burdock and carrot strips with soy sauce and sugar.",
+          "exampleJa": "母はゴボウとニンジンの細切りをしょうゆと砂糖で煮る。"
+        }
+      ],
+      "note": "食用のゴボウは burdock root とも言う"
+    },
+    {
+      "id": "genre:bamboo-shoot",
+      "headword": "bamboo shoot",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "タケノコ",
+          "example": "In spring, we cook rice with fresh bamboo shoots.",
+          "exampleJa": "春には、新鮮なタケノコでご飯を炊く。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:green-beans",
+      "headword": "green beans",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "サヤインゲン",
+          "example": "I boiled some green beans and mixed them with sesame sauce.",
+          "exampleJa": "サヤインゲンをゆでて、ごまだれであえた。"
+        }
+      ],
+      "note": "ふつう複数形で使う。string beans とも言う"
+    },
+    {
+      "id": "genre:edamame",
+      "headword": "edamame",
+      "kind": "word",
+      "ipa": "/ˌedəˈmɑːmeɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "枝豆",
+          "example": "We ordered a bowl of salted edamame to eat with our drinks.",
+          "exampleJa": "飲み物と一緒に食べるために、塩ゆでの枝豆を1皿注文した。"
+        }
+      ],
+      "note": "英語でもそのまま通じることが多い"
+    },
+    {
+      "id": "genre:snow-peas",
+      "headword": "snow peas",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "サヤエンドウ、キヌサヤ",
+          "example": "Snow peas only need about a minute in boiling water.",
+          "exampleJa": "サヤエンドウは熱湯で1分ほどゆでるだけでよい。"
+        }
+      ],
+      "note": "ふつう複数形で使う"
+    },
+    {
+      "id": "genre:chickpea",
+      "headword": "chickpea",
+      "kind": "word",
+      "ipa": "/ˈtʃɪkpiː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ヒヨコ豆",
+          "example": "Hummus is a smooth dip made mainly from chickpeas.",
+          "exampleJa": "フムスは主にヒヨコ豆から作るなめらかなディップだ。"
+        }
+      ],
+      "note": "garbanzo bean とも言う"
+    },
+    {
+      "id": "genre:lentil",
+      "headword": "lentil",
+      "kind": "word",
+      "ipa": "/ˈlentl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "レンズ豆",
+          "example": "This lentil soup is cheap, filling, and easy to make.",
+          "exampleJa": "このレンズ豆のスープは安くて、お腹にたまり、作るのも簡単だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:soybean",
+      "headword": "soybean",
+      "kind": "word",
+      "ipa": "/ˈsɔɪbiːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "大豆",
+          "example": "Tofu and miso are both made from soybeans.",
+          "exampleJa": "豆腐もみそも大豆から作られる。"
+        }
+      ],
+      "note": "イギリス英語では soya bean"
+    },
+    {
+      "id": "genre:scallion",
+      "headword": "scallion",
+      "kind": "word",
+      "ipa": "/ˈskæljən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "青ネギ、細ネギ",
+          "example": "Top the soup with thinly sliced scallions before serving.",
+          "exampleJa": "出す前に、スープに薄く切った青ネギをのせてください。"
+        }
+      ],
+      "note": "green onion とほぼ同じ意味"
+    },
+    {
+      "id": "genre:shallot",
+      "headword": "shallot",
+      "kind": "word",
+      "ipa": "/ˈʃælət/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "エシャロット",
+          "example": "Finely chop a shallot and mix it into the salad dressing.",
+          "exampleJa": "エシャロットをみじん切りにして、サラダのドレッシングに混ぜてください。"
+        }
+      ],
+      "note": "/ʃəˈlɑːt/ とも発音する。日本の「エシャレット」（若いラッキョウ）とは別物"
+    },
+    {
+      "id": "genre:parsley",
+      "headword": "parsley",
+      "kind": "word",
+      "ipa": "/ˈpɑːrsli/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パセリ",
+          "example": "Sprinkle some fresh parsley over the pasta to finish.",
+          "exampleJa": "仕上げにパスタに生のパセリを散らしてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:basil",
+      "headword": "basil",
+      "kind": "word",
+      "ipa": "/ˈbeɪzl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "バジル",
+          "example": "Tomatoes, cheese, and basil leaves make a simple and tasty salad.",
+          "exampleJa": "トマトとチーズとバジルの葉で、簡単でおいしいサラダができる。"
+        }
+      ],
+      "note": "イギリス英語では /ˈbæzl/"
+    },
+    {
+      "id": "genre:cilantro",
+      "headword": "cilantro",
+      "kind": "word",
+      "ipa": "/sɪˈlɑːntroʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パクチー、コリアンダーの葉",
+          "example": "Could you leave the cilantro out of my soup, please?",
+          "exampleJa": "私のスープにはパクチーを入れないでもらえますか。"
+        }
+      ],
+      "note": "/sɪˈlæntroʊ/ とも発音する。イギリス英語では coriander"
+    },
+    {
+      "id": "genre:chive",
+      "headword": "chive",
+      "kind": "word",
+      "ipa": "/tʃaɪv/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "チャイブ、アサツキ",
+          "example": "Mix some chopped chives into the sour cream for the potatoes.",
+          "exampleJa": "ジャガイモ用のサワークリームに刻んだチャイブを混ぜてください。"
+        }
+      ],
+      "note": "ふつう複数形 chives で使う。ニラは Chinese chives"
+    },
+    {
+      "id": "genre:artichoke",
+      "headword": "artichoke",
+      "kind": "word",
+      "ipa": "/ˈɑːrtɪtʃoʊk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "アーティチョーク",
+          "example": "We shared a steamed artichoke with butter sauce at the restaurant.",
+          "exampleJa": "レストランで、バターソース付きの蒸したアーティチョークを分け合った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:brussels-sprouts",
+      "headword": "brussels sprouts",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "芽キャベツ",
+          "example": "Roasted brussels sprouts taste much sweeter than boiled ones.",
+          "exampleJa": "ローストした芽キャベツは、ゆでたものよりずっと甘い。"
+        }
+      ],
+      "note": "Brussels と大文字で書くことも多い"
+    },
+    {
+      "id": "genre:bok-choy",
+      "headword": "bok choy",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "チンゲンサイ",
+          "example": "Stir-fry the bok choy with garlic for a quick side dish.",
+          "exampleJa": "手早い副菜には、チンゲンサイをニンニクと炒めてください。"
+        }
+      ],
+      "note": "イギリス英語では pak choi"
+    },
+    {
+      "id": "genre:napa-cabbage",
+      "headword": "napa cabbage",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "白菜",
+          "example": "We put lots of napa cabbage in the hot pot tonight.",
+          "exampleJa": "今夜は鍋に白菜をたっぷり入れた。"
+        }
+      ],
+      "note": "Chinese cabbage とも言う"
+    },
+    {
+      "id": "genre:chili-pepper",
+      "headword": "chili pepper",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "唐辛子",
+          "example": "Be careful, this sauce has a lot of chili pepper in it.",
+          "exampleJa": "気をつけて、このソースには唐辛子がたくさん入っているよ。"
+        }
+      ],
+      "note": "chile pepper ともつづる"
+    },
+    {
+      "id": "genre:jalapeno",
+      "headword": "jalapeno",
+      "kind": "word",
+      "ipa": "/ˌhɑːləˈpeɪnjoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ハラペーニョ",
+          "example": "He ordered nachos with extra cheese and sliced jalapenos.",
+          "exampleJa": "彼はチーズ多めで、薄切りのハラペーニョをのせたナチョスを注文した。"
+        }
+      ],
+      "note": "jalapeño ともつづる"
+    },
+    {
+      "id": "genre:squash",
+      "headword": "squash",
+      "kind": "word",
+      "ipa": "/skwɑːʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カボチャ類、ウリ類",
+          "example": "We baked a squash and served it with butter and brown sugar.",
+          "exampleJa": "カボチャを焼いて、バターと黒砂糖を添えて出した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を押しつぶす",
+          "example": "Don't put the eggs under the bag of potatoes, or they'll get squashed.",
+          "exampleJa": "卵をジャガイモの袋の下に入れないで、つぶれちゃうから。"
+        }
+      ],
+      "note": "冬に収穫するものは winter squash"
+    },
+    {
+      "id": "genre:mushroom",
+      "headword": "mushroom",
+      "kind": "word",
+      "ipa": "/ˈmʌʃruːm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "キノコ、マッシュルーム",
+          "example": "Could I get the pizza with mushrooms and no onions?",
+          "exampleJa": "ピザをマッシュルーム入り、タマネギ抜きでお願いできますか。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（急速に）増える",
+          "example": "The number of coffee shops near the station has mushroomed recently.",
+          "exampleJa": "最近、駅の近くのコーヒー店の数が急に増えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:shiitake",
+      "headword": "shiitake",
+      "kind": "word",
+      "ipa": "/ʃɪˈtɑːkeɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "シイタケ",
+          "example": "Dried shiitake make a rich broth for soups and noodles.",
+          "exampleJa": "干しシイタケはスープや麺料理のための濃いだしになる。"
+        }
+      ],
+      "note": "shiitake mushroom とも言う"
+    },
+    {
+      "id": "genre:seaweed",
+      "headword": "seaweed",
+      "kind": "word",
+      "ipa": "/ˈsiːwiːd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "海藻、海苔",
+          "example": "Rice balls are often wrapped in a sheet of dried seaweed.",
+          "exampleJa": "おにぎりは乾燥した海苔で包まれていることが多い。"
+        }
+      ],
+      "note": "数えられない名詞。海苔は nori とも言う"
+    },
+    {
+      "id": "genre:arugula",
+      "headword": "arugula",
+      "kind": "word",
+      "ipa": "/əˈruːɡələ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ルッコラ",
+          "example": "The pizza came topped with fresh arugula and thin slices of ham.",
+          "exampleJa": "ピザには生のルッコラと薄切りのハムがのっていた。"
+        }
+      ],
+      "note": "イギリス英語では rocket"
     }
   ]
 }

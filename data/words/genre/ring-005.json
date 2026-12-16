@@ -1,0 +1,727 @@
+{
+  "levelId": "genre",
+  "ring": 5,
+  "title": "飲み物",
+  "words": [
+    {
+      "id": "genre:green-tea",
+      "headword": "green tea",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "緑茶",
+          "example": "Would you like a cup of hot green tea after your meal?",
+          "exampleJa": "食後に温かい緑茶を一杯いかがですか。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:black-tea",
+      "headword": "black tea",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "紅茶",
+          "example": "I usually drink black tea with a little milk in the morning.",
+          "exampleJa": "私は朝、ふだん紅茶に少しミルクを入れて飲む。"
+        }
+      ],
+      "note": "英語では普通 tea だけで紅茶を指す"
+    },
+    {
+      "id": "genre:herbal-tea",
+      "headword": "herbal tea",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ハーブティー",
+          "example": "She drinks herbal tea before bed because it has no caffeine.",
+          "exampleJa": "彼女はカフェインが入っていないので、寝る前にハーブティーを飲む。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:iced-tea",
+      "headword": "iced tea",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "アイスティー",
+          "example": "On hot days, a glass of iced tea with lemon is perfect.",
+          "exampleJa": "暑い日には、レモン入りのアイスティーが一杯あれば最高だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:milk-tea",
+      "headword": "milk tea",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ミルクティー",
+          "example": "This cafe is famous for its sweet milk tea with tapioca pearls.",
+          "exampleJa": "このカフェはタピオカ入りの甘いミルクティーで有名だ。"
+        }
+      ],
+      "note": "英米では tea with milk と言うことも多い"
+    },
+    {
+      "id": "genre:coffee",
+      "headword": "coffee",
+      "kind": "word",
+      "ipa": "/ˈkɔːfi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コーヒー",
+          "example": "I can't really wake up until I've had my first cup of coffee.",
+          "exampleJa": "最初のコーヒーを一杯飲むまで、私はちゃんと目が覚めない。"
+        }
+      ],
+      "note": "注文では two coffees（コーヒー2杯）のように数えることもある"
+    },
+    {
+      "id": "genre:cappuccino",
+      "headword": "cappuccino",
+      "kind": "word",
+      "ipa": "/ˌkæpəˈtʃiːnoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カプチーノ",
+          "example": "I'll have a large cappuccino with extra foam, please.",
+          "exampleJa": "泡多めのカプチーノのLサイズをお願いします。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:iced-coffee",
+      "headword": "iced coffee",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "アイスコーヒー",
+          "example": "Can I get an iced coffee with no sugar and a little milk?",
+          "exampleJa": "砂糖なし、ミルク少しのアイスコーヒーをもらえますか。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hot-chocolate",
+      "headword": "hot chocolate",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ホットココア",
+          "example": "After skiing all day, we warmed up with mugs of hot chocolate.",
+          "exampleJa": "一日中スキーをした後、私たちはマグカップのホットココアで体を温めた。"
+        }
+      ],
+      "note": "飲み物としては cocoa より hot chocolate のほうが一般的"
+    },
+    {
+      "id": "genre:cocoa",
+      "headword": "cocoa",
+      "kind": "word",
+      "ipa": "/ˈkoʊkoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ココア（飲み物）",
+          "example": "My grandmother always made us a cup of cocoa on snowy nights.",
+          "exampleJa": "祖母は雪の夜にいつも私たちにココアを作ってくれた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ココアパウダー",
+          "example": "Mix the flour, sugar, and cocoa together before adding the eggs.",
+          "exampleJa": "卵を加える前に、小麦粉と砂糖とココアパウダーを混ぜてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:milkshake",
+      "headword": "milkshake",
+      "kind": "word",
+      "ipa": "/ˈmɪlkʃeɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ミルクセーキ、シェイク",
+          "example": "The kids ordered burgers and chocolate milkshakes at the diner.",
+          "exampleJa": "子どもたちは食堂でハンバーガーとチョコレートシェイクを注文した。"
+        }
+      ],
+      "note": "単に shake とも言う"
+    },
+    {
+      "id": "genre:lemonade",
+      "headword": "lemonade",
+      "kind": "word",
+      "ipa": "/ˌleməˈneɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "レモネード",
+          "example": "The children sold cups of homemade lemonade in front of their house.",
+          "exampleJa": "子どもたちは家の前で手作りのレモネードを売った。"
+        }
+      ],
+      "note": "イギリスでは炭酸入りのレモン味の清涼飲料を指すことが多い"
+    },
+    {
+      "id": "genre:soda",
+      "headword": "soda",
+      "kind": "word",
+      "ipa": "/ˈsoʊdə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "炭酸飲料、ソーダ",
+          "example": "Do you want water or a soda with your lunch?",
+          "exampleJa": "昼食と一緒に水と炭酸飲料のどちらがいいですか。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "炭酸水（soda water）",
+          "example": "He ordered a whiskey and soda with a slice of lime.",
+          "exampleJa": "彼はウイスキーのソーダ割りにライムを1切れ添えて注文した。"
+        }
+      ],
+      "note": "米国の地域により pop とも言う"
+    },
+    {
+      "id": "genre:cola",
+      "headword": "cola",
+      "kind": "word",
+      "ipa": "/ˈkoʊlə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コーラ",
+          "example": "Can I get a large cola with no ice, please?",
+          "exampleJa": "氷なしのコーラのLサイズをもらえますか。"
+        }
+      ],
+      "note": "会話では商品名の Coke もよく使う"
+    },
+    {
+      "id": "genre:sparkling-water",
+      "headword": "sparkling water",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "炭酸水",
+          "example": "Would you like still or sparkling water with your dinner?",
+          "exampleJa": "夕食には炭酸なしの水と炭酸水のどちらにしますか。"
+        }
+      ],
+      "note": "炭酸なしの水は still water"
+    },
+    {
+      "id": "genre:mineral-water",
+      "headword": "mineral water",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ミネラルウォーター",
+          "example": "I always carry a bottle of mineral water when I go hiking.",
+          "exampleJa": "ハイキングに行くときはいつもミネラルウォーターを1本持っていく。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:tap-water",
+      "headword": "tap water",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "水道水",
+          "example": "Is it safe to drink the tap water in this country?",
+          "exampleJa": "この国の水道水は飲んでも安全ですか。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:orange-juice",
+      "headword": "orange juice",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "オレンジジュース",
+          "example": "I'd like toast, scrambled eggs, and a glass of orange juice.",
+          "exampleJa": "トーストとスクランブルエッグ、それにオレンジジュースを1杯お願いします。"
+        }
+      ],
+      "note": "英語の juice は果汁100%のものを指すことが多い"
+    },
+    {
+      "id": "genre:apple-juice",
+      "headword": "apple juice",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "リンゴジュース",
+          "example": "My little son always asks for apple juice instead of milk.",
+          "exampleJa": "幼い息子はいつも牛乳の代わりにリンゴジュースを欲しがる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:soy-milk",
+      "headword": "soy milk",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "豆乳",
+          "example": "Could you make my latte with soy milk instead of regular milk?",
+          "exampleJa": "ラテを普通の牛乳ではなく豆乳で作ってもらえますか。"
+        }
+      ],
+      "note": "soya milk とも言う（主にイギリス）"
+    },
+    {
+      "id": "genre:oat-milk",
+      "headword": "oat milk",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "オーツミルク",
+          "example": "More and more coffee shops now offer oat milk for their drinks.",
+          "exampleJa": "飲み物にオーツミルクを選べるコーヒー店がますます増えている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:skim-milk",
+      "headword": "skim milk",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "無脂肪乳、スキムミルク",
+          "example": "I switched to skim milk because I'm trying to eat less fat.",
+          "exampleJa": "脂肪を控えようとしているので、無脂肪乳に切り替えた。"
+        }
+      ],
+      "note": "イギリスでは skimmed milk"
+    },
+    {
+      "id": "genre:energy-drink",
+      "headword": "energy drink",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "エナジードリンク",
+          "example": "He drank two energy drinks to stay awake during the long drive.",
+          "exampleJa": "長距離運転の間に眠気を防ごうと、彼はエナジードリンクを2本飲んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:sports-drink",
+      "headword": "sports drink",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "スポーツドリンク",
+          "example": "After the soccer game, the players drank sports drinks to recover.",
+          "exampleJa": "サッカーの試合後、選手たちは回復のためにスポーツドリンクを飲んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:beer",
+      "headword": "beer",
+      "kind": "word",
+      "ipa": "/bɪr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ビール",
+          "example": "Let's grab a cold beer after work on Friday.",
+          "exampleJa": "金曜日の仕事の後に冷たいビールを飲みに行こう。"
+        }
+      ],
+      "note": "注文では three beers（ビール3杯）のように数えることもある"
+    },
+    {
+      "id": "genre:draft-beer",
+      "headword": "draft beer",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "生ビール",
+          "example": "They have six kinds of draft beer on tap at this bar.",
+          "exampleJa": "このバーには6種類の生ビールがある。"
+        }
+      ],
+      "note": "イギリスでは draught beer とつづる"
+    },
+    {
+      "id": "genre:wine",
+      "headword": "wine",
+      "kind": "word",
+      "ipa": "/waɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ワイン",
+          "example": "This wine goes really well with grilled fish.",
+          "exampleJa": "このワインは焼き魚に本当によく合う。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:red-wine",
+      "headword": "red wine",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "赤ワイン",
+          "example": "We shared a bottle of red wine with our steak dinner.",
+          "exampleJa": "私たちはステーキの夕食と一緒に赤ワインを1本分け合った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:white-wine",
+      "headword": "white wine",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "白ワイン",
+          "example": "I'd like a glass of chilled white wine with the seafood pasta.",
+          "exampleJa": "シーフードパスタと一緒に冷えた白ワインを1杯お願いします。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:sake",
+      "headword": "sake",
+      "kind": "word",
+      "ipa": "/ˈsɑːki/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "日本酒",
+          "example": "My friend from abroad tried warm sake for the first time last night.",
+          "exampleJa": "海外から来た友人は、昨夜初めて温かい日本酒（熱燗）を飲んだ。"
+        }
+      ],
+      "note": "英語では rice wine と説明されることもある"
+    },
+    {
+      "id": "genre:whiskey",
+      "headword": "whiskey",
+      "kind": "word",
+      "ipa": "/ˈwɪski/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ウイスキー",
+          "example": "He likes to relax with a glass of whiskey on the rocks.",
+          "exampleJa": "彼はウイスキーのロックを1杯飲んでくつろぐのが好きだ。"
+        }
+      ],
+      "note": "スコッチなどは whisky とつづることが多い"
+    },
+    {
+      "id": "genre:cocktail",
+      "headword": "cocktail",
+      "kind": "word",
+      "ipa": "/ˈkɑːkteɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カクテル",
+          "example": "The hotel bar serves a special cocktail made with fresh mango.",
+          "exampleJa": "ホテルのバーでは生のマンゴーを使った特製カクテルを出している。"
+        }
+      ],
+      "note": "cocktail party（立食形式のパーティー）のようにも使う"
+    },
+    {
+      "id": "genre:champagne",
+      "headword": "champagne",
+      "kind": "word",
+      "ipa": "/ʃæmˈpeɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "シャンパン",
+          "example": "We opened a bottle of champagne to celebrate their wedding.",
+          "exampleJa": "私たちは彼らの結婚を祝ってシャンパンを1本開けた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:liquor",
+      "headword": "liquor",
+      "kind": "word",
+      "ipa": "/ˈlɪkər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（蒸留）酒、強い酒",
+          "example": "You must show your ID to buy liquor at this store.",
+          "exampleJa": "この店で酒類を買うには身分証明書を見せなければならない。"
+        }
+      ],
+      "note": "主に蒸留酒を指すが、米国では酒類全般の意味でも使う。liquor store（酒屋）。liqueur（リキュール）とは別の語"
+    },
+    {
+      "id": "genre:non-alcoholic",
+      "headword": "non-alcoholic",
+      "kind": "word",
+      "ipa": "/ˌnɑːnælkəˈhɔːlɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "アルコールの入っていない、ノンアルコールの",
+          "example": "I'm driving tonight, so I'll just have a non-alcoholic beer.",
+          "exampleJa": "今夜は運転するので、ノンアルコールビールだけにしておきます。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:soft-drink",
+      "headword": "soft drink",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "清涼飲料水、ソフトドリンク",
+          "example": "The party will have soft drinks for guests who don't drink alcohol.",
+          "exampleJa": "パーティーにはお酒を飲まない客のためにソフトドリンクが用意される。"
+        }
+      ],
+      "note": "アルコールを含まない飲み物、特に炭酸飲料を指す"
+    },
+    {
+      "id": "genre:straw",
+      "headword": "straw",
+      "kind": "word",
+      "ipa": "/strɔː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ストロー",
+          "example": "Many cafes now give out paper straws instead of plastic ones.",
+          "exampleJa": "今では多くのカフェがプラスチックではなく紙のストローを配っている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "わら",
+          "example": "The farmer spread fresh straw on the floor of the barn.",
+          "exampleJa": "農家の人は納屋の床に新しいわらを敷いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:ice-cube",
+      "headword": "ice cube",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "角氷",
+          "example": "She dropped a few ice cubes into her glass of water.",
+          "exampleJa": "彼女は水の入ったグラスに角氷をいくつか入れた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:caffeine",
+      "headword": "caffeine",
+      "kind": "word",
+      "ipa": "/kæˈfiːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カフェイン",
+          "example": "Too much caffeine in the evening can make it hard to sleep.",
+          "exampleJa": "夜にカフェインをとりすぎると眠りにくくなることがある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:tea-bag",
+      "headword": "tea bag",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ティーバッグ",
+          "example": "Leave the tea bag in the cup for about three minutes.",
+          "exampleJa": "ティーバッグはカップに3分ほど入れたままにしてください。"
+        }
+      ],
+      "note": "teabag と1語でつづることもある"
+    },
+    {
+      "id": "genre:instant-coffee",
+      "headword": "instant coffee",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "インスタントコーヒー",
+          "example": "There's only instant coffee in the office, but it's better than nothing.",
+          "exampleJa": "オフィスにはインスタントコーヒーしかないが、ないよりはましだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:sip",
+      "headword": "sip",
+      "kind": "word",
+      "ipa": "/sɪp/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を少しずつ飲む、すする",
+          "example": "She sipped her hot tea slowly while reading the newspaper.",
+          "exampleJa": "彼女は新聞を読みながら熱いお茶をゆっくりすすった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（飲み物の）ひと口",
+          "example": "Can I have a sip of your smoothie? It looks delicious.",
+          "exampleJa": "あなたのスムージーをひと口もらっていい？おいしそう。"
+        }
+      ],
+      "note": "take a sip（ひと口飲む）"
+    },
+    {
+      "id": "genre:gulp",
+      "headword": "gulp",
+      "kind": "word",
+      "ipa": "/ɡʌlp/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をごくごく飲む",
+          "example": "The thirsty runner gulped a whole bottle of water after the race.",
+          "exampleJa": "のどが渇いたランナーはレースの後、水を1本まるごとごくごく飲んだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ごくりと飲むこと、ひと飲み",
+          "example": "He finished his juice in one gulp and ran out the door.",
+          "exampleJa": "彼はジュースをひと飲みで飲み干し、ドアから駆け出した。"
+        }
+      ],
+      "note": "gulp down（〜を一気に飲む）の形も多い"
+    },
+    {
+      "id": "genre:hangover",
+      "headword": "hangover",
+      "kind": "word",
+      "ipa": "/ˈhæŋoʊvər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "二日酔い",
+          "example": "I drank too much at the party and woke up with a terrible hangover.",
+          "exampleJa": "パーティーで飲みすぎて、ひどい二日酔いで目が覚めた。"
+        }
+      ],
+      "note": "have a hangover（二日酔いだ）"
+    },
+    {
+      "id": "genre:tipsy",
+      "headword": "tipsy",
+      "kind": "word",
+      "ipa": "/ˈtɪpsi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ほろ酔いの",
+          "example": "After two glasses of wine, she was already a little tipsy.",
+          "exampleJa": "ワインを2杯飲んだところで、彼女はもう少しほろ酔いになっていた。"
+        }
+      ],
+      "note": "くだけた表現。drunk（酔っぱらった）ほど強くない"
+    },
+    {
+      "id": "genre:decaffeinated",
+      "headword": "decaffeinated",
+      "kind": "word",
+      "ipa": "/diːˈkæfɪneɪtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "カフェイン抜きの",
+          "example": "Do you have decaffeinated coffee? I don't want to stay up all night.",
+          "exampleJa": "カフェイン抜きのコーヒーはありますか。一晩中眠れないのは困るので。"
+        }
+      ],
+      "note": "会話では decaf /ˈdiːkæf/ と略すことが多い"
+    }
+  ]
+}

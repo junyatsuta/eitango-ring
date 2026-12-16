@@ -1,0 +1,805 @@
+{
+  "levelId": "genre",
+  "ring": 8,
+  "title": "鳥・虫・海の生き物",
+  "words": [
+    {
+      "id": "genre:sparrow",
+      "headword": "sparrow",
+      "kind": "word",
+      "ipa": "/ˈspæroʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スズメ",
+          "example": "A few sparrows were hopping around under the bench in the park.",
+          "exampleJa": "公園のベンチの下で、数羽のスズメがぴょんぴょん跳ねていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:crow",
+      "headword": "crow",
+      "kind": "word",
+      "ipa": "/kroʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カラス",
+          "example": "A crow tore open the garbage bag and scattered trash everywhere.",
+          "exampleJa": "カラスがごみ袋を破って、ごみをあちこちに散らかした。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（おんどりが）鳴く",
+          "example": "We woke up early because the rooster next door started to crow.",
+          "exampleJa": "隣のおんどりが鳴き出したので、私たちは早く目が覚めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:pigeon",
+      "headword": "pigeon",
+      "kind": "word",
+      "ipa": "/ˈpɪdʒɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ハト（ドバト）",
+          "example": "Please don't feed the pigeons in front of the station.",
+          "exampleJa": "駅前のハトにえさをやらないでください。"
+        }
+      ],
+      "note": "街中でよく見るハトは pigeon"
+    },
+    {
+      "id": "genre:dove",
+      "headword": "dove",
+      "kind": "word",
+      "ipa": "/dʌv/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ハト（小型・白いハト）",
+          "example": "A white dove is often used as a symbol of peace.",
+          "exampleJa": "白いハトは平和の象徴としてよく使われる。"
+        }
+      ],
+      "note": "dive の過去形 dove /doʊv/ とは発音が違う。"
+    },
+    {
+      "id": "genre:owl",
+      "headword": "owl",
+      "kind": "word",
+      "ipa": "/aʊl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "フクロウ",
+          "example": "We heard an owl hooting in the woods behind our cabin.",
+          "exampleJa": "山小屋の裏の森で、フクロウがホーホーと鳴くのが聞こえた。"
+        }
+      ],
+      "note": "night owl は「夜型の人」"
+    },
+    {
+      "id": "genre:eagle",
+      "headword": "eagle",
+      "kind": "word",
+      "ipa": "/ˈiːɡl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ワシ",
+          "example": "An eagle was circling high above the lake looking for fish.",
+          "exampleJa": "ワシが魚を探して、湖の上空高くを旋回していた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hawk",
+      "headword": "hawk",
+      "kind": "word",
+      "ipa": "/hɔːk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "タカ",
+          "example": "A hawk suddenly swooped down and caught a mouse in the field.",
+          "exampleJa": "タカが急降下して、畑でネズミを捕まえた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:falcon",
+      "headword": "falcon",
+      "kind": "word",
+      "ipa": "/ˈfælkən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ハヤブサ",
+          "example": "The falcon is said to be the fastest bird when it dives.",
+          "exampleJa": "ハヤブサは急降下するときに最も速い鳥だと言われている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:parrot",
+      "headword": "parrot",
+      "kind": "word",
+      "ipa": "/ˈpærət/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "オウム、インコ",
+          "example": "My grandmother's parrot can say hello and copy the doorbell.",
+          "exampleJa": "祖母のオウムは「ハロー」と言えて、玄関のチャイムのまねもできる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:penguin",
+      "headword": "penguin",
+      "kind": "word",
+      "ipa": "/ˈpeŋɡwɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ペンギン",
+          "example": "The kids loved watching the penguins waddle around at the aquarium.",
+          "exampleJa": "子どもたちは水族館でペンギンがよちよち歩くのを見て大喜びした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:ostrich",
+      "headword": "ostrich",
+      "kind": "word",
+      "ipa": "/ˈɑːstrɪtʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ダチョウ",
+          "example": "An ostrich can't fly, but it can run very fast.",
+          "exampleJa": "ダチョウは飛べないが、とても速く走ることができる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:peacock",
+      "headword": "peacock",
+      "kind": "word",
+      "ipa": "/ˈpiːkɑːk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "クジャク（の雄）",
+          "example": "The peacock spread its beautiful tail feathers in front of the visitors.",
+          "exampleJa": "クジャクが来園者の前で美しい尾羽を広げた。"
+        }
+      ],
+      "note": "雌は peahen"
+    },
+    {
+      "id": "genre:swan",
+      "headword": "swan",
+      "kind": "word",
+      "ipa": "/swɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "白鳥",
+          "example": "Two swans were gliding quietly across the pond in the morning mist.",
+          "exampleJa": "朝もやの中、2羽の白鳥が池を静かにすべるように泳いでいた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:duck",
+      "headword": "duck",
+      "kind": "word",
+      "ipa": "/dʌk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "アヒル、カモ",
+          "example": "The children threw bread to the ducks at the pond.",
+          "exampleJa": "子どもたちは池のカモにパンを投げてやった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（さっと）身をかがめる",
+          "example": "I had to duck when a ball came flying toward my head.",
+          "exampleJa": "ボールが頭に向かって飛んできたので、さっと身をかがめた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:goose",
+      "headword": "goose",
+      "kind": "word",
+      "ipa": "/ɡuːs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ガチョウ、ガン",
+          "example": "A goose chased us across the farm, honking loudly.",
+          "exampleJa": "ガチョウが大きな声で鳴きながら、農場の中で私たちを追いかけてきた。"
+        }
+      ],
+      "note": "複数形は geese。"
+    },
+    {
+      "id": "genre:crane",
+      "headword": "crane",
+      "kind": "word",
+      "ipa": "/kreɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ツル",
+          "example": "We saw a pair of cranes standing in the snowy marsh.",
+          "exampleJa": "雪の積もった湿地に、つがいのツルが立っているのを見た。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "クレーン（起重機）",
+          "example": "A huge crane is lifting steel beams at the construction site.",
+          "exampleJa": "工事現場で巨大なクレーンが鉄骨を持ち上げている。"
+        }
+      ],
+      "note": "paper crane は「折り鶴」"
+    },
+    {
+      "id": "genre:seagull",
+      "headword": "seagull",
+      "kind": "word",
+      "ipa": "/ˈsiːɡʌl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カモメ",
+          "example": "Watch your sandwich, or a seagull might grab it at the beach.",
+          "exampleJa": "サンドイッチに気をつけて。浜辺ではカモメに取られるかもしれないよ。"
+        }
+      ],
+      "note": "単に gull とも言う"
+    },
+    {
+      "id": "genre:woodpecker",
+      "headword": "woodpecker",
+      "kind": "word",
+      "ipa": "/ˈwʊdpekər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "キツツキ",
+          "example": "We could hear a woodpecker tapping on a tree during our hike.",
+          "exampleJa": "ハイキング中、キツツキが木をつつく音が聞こえた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:robin",
+      "headword": "robin",
+      "kind": "word",
+      "ipa": "/ˈrɑːbɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コマドリ（北米ではコマツグミ）",
+          "example": "In spring, robins come back and look for worms on the lawn.",
+          "exampleJa": "春になると、コマドリが戻ってきて芝生でミミズを探す。"
+        }
+      ],
+      "note": "英国ではヨーロッパコマドリ、北米では胸の赤いツグミの一種（コマツグミ）を指す。"
+    },
+    {
+      "id": "genre:flamingo",
+      "headword": "flamingo",
+      "kind": "word",
+      "ipa": "/fləˈmɪŋɡoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "フラミンゴ",
+          "example": "The flamingos were standing on one leg in the shallow water.",
+          "exampleJa": "フラミンゴたちは浅い水の中で片足で立っていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:pelican",
+      "headword": "pelican",
+      "kind": "word",
+      "ipa": "/ˈpelɪkən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ペリカン",
+          "example": "A pelican scooped up a fish with its huge bill near the pier.",
+          "exampleJa": "桟橋の近くで、ペリカンが大きなくちばしで魚をすくい取った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:chick",
+      "headword": "chick",
+      "kind": "word",
+      "ipa": "/tʃɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ひよこ、ひな鳥",
+          "example": "The hen was walking around the yard with five little chicks.",
+          "exampleJa": "めんどりが5羽のひよこを連れて庭を歩き回っていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hen",
+      "headword": "hen",
+      "kind": "word",
+      "ipa": "/hen/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "めんどり",
+          "example": "Our hens lay fresh eggs almost every morning.",
+          "exampleJa": "うちのめんどりは、ほぼ毎朝新鮮な卵を産む。"
+        }
+      ],
+      "note": "おんどりは rooster"
+    },
+    {
+      "id": "genre:rooster",
+      "headword": "rooster",
+      "kind": "word",
+      "ipa": "/ˈruːstər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "おんどり",
+          "example": "The rooster crows loudly at dawn and wakes up the whole farm.",
+          "exampleJa": "おんどりが夜明けに大声で鳴いて、農場中を起こす。"
+        }
+      ],
+      "note": "イギリス英語では cock とも言う"
+    },
+    {
+      "id": "genre:feather",
+      "headword": "feather",
+      "kind": "word",
+      "ipa": "/ˈfeðər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "羽、羽毛",
+          "example": "I found a long blue feather on the path in the park.",
+          "exampleJa": "公園の小道で長い青い羽を見つけた。"
+        }
+      ],
+      "note": "翼は wing"
+    },
+    {
+      "id": "genre:beak",
+      "headword": "beak",
+      "kind": "word",
+      "ipa": "/biːk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "くちばし",
+          "example": "The little bird picked up the seed with its beak.",
+          "exampleJa": "小鳥がくちばしで種をくわえた。"
+        }
+      ],
+      "note": "bill とも言う"
+    },
+    {
+      "id": "genre:ant",
+      "headword": "ant",
+      "kind": "word",
+      "ipa": "/ænt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "アリ",
+          "example": "Ants found the cookie crumbs I dropped on the kitchen floor.",
+          "exampleJa": "台所の床に落としたクッキーのくずにアリが集まってきた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:bee",
+      "headword": "bee",
+      "kind": "word",
+      "ipa": "/biː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ハチ、ミツバチ",
+          "example": "Bees were busy flying from flower to flower in the garden.",
+          "exampleJa": "庭ではミツバチが花から花へと忙しく飛び回っていた。"
+        }
+      ],
+      "note": "as busy as a bee は「とても忙しい」"
+    },
+    {
+      "id": "genre:wasp",
+      "headword": "wasp",
+      "kind": "word",
+      "ipa": "/wɑːsp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スズメバチ類、アシナガバチ類",
+          "example": "A wasp flew into the car, so we opened all the windows.",
+          "exampleJa": "車にハチが入ってきたので、窓を全部開けた。"
+        }
+      ],
+      "note": "刺す細身のハチを広く指す"
+    },
+    {
+      "id": "genre:hornet",
+      "headword": "hornet",
+      "kind": "word",
+      "ipa": "/ˈhɔːrnɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スズメバチ（大型のもの）",
+          "example": "Be careful! There's a hornets' nest under the roof of the shed.",
+          "exampleJa": "気をつけて。物置の屋根の下にスズメバチの巣があるよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:butterfly",
+      "headword": "butterfly",
+      "kind": "word",
+      "ipa": "/ˈbʌtərflaɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "チョウ",
+          "example": "A yellow butterfly landed on my shoulder while I was reading outside.",
+          "exampleJa": "外で本を読んでいたら、黄色いチョウが肩にとまった。"
+        }
+      ],
+      "note": "have butterflies in one's stomach は「（緊張で）そわそわする」"
+    },
+    {
+      "id": "genre:moth",
+      "headword": "moth",
+      "kind": "word",
+      "ipa": "/mɔːθ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ガ（蛾）",
+          "example": "A big moth kept flying around the light on the porch.",
+          "exampleJa": "大きなガがポーチの明かりの周りをずっと飛び回っていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:dragonfly",
+      "headword": "dragonfly",
+      "kind": "word",
+      "ipa": "/ˈdræɡənflaɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "トンボ",
+          "example": "Red dragonflies fill the sky over the rice fields in autumn.",
+          "exampleJa": "秋になると、田んぼの上の空が赤トンボでいっぱいになる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:ladybug",
+      "headword": "ladybug",
+      "kind": "word",
+      "ipa": "/ˈleɪdibʌɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "テントウムシ",
+          "example": "My daughter let a ladybug crawl on her finger.",
+          "exampleJa": "娘はテントウムシを指の上にはわせた。"
+        }
+      ],
+      "note": "イギリス英語では ladybird"
+    },
+    {
+      "id": "genre:beetle",
+      "headword": "beetle",
+      "kind": "word",
+      "ipa": "/ˈbiːtl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "甲虫、カブトムシ・クワガタなど",
+          "example": "My son caught a big beetle in the forest during summer vacation.",
+          "exampleJa": "息子は夏休みに森で大きな甲虫を捕まえた。"
+        }
+      ],
+      "note": "カブトムシは rhinoceros beetle、クワガタは stag beetle。"
+    },
+    {
+      "id": "genre:cockroach",
+      "headword": "cockroach",
+      "kind": "word",
+      "ipa": "/ˈkɑːkroʊtʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ゴキブリ",
+          "example": "I screamed when a cockroach ran across the kitchen floor.",
+          "exampleJa": "ゴキブリが台所の床を走り抜けたので、私は悲鳴をあげた。"
+        }
+      ],
+      "note": "口語では roach とも言う"
+    },
+    {
+      "id": "genre:mosquito",
+      "headword": "mosquito",
+      "kind": "word",
+      "ipa": "/məˈskiːtoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "蚊",
+          "example": "I got bitten by mosquitoes all over my legs at the campsite.",
+          "exampleJa": "キャンプ場で脚じゅう蚊に刺された。"
+        }
+      ],
+      "note": "複数形は mosquitoes"
+    },
+    {
+      "id": "genre:fly",
+      "headword": "fly",
+      "kind": "word",
+      "ipa": "/flaɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ハエ",
+          "example": "There's a fly buzzing around the food, so please cover it.",
+          "exampleJa": "食べ物の周りをハエが飛んでいるから、覆いをかけてね。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "飛ぶ",
+          "example": "The birds flew south before the cold weather arrived.",
+          "exampleJa": "寒くなる前に、鳥たちは南へ飛んでいった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "飛行機で行く",
+          "example": "We decided to fly there because the train takes almost seven hours.",
+          "exampleJa": "電車だと7時間近くかかるので、飛行機で行くことにした。"
+        }
+      ],
+      "note": "動詞の活用は fly - flew - flown"
+    },
+    {
+      "id": "genre:flea",
+      "headword": "flea",
+      "kind": "word",
+      "ipa": "/fliː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ノミ",
+          "example": "Our dog has been scratching a lot, so we checked him for fleas.",
+          "exampleJa": "犬がよく体をかいているので、ノミがいないか調べた。"
+        }
+      ],
+      "note": "flea market は「のみの市」"
+    },
+    {
+      "id": "genre:tick",
+      "headword": "tick",
+      "kind": "word",
+      "ipa": "/tɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ダニ（マダニ）",
+          "example": "After hiking in the tall grass, check your skin for ticks.",
+          "exampleJa": "背の高い草むらを歩いた後は、肌にマダニがついていないか確認しよう。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（時計が）カチカチ鳴る",
+          "example": "I couldn't sleep because the clock was ticking so loudly.",
+          "exampleJa": "時計がカチカチと大きな音を立てていて眠れなかった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "チェックマーク（✓）",
+          "example": "Put a tick next to the items you have already packed.",
+          "exampleJa": "もう荷造りした物の横にチェックマークを付けて。"
+        }
+      ],
+      "note": "「チェックマーク」の意味は主にイギリス英語。アメリカ英語では check (mark) と言う。"
+    },
+    {
+      "id": "genre:caterpillar",
+      "headword": "caterpillar",
+      "kind": "word",
+      "ipa": "/ˈkætərpɪlər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "毛虫、イモムシ",
+          "example": "A green caterpillar was eating the leaves of my cabbage.",
+          "exampleJa": "緑のイモムシがうちのキャベツの葉を食べていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:grasshopper",
+      "headword": "grasshopper",
+      "kind": "word",
+      "ipa": "/ˈɡræshɑːpər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "バッタ",
+          "example": "A grasshopper jumped out of the grass right in front of me.",
+          "exampleJa": "目の前の草むらからバッタが跳び出した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cricket",
+      "headword": "cricket",
+      "kind": "word",
+      "ipa": "/ˈkrɪkɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コオロギ",
+          "example": "On autumn nights, you can hear crickets chirping in the garden.",
+          "exampleJa": "秋の夜には、庭でコオロギが鳴いているのが聞こえる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "クリケット（球技）",
+          "example": "Cricket is a very popular sport in Britain and India.",
+          "exampleJa": "クリケットはイギリスやインドでとても人気のあるスポーツだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cicada",
+      "headword": "cicada",
+      "kind": "word",
+      "ipa": "/sɪˈkeɪdə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "セミ",
+          "example": "The cicadas were so loud that we could hardly hear each other.",
+          "exampleJa": "セミがうるさすぎて、お互いの声がほとんど聞こえなかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:firefly",
+      "headword": "firefly",
+      "kind": "word",
+      "ipa": "/ˈfaɪərflaɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ホタル",
+          "example": "We went to the river after dark to watch the fireflies glow.",
+          "exampleJa": "暗くなってから、ホタルが光るのを見に川へ行った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:worm",
+      "headword": "worm",
+      "kind": "word",
+      "ipa": "/wɜːrm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（ミミズ・イモムシなどの細長い）虫",
+          "example": "After the rain, lots of worms came out onto the sidewalk.",
+          "exampleJa": "雨の後、たくさんのミミズが歩道に出てきた。"
+        }
+      ],
+      "note": "足のない細長い虫を広く指す。the early bird catches the worm は「早起きは三文の徳」"
+    },
+    {
+      "id": "genre:earthworm",
+      "headword": "earthworm",
+      "kind": "word",
+      "ipa": "/ˈɜːrθwɜːrm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ミミズ",
+          "example": "Earthworms help keep the soil in the garden healthy.",
+          "exampleJa": "ミミズは庭の土を健康に保つのに役立つ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:snail",
+      "headword": "snail",
+      "kind": "word",
+      "ipa": "/sneɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カタツムリ",
+          "example": "A snail was slowly crawling up the wet wall after the rain.",
+          "exampleJa": "雨上がりに、カタツムリがぬれた壁をゆっくり登っていた。"
+        }
+      ],
+      "note": "at a snail's pace は「とてもゆっくり」"
+    },
+    {
+      "id": "genre:slug",
+      "headword": "slug",
+      "kind": "word",
+      "ipa": "/slʌɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ナメクジ",
+          "example": "Slugs ate holes in the lettuce leaves in our vegetable garden.",
+          "exampleJa": "家庭菜園のレタスの葉に、ナメクジが穴をあけた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:dolphin",
+      "headword": "dolphin",
+      "kind": "word",
+      "ipa": "/ˈdɑːlfɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "イルカ",
+          "example": "We saw a group of dolphins jumping next to our boat.",
+          "exampleJa": "ボートのすぐそばで、イルカの群れが跳ねているのを見た。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}

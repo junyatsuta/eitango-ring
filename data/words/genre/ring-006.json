@@ -1,0 +1,655 @@
+{
+  "levelId": "genre",
+  "ring": 6,
+  "title": "台所・食器",
+  "words": [
+    {
+      "id": "genre:cup",
+      "headword": "cup",
+      "kind": "word",
+      "ipa": "/kʌp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カップ、茶わん",
+          "example": "Could you pass me a cup? I want to make some tea.",
+          "exampleJa": "カップを取ってくれる？お茶をいれたいんだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（計量の）1カップ",
+          "example": "Add one cup of flour and mix it well with the eggs.",
+          "exampleJa": "小麦粉を1カップ加え、卵とよく混ぜてください。"
+        }
+      ],
+      "note": "a cup of tea / coffee（お茶・コーヒー1杯）の形でよく使う"
+    },
+    {
+      "id": "genre:mug",
+      "headword": "mug",
+      "kind": "word",
+      "ipa": "/mʌɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "マグカップ",
+          "example": "He drinks his morning coffee from a big blue mug.",
+          "exampleJa": "彼は朝のコーヒーを大きな青いマグカップで飲む。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を襲って金品を奪う",
+          "example": "A tourist was mugged on his way back to the hotel last night.",
+          "exampleJa": "昨夜、観光客がホテルへ戻る途中で強盗に襲われた。"
+        }
+      ],
+      "note": "「マグカップ」は和製英語で、英語では mug と言う"
+    },
+    {
+      "id": "genre:glass",
+      "headword": "glass",
+      "kind": "word",
+      "ipa": "/ɡlæs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コップ、グラス",
+          "example": "She poured a glass of cold water and drank it quickly.",
+          "exampleJa": "彼女は冷たい水をコップに1杯注いで、すぐに飲み干した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ガラス",
+          "example": "Be careful, this bowl is made of glass and breaks easily.",
+          "exampleJa": "気をつけて、このボウルはガラス製で割れやすいから。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（glasses で）めがね",
+          "example": "I can't read the recipe without my glasses.",
+          "exampleJa": "めがねがないとレシピが読めない。"
+        }
+      ],
+      "note": "「ガラス」の意味では数えられない名詞。「めがね」は複数形 glasses で使う"
+    },
+    {
+      "id": "genre:chopsticks",
+      "headword": "chopsticks",
+      "kind": "word",
+      "ipa": "/ˈtʃɑːpstɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "箸",
+          "example": "My friend from abroad is getting better at using chopsticks.",
+          "exampleJa": "海外から来た友人は箸を使うのが上手になってきている。"
+        }
+      ],
+      "note": "ふつう複数形。1膳は a pair of chopsticks"
+    },
+    {
+      "id": "genre:spoon",
+      "headword": "spoon",
+      "kind": "word",
+      "ipa": "/spuːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スプーン",
+          "example": "Could I have a spoon for this soup, please?",
+          "exampleJa": "このスープ用にスプーンをいただけますか。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜をスプーンですくう",
+          "example": "Spoon the sauce over the fish just before serving.",
+          "exampleJa": "出す直前に、ソースをスプーンですくって魚にかけてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:fork",
+      "headword": "fork",
+      "kind": "word",
+      "ipa": "/fɔːrk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "フォーク",
+          "example": "The waiter brought me a clean fork after I dropped mine.",
+          "exampleJa": "フォークを落としたら、店員がきれいなものを持ってきてくれた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（道・川の）分かれ目",
+          "example": "Turn left at the fork in the road and you'll see the station.",
+          "exampleJa": "道の分かれ目を左に曲がると駅が見えます。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:teaspoon",
+      "headword": "teaspoon",
+      "kind": "word",
+      "ipa": "/ˈtiːspuːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ティースプーン、茶さじ",
+          "example": "I stirred my tea with a teaspoon and added some honey.",
+          "exampleJa": "ティースプーンで紅茶をかき混ぜて、はちみつを少し入れた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "小さじ（1杯）",
+          "example": "Add half a teaspoon of salt to the boiling water.",
+          "exampleJa": "沸騰したお湯に小さじ半分の塩を加えてください。"
+        }
+      ],
+      "note": "レシピでは tsp. と略すことがある"
+    },
+    {
+      "id": "genre:tablespoon",
+      "headword": "tablespoon",
+      "kind": "word",
+      "ipa": "/ˈteɪblspuːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "大さじ（1杯）",
+          "example": "Mix two tablespoons of soy sauce with a little sugar.",
+          "exampleJa": "しょうゆ大さじ2に砂糖を少し混ぜてください。"
+        }
+      ],
+      "note": "レシピでは tbsp. と略すことがある"
+    },
+    {
+      "id": "genre:pot",
+      "headword": "pot",
+      "kind": "word",
+      "ipa": "/pɑːt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（深い）鍋",
+          "example": "Boil the pasta in a large pot of salted water.",
+          "exampleJa": "塩を入れたお湯を大きな鍋に沸かし、パスタをゆでてください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ポット（ティーポット・コーヒーポット）",
+          "example": "I'll make a fresh pot of coffee for everyone.",
+          "exampleJa": "みんなのためにコーヒーをポットで新しくいれるよ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "植木鉢",
+          "example": "We grow basil in a small pot by the kitchen window.",
+          "exampleJa": "台所の窓辺の小さな鉢でバジルを育てている。"
+        }
+      ],
+      "note": "pot は深めの鍋、pan は浅めの鍋を指すことが多い"
+    },
+    {
+      "id": "genre:pan",
+      "headword": "pan",
+      "kind": "word",
+      "ipa": "/pæn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（浅い）鍋、フライパン",
+          "example": "Heat some oil in a pan and fry the onions until soft.",
+          "exampleJa": "フライパンに油を熱し、玉ねぎを柔らかくなるまで炒めてください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（オーブン用の）焼き型、天板",
+          "example": "Pour the batter into the pan and bake it for thirty minutes.",
+          "exampleJa": "生地を焼き型に流し入れて、30分焼いてください。"
+        }
+      ],
+      "note": "frying pan, saucepan（片手鍋）, cake pan（ケーキ型）などの形でも使う"
+    },
+    {
+      "id": "genre:frying-pan",
+      "headword": "frying pan",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "フライパン",
+          "example": "I need a bigger frying pan to cook breakfast for six people.",
+          "exampleJa": "6人分の朝食を作るには、もっと大きなフライパンが必要だ。"
+        }
+      ],
+      "note": "日常会話では pan だけで言うことも多い。skillet とも言う"
+    },
+    {
+      "id": "genre:wok",
+      "headword": "wok",
+      "kind": "word",
+      "ipa": "/wɑːk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "中華鍋",
+          "example": "He tossed the vegetables in a hot wok for just two minutes.",
+          "exampleJa": "彼は熱した中華鍋で野菜をほんの2分だけあおった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:ladle",
+      "headword": "ladle",
+      "kind": "word",
+      "ipa": "/ˈleɪdl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "おたま、ひしゃく",
+          "example": "Use the ladle to serve the soup into each bowl.",
+          "exampleJa": "おたまを使って、スープをそれぞれのお椀によそってください。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜をおたまですくう",
+          "example": "She ladled hot miso soup into the bowls for her children.",
+          "exampleJa": "彼女は子どもたちのお椀に熱いみそ汁をよそった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:spatula",
+      "headword": "spatula",
+      "kind": "word",
+      "ipa": "/ˈspætʃələ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "フライ返し",
+          "example": "Flip the pancake carefully with a spatula when bubbles appear.",
+          "exampleJa": "泡が出てきたら、フライ返しでパンケーキを慎重にひっくり返してください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（ゴム製などの）へら",
+          "example": "Scrape the rest of the cream out of the bowl with a spatula.",
+          "exampleJa": "へらでボウルに残ったクリームをかき出してください。"
+        }
+      ],
+      "note": "フライ返しは turner とも言う"
+    },
+    {
+      "id": "genre:tongs",
+      "headword": "tongs",
+      "kind": "word",
+      "ipa": "/tɑːŋz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "トング",
+          "example": "Turn the meat on the grill with a pair of tongs.",
+          "exampleJa": "トングを使って網の上の肉をひっくり返してください。"
+        }
+      ],
+      "note": "複数形で使う。数えるときは a pair of tongs"
+    },
+    {
+      "id": "genre:cutting-board",
+      "headword": "cutting board",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "まな板",
+          "example": "Wash the cutting board well after you cut raw chicken.",
+          "exampleJa": "生の鶏肉を切ったら、まな板をよく洗ってください。"
+        }
+      ],
+      "note": "イギリス英語では chopping board"
+    },
+    {
+      "id": "genre:peeler",
+      "headword": "peeler",
+      "kind": "word",
+      "ipa": "/ˈpiːlər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ピーラー、皮むき器",
+          "example": "Peeling carrots is much faster with a peeler than with a knife.",
+          "exampleJa": "ニンジンの皮をむくのは、包丁よりピーラーのほうがずっと速い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:grater",
+      "headword": "grater",
+      "kind": "word",
+      "ipa": "/ˈɡreɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "おろし金、（チーズなどの）おろし器",
+          "example": "Use a grater to grate some fresh cheese over the pasta.",
+          "exampleJa": "おろし器で新鮮なチーズをパスタの上にすりおろしてください。"
+        }
+      ],
+      "note": "動詞 grate（〜をすりおろす）"
+    },
+    {
+      "id": "genre:can-opener",
+      "headword": "can opener",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "缶切り",
+          "example": "We couldn't open the beans because we forgot the can opener.",
+          "exampleJa": "缶切りを忘れたので、豆の缶詰を開けられなかった。"
+        }
+      ],
+      "note": "イギリス英語では tin opener"
+    },
+    {
+      "id": "genre:bottle-opener",
+      "headword": "bottle opener",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "栓抜き",
+          "example": "Is there a bottle opener in the drawer? I can't open this soda.",
+          "exampleJa": "引き出しに栓抜きはある？このソーダが開けられないんだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:corkscrew",
+      "headword": "corkscrew",
+      "kind": "word",
+      "ipa": "/ˈkɔːrkskruː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コルク抜き",
+          "example": "The hotel room had wine glasses and a corkscrew on the table.",
+          "exampleJa": "ホテルの部屋のテーブルにはワイングラスとコルク抜きが置いてあった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:colander",
+      "headword": "colander",
+      "kind": "word",
+      "ipa": "/ˈkɑːləndər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（取っ手付きの）水切りボウル、ざる",
+          "example": "Drain the pasta in a colander and rinse it with cold water.",
+          "exampleJa": "パスタをざるにあけて湯を切り、冷水ですすいでください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:strainer",
+      "headword": "strainer",
+      "kind": "word",
+      "ipa": "/ˈstreɪnər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "こし器、茶こし",
+          "example": "Pour the tea through a strainer to catch the leaves.",
+          "exampleJa": "茶葉が入らないように、茶こしを通して紅茶を注いでください。"
+        }
+      ],
+      "note": "目の細かいざるも strainer と言う"
+    },
+    {
+      "id": "genre:measuring-cup",
+      "headword": "measuring cup",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "計量カップ",
+          "example": "Fill the measuring cup with milk up to the 200 ml line.",
+          "exampleJa": "計量カップに200ミリリットルの線まで牛乳を入れてください。"
+        }
+      ],
+      "note": "計量スプーンは measuring spoon"
+    },
+    {
+      "id": "genre:rolling-pin",
+      "headword": "rolling pin",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "めん棒",
+          "example": "Roll the dough flat with a rolling pin before cutting it.",
+          "exampleJa": "切る前に、めん棒で生地を平らにのばしてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:rice-cooker",
+      "headword": "rice cooker",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "炊飯器",
+          "example": "Our rice cooker can keep the rice warm for hours.",
+          "exampleJa": "うちの炊飯器は何時間もご飯を保温できる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:gas-stove",
+      "headword": "gas stove",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ガスコンロ",
+          "example": "Please turn off the gas stove before you leave the kitchen.",
+          "exampleJa": "台所を離れる前に、ガスコンロの火を消してください。"
+        }
+      ],
+      "note": "アメリカ英語では stove だけでコンロを指す。IH は induction cooktop"
+    },
+    {
+      "id": "genre:oven-mitt",
+      "headword": "oven mitt",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "鍋つかみ、オーブン用ミトン",
+          "example": "Put on an oven mitt before you take the dish out.",
+          "exampleJa": "皿を取り出す前に、鍋つかみをはめてください。"
+        }
+      ],
+      "note": "ふつう両手分で oven mitts と言うことが多い"
+    },
+    {
+      "id": "genre:plastic-wrap",
+      "headword": "plastic wrap",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（食品用）ラップ",
+          "example": "Cover the bowl with plastic wrap and keep it in the fridge.",
+          "exampleJa": "ボウルにラップをかけて、冷蔵庫に入れておいてください。"
+        }
+      ],
+      "note": "数えられない名詞。イギリス英語では cling film"
+    },
+    {
+      "id": "genre:aluminum-foil",
+      "headword": "aluminum foil",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "アルミホイル",
+          "example": "Wrap the fish in aluminum foil and bake it for twenty minutes.",
+          "exampleJa": "魚をアルミホイルで包んで、20分焼いてください。"
+        }
+      ],
+      "note": "数えられない名詞。イギリス英語では aluminium foil。口語で tin foil とも言う"
+    },
+    {
+      "id": "genre:lid",
+      "headword": "lid",
+      "kind": "word",
+      "ipa": "/lɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ふた",
+          "example": "Put the lid on the pot and let it cook for ten minutes.",
+          "exampleJa": "鍋にふたをして、10分間煮てください。"
+        }
+      ],
+      "note": "まぶた（eyelid）の意味もある"
+    },
+    {
+      "id": "genre:jar",
+      "headword": "jar",
+      "kind": "word",
+      "ipa": "/dʒɑːr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（広口の）瓶",
+          "example": "I can't open this jar of jam. Can you try?",
+          "exampleJa": "このジャムの瓶が開けられないんだ。やってみてくれる？"
+        }
+      ],
+      "note": "細口の瓶は bottle"
+    },
+    {
+      "id": "genre:thermos",
+      "headword": "thermos",
+      "kind": "word",
+      "ipa": "/ˈθɜːrməs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "魔法瓶、保温水筒",
+          "example": "I always bring hot tea in a thermos when we go hiking.",
+          "exampleJa": "ハイキングに行くときは、いつも魔法瓶に熱いお茶を入れて持っていく。"
+        }
+      ],
+      "note": "もとは商標名で、大文字の Thermos とも書く"
+    },
+    {
+      "id": "genre:lunch-box",
+      "headword": "lunch box",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "弁当箱",
+          "example": "My mother packed rice balls and fried chicken in my lunch box.",
+          "exampleJa": "母が弁当箱におにぎりと唐揚げを詰めてくれた。"
+        }
+      ],
+      "note": "lunchbox と1語でも書く"
+    },
+    {
+      "id": "genre:dish-rack",
+      "headword": "dish rack",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "水切りかご、食器かご",
+          "example": "Leave the plates in the dish rack until they are dry.",
+          "exampleJa": "乾くまで、皿は水切りかごに置いておいてください。"
+        }
+      ],
+      "note": "dish drainer とも言う"
+    },
+    {
+      "id": "genre:sponge",
+      "headword": "sponge",
+      "kind": "word",
+      "ipa": "/spʌndʒ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スポンジ",
+          "example": "This sponge is getting old, so I'll buy a new one.",
+          "exampleJa": "このスポンジは古くなってきたから、新しいのを買おう。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "スポンジケーキ",
+          "example": "She baked a light sponge cake and covered it with fresh cream.",
+          "exampleJa": "彼女はふんわりしたスポンジケーキを焼き、生クリームで覆った。"
+        }
+      ],
+      "note": "イギリス英語では sponge だけでスポンジケーキを指すことが多い。アメリカ英語では sponge cake"
+    },
+    {
+      "id": "genre:dish-soap",
+      "headword": "dish soap",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "食器用洗剤",
+          "example": "Just a little dish soap is enough to wash these plates.",
+          "exampleJa": "この皿を洗うには、食器用洗剤はほんの少しで十分だ。"
+        }
+      ],
+      "note": "イギリス英語では washing-up liquid"
+    },
+    {
+      "id": "genre:timer",
+      "headword": "timer",
+      "kind": "word",
+      "ipa": "/ˈtaɪmər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "タイマー",
+          "example": "Set the timer for three minutes when you put the eggs in.",
+          "exampleJa": "卵を入れたら、タイマーを3分にセットしてください。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}

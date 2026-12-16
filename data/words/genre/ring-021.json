@@ -1,0 +1,637 @@
+{
+  "levelId": "genre",
+  "ring": 21,
+  "title": "交通・移動",
+  "words": [
+    {
+      "id": "genre:car",
+      "headword": "car",
+      "kind": "word",
+      "ipa": "/kɑːr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "車、自動車",
+          "example": "We usually go to the supermarket by car on weekends.",
+          "exampleJa": "私たちは週末、たいてい車でスーパーに行く。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（列車の）車両",
+          "example": "The first car of this train is for women only in the morning.",
+          "exampleJa": "この電車の1両目は、朝は女性専用だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:bus",
+      "headword": "bus",
+      "kind": "word",
+      "ipa": "/bʌs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "バス",
+          "example": "I take the bus to school when it rains.",
+          "exampleJa": "雨の日はバスで学校に行く。"
+        }
+      ],
+      "note": "「バスに乗る」は take the bus / get on the bus"
+    },
+    {
+      "id": "genre:subway",
+      "headword": "subway",
+      "kind": "word",
+      "ipa": "/ˈsʌbweɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "地下鉄",
+          "example": "The subway is the fastest way to get around the city.",
+          "exampleJa": "市内を移動するなら地下鉄がいちばん速い。"
+        }
+      ],
+      "note": "主にアメリカ英語。イギリスでは underground（ロンドンは the Tube）、subway は「地下道」の意味になる"
+    },
+    {
+      "id": "genre:taxi",
+      "headword": "taxi",
+      "kind": "word",
+      "ipa": "/ˈtæksi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "タクシー",
+          "example": "It was late, so we took a taxi back to the hotel.",
+          "exampleJa": "遅かったので、私たちはタクシーでホテルに戻った。"
+        }
+      ],
+      "note": "cab とも言う"
+    },
+    {
+      "id": "genre:truck",
+      "headword": "truck",
+      "kind": "word",
+      "ipa": "/trʌk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "トラック",
+          "example": "A big truck was parked in front of our house all morning.",
+          "exampleJa": "大きなトラックが午前中ずっと家の前に止まっていた。"
+        }
+      ],
+      "note": "イギリス英語では lorry とも言う"
+    },
+    {
+      "id": "genre:motorcycle",
+      "headword": "motorcycle",
+      "kind": "word",
+      "ipa": "/ˈmoʊtərsaɪkl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "オートバイ",
+          "example": "My uncle rides his motorcycle to work every day.",
+          "exampleJa": "おじは毎日オートバイで通勤している。"
+        }
+      ],
+      "note": "日本語の「バイク」に当たる。英語の bike は自転車を指すことが多い"
+    },
+    {
+      "id": "genre:scooter",
+      "headword": "scooter",
+      "kind": "word",
+      "ipa": "/ˈskuːtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スクーター",
+          "example": "She rides a small scooter to the station every morning.",
+          "exampleJa": "彼女は毎朝、小型のスクーターで駅まで行く。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（子ども用の）キックボード",
+          "example": "The kids were riding their scooters around the park.",
+          "exampleJa": "子どもたちは公園でキックボードに乗って走り回っていた。"
+        }
+      ],
+      "note": "電動キックボードは electric scooter"
+    },
+    {
+      "id": "genre:bike",
+      "headword": "bike",
+      "kind": "word",
+      "ipa": "/baɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "自転車",
+          "example": "I ride my bike to the station and then take the train.",
+          "exampleJa": "駅までは自転車で行き、そこから電車に乗る。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "オートバイ",
+          "example": "He bought a new bike and rode it all along the coast.",
+          "exampleJa": "彼は新しいバイクを買って、海岸沿いをずっと走った。"
+        }
+      ],
+      "note": "「自転車」の意味では bicycle のくだけた言い方。「自転車で」は by bike / on my bike"
+    },
+    {
+      "id": "genre:boat",
+      "headword": "boat",
+      "kind": "word",
+      "ipa": "/boʊt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ボート、小型の船",
+          "example": "We took a boat to the small island across the bay.",
+          "exampleJa": "私たちは船に乗って、湾の向こうの小さな島へ行った。"
+        }
+      ],
+      "note": "口語では大きな船も boat と言うことがある"
+    },
+    {
+      "id": "genre:helicopter",
+      "headword": "helicopter",
+      "kind": "word",
+      "ipa": "/ˈhelɪkɑːptər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ヘリコプター",
+          "example": "The injured climber was carried to the hospital by helicopter.",
+          "exampleJa": "けがをした登山者はヘリコプターで病院に運ばれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:airplane",
+      "headword": "airplane",
+      "kind": "word",
+      "ipa": "/ˈerpleɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "飛行機",
+          "example": "This is my first time traveling by airplane, so I'm a little nervous.",
+          "exampleJa": "飛行機で旅行するのは初めてなので、少し緊張している。"
+        }
+      ],
+      "note": "plane とも言う。イギリス英語では aeroplane"
+    },
+    {
+      "id": "genre:tram",
+      "headword": "tram",
+      "kind": "word",
+      "ipa": "/træm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "路面電車",
+          "example": "You can get to the old town by tram in ten minutes.",
+          "exampleJa": "旧市街へは路面電車で10分で行ける。"
+        }
+      ],
+      "note": "主にイギリス英語。アメリカ英語では streetcar"
+    },
+    {
+      "id": "genre:streetcar",
+      "headword": "streetcar",
+      "kind": "word",
+      "ipa": "/ˈstriːtkɑːr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "路面電車",
+          "example": "The old streetcar runs slowly through the center of town.",
+          "exampleJa": "古い路面電車が町の中心部をゆっくり走っている。"
+        }
+      ],
+      "note": "アメリカ英語。イギリス英語では tram"
+    },
+    {
+      "id": "genre:cable-car",
+      "headword": "cable car",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ロープウェー、ケーブルカー",
+          "example": "We took the cable car to the top of the mountain.",
+          "exampleJa": "私たちはロープウェーで山頂まで上った。"
+        }
+      ],
+      "note": "空中をつり下げて運ぶものにも、ケーブルで引くレール上の車両にも使う"
+    },
+    {
+      "id": "genre:bullet-train",
+      "headword": "bullet train",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "新幹線、高速鉄道",
+          "example": "The bullet train gets you from Tokyo to Osaka in less than three hours.",
+          "exampleJa": "新幹線なら東京から大阪まで3時間かからない。"
+        }
+      ],
+      "note": "日本の新幹線は shinkansen とも言う"
+    },
+    {
+      "id": "genre:local-train",
+      "headword": "local train",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "各駅停車、普通列車",
+          "example": "The local train stops at every station, so it takes longer.",
+          "exampleJa": "各駅停車はすべての駅に止まるので、時間がかかる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:limited-express",
+      "headword": "limited express",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "特急（列車）",
+          "example": "You need an extra ticket to ride the limited express.",
+          "exampleJa": "特急に乗るには追加の券が必要だ。"
+        }
+      ],
+      "note": "主に日本の鉄道の案内で使う言い方"
+    },
+    {
+      "id": "genre:rapid-train",
+      "headword": "rapid train",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "快速（列車）",
+          "example": "Take the rapid train; it skips most of the small stations.",
+          "exampleJa": "快速に乗るといいよ。小さな駅にはほとんど止まらないから。"
+        }
+      ],
+      "note": "主に日本の鉄道の案内で使う言い方"
+    },
+    {
+      "id": "genre:ticket-gate",
+      "headword": "ticket gate",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "改札（口）",
+          "example": "Let's meet in front of the ticket gate at six o'clock.",
+          "exampleJa": "6時に改札の前で待ち合わせしよう。"
+        }
+      ],
+      "note": "英語圏では turnstile（回転式の改札）、イギリスでは ticket barrier とも言う"
+    },
+    {
+      "id": "genre:ticket-machine",
+      "headword": "ticket machine",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "券売機",
+          "example": "The ticket machine only takes cash, so I went to find an ATM.",
+          "exampleJa": "その券売機は現金しか使えなかったので、ATMを探しに行った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:commuter-pass",
+      "headword": "commuter pass",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "定期券",
+          "example": "My company pays for my commuter pass every three months.",
+          "exampleJa": "会社が3か月ごとに定期券代を払ってくれる。"
+        }
+      ],
+      "note": "主に日本の文脈での言い方。英語圏では monthly pass、イギリスでは season ticket なども使う"
+    },
+    {
+      "id": "genre:rush-hour",
+      "headword": "rush hour",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ラッシュアワー、混雑する時間帯",
+          "example": "I try to avoid the trains during the morning rush hour.",
+          "exampleJa": "朝のラッシュアワーの電車はなるべく避けるようにしている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:delayed",
+      "headword": "delayed",
+      "kind": "word",
+      "ipa": "/dɪˈleɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（列車・便などが）遅れている",
+          "example": "Many people were waiting on the platform for the delayed train.",
+          "exampleJa": "大勢の人が、遅れている電車をホームで待っていた。"
+        }
+      ],
+      "note": "動詞 delay（〜を遅らせる）の過去分詞から。「便が遅れる」は The flight was delayed. のように be delayed の形でよく使う"
+    },
+    {
+      "id": "genre:change-trains",
+      "headword": "change trains",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "電車を乗り換える",
+          "example": "You'll need to change trains at the next station for the airport.",
+          "exampleJa": "空港へ行くなら、次の駅で電車を乗り換える必要がある。"
+        }
+      ],
+      "note": "trains は必ず複数形。change buses（バスを乗り換える）も同じ形"
+    },
+    {
+      "id": "genre:miss-the-train",
+      "headword": "miss the train",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "電車に乗り遅れる",
+          "example": "I overslept and missed the train, so I was late for work.",
+          "exampleJa": "寝坊して電車に乗り遅れたので、仕事に遅刻した。"
+        }
+      ],
+      "note": "miss the bus / miss my flight なども同じ形"
+    },
+    {
+      "id": "genre:catch-the-bus",
+      "headword": "catch the bus",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "バスに間に合う、バスに乗る",
+          "example": "If we run now, we can still catch the bus.",
+          "exampleJa": "今走れば、まだバスに間に合うよ。"
+        }
+      ],
+      "note": "catch the train / catch a flight なども同じ形"
+    },
+    {
+      "id": "genre:driver-s-license",
+      "headword": "driver's license",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "運転免許証",
+          "example": "He finally got his driver's license on his third try.",
+          "exampleJa": "彼は3回目の挑戦で、ようやく運転免許を取った。"
+        }
+      ],
+      "note": "イギリス英語では driving licence"
+    },
+    {
+      "id": "genre:seat-belt",
+      "headword": "seat belt",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "シートベルト",
+          "example": "Please keep your seat belt fastened while the sign is on.",
+          "exampleJa": "サインが点灯している間は、シートベルトを締めたままにしてください。"
+        }
+      ],
+      "note": "seatbelt と1語でも書く。「締める」は fasten / put on"
+    },
+    {
+      "id": "genre:steering-wheel",
+      "headword": "steering wheel",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（車の）ハンドル",
+          "example": "Keep both hands on the steering wheel when you drive.",
+          "exampleJa": "運転するときは両手でハンドルを握っていなさい。"
+        }
+      ],
+      "note": "英語の handle は車のハンドルの意味では使わない"
+    },
+    {
+      "id": "genre:brake",
+      "headword": "brake",
+      "kind": "word",
+      "ipa": "/breɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ブレーキ",
+          "example": "She hit the brakes when a cat ran into the road.",
+          "exampleJa": "猫が道路に飛び出してきたので、彼女は急ブレーキを踏んだ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "ブレーキをかける",
+          "example": "The bus driver braked hard, and everyone almost fell over.",
+          "exampleJa": "バスの運転手が急ブレーキをかけ、みんな転びそうになった。"
+        }
+      ],
+      "note": "break と同じ発音"
+    },
+    {
+      "id": "genre:accelerator",
+      "headword": "accelerator",
+      "kind": "word",
+      "ipa": "/əkˈseləreɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（車の）アクセル",
+          "example": "He stepped on the accelerator as soon as the light turned green.",
+          "exampleJa": "信号が青になるとすぐに、彼はアクセルを踏んだ。"
+        }
+      ],
+      "note": "アメリカ英語の口語では gas pedal とも言う"
+    },
+    {
+      "id": "genre:tire",
+      "headword": "tire",
+      "kind": "word",
+      "ipa": "/ˈtaɪər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "タイヤ",
+          "example": "You should check the air in your tires before a long drive.",
+          "exampleJa": "長距離の運転の前には、タイヤの空気を確認したほうがいい。"
+        }
+      ],
+      "note": "イギリス英語では tyre。動詞 tire（〜を疲れさせる）とは別の語"
+    },
+    {
+      "id": "genre:flat-tire",
+      "headword": "flat tire",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "パンクしたタイヤ、パンク",
+          "example": "We got a flat tire on the way to the beach.",
+          "exampleJa": "海へ行く途中でタイヤがパンクした。"
+        }
+      ],
+      "note": "get / have a flat tire の形でよく使う。イギリス英語では flat tyre"
+    },
+    {
+      "id": "genre:gasoline",
+      "headword": "gasoline",
+      "kind": "word",
+      "ipa": "/ˈɡæsəliːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ガソリン",
+          "example": "The price of gasoline has gone up a lot this year.",
+          "exampleJa": "今年はガソリンの値段がかなり上がった。"
+        }
+      ],
+      "note": "アメリカ英語の口語では gas、イギリス英語では petrol"
+    },
+    {
+      "id": "genre:traffic-jam",
+      "headword": "traffic jam",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "交通渋滞",
+          "example": "We were stuck in a traffic jam for almost an hour.",
+          "exampleJa": "私たちは1時間近く渋滞にはまっていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:highway",
+      "headword": "highway",
+      "kind": "word",
+      "ipa": "/ˈhaɪweɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "幹線道路、主要道路",
+          "example": "Follow the highway north for about twenty miles, then turn left.",
+          "exampleJa": "幹線道路を北へ20マイルほど進み、それから左に曲がってください。"
+        }
+      ],
+      "note": "アメリカでは高速道路を指すこともあるが、日本語の「ハイウェイ」と完全には一致しない。高速道路は freeway、expressway など"
+    },
+    {
+      "id": "genre:pedestrian-crossing",
+      "headword": "pedestrian crossing",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "横断歩道",
+          "example": "Drivers must stop when someone is waiting at a pedestrian crossing.",
+          "exampleJa": "横断歩道で人が待っているときは、運転手は止まらなければならない。"
+        }
+      ],
+      "note": "主にイギリス英語。アメリカ英語では crosswalk"
+    },
+    {
+      "id": "genre:speed-limit",
+      "headword": "speed limit",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "制限速度",
+          "example": "The speed limit on this road is forty kilometers per hour.",
+          "exampleJa": "この道路の制限速度は時速40キロだ。"
+        }
+      ],
+      "note": "「制限速度を超える」は go over / exceed the speed limit"
+    },
+    {
+      "id": "genre:parking-ticket",
+      "headword": "parking ticket",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "駐車違反の切符",
+          "example": "I left my car there too long and got a parking ticket.",
+          "exampleJa": "そこに車を長く止めすぎて、駐車違反の切符を切られた。"
+        }
+      ],
+      "note": "「駐車違反の切符を切られる」は get a parking ticket"
+    },
+    {
+      "id": "genre:ride",
+      "headword": "ride",
+      "kind": "word",
+      "ipa": "/raɪd/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（自転車・馬・乗り物など）に乗る",
+          "example": "My little sister learned to ride a bike last summer.",
+          "exampleJa": "妹は去年の夏、自転車に乗れるようになった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（乗り物に）乗ること、乗っている時間",
+          "example": "It's a short bus ride from the station to the museum.",
+          "exampleJa": "駅から美術館まではバスですぐだ。"
+        }
+      ],
+      "note": "活用は ride - rode - ridden。「Aを車で送る」の give A a ride は既出"
+    }
+  ]
+}

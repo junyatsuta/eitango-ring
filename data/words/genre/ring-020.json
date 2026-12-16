@@ -1,0 +1,787 @@
+{
+  "levelId": "genre",
+  "ring": 20,
+  "title": "町・建物・施設",
+  "words": [
+    {
+      "id": "genre:city-hall",
+      "headword": "city hall",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "市役所、市庁舎",
+          "example": "I need to go to city hall to register my new address.",
+          "exampleJa": "新しい住所を届け出に市役所へ行かなければならない。"
+        }
+      ],
+      "note": "冠詞なしで go to city hall と言うことが多い。「市当局」の意味でも使う"
+    },
+    {
+      "id": "genre:town-hall",
+      "headword": "town hall",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "町役場、公会堂",
+          "example": "The town hall is next to the library on Main Street.",
+          "exampleJa": "町役場はメインストリートの図書館の隣にある。"
+        }
+      ],
+      "note": "住民の集会などに使う「公会堂」の意味もある"
+    },
+    {
+      "id": "genre:post-office",
+      "headword": "post office",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "郵便局",
+          "example": "Could you tell me where the nearest post office is?",
+          "exampleJa": "いちばん近い郵便局がどこか教えていただけますか。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:police-station",
+      "headword": "police station",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "警察署",
+          "example": "She went to the police station to report her stolen bike.",
+          "exampleJa": "彼女は自転車の盗難を届けに警察署へ行った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:police-box",
+      "headword": "police box",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "交番",
+          "example": "If you get lost, ask the officer at the police box over there.",
+          "exampleJa": "道に迷ったら、あそこの交番のおまわりさんに聞いてね。"
+        }
+      ],
+      "note": "日本の交番を英語で説明するときの言い方。英語圏には同じ制度がないため、koban とそのまま言って説明することもある"
+    },
+    {
+      "id": "genre:fire-station",
+      "headword": "fire station",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "消防署",
+          "example": "The fire station near our house has three big red trucks.",
+          "exampleJa": "家の近くの消防署には大きな赤い消防車が3台ある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:art-gallery",
+      "headword": "art gallery",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "美術館、画廊",
+          "example": "We spent the rainy afternoon looking at paintings in the art gallery.",
+          "exampleJa": "雨の午後は美術館で絵を見て過ごした。"
+        }
+      ],
+      "note": "大規模な「美術館」は art museum と言うことも多い"
+    },
+    {
+      "id": "genre:zoo",
+      "headword": "zoo",
+      "kind": "word",
+      "ipa": "/zuː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "動物園",
+          "example": "The kids were excited to see the pandas at the zoo.",
+          "exampleJa": "子どもたちは動物園でパンダを見て大はしゃぎだった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:amusement-park",
+      "headword": "amusement park",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "遊園地",
+          "example": "We rode the roller coaster three times at the amusement park.",
+          "exampleJa": "遊園地でジェットコースターに3回乗った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:theme-park",
+      "headword": "theme park",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "テーマパーク",
+          "example": "The lines at the theme park were long, but the rides were worth it.",
+          "exampleJa": "テーマパークの列は長かったが、乗り物は待つだけの価値があった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:stadium",
+      "headword": "stadium",
+      "kind": "word",
+      "ipa": "/ˈsteɪdiəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スタジアム、競技場",
+          "example": "The stadium was full of fans cheering for the home team.",
+          "exampleJa": "競技場は地元チームを応援するファンでいっぱいだった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:community-center",
+      "headword": "community center",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "公民館、地域センター",
+          "example": "My grandmother takes a dance class at the community center every Tuesday.",
+          "exampleJa": "祖母は毎週火曜日に公民館でダンス教室に通っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:movie-theater",
+      "headword": "movie theater",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "映画館",
+          "example": "Let's meet in front of the movie theater at seven.",
+          "exampleJa": "7時に映画館の前で待ち合わせしよう。"
+        }
+      ],
+      "note": "主にアメリカ英語。イギリス英語では cinema"
+    },
+    {
+      "id": "genre:theater",
+      "headword": "theater",
+      "kind": "word",
+      "ipa": "/ˈθiːətər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "劇場",
+          "example": "We saw a musical at the old theater downtown last night.",
+          "exampleJa": "昨夜、繁華街の古い劇場でミュージカルを見た。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "演劇",
+          "example": "She has loved theater since she was in high school.",
+          "exampleJa": "彼女は高校生のころから演劇が大好きだ。"
+        }
+      ],
+      "note": "イギリス英語のつづりは theatre。アメリカ英語では「映画館」の意味でも使う（movie theater）"
+    },
+    {
+      "id": "genre:concert-hall",
+      "headword": "concert hall",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "コンサートホール",
+          "example": "The new concert hall has wonderful sound for classical music.",
+          "exampleJa": "新しいコンサートホールはクラシック音楽の音響がすばらしい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:bank",
+      "headword": "bank",
+      "kind": "word",
+      "ipa": "/bæŋk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "銀行",
+          "example": "I have to stop by the bank before it closes at three.",
+          "exampleJa": "3時に閉まる前に銀行に寄らないといけない。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（川の）土手、岸",
+          "example": "We sat on the bank of the river and ate our lunch.",
+          "exampleJa": "私たちは川の土手に座って昼ごはんを食べた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:butcher",
+      "headword": "butcher",
+      "kind": "word",
+      "ipa": "/ˈbʊtʃər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "肉屋（人）",
+          "example": "The butcher cut the meat into thin slices for our hot pot.",
+          "exampleJa": "肉屋さんが鍋用に肉を薄切りにしてくれた。"
+        }
+      ],
+      "note": "店は the butcher's（主にイギリス英語）/ butcher shop（主にアメリカ英語）と言う"
+    },
+    {
+      "id": "genre:supermarket",
+      "headword": "supermarket",
+      "kind": "word",
+      "ipa": "/ˈsuːpərmɑːrkɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スーパーマーケット",
+          "example": "The supermarket near the station is open until midnight.",
+          "exampleJa": "駅の近くのスーパーは夜12時まで開いている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:convenience-store",
+      "headword": "convenience store",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "コンビニエンスストア",
+          "example": "I grabbed a sandwich and coffee at the convenience store on my way to work.",
+          "exampleJa": "出勤途中にコンビニでサンドイッチとコーヒーを買った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:department-store",
+      "headword": "department store",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "デパート、百貨店",
+          "example": "The department store has a large food hall in the basement.",
+          "exampleJa": "そのデパートには地下に大きな食品売り場がある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:shopping-mall",
+      "headword": "shopping mall",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ショッピングモール",
+          "example": "We spent the whole Saturday walking around the new shopping mall.",
+          "exampleJa": "土曜日はずっと新しいショッピングモールを歩き回っていた。"
+        }
+      ],
+      "note": "単に mall とも言う"
+    },
+    {
+      "id": "genre:bookstore",
+      "headword": "bookstore",
+      "kind": "word",
+      "ipa": "/ˈbʊkstɔːr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "書店、本屋",
+          "example": "There is a small bookstore with a café across the street.",
+          "exampleJa": "通りの向かいにカフェ付きの小さな本屋がある。"
+        }
+      ],
+      "note": "イギリス英語では bookshop が一般的"
+    },
+    {
+      "id": "genre:hair-salon",
+      "headword": "hair salon",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "美容院",
+          "example": "I booked an appointment at the hair salon for Friday afternoon.",
+          "exampleJa": "金曜の午後に美容院の予約を入れた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:dry-cleaner",
+      "headword": "dry cleaner",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "クリーニング店",
+          "example": "Can you pick up my suit from the dry cleaner tomorrow?",
+          "exampleJa": "明日、クリーニング店から私のスーツを受け取ってきてくれる？"
+        }
+      ],
+      "note": "店は the dry cleaner's / dry cleaners とも言う"
+    },
+    {
+      "id": "genre:gas-station",
+      "headword": "gas station",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ガソリンスタンド",
+          "example": "We need to stop at a gas station before we get on the highway.",
+          "exampleJa": "高速道路に乗る前にガソリンスタンドに寄らないと。"
+        }
+      ],
+      "note": "「ガソリンスタンド」は和製英語。イギリス英語では petrol station"
+    },
+    {
+      "id": "genre:parking-lot",
+      "headword": "parking lot",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（屋外の）駐車場",
+          "example": "The parking lot behind the supermarket is free for customers.",
+          "exampleJa": "スーパーの裏の駐車場は買い物客なら無料だ。"
+        }
+      ],
+      "note": "イギリス英語では car park"
+    },
+    {
+      "id": "genre:parking-garage",
+      "headword": "parking garage",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "立体駐車場、屋内駐車場",
+          "example": "I left my car on the third level of the parking garage.",
+          "exampleJa": "立体駐車場の3階に車を停めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:bus-stop",
+      "headword": "bus stop",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "バス停",
+          "example": "I waited at the bus stop for twenty minutes in the rain.",
+          "exampleJa": "雨の中、バス停で20分待った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:train-station",
+      "headword": "train station",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（鉄道の）駅",
+          "example": "The hotel is only a five-minute walk from the train station.",
+          "exampleJa": "そのホテルは駅から歩いてたった5分だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:subway-station",
+      "headword": "subway station",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "地下鉄の駅",
+          "example": "Take the second exit when you get out of the subway station.",
+          "exampleJa": "地下鉄の駅を出るときは2番出口を使ってください。"
+        }
+      ],
+      "note": "イギリス英語では underground station / tube station"
+    },
+    {
+      "id": "genre:traffic-light",
+      "headword": "traffic light",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "信号機",
+          "example": "Turn left at the second traffic light, and you'll see the bank.",
+          "exampleJa": "2つ目の信号を左に曲がると銀行が見えます。"
+        }
+      ],
+      "note": "複数形 traffic lights で「信号」を表すことも多い"
+    },
+    {
+      "id": "genre:alley",
+      "headword": "alley",
+      "kind": "word",
+      "ipa": "/ˈæli/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "路地、裏通り",
+          "example": "There is a nice little ramen shop down that narrow alley.",
+          "exampleJa": "あの細い路地を入ったところにいいラーメン屋がある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:plaza",
+      "headword": "plaza",
+      "kind": "word",
+      "ipa": "/ˈplɑːzə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（都市の）広場",
+          "example": "People gather in the plaza in front of the station on weekends.",
+          "exampleJa": "週末になると人々は駅前の広場に集まる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ショッピングセンター",
+          "example": "The new plaza has a supermarket, a bank, and several restaurants.",
+          "exampleJa": "新しいショッピングセンターにはスーパーと銀行といくつかのレストランがある。"
+        }
+      ],
+      "note": "/ˈplæzə/ と発音されることもある"
+    },
+    {
+      "id": "genre:bench",
+      "headword": "bench",
+      "kind": "word",
+      "ipa": "/bentʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ベンチ、長いす",
+          "example": "An old man was feeding pigeons on a bench in the park.",
+          "exampleJa": "公園のベンチでおじいさんがハトにえさをやっていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:playground",
+      "headword": "playground",
+      "kind": "word",
+      "ipa": "/ˈpleɪɡraʊnd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（公園などの）遊び場、（学校の）運動場",
+          "example": "The children played on the swings at the playground until dark.",
+          "exampleJa": "子どもたちは暗くなるまで遊び場のブランコで遊んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:church",
+      "headword": "church",
+      "kind": "word",
+      "ipa": "/tʃɜːrtʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "教会",
+          "example": "There is a beautiful old church at the top of the hill.",
+          "exampleJa": "丘の上に美しい古い教会がある。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（教会の）礼拝",
+          "example": "My family goes to church every Sunday morning.",
+          "exampleJa": "私の家族は毎週日曜の朝、礼拝に行く。"
+        }
+      ],
+      "note": "「礼拝に行く」の意味では冠詞なしで go to church"
+    },
+    {
+      "id": "genre:city",
+      "headword": "city",
+      "kind": "word",
+      "ipa": "/ˈsɪti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "都市、市",
+          "example": "It is a busy city with many trains and tall buildings.",
+          "exampleJa": "そこは電車や高い建物がたくさんあるにぎやかな都市だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:town",
+      "headword": "town",
+      "kind": "word",
+      "ipa": "/taʊn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "町",
+          "example": "I grew up in a small town surrounded by rice fields.",
+          "exampleJa": "私は田んぼに囲まれた小さな町で育った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（町の）中心部、繁華街",
+          "example": "I'm going into town to do some shopping this afternoon.",
+          "exampleJa": "今日の午後は買い物をしに街へ出かける。"
+        }
+      ],
+      "note": "「中心部」の意味では冠詞なしで go into town / in town のように言う"
+    },
+    {
+      "id": "genre:school",
+      "headword": "school",
+      "kind": "word",
+      "ipa": "/skuːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "学校",
+          "example": "The school is just across the street from my apartment.",
+          "exampleJa": "その学校は私のアパートの通りをはさんだ向かいにある。"
+        }
+      ],
+      "note": "「授業・通学」の意味では冠詞なしで go to school"
+    },
+    {
+      "id": "genre:apartment-building",
+      "headword": "apartment building",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "アパート、マンション（建物全体）",
+          "example": "We live on the fifth floor of a ten-story apartment building.",
+          "exampleJa": "私たちは10階建てのマンションの5階に住んでいる。"
+        }
+      ],
+      "note": "英語の mansion は「大邸宅」の意味"
+    },
+    {
+      "id": "genre:office-building",
+      "headword": "office building",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "オフィスビル",
+          "example": "A new office building is being built next to the station.",
+          "exampleJa": "駅の隣に新しいオフィスビルが建設中だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:nursing-home",
+      "headword": "nursing home",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "老人ホーム、介護施設",
+          "example": "My grandfather moved into a nursing home near our house last year.",
+          "exampleJa": "祖父は去年、家の近くの老人ホームに入った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:daycare-center",
+      "headword": "daycare center",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "保育所、託児所",
+          "example": "I drop my son off at the daycare center before going to work.",
+          "exampleJa": "仕事に行く前に息子を保育所に預けている。"
+        }
+      ],
+      "note": "単に daycare とも言う"
+    },
+    {
+      "id": "genre:public-restroom",
+      "headword": "public restroom",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "公衆トイレ",
+          "example": "Is there a public restroom somewhere around this park?",
+          "exampleJa": "この公園のあたりに公衆トイレはありますか。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:public-bath",
+      "headword": "public bath",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "銭湯、公衆浴場",
+          "example": "After the long hike, we relaxed in a public bath in the town.",
+          "exampleJa": "長いハイキングのあと、町の銭湯でのんびりした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:vending-machine",
+      "headword": "vending machine",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "自動販売機",
+          "example": "I bought a bottle of cold tea from the vending machine.",
+          "exampleJa": "自動販売機で冷たいお茶を1本買った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:coin-laundry",
+      "headword": "coin laundry",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "コインランドリー",
+          "example": "Our washing machine broke, so I took the towels to a coin laundry.",
+          "exampleJa": "洗濯機が壊れたので、タオルをコインランドリーに持っていった。"
+        }
+      ],
+      "note": "アメリカ英語では laundromat、イギリス英語では launderette が一般的。coin laundry は主にアジアで使われる"
+    },
+    {
+      "id": "genre:car-wash",
+      "headword": "car wash",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "洗車場",
+          "example": "The car was so dirty that I took it to the car wash.",
+          "exampleJa": "車がとても汚れていたので洗車場に持っていった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:recycling-center",
+      "headword": "recycling center",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "リサイクルセンター、資源回収施設",
+          "example": "You can take old computers to the recycling center for free.",
+          "exampleJa": "古いパソコンは無料でリサイクルセンターに持ち込める。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:tourist-information-center",
+      "headword": "tourist information center",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "観光案内所",
+          "example": "We got a free map at the tourist information center near the station.",
+          "exampleJa": "駅の近くの観光案内所で無料の地図をもらった。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}

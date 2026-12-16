@@ -1,0 +1,688 @@
+{
+  "levelId": "genre",
+  "ring": 23,
+  "title": "買い物・お金・支払い",
+  "words": [
+    {
+      "id": "genre:credit-card",
+      "headword": "credit card",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "クレジットカード",
+          "example": "Can I pay with a credit card, or is it cash only?",
+          "exampleJa": "クレジットカードで払えますか、それとも現金のみですか。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:debit-card",
+      "headword": "debit card",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "デビットカード",
+          "example": "The money is taken from my bank account right away when I use my debit card.",
+          "exampleJa": "デビットカードを使うと、すぐに銀行口座からお金が引き落とされる。"
+        }
+      ],
+      "note": "支払うと即時に口座から引き落とされるカード"
+    },
+    {
+      "id": "genre:price-tag",
+      "headword": "price tag",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "値札",
+          "example": "Don't forget to take the price tag off before you give the present.",
+          "exampleJa": "プレゼントを渡す前に、値札を外すのを忘れないでね。"
+        },
+        {
+          "pos": "名詞句",
+          "meaning": "（物事の）値段、費用",
+          "example": "The city's new stadium comes with a huge price tag.",
+          "exampleJa": "市の新しいスタジアムには莫大な費用がかかる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:half-price",
+      "headword": "half price",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "半額",
+          "example": "All the winter coats are half price this weekend.",
+          "exampleJa": "今週末は冬物のコートがすべて半額だ。"
+        }
+      ],
+      "note": "buy A at half price（Aを半額で買う）の形も多い。名詞の前では half-price とつづることが多い"
+    },
+    {
+      "id": "genre:tax-free",
+      "headword": "tax-free",
+      "kind": "word",
+      "ipa": "/ˌtæksˈfriː/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "免税の、非課税の",
+          "example": "Many of the goods in this shop are tax-free for tourists with a passport.",
+          "exampleJa": "この店の商品の多くは、パスポートを持つ旅行者なら免税になる。"
+        }
+      ],
+      "note": "副詞的に buy A tax-free（Aを免税で買う）のようにも使う。duty-free は主に関税がかからないこと"
+    },
+    {
+      "id": "genre:cash-register",
+      "headword": "cash register",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "レジ（の機械）",
+          "example": "The clerk opened the cash register and handed me my change.",
+          "exampleJa": "店員はレジを開けて、私におつりを渡した。"
+        }
+      ],
+      "note": "「レジで払う」は pay at the register / checkout のように言うことが多い"
+    },
+    {
+      "id": "genre:shopping-cart",
+      "headword": "shopping cart",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ショッピングカート",
+          "example": "Please return your shopping cart to the area near the entrance.",
+          "exampleJa": "ショッピングカートは入り口近くの置き場に戻してください。"
+        },
+        {
+          "pos": "名詞句",
+          "meaning": "（通販サイトの）カート",
+          "example": "I put three books in my shopping cart but have not ordered them yet.",
+          "exampleJa": "本を3冊カートに入れたが、まだ注文していない。"
+        }
+      ],
+      "note": "イギリス英語では shopping trolley"
+    },
+    {
+      "id": "genre:shopping-basket",
+      "headword": "shopping basket",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "買い物かご",
+          "example": "She picked up a shopping basket and went to the fruit section.",
+          "exampleJa": "彼女は買い物かごを手に取って、果物売り場へ行った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:shopping-bag",
+      "headword": "shopping bag",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "買い物袋、ショッピングバッグ",
+          "example": "I always keep a folding shopping bag in my backpack.",
+          "exampleJa": "私はいつもリュックに折りたたみの買い物袋を入れている。"
+        }
+      ],
+      "note": "エコバッグは reusable bag / tote bag と言うことが多い"
+    },
+    {
+      "id": "genre:plastic-bag",
+      "headword": "plastic bag",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ビニール袋、レジ袋",
+          "example": "Do you need a plastic bag, or is it okay without one?",
+          "exampleJa": "レジ袋はご入用ですか、それともなしでよろしいですか。"
+        }
+      ],
+      "note": "「ビニール袋」は和製英語。vinyl bag とは言わない"
+    },
+    {
+      "id": "genre:fitting-room",
+      "headword": "fitting room",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "試着室",
+          "example": "Excuse me, where is the fitting room? I want to try this on.",
+          "exampleJa": "すみません、試着室はどこですか。これを試着したいのですが。"
+        }
+      ],
+      "note": "アメリカ英語では dressing room とも言う"
+    },
+    {
+      "id": "genre:savings",
+      "headword": "savings",
+      "kind": "word",
+      "ipa": "/ˈseɪvɪŋz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "貯金、預金",
+          "example": "He used all his savings to buy a used car.",
+          "exampleJa": "彼は貯金を全部使って中古車を買った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "節約できた金額",
+          "example": "You can enjoy big savings if you buy in bulk.",
+          "exampleJa": "まとめ買いをすれば大きく節約できる。"
+        }
+      ],
+      "note": "通例複数形で使う"
+    },
+    {
+      "id": "genre:bank-account",
+      "headword": "bank account",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "銀行口座",
+          "example": "You need a bank account to receive your salary.",
+          "exampleJa": "給料を受け取るには銀行口座が必要だ。"
+        }
+      ],
+      "note": "open a bank account（口座を開く）の形でよく使う"
+    },
+    {
+      "id": "genre:atm",
+      "headword": "ATM",
+      "kind": "word",
+      "ipa": "/ˌeɪ tiː ˈem/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ATM、現金自動預け払い機",
+          "example": "Is there an ATM near here? I need to get some cash.",
+          "exampleJa": "この近くにATMはありますか。現金をおろしたいのですが。"
+        }
+      ],
+      "note": "automated teller machine の略。イギリス英語では cash machine とも言う"
+    },
+    {
+      "id": "genre:online-shopping",
+      "headword": "online shopping",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ネットショッピング、通販",
+          "example": "Online shopping is easy, but it is hard to check the size of clothes.",
+          "exampleJa": "ネットショッピングは手軽だが、服のサイズを確かめるのが難しい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:free-shipping",
+      "headword": "free shipping",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "送料無料",
+          "example": "The store offers free shipping on orders over fifty dollars.",
+          "exampleJa": "その店は50ドルを超える注文は送料無料にしている。"
+        }
+      ],
+      "note": "イギリス英語では free delivery / free postage が多い"
+    },
+    {
+      "id": "genre:sales-tax",
+      "headword": "sales tax",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "売上税（購入時にかかる税）",
+          "example": "In many American states, sales tax is added when you pay at the register.",
+          "exampleJa": "アメリカの多くの州では、レジで払うときに売上税が上乗せされる。"
+        }
+      ],
+      "note": "アメリカでは表示価格に含まれないことが多い"
+    },
+    {
+      "id": "genre:consumption-tax",
+      "headword": "consumption tax",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "消費税",
+          "example": "Does this price include consumption tax, or is it added later?",
+          "exampleJa": "この値段は消費税込みですか、それとも後で加算されますか。"
+        }
+      ],
+      "note": "日本の消費税を説明するときによく使う"
+    },
+    {
+      "id": "genre:point-card",
+      "headword": "point card",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ポイントカード",
+          "example": "Do you have a point card? You can get points on this purchase.",
+          "exampleJa": "ポイントカードはお持ちですか。このお買い物でポイントがたまります。"
+        }
+      ],
+      "note": "英語圏では loyalty card / rewards card と言うのが一般的"
+    },
+    {
+      "id": "genre:gift-card",
+      "headword": "gift card",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ギフトカード、商品券",
+          "example": "I got a gift card for my birthday, so I bought some new books.",
+          "exampleJa": "誕生日にギフトカードをもらったので、新しい本を何冊か買った。"
+        }
+      ],
+      "note": "イギリス英語では gift voucher とも言う"
+    },
+    {
+      "id": "genre:gift-wrapping",
+      "headword": "gift wrapping",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ギフト包装、プレゼント用の包装",
+          "example": "Gift wrapping is free if you ask at the counter.",
+          "exampleJa": "カウンターで頼めば、プレゼント用の包装は無料だ。"
+        }
+      ],
+      "note": "「プレゼント用に包んでもらえますか」は Could you gift-wrap this? とも言う"
+    },
+    {
+      "id": "genre:shopping-list",
+      "headword": "shopping list",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "買い物リスト",
+          "example": "I wrote a shopping list so I would not forget the milk.",
+          "exampleJa": "牛乳を買い忘れないように、買い物リストを書いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:window-shopping",
+      "headword": "window-shopping",
+      "kind": "word",
+      "ipa": "/ˈwɪndoʊ ˌʃɑːpɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ウインドーショッピング",
+          "example": "We had no money, so we just went window-shopping downtown.",
+          "exampleJa": "お金がなかったので、街でウインドーショッピングだけした。"
+        }
+      ],
+      "note": "go window-shopping の形でよく使う"
+    },
+    {
+      "id": "genre:impulse-buy",
+      "headword": "impulse buy",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "衝動買い（した物）",
+          "example": "This jacket was an impulse buy, and I have never worn it.",
+          "exampleJa": "このジャケットは衝動買いしたもので、一度も着ていない。"
+        }
+      ],
+      "note": "行為を言うときは impulse buying とも言う"
+    },
+    {
+      "id": "genre:clearance-sale",
+      "headword": "clearance sale",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "在庫一掃セール、クリアランスセール",
+          "example": "I found these boots for a great price at a clearance sale.",
+          "exampleJa": "このブーツはクリアランスセールでとても安く見つけた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:coin-purse",
+      "headword": "coin purse",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "小銭入れ",
+          "example": "She took a few coins out of her coin purse for the bus.",
+          "exampleJa": "彼女はバス代として小銭入れから硬貨を何枚か取り出した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:banknote",
+      "headword": "banknote",
+      "kind": "word",
+      "ipa": "/ˈbæŋknoʊt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "紙幣、お札",
+          "example": "The machine does not accept large banknotes, only coins and small bills.",
+          "exampleJa": "その機械は高額紙幣は使えず、硬貨と少額紙幣のみ使える。"
+        }
+      ],
+      "note": "アメリカ英語の日常会話では bill が一般的"
+    },
+    {
+      "id": "genre:paper-money",
+      "headword": "paper money",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "紙幣",
+          "example": "Some people prefer paper money because they can see how much they spend.",
+          "exampleJa": "いくら使ったか目で見て分かるので、紙幣を好む人もいる。"
+        }
+      ],
+      "note": "数えられない名詞。硬貨と区別して「紙のお金」全体を指す"
+    },
+    {
+      "id": "genre:loose-change",
+      "headword": "loose change",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（ポケットなどにある）小銭",
+          "example": "I keep loose change in a jar and use it for parking.",
+          "exampleJa": "私は小銭をびんにためておいて、駐車料金に使っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:small-change",
+      "headword": "small change",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "小銭",
+          "example": "Do you have any small change for the vending machine?",
+          "exampleJa": "自動販売機に使う小銭を持っていますか。"
+        },
+        {
+          "pos": "名詞句",
+          "meaning": "わずかな金額、はした金",
+          "example": "For a rich company like that, a thousand dollars is small change.",
+          "exampleJa": "あのような裕福な会社にとって、1000ドルなんてはした金だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:pocket-money",
+      "headword": "pocket money",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "こづかい",
+          "example": "My parents give me pocket money every month, and I save half of it.",
+          "exampleJa": "両親が毎月こづかいをくれるので、その半分を貯金している。"
+        },
+        {
+          "pos": "名詞句",
+          "meaning": "ちょっとした出費用のお金",
+          "example": "Bring some pocket money for snacks on the school trip.",
+          "exampleJa": "修学旅行には、おやつ用のお金を少し持ってきてください。"
+        }
+      ],
+      "note": "アメリカ英語では「（子どもの）こづかい」は allowance が一般的"
+    },
+    {
+      "id": "genre:electronic-money",
+      "headword": "electronic money",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "電子マネー",
+          "example": "You can pay with electronic money just by touching your card to the reader.",
+          "exampleJa": "カードを読み取り機にかざすだけで、電子マネーで支払える。"
+        }
+      ],
+      "note": "e-money とも言う"
+    },
+    {
+      "id": "genre:mobile-payment",
+      "headword": "mobile payment",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "スマホ決済、モバイル決済",
+          "example": "More small shops now accept mobile payment, so I rarely carry cash.",
+          "exampleJa": "今は小さな店でもスマホ決済が使えるところが増えたので、現金はめったに持ち歩かない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:contactless-payment",
+      "headword": "contactless payment",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "非接触型決済、タッチ決済",
+          "example": "Contactless payment is fast because you only need to tap your card.",
+          "exampleJa": "タッチ決済はカードをかざすだけなので速い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:pay-by-card",
+      "headword": "pay by card",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "カードで払う",
+          "example": "Can I pay by card here, or do you only take cash?",
+          "exampleJa": "ここではカードで払えますか、それとも現金のみですか。"
+        }
+      ],
+      "note": "pay with a card とも言う。「現金で払う」は pay in cash / pay cash"
+    },
+    {
+      "id": "genre:pin",
+      "headword": "PIN",
+      "kind": "word",
+      "ipa": "/pɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "暗証番号",
+          "example": "Please enter your PIN and press the green button.",
+          "exampleJa": "暗証番号を入力して、緑のボタンを押してください。"
+        }
+      ],
+      "note": "personal identification number の略。PIN number とも言う"
+    },
+    {
+      "id": "genre:customer-service",
+      "headword": "customer service",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "顧客サービス、接客",
+          "example": "The prices are a little high, but the customer service is excellent.",
+          "exampleJa": "値段は少し高いが、接客はすばらしい。"
+        },
+        {
+          "pos": "名詞句",
+          "meaning": "お客様窓口、カスタマーサービス",
+          "example": "I called customer service to ask about my missing package.",
+          "exampleJa": "届かない荷物のことを聞くためにお客様窓口に電話した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:return-policy",
+      "headword": "return policy",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "返品規定、返品に関する方針",
+          "example": "Before you buy, check the return policy in case the shoes do not fit.",
+          "exampleJa": "靴が合わなかったときのために、買う前に返品規定を確認しなさい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:rip-off",
+      "headword": "rip-off",
+      "kind": "word",
+      "ipa": "/ˈrɪpɔːf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ぼったくり、法外に高いもの",
+          "example": "Twenty dollars for a sandwich? That is a total rip-off!",
+          "exampleJa": "サンドイッチ1つで20ドル？完全にぼったくりだ！"
+        }
+      ],
+      "note": "くだけた表現。動詞は rip off（〜からぼったくる）"
+    },
+    {
+      "id": "genre:dirt-cheap",
+      "headword": "dirt cheap",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "ものすごく安い",
+          "example": "The vegetables at that market are dirt cheap and very fresh.",
+          "exampleJa": "あの市場の野菜はものすごく安くて、とても新鮮だ。"
+        }
+      ],
+      "note": "くだけた表現。副詞的に buy A dirt cheap（Aを激安で買う）とも言う"
+    },
+    {
+      "id": "genre:price-range",
+      "headword": "price range",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "価格帯、予算の範囲",
+          "example": "What is your price range? We have laptops from five hundred to two thousand dollars.",
+          "exampleJa": "ご予算はどのくらいですか。ノートパソコンは500ドルから2000ドルまでございます。"
+        }
+      ],
+      "note": "within / out of one's price range（予算内 / 予算外で）の形でよく使う"
+    },
+    {
+      "id": "genre:piggy-bank",
+      "headword": "piggy bank",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "豚の貯金箱、貯金箱",
+          "example": "My son puts his coins in his piggy bank every night.",
+          "exampleJa": "息子は毎晩、硬貨を貯金箱に入れている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:store-clerk",
+      "headword": "store clerk",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "店員",
+          "example": "I asked a store clerk if they had this shirt in a larger size.",
+          "exampleJa": "このシャツのもっと大きいサイズがあるか店員に尋ねた。"
+        }
+      ],
+      "note": "イギリス英語では shop assistant が一般的"
+    }
+  ]
+}

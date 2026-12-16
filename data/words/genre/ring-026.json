@@ -1,0 +1,829 @@
+{
+  "levelId": "genre",
+  "ring": 26,
+  "title": "オフィス・パソコン・スマホ",
+  "words": [
+    {
+      "id": "genre:keyboard",
+      "headword": "keyboard",
+      "kind": "word",
+      "ipa": "/ˈkiːbɔːrd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（パソコンの）キーボード",
+          "example": "I spilled coffee on my keyboard, and now some keys don't work.",
+          "exampleJa": "キーボードにコーヒーをこぼして、いくつかのキーが効かなくなった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（ピアノなどの）鍵盤、キーボード楽器",
+          "example": "She plays the keyboard in a small band on weekends.",
+          "exampleJa": "彼女は週末に小さなバンドでキーボードを弾いている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hard-drive",
+      "headword": "hard drive",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ハードディスク（ドライブ）",
+          "example": "My hard drive is almost full, so I need to delete some old videos.",
+          "exampleJa": "ハードディスクがほぼいっぱいなので、古い動画をいくつか消さないといけない。"
+        }
+      ],
+      "note": "an external hard drive で「外付けハードディスク」"
+    },
+    {
+      "id": "genre:usb-flash-drive",
+      "headword": "USB flash drive",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "USBメモリー",
+          "example": "Could you save the slides on this USB flash drive for me?",
+          "exampleJa": "スライドをこのUSBメモリーに保存してもらえますか。"
+        }
+      ],
+      "note": "USB メモリーは和製英語的。単に flash drive、USB stick、thumb drive とも言う"
+    },
+    {
+      "id": "genre:cable",
+      "headword": "cable",
+      "kind": "word",
+      "ipa": "/ˈkeɪbl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（電気・通信用の）ケーブル、コード",
+          "example": "I forgot my charging cable, so my phone died in the afternoon.",
+          "exampleJa": "充電ケーブルを忘れたので、午後にスマホの電池が切れた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ケーブルテレビ",
+          "example": "We don't have cable, so we watch movies online instead.",
+          "exampleJa": "うちはケーブルテレビに入っていないので、代わりにネットで映画を見る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:plug",
+      "headword": "plug",
+      "kind": "word",
+      "ipa": "/plʌɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（電気の）プラグ、差し込み",
+          "example": "The plug on this hair dryer doesn't fit the outlets in this country.",
+          "exampleJa": "このドライヤーのプラグは、この国のコンセントに合わない。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（plug A in で）Aのプラグを差し込む",
+          "example": "Plug the printer in and turn it on before you print.",
+          "exampleJa": "印刷する前に、プリンターのプラグを差し込んで電源を入れて。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（流しなどの）栓",
+          "example": "Pull the plug out of the sink when you finish washing the dishes.",
+          "exampleJa": "皿洗いが終わったら、流しの栓を抜いてね。"
+        }
+      ],
+      "note": "コンセント（差し込み口）は outlet（米）/ socket（英）。plug はコード側の差し込み"
+    },
+    {
+      "id": "genre:cellphone",
+      "headword": "cellphone",
+      "kind": "word",
+      "ipa": "/ˈselfoʊn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "携帯電話",
+          "example": "Please turn off your cellphone before the movie starts.",
+          "exampleJa": "映画が始まる前に携帯電話の電源を切ってください。"
+        }
+      ],
+      "note": "cell phone と2語でも書く。主に米。英では mobile (phone)。今は smartphone や単に phone が普通"
+    },
+    {
+      "id": "genre:download",
+      "headword": "download",
+      "kind": "word",
+      "ipa": "/ˈdaʊnloʊd/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をダウンロードする",
+          "example": "You can download the app for free and use it right away.",
+          "exampleJa": "そのアプリは無料でダウンロードして、すぐに使える。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ダウンロード（したもの）",
+          "example": "The download is taking forever because the hotel Wi-Fi is slow.",
+          "exampleJa": "ホテルのWi-Fiが遅くて、ダウンロードにすごく時間がかかっている。"
+        }
+      ],
+      "note": "反対は upload「〜をアップロードする」"
+    },
+    {
+      "id": "genre:log-out",
+      "headword": "log out",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "ログアウトする",
+          "example": "Don't forget to log out when you use a shared computer.",
+          "exampleJa": "共用のパソコンを使うときは、ログアウトするのを忘れないで。"
+        }
+      ],
+      "note": "log out of 〜 で「〜からログアウトする」。log off とも言う。反対は log in"
+    },
+    {
+      "id": "genre:password",
+      "headword": "password",
+      "kind": "word",
+      "ipa": "/ˈpæswɜːrd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パスワード",
+          "example": "I changed my password, but now I can't remember the new one.",
+          "exampleJa": "パスワードを変えたけど、今度は新しいのが思い出せない。"
+        }
+      ],
+      "note": "enter a password「パスワードを入力する」、reset a password「パスワードを再設定する」"
+    },
+    {
+      "id": "genre:email",
+      "headword": "email",
+      "kind": "word",
+      "ipa": "/ˈiːmeɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "電子メール、メール",
+          "example": "I got an email from the hotel about my check-in time.",
+          "exampleJa": "チェックインの時間についてホテルからメールが届いた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜にメールを送る",
+          "example": "Could you email me the photos from the trip?",
+          "exampleJa": "旅行の写真をメールで送ってくれる？"
+        }
+      ],
+      "note": "e-mail とも書く。数えられる名詞としても数えられない名詞（by email）としても使う"
+    },
+    {
+      "id": "genre:website",
+      "headword": "website",
+      "kind": "word",
+      "ipa": "/ˈwebsaɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ウェブサイト",
+          "example": "You can check the museum's opening hours on its website.",
+          "exampleJa": "美術館の開館時間はウェブサイトで確認できる。"
+        }
+      ],
+      "note": "「ホームページ」の意味では website が普通。homepage はサイトのトップページ"
+    },
+    {
+      "id": "genre:search-engine",
+      "headword": "search engine",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "検索エンジン",
+          "example": "I typed the name of the restaurant into a search engine to find its address.",
+          "exampleJa": "住所を調べるために、検索エンジンにレストランの名前を入力した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:internet",
+      "headword": "internet",
+      "kind": "word",
+      "ipa": "/ˈɪntərnet/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "インターネット",
+          "example": "I looked up the train schedule on the internet this morning.",
+          "exampleJa": "今朝、インターネットで電車の時刻表を調べた。"
+        }
+      ],
+      "note": "ふつう the internet と the を付ける。the Internet と大文字でも書く"
+    },
+    {
+      "id": "genre:click",
+      "headword": "click",
+      "kind": "word",
+      "ipa": "/klɪk/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（〜を）クリックする",
+          "example": "Click the blue button at the bottom of the page to continue.",
+          "exampleJa": "続けるには、ページ下の青いボタンをクリックしてください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "クリック",
+          "example": "With just a few clicks, you can book a hotel room online.",
+          "exampleJa": "数回クリックするだけで、ネットでホテルの部屋を予約できる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "カチッという音",
+          "example": "I heard a click when the door locked behind me.",
+          "exampleJa": "後ろでドアの鍵がかかって、カチッという音がした。"
+        }
+      ],
+      "note": "click on 〜 の形もよく使う"
+    },
+    {
+      "id": "genre:double-click",
+      "headword": "double-click",
+      "kind": "word",
+      "ipa": "/ˌdʌbl ˈklɪk/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（〜を）ダブルクリックする",
+          "example": "Double-click the file to open it on your computer.",
+          "exampleJa": "パソコンでそのファイルを開くには、ダブルクリックしてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:copy-and-paste",
+      "headword": "copy and paste",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜をコピーして貼り付ける、コピペする",
+          "example": "Just copy and paste the address into the search box.",
+          "exampleJa": "住所をコピーして検索欄に貼り付けるだけでいいよ。"
+        }
+      ],
+      "note": "paste は「〜を貼り付ける」。copy-and-paste とつなげて名詞・形容詞的にも使う"
+    },
+    {
+      "id": "genre:delete",
+      "headword": "delete",
+      "kind": "word",
+      "ipa": "/dɪˈliːt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を削除する、消す",
+          "example": "I accidentally deleted all the pictures from my vacation.",
+          "exampleJa": "うっかり休暇の写真を全部削除してしまった。"
+        }
+      ],
+      "note": "delete A from B で「B から A を削除する」"
+    },
+    {
+      "id": "genre:wallpaper",
+      "headword": "wallpaper",
+      "kind": "word",
+      "ipa": "/ˈwɔːlpeɪpər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（画面の）壁紙",
+          "example": "I set a photo of my dog as the wallpaper on my phone.",
+          "exampleJa": "スマホの壁紙を犬の写真にした。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（部屋の）壁紙",
+          "example": "We chose light green wallpaper for the kids' bedroom.",
+          "exampleJa": "子ども部屋には明るい緑の壁紙を選んだ。"
+        }
+      ],
+      "note": "数えられない名詞として使うことが多い"
+    },
+    {
+      "id": "genre:text-message",
+      "headword": "text message",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（携帯電話の）ショートメッセージ、メッセージ",
+          "example": "I sent her a text message to say I would be late.",
+          "exampleJa": "遅れると伝えるために、彼女にメッセージを送った。"
+        }
+      ],
+      "note": "単に text とも言う。text を動詞にして text 人「〜にメッセージを送る」とも言う"
+    },
+    {
+      "id": "genre:ringtone",
+      "headword": "ringtone",
+      "kind": "word",
+      "ipa": "/ˈrɪŋtoʊn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "着信音",
+          "example": "Everyone looked at me when my loud ringtone went off on the train.",
+          "exampleJa": "電車で大きな着信音が鳴って、みんなに見られた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:battery-life",
+      "headword": "battery life",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "電池の持ち、バッテリーの持続時間",
+          "example": "This phone has great battery life, so I only charge it once a day.",
+          "exampleJa": "このスマホは電池の持ちがいいので、充電は1日1回だけだ。"
+        }
+      ],
+      "note": "「電池の持ちがいい」は have good [long] battery life。数えられない名詞"
+    },
+    {
+      "id": "genre:selfie",
+      "headword": "selfie",
+      "kind": "word",
+      "ipa": "/ˈselfi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "自撮り写真、セルフィー",
+          "example": "We took a selfie in front of the tower before going inside.",
+          "exampleJa": "中に入る前に、塔の前で自撮りをした。"
+        }
+      ],
+      "note": "take a selfie で「自撮りをする」"
+    },
+    {
+      "id": "genre:video-call",
+      "headword": "video call",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ビデオ通話",
+          "example": "I have a video call with my family every Sunday evening.",
+          "exampleJa": "毎週日曜の夜に家族とビデオ通話をしている。"
+        }
+      ],
+      "note": "make a video call「ビデオ通話をする」。video chat とも言う"
+    },
+    {
+      "id": "genre:meeting",
+      "headword": "meeting",
+      "kind": "word",
+      "ipa": "/ˈmiːtɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "会議、打ち合わせ、ミーティング",
+          "example": "Sorry, I can't talk now because I'm in a meeting.",
+          "exampleJa": "ごめん、今会議中だから話せないんだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（人と）会うこと、面会",
+          "example": "Our first meeting was at a friend's birthday party.",
+          "exampleJa": "私たちが初めて会ったのは友達の誕生日パーティーだった。"
+        }
+      ],
+      "note": "have [hold] a meeting「会議を開く」、attend a meeting「会議に出る」"
+    },
+    {
+      "id": "genre:meeting-room",
+      "headword": "meeting room",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "会議室",
+          "example": "The meeting room on the third floor is free this afternoon.",
+          "exampleJa": "3階の会議室は今日の午後空いている。"
+        }
+      ],
+      "note": "conference room とも言う"
+    },
+    {
+      "id": "genre:conference-call",
+      "headword": "conference call",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "電話会議",
+          "example": "My boss is on a conference call with the team in another country.",
+          "exampleJa": "上司は海外のチームと電話会議中だ。"
+        }
+      ],
+      "note": "be on a conference call で「電話会議中だ」"
+    },
+    {
+      "id": "genre:business-card",
+      "headword": "business card",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "名刺",
+          "example": "He handed me his business card and asked me to call him later.",
+          "exampleJa": "彼は名刺を差し出して、あとで電話してほしいと言った。"
+        }
+      ],
+      "note": "exchange business cards で「名刺を交換する」"
+    },
+    {
+      "id": "genre:trackpad",
+      "headword": "trackpad",
+      "kind": "word",
+      "ipa": "/ˈtrækpæd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（ノートパソコンの）タッチパッド、トラックパッド",
+          "example": "I find the trackpad hard to use, so I carry a small mouse.",
+          "exampleJa": "トラックパッドは使いにくいので、小さなマウスを持ち歩いている。"
+        }
+      ],
+      "note": "touchpad とも言う"
+    },
+    {
+      "id": "genre:power-cord",
+      "headword": "power cord",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "電源コード",
+          "example": "I left the power cord for my laptop at the office.",
+          "exampleJa": "ノートパソコンの電源コードを会社に置いてきてしまった。"
+        }
+      ],
+      "note": "cord は「（電気の）コード、ひも」。英では power lead とも言う"
+    },
+    {
+      "id": "genre:power-strip",
+      "headword": "power strip",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "電源タップ",
+          "example": "We need a power strip to charge all our phones at once.",
+          "exampleJa": "みんなのスマホを一度に充電するには電源タップが必要だ。"
+        }
+      ],
+      "note": "主に米。英では extension lead などと言う"
+    },
+    {
+      "id": "genre:extension-cord",
+      "headword": "extension cord",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "延長コード",
+          "example": "The outlet is too far from my desk, so I bought an extension cord.",
+          "exampleJa": "コンセントが机から遠いので、延長コードを買った。"
+        }
+      ],
+      "note": "主に米。英では extension lead"
+    },
+    {
+      "id": "genre:smartwatch",
+      "headword": "smartwatch",
+      "kind": "word",
+      "ipa": "/ˈsmɑːrtwɑːtʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スマートウォッチ",
+          "example": "My smartwatch tells me when I get a message on my phone.",
+          "exampleJa": "スマホにメッセージが来ると、スマートウォッチが知らせてくれる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:airplane-mode",
+      "headword": "airplane mode",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "機内モード",
+          "example": "Please put your phone in airplane mode before the plane takes off.",
+          "exampleJa": "離陸前にスマホを機内モードにしてください。"
+        }
+      ],
+      "note": "英では aeroplane mode、flight mode とも言う"
+    },
+    {
+      "id": "genre:silent-mode",
+      "headword": "silent mode",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "マナーモード、消音モード",
+          "example": "I always switch my phone to silent mode during class.",
+          "exampleJa": "授業中はいつもスマホをマナーモードに切り替えている。"
+        }
+      ],
+      "note": "「マナーモード」は和製英語。put a phone on silent とも言う。振動するモードは vibrate mode"
+    },
+    {
+      "id": "genre:home-screen",
+      "headword": "home screen",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ホーム画面",
+          "example": "I moved the map app to my home screen to find it easily.",
+          "exampleJa": "すぐ見つけられるように、地図アプリをホーム画面に移した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:lock-screen",
+      "headword": "lock screen",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ロック画面",
+          "example": "I can see new messages on my lock screen without unlocking my phone.",
+          "exampleJa": "スマホのロックを解除しなくても、ロック画面で新しいメッセージが見られる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:qr-code",
+      "headword": "QR code",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "QRコード",
+          "example": "Scan the QR code on the table to see the menu.",
+          "exampleJa": "メニューを見るには、テーブルのQRコードを読み取ってください。"
+        }
+      ],
+      "note": "scan a QR code で「QRコードを読み取る」"
+    },
+    {
+      "id": "genre:hashtag",
+      "headword": "hashtag",
+      "kind": "word",
+      "ipa": "/ˈhæʃtæɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ハッシュタグ",
+          "example": "She posted a beach photo with the hashtag for her hometown.",
+          "exampleJa": "彼女は地元のハッシュタグを付けて海の写真を投稿した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:emoji",
+      "headword": "emoji",
+      "kind": "word",
+      "ipa": "/ɪˈmoʊdʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "絵文字",
+          "example": "My grandmother has started using emoji in her messages to me.",
+          "exampleJa": "祖母が私へのメッセージで絵文字を使い始めた。"
+        }
+      ],
+      "note": "日本語「絵文字」から。複数形は emoji のままでも emojis でもよい"
+    },
+    {
+      "id": "genre:group-chat",
+      "headword": "group chat",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "グループチャット",
+          "example": "Our club uses a group chat to share practice times.",
+          "exampleJa": "うちの部はグループチャットで練習時間を共有している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:missed-call",
+      "headword": "missed call",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "不在着信",
+          "example": "I had three missed calls from my mom when I left the theater.",
+          "exampleJa": "劇場を出たら、母から不在着信が3件あった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:tab",
+      "headword": "tab",
+      "kind": "word",
+      "ipa": "/tæb/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（ブラウザの）タブ",
+          "example": "I have too many tabs open, and my computer is getting slow.",
+          "exampleJa": "タブを開きすぎて、パソコンが遅くなってきた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（飲食店の）勘定、つけ",
+          "example": "Can you put these drinks on my tab? I'll pay before I leave.",
+          "exampleJa": "この飲み物はつけにしておいてくれる？帰る前に払うから。"
+        }
+      ],
+      "note": "pick up the tab で「勘定を持つ、おごる」"
+    },
+    {
+      "id": "genre:pop-up",
+      "headword": "pop-up",
+      "kind": "word",
+      "ipa": "/ˈpɑːpʌp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ポップアップ（画面に突然出る小さな窓や広告）",
+          "example": "A pop-up kept appearing, so I couldn't read the article.",
+          "exampleJa": "ポップアップが何度も出てきて、記事が読めなかった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "期間限定の、仮設の",
+          "example": "A pop-up shop selling handmade bags opened near the station.",
+          "exampleJa": "駅の近くに、手作りバッグの期間限定ショップがオープンした。"
+        }
+      ],
+      "note": "pop-up ad「ポップアップ広告」。動詞 pop up は「突然現れる」"
+    },
+    {
+      "id": "genre:keyboard-shortcut",
+      "headword": "keyboard shortcut",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ショートカットキー",
+          "example": "Learning a few keyboard shortcuts can save you a lot of time.",
+          "exampleJa": "ショートカットキーをいくつか覚えると、かなり時間の節約になる。"
+        }
+      ],
+      "note": "「ショートカットキー」は和製英語的。英語では keyboard shortcut が普通"
+    },
+    {
+      "id": "genre:font",
+      "headword": "font",
+      "kind": "word",
+      "ipa": "/fɑːnt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "フォント、書体",
+          "example": "Could you use a bigger font so older people can read it?",
+          "exampleJa": "お年寄りも読めるように、もっと大きいフォントにしてくれる？"
+        }
+      ],
+      "note": "font size「文字の大きさ」"
+    },
+    {
+      "id": "genre:printout",
+      "headword": "printout",
+      "kind": "word",
+      "ipa": "/ˈprɪntaʊt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "プリントアウト（したもの）、印刷物",
+          "example": "Please bring a printout of your ticket to the gate.",
+          "exampleJa": "チケットを印刷したものをゲートまでお持ちください。"
+        }
+      ],
+      "note": "動詞は print out「〜を印刷する」"
+    },
+    {
+      "id": "genre:paper-jam",
+      "headword": "paper jam",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "紙詰まり",
+          "example": "There's a paper jam in the copier again, so I can't make copies.",
+          "exampleJa": "コピー機がまた紙詰まりして、コピーがとれない。"
+        }
+      ],
+      "note": "jam は「詰まること、渋滞」。The paper is jammed. とも言う"
+    },
+    {
+      "id": "genre:ink-cartridge",
+      "headword": "ink cartridge",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "インクカートリッジ",
+          "example": "The printer stopped working because the ink cartridge was empty.",
+          "exampleJa": "インクカートリッジが空になって、プリンターが動かなくなった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:office-supplies",
+      "headword": "office supplies",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "事務用品",
+          "example": "We keep office supplies like pens and tape in the bottom drawer.",
+          "exampleJa": "ペンやテープなどの事務用品は一番下の引き出しに入れてある。"
+        }
+      ],
+      "note": "複数形で使う。stationery は主に紙や筆記具などの「文房具」"
+    },
+    {
+      "id": "genre:swivel-chair",
+      "headword": "swivel chair",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "回転いす",
+          "example": "I spun around in my swivel chair when my coworker called my name.",
+          "exampleJa": "同僚に名前を呼ばれて、回転いすをくるりと回した。"
+        }
+      ],
+      "note": "swivel は「回転する、回転式の」の意味"
+    }
+  ]
+}

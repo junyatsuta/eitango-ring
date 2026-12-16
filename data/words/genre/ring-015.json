@@ -1,0 +1,751 @@
+{
+  "levelId": "genre",
+  "ring": 15,
+  "title": "家事・掃除・洗濯",
+  "words": [
+    {
+      "id": "genre:do-the-laundry",
+      "headword": "do the laundry",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "洗濯をする",
+          "example": "I usually do the laundry on Sunday mornings before breakfast.",
+          "exampleJa": "私はたいてい日曜の朝、朝食前に洗濯をする。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:do-the-dishes",
+      "headword": "do the dishes",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "皿洗いをする",
+          "example": "If you cook dinner tonight, I'll do the dishes afterward.",
+          "exampleJa": "今夜あなたが夕食を作るなら、私があとで皿洗いをするよ。"
+        }
+      ],
+      "note": "wash the dishes とも言う"
+    },
+    {
+      "id": "genre:make-the-bed",
+      "headword": "make the bed",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "ベッドを整える",
+          "example": "My mother always told me to make the bed after I got up.",
+          "exampleJa": "母はいつも、起きたらベッドを整えなさいと私に言った。"
+        }
+      ],
+      "note": "寝具をきちんと整えること。「ベッドを作る」ではない"
+    },
+    {
+      "id": "genre:vacuum-cleaner",
+      "headword": "vacuum cleaner",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "掃除機",
+          "example": "Our old vacuum cleaner is too loud, so we bought a new one.",
+          "exampleJa": "うちの古い掃除機はうるさすぎるので、新しいのを買った。"
+        }
+      ],
+      "note": "単に vacuum とも言う"
+    },
+    {
+      "id": "genre:broom",
+      "headword": "broom",
+      "kind": "word",
+      "ipa": "/bruːm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ほうき",
+          "example": "He swept the leaves off the porch with a broom.",
+          "exampleJa": "彼はほうきでポーチの落ち葉を掃いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:mop",
+      "headword": "mop",
+      "kind": "word",
+      "ipa": "/mɑːp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "モップ",
+          "example": "Get the mop, please. Someone spilled juice on the kitchen floor.",
+          "exampleJa": "モップを持ってきて。誰かが台所の床にジュースをこぼしたよ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜をモップでふく",
+          "example": "I mopped the floor, so please don't walk on it yet.",
+          "exampleJa": "床をモップでふいたから、まだ歩かないでね。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:duster",
+      "headword": "duster",
+      "kind": "word",
+      "ipa": "/ˈdʌstər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ほこり取り、ダスター",
+          "example": "She ran a duster over the bookshelf and the top of the TV.",
+          "exampleJa": "彼女は本棚とテレビの上をほこり取りでさっとふいた。"
+        }
+      ],
+      "note": "布・はたきなどほこりを取る道具の総称"
+    },
+    {
+      "id": "genre:rag",
+      "headword": "rag",
+      "kind": "word",
+      "ipa": "/ræɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ぼろ布、ぞうきん",
+          "example": "I cut up an old T-shirt to use as a cleaning rag.",
+          "exampleJa": "古いTシャツを切って、掃除用のぼろ布にした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:tidy-up",
+      "headword": "tidy up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（〜を）片付ける、整理整頓する",
+          "example": "Please tidy up your room before your friends come over.",
+          "exampleJa": "友達が来る前に部屋を片付けてね。"
+        }
+      ],
+      "note": "tidy（動詞）とほぼ同じ意味。tidy up the room / tidy the room up の形でよく使う"
+    },
+    {
+      "id": "genre:messy",
+      "headword": "messy",
+      "kind": "word",
+      "ipa": "/ˈmesi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "散らかった、汚い",
+          "example": "My desk gets really messy when I'm busy with work.",
+          "exampleJa": "仕事で忙しいと、私の机はすごく散らかる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:dirt",
+      "headword": "dirt",
+      "kind": "word",
+      "ipa": "/dɜːrt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "汚れ、ほこり",
+          "example": "There was dirt all over the floor after the kids played outside.",
+          "exampleJa": "子どもたちが外で遊んだあと、床じゅうが泥で汚れていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "土、泥",
+          "example": "The dog was digging in the dirt in the backyard.",
+          "exampleJa": "犬が裏庭の土を掘っていた。"
+        }
+      ],
+      "note": "数えられない名詞"
+    },
+    {
+      "id": "genre:grime",
+      "headword": "grime",
+      "kind": "word",
+      "ipa": "/ɡraɪm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（こびりついた）汚れ、あか",
+          "example": "It took an hour to remove the grime from the oven.",
+          "exampleJa": "オーブンのこびりついた汚れを落とすのに1時間かかった。"
+        }
+      ],
+      "note": "長い間にたまった油や黒ずみの汚れ。数えられない名詞"
+    },
+    {
+      "id": "genre:washing-machine",
+      "headword": "washing machine",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "洗濯機",
+          "example": "The washing machine beeps loudly when the cycle is finished.",
+          "exampleJa": "洗濯機は、洗濯が終わると大きな音で知らせてくれる。"
+        }
+      ],
+      "note": "washer とも言う"
+    },
+    {
+      "id": "genre:dryer",
+      "headword": "dryer",
+      "kind": "word",
+      "ipa": "/ˈdraɪər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（衣類）乾燥機",
+          "example": "Don't put that wool sweater in the dryer, or it will shrink.",
+          "exampleJa": "そのウールのセーターは乾燥機に入れないで。縮んじゃうから。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ヘアドライヤー",
+          "example": "Can I borrow your dryer? Mine stopped working this morning.",
+          "exampleJa": "ドライヤーを借りてもいい？私のは今朝壊れちゃって。"
+        }
+      ],
+      "note": "ヘアドライヤーは hair dryer とも言う。drier とつづることもある"
+    },
+    {
+      "id": "genre:fabric-softener",
+      "headword": "fabric softener",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "柔軟剤",
+          "example": "I like this fabric softener because it makes the towels smell nice.",
+          "exampleJa": "タオルがいい香りになるので、この柔軟剤が好きだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:clothespin",
+      "headword": "clothespin",
+      "kind": "word",
+      "ipa": "/ˈkloʊzpɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "洗濯ばさみ",
+          "example": "Use two clothespins for each shirt so they don't blow away.",
+          "exampleJa": "飛ばされないように、シャツ1枚に洗濯ばさみを2つ使ってね。"
+        }
+      ],
+      "note": "イギリス英語では clothes peg"
+    },
+    {
+      "id": "genre:ironing-board",
+      "headword": "ironing board",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "アイロン台",
+          "example": "She set up the ironing board and pressed her shirt for the interview.",
+          "exampleJa": "彼女はアイロン台を広げて、面接用のシャツにアイロンをかけた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:rubbish",
+      "headword": "rubbish",
+      "kind": "word",
+      "ipa": "/ˈrʌbɪʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ごみ",
+          "example": "Please put the rubbish outside before the truck comes on Monday.",
+          "exampleJa": "月曜日に収集車が来る前に、ごみを外に出してください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "くだらないもの、ばかげた話",
+          "example": "That movie was total rubbish. I fell asleep halfway through.",
+          "exampleJa": "あの映画は本当にくだらなかった。途中で寝ちゃったよ。"
+        }
+      ],
+      "note": "主にイギリス英語。アメリカ英語では garbage / trash がふつう"
+    },
+    {
+      "id": "genre:garbage-bag",
+      "headword": "garbage bag",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ごみ袋",
+          "example": "We need to buy more garbage bags. This is the last one.",
+          "exampleJa": "ごみ袋をもっと買わないと。これが最後の1枚だよ。"
+        }
+      ],
+      "note": "trash bag とも言う"
+    },
+    {
+      "id": "genre:trash-can",
+      "headword": "trash can",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ごみ箱",
+          "example": "The trash can in the kitchen is full again.",
+          "exampleJa": "台所のごみ箱がまたいっぱいだ。"
+        }
+      ],
+      "note": "主にアメリカ英語。イギリス英語では bin / rubbish bin"
+    },
+    {
+      "id": "genre:burnable-garbage",
+      "headword": "burnable garbage",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "可燃ごみ",
+          "example": "In our town, burnable garbage is collected on Tuesdays and Fridays.",
+          "exampleJa": "私たちの町では、可燃ごみは火曜と金曜に回収される。"
+        }
+      ],
+      "note": "日本のごみ分別を説明するときの言い方。burnable trash とも言う"
+    },
+    {
+      "id": "genre:housework",
+      "headword": "housework",
+      "kind": "word",
+      "ipa": "/ˈhaʊswɜːrk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "家事",
+          "example": "My husband and I share the housework because we both work full-time.",
+          "exampleJa": "夫と私は2人ともフルタイムで働いているので、家事を分担している。"
+        }
+      ],
+      "note": "数えられない名詞。do the housework の形でよく使う"
+    },
+    {
+      "id": "genre:cook-dinner",
+      "headword": "cook dinner",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "夕食を作る",
+          "example": "It's my turn to cook dinner, so I'm making curry tonight.",
+          "exampleJa": "夕食を作るのは私の番なので、今夜はカレーにする。"
+        }
+      ],
+      "note": "make dinner とも言う"
+    },
+    {
+      "id": "genre:feed-the-dog",
+      "headword": "feed the dog",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "犬にえさをやる",
+          "example": "Could you feed the dog while I'm away this weekend?",
+          "exampleJa": "今週末、私が留守の間に犬にえさをやってくれる？"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hang-out-the-laundry",
+      "headword": "hang out the laundry",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "洗濯物を外に干す",
+          "example": "It's sunny today, so let's hang out the laundry on the balcony.",
+          "exampleJa": "今日は晴れているから、洗濯物をベランダに干そう。"
+        }
+      ],
+      "note": "hang the laundry out の語順も可。干す場所を問わず hang up the laundry とも言う"
+    },
+    {
+      "id": "genre:fold-the-laundry",
+      "headword": "fold the laundry",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "洗濯物をたたむ",
+          "example": "We usually fold the laundry together while watching TV.",
+          "exampleJa": "私たちはたいていテレビを見ながら一緒に洗濯物をたたむ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:take-out-the-garbage",
+      "headword": "take out the garbage",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "ごみを出す",
+          "example": "Don't forget to take out the garbage before you leave for school.",
+          "exampleJa": "学校に行く前に、ごみを出すのを忘れないでね。"
+        }
+      ],
+      "note": "take the garbage out の語順も可。take out the trash とも言う"
+    },
+    {
+      "id": "genre:clean-the-bathroom",
+      "headword": "clean the bathroom",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "浴室やトイレを掃除する",
+          "example": "I clean the bathroom every Saturday, including the bathtub and the sink.",
+          "exampleJa": "私は毎週土曜日に、浴槽や洗面台も含めて浴室を掃除する。"
+        }
+      ],
+      "note": "アメリカ英語の bathroom はトイレを含む浴室・洗面所全体を指すことが多い"
+    },
+    {
+      "id": "genre:change-the-sheets",
+      "headword": "change the sheets",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "シーツを取り替える",
+          "example": "I change the sheets once a week and wash them on Sunday.",
+          "exampleJa": "私は週に1回シーツを取り替え、日曜日に洗う。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:scrub-brush",
+      "headword": "scrub brush",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "たわし、掃除用ブラシ",
+          "example": "I used a scrub brush to clean the dirt between the bathroom tiles.",
+          "exampleJa": "掃除用ブラシで浴室のタイルの目地の汚れを落とした。"
+        }
+      ],
+      "note": "scrubbing brush とも言う"
+    },
+    {
+      "id": "genre:toilet-brush",
+      "headword": "toilet brush",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "トイレブラシ",
+          "example": "The toilet brush is kept in a holder next to the toilet.",
+          "exampleJa": "トイレブラシは便器の横のホルダーに置いてある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:rubber-gloves",
+      "headword": "rubber gloves",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ゴム手袋",
+          "example": "Wear rubber gloves when you use strong cleaning products.",
+          "exampleJa": "強い洗剤を使うときはゴム手袋をしなさい。"
+        }
+      ],
+      "note": "ふつう複数形で使う。a pair of rubber gloves"
+    },
+    {
+      "id": "genre:spray-bottle",
+      "headword": "spray bottle",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "スプレーボトル、霧吹き",
+          "example": "Fill the spray bottle with water and a little vinegar.",
+          "exampleJa": "スプレーボトルに水と少量の酢を入れて。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:laundry-basket",
+      "headword": "laundry basket",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "洗濯かご",
+          "example": "Put your dirty socks in the laundry basket, not on the floor.",
+          "exampleJa": "汚れた靴下は床じゃなくて洗濯かごに入れて。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:stain-remover",
+      "headword": "stain remover",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "染み抜き剤",
+          "example": "This stain remover got the coffee out of my white shirt.",
+          "exampleJa": "この染み抜き剤で白いシャツのコーヒーの染みが取れた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:lint",
+      "headword": "lint",
+      "kind": "word",
+      "ipa": "/lɪnt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "糸くず、綿ぼこり",
+          "example": "Clean the lint out of the dryer filter after each load.",
+          "exampleJa": "乾燥機を使うたびに、フィルターの糸くずを取り除いて。"
+        }
+      ],
+      "note": "数えられない名詞"
+    },
+    {
+      "id": "genre:lint-roller",
+      "headword": "lint roller",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "粘着クリーナー（コロコロ）",
+          "example": "I use a lint roller to remove cat hair from my black coat.",
+          "exampleJa": "黒いコートについた猫の毛を取るのに粘着クリーナーを使う。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:declutter",
+      "headword": "declutter",
+      "kind": "word",
+      "ipa": "/diːˈklʌtər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（〜の）不要な物を片付ける、断捨離する",
+          "example": "I decluttered my closet and gave three bags of clothes away.",
+          "exampleJa": "クローゼットの不要な物を片付けて、服を3袋分人にあげた。"
+        }
+      ],
+      "note": "自動詞としても使う"
+    },
+    {
+      "id": "genre:dishcloth",
+      "headword": "dishcloth",
+      "kind": "word",
+      "ipa": "/ˈdɪʃklɔːθ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ふきん（主に食器洗い用）",
+          "example": "Wring out the dishcloth and hang it up to dry.",
+          "exampleJa": "ふきんを絞って、干して乾かしておいて。"
+        }
+      ],
+      "note": "食器を洗う布にも、ふく布にも使われる"
+    },
+    {
+      "id": "genre:dish-towel",
+      "headword": "dish towel",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "食器ふき用のふきん",
+          "example": "He dried the glasses with a clean dish towel.",
+          "exampleJa": "彼はきれいなふきんでグラスの水気をふき取った。"
+        }
+      ],
+      "note": "tea towel（イギリス英語）とも言う"
+    },
+    {
+      "id": "genre:feather-duster",
+      "headword": "feather duster",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "羽根ばたき",
+          "example": "She used a feather duster to clean the lamps and picture frames.",
+          "exampleJa": "彼女は羽根ばたきでランプや写真立てのほこりを払った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cleaning-supplies",
+      "headword": "cleaning supplies",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "掃除用品",
+          "example": "We keep all our cleaning supplies in the cabinet under the sink.",
+          "exampleJa": "掃除用品はすべて流しの下の戸棚にしまっている。"
+        }
+      ],
+      "note": "ふつう複数形で使う"
+    },
+    {
+      "id": "genre:grocery-shopping",
+      "headword": "grocery shopping",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "食料品の買い物",
+          "example": "I do the grocery shopping on my way home from work.",
+          "exampleJa": "私は仕事帰りに食料品の買い物をする。"
+        }
+      ],
+      "note": "do the grocery shopping / go grocery shopping の形でよく使う"
+    },
+    {
+      "id": "genre:sort-the-garbage",
+      "headword": "sort the garbage",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "ごみを分別する",
+          "example": "In Japan, you have to sort the garbage into several types.",
+          "exampleJa": "日本では、ごみをいくつかの種類に分別しなければならない。"
+        }
+      ],
+      "note": "separate the garbage とも言う"
+    },
+    {
+      "id": "genre:non-burnable-garbage",
+      "headword": "non-burnable garbage",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "不燃ごみ",
+          "example": "Broken dishes and old batteries go out with the non-burnable garbage.",
+          "exampleJa": "割れた皿や古い電池は不燃ごみとして出す。"
+        }
+      ],
+      "note": "日本のごみ分別を説明するときの言い方"
+    },
+    {
+      "id": "genre:plastic-bottle",
+      "headword": "plastic bottle",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ペットボトル",
+          "example": "Rinse the plastic bottles and remove the caps before recycling them.",
+          "exampleJa": "ペットボトルはすすいで、キャップを外してからリサイクルに出して。"
+        }
+      ],
+      "note": "「ペットボトル」は和製英語で、英語では plastic bottle と言う"
+    },
+    {
+      "id": "genre:mildew",
+      "headword": "mildew",
+      "kind": "word",
+      "ipa": "/ˈmɪlduː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（湿気による）カビ",
+          "example": "There's black mildew on the bathroom ceiling because of the steam.",
+          "exampleJa": "湯気のせいで浴室の天井に黒カビが生えている。"
+        }
+      ],
+      "note": "数えられない名詞。mold よりも表面にできる薄いカビを指すことが多い"
+    },
+    {
+      "id": "genre:dustcloth",
+      "headword": "dustcloth",
+      "kind": "word",
+      "ipa": "/ˈdʌstklɔːθ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ほこりふき用の布、ぞうきん",
+          "example": "Wipe the shelves with a damp dustcloth to catch all the dust.",
+          "exampleJa": "ほこりを残さず取るため、湿らせた布で棚をふいて。"
+        }
+      ],
+      "note": "主にアメリカ英語"
+    }
+  ]
+}

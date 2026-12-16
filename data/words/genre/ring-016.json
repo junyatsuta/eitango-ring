@@ -1,0 +1,631 @@
+{
+  "levelId": "genre",
+  "ring": 16,
+  "title": "日用品・文房具",
+  "words": [
+    {
+      "id": "genre:toothbrush",
+      "headword": "toothbrush",
+      "kind": "word",
+      "ipa": "/ˈtuːθbrʌʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "歯ブラシ",
+          "example": "I forgot to pack my toothbrush, so I bought one at the hotel shop.",
+          "exampleJa": "歯ブラシを荷物に入れ忘れたので、ホテルの売店で買った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:toothpaste",
+      "headword": "toothpaste",
+      "kind": "word",
+      "ipa": "/ˈtuːθpeɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "歯磨き粉",
+          "example": "We are almost out of toothpaste, so please buy some on your way home.",
+          "exampleJa": "歯磨き粉がほとんどないから、帰りに買ってきてね。"
+        }
+      ],
+      "note": "数えられない名詞。「チューブ1本」は a tube of toothpaste"
+    },
+    {
+      "id": "genre:dental-floss",
+      "headword": "dental floss",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "デンタルフロス、歯間清掃用の糸",
+          "example": "My dentist told me to use dental floss every night before bed.",
+          "exampleJa": "歯医者さんに、毎晩寝る前にデンタルフロスを使うように言われた。"
+        }
+      ],
+      "note": "単に floss とも言う。floss は動詞「フロスで歯を掃除する」にもなる"
+    },
+    {
+      "id": "genre:shampoo",
+      "headword": "shampoo",
+      "kind": "word",
+      "ipa": "/ʃæmˈpuː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "シャンプー",
+          "example": "This shampoo smells nice, but it makes my hair a little dry.",
+          "exampleJa": "このシャンプーはいい香りだけど、髪が少しパサつく。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜をシャンプーで洗う",
+          "example": "I shampoo my hair every morning before I go to school.",
+          "exampleJa": "私は毎朝、学校へ行く前に髪をシャンプーで洗う。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:conditioner",
+      "headword": "conditioner",
+      "kind": "word",
+      "ipa": "/kənˈdɪʃənər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（髪の）コンディショナー、リンス",
+          "example": "Leave the conditioner in your hair for a minute before you rinse it out.",
+          "exampleJa": "コンディショナーは洗い流す前に1分ほど髪になじませておいて。"
+        }
+      ],
+      "note": "日本語の「リンス」に当たるものは、英語では conditioner と言うのが普通"
+    },
+    {
+      "id": "genre:body-wash",
+      "headword": "body wash",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ボディソープ",
+          "example": "The hotel bathroom had shampoo, conditioner, and body wash in small bottles.",
+          "exampleJa": "ホテルの浴室には、シャンプー、コンディショナー、ボディソープが小さなボトルで置いてあった。"
+        }
+      ],
+      "note": "「ボディソープ」は和製英語"
+    },
+    {
+      "id": "genre:toilet-paper",
+      "headword": "toilet paper",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "トイレットペーパー",
+          "example": "There is no toilet paper left in the bathroom, so could you get a new roll?",
+          "exampleJa": "トイレにトイレットペーパーがもうないから、新しいのを1つ持ってきてくれる？"
+        }
+      ],
+      "note": "数えられない名詞。1巻きは a roll of toilet paper"
+    },
+    {
+      "id": "genre:paper-towel",
+      "headword": "paper towel",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ペーパータオル、キッチンペーパー",
+          "example": "I wiped up the spilled juice with a paper towel.",
+          "exampleJa": "こぼれたジュースをペーパータオルでふき取った。"
+        }
+      ],
+      "note": "「キッチンペーパー」は和製英語で、英語では paper towel"
+    },
+    {
+      "id": "genre:razor",
+      "headword": "razor",
+      "kind": "word",
+      "ipa": "/ˈreɪzər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "かみそり",
+          "example": "He cut himself with his razor because he was shaving in a hurry.",
+          "exampleJa": "彼は急いでひげをそっていたので、かみそりで切ってしまった。"
+        }
+      ],
+      "note": "電気かみそりは electric razor / shaver"
+    },
+    {
+      "id": "genre:shaving-cream",
+      "headword": "shaving cream",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "シェービングクリーム",
+          "example": "Put some shaving cream on your face before you use the razor.",
+          "exampleJa": "かみそりを使う前に、顔にシェービングクリームを塗りなさい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:comb",
+      "headword": "comb",
+      "kind": "word",
+      "ipa": "/koʊm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "くし",
+          "example": "She always carries a small comb in her bag.",
+          "exampleJa": "彼女はいつもバッグに小さなくしを入れている。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜をくしでとかす",
+          "example": "He quickly combed his hair before the job interview.",
+          "exampleJa": "彼は就職の面接の前に、急いで髪をくしでとかした。"
+        }
+      ],
+      "note": "語末の b は発音しない"
+    },
+    {
+      "id": "genre:hairbrush",
+      "headword": "hairbrush",
+      "kind": "word",
+      "ipa": "/ˈherbrʌʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ヘアブラシ",
+          "example": "I can't find my hairbrush anywhere in this messy room.",
+          "exampleJa": "この散らかった部屋のどこにもヘアブラシが見つからない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hair-dryer",
+      "headword": "hair dryer",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ヘアドライヤー",
+          "example": "Is there a hair dryer in the room, or should I bring my own?",
+          "exampleJa": "部屋にヘアドライヤーはありますか、それとも自分のを持っていくべきですか？"
+        }
+      ],
+      "note": "hairdryer / hair drier ともつづる。単に dryer とも言う"
+    },
+    {
+      "id": "genre:nail-clippers",
+      "headword": "nail clippers",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "爪切り",
+          "example": "Could I borrow your nail clippers? My nails are getting too long.",
+          "exampleJa": "爪切りを貸してくれる？爪が伸びすぎてきたんだ。"
+        }
+      ],
+      "note": "複数形で使う。1つは a pair of nail clippers"
+    },
+    {
+      "id": "genre:cotton-swab",
+      "headword": "cotton swab",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "綿棒",
+          "example": "The nurse used a cotton swab to put some medicine on the cut.",
+          "exampleJa": "看護師は綿棒を使って傷口に薬を塗った。"
+        }
+      ],
+      "note": "アメリカでは商品名の Q-tip もよく使われる。イギリスでは cotton bud"
+    },
+    {
+      "id": "genre:lotion",
+      "headword": "lotion",
+      "kind": "word",
+      "ipa": "/ˈloʊʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ローション、乳液",
+          "example": "My skin gets dry in winter, so I put on lotion after a bath.",
+          "exampleJa": "冬は肌が乾燥するので、お風呂の後にローションを塗る。"
+        }
+      ],
+      "note": "日焼け止めは sunscreen / suntan lotion"
+    },
+    {
+      "id": "genre:lip-balm",
+      "headword": "lip balm",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "リップクリーム",
+          "example": "I always keep lip balm in my pocket when the air is dry.",
+          "exampleJa": "空気が乾燥しているときは、いつもポケットにリップクリームを入れている。"
+        }
+      ],
+      "note": "「リップクリーム」は和製英語で、英語では lip balm が普通"
+    },
+    {
+      "id": "genre:deodorant",
+      "headword": "deodorant",
+      "kind": "word",
+      "ipa": "/diˈoʊdərənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "デオドラント剤、制汗剤",
+          "example": "He put on some deodorant before going to the gym.",
+          "exampleJa": "彼はジムに行く前にデオドラントをつけた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:makeup",
+      "headword": "makeup",
+      "kind": "word",
+      "ipa": "/ˈmeɪkʌp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "化粧、化粧品",
+          "example": "She doesn't wear much makeup when she stays home on weekends.",
+          "exampleJa": "彼女は週末に家にいるときは、あまり化粧をしない。"
+        }
+      ],
+      "note": "数えられない名詞。「化粧をする」は wear makeup（状態）/ put on makeup（動作）。make-up ともつづる"
+    },
+    {
+      "id": "genre:lipstick",
+      "headword": "lipstick",
+      "kind": "word",
+      "ipa": "/ˈlɪpstɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "口紅",
+          "example": "She checked her lipstick in the mirror before the meeting.",
+          "exampleJa": "彼女は会議の前に鏡で口紅を確かめた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:battery",
+      "headword": "battery",
+      "kind": "word",
+      "ipa": "/ˈbætəri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "電池、バッテリー",
+          "example": "My phone battery is almost dead, so I need to charge it.",
+          "exampleJa": "スマホのバッテリーが切れそうだから、充電しなきゃ。"
+        }
+      ],
+      "note": "「電池が切れる」は the battery dies / runs out"
+    },
+    {
+      "id": "genre:lighter",
+      "headword": "lighter",
+      "kind": "word",
+      "ipa": "/ˈlaɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（たばこなどの）ライター",
+          "example": "We couldn't light the campfire because nobody had a lighter or matches.",
+          "exampleJa": "誰もライターもマッチも持っていなかったので、キャンプファイヤーに火をつけられなかった。"
+        }
+      ],
+      "note": "light（軽い、明るい）の比較級 lighter と同じつづり"
+    },
+    {
+      "id": "genre:candle",
+      "headword": "candle",
+      "kind": "word",
+      "ipa": "/ˈkændl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ろうそく",
+          "example": "When the power went out, we lit a candle in the kitchen.",
+          "exampleJa": "停電したとき、私たちは台所でろうそくをともした。"
+        }
+      ],
+      "note": "「ろうそくを吹き消す」は blow out a candle"
+    },
+    {
+      "id": "genre:tape",
+      "headword": "tape",
+      "kind": "word",
+      "ipa": "/teɪp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "テープ、粘着テープ",
+          "example": "Can you pass me the tape? I need to close this box.",
+          "exampleJa": "テープを取ってくれる？この箱を閉じなきゃいけないんだ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜をテープで貼る",
+          "example": "She taped a note to the fridge door for her son.",
+          "exampleJa": "彼女は息子あてのメモを冷蔵庫のドアにテープで貼った。"
+        }
+      ],
+      "note": "セロハンテープはアメリカでは Scotch tape（商品名）とも言う"
+    },
+    {
+      "id": "genre:duct-tape",
+      "headword": "duct tape",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ダクトテープ、布製の強力粘着テープ",
+          "example": "He fixed the broken handle of his suitcase with duct tape.",
+          "exampleJa": "彼はスーツケースの壊れた取っ手をダクトテープで直した。"
+        }
+      ],
+      "note": "日本の「ガムテープ」に近いもの。packing tape は荷造り用テープ"
+    },
+    {
+      "id": "genre:rubber-band",
+      "headword": "rubber band",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "輪ゴム",
+          "example": "She tied her hair back with a rubber band.",
+          "exampleJa": "彼女は輪ゴムで髪を後ろに束ねた。"
+        }
+      ],
+      "note": "イギリスでは elastic band とも言う"
+    },
+    {
+      "id": "genre:safety-pin",
+      "headword": "safety pin",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "安全ピン",
+          "example": "A button fell off my coat, so I used a safety pin for now.",
+          "exampleJa": "コートのボタンが取れたので、とりあえず安全ピンで留めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:scissors",
+      "headword": "scissors",
+      "kind": "word",
+      "ipa": "/ˈsɪzərz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "はさみ",
+          "example": "Be careful when you hand those scissors to the children.",
+          "exampleJa": "子どもたちにそのはさみを渡すときは気をつけて。"
+        }
+      ],
+      "note": "常に複数形で扱う。1丁は a pair of scissors"
+    },
+    {
+      "id": "genre:paper-clip",
+      "headword": "paper clip",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（紙をとめる）クリップ、ゼムクリップ",
+          "example": "Please hold these pages together with a paper clip.",
+          "exampleJa": "これらのページをクリップでまとめてください。"
+        }
+      ],
+      "note": "paperclip と1語でもつづる"
+    },
+    {
+      "id": "genre:pencil",
+      "headword": "pencil",
+      "kind": "word",
+      "ipa": "/ˈpensl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "鉛筆",
+          "example": "You can only use a pencil on this answer sheet.",
+          "exampleJa": "この解答用紙には鉛筆しか使えません。"
+        }
+      ],
+      "note": "「鉛筆で書く」は write in pencil。シャープペンシルは mechanical pencil"
+    },
+    {
+      "id": "genre:pen",
+      "headword": "pen",
+      "kind": "word",
+      "ipa": "/pen/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ペン",
+          "example": "Do you have a pen I can borrow to fill out this form?",
+          "exampleJa": "この用紙に記入するのに、ペンを貸してもらえますか？"
+        }
+      ],
+      "note": "「ペンで書く」は write in pen / with a pen"
+    },
+    {
+      "id": "genre:ballpoint-pen",
+      "headword": "ballpoint pen",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ボールペン",
+          "example": "I always keep a cheap ballpoint pen in my bag for signing things.",
+          "exampleJa": "サインなどのために、いつもバッグに安いボールペンを入れている。"
+        }
+      ],
+      "note": "日常会話では単に pen と言うことが多い"
+    },
+    {
+      "id": "genre:marker",
+      "headword": "marker",
+      "kind": "word",
+      "ipa": "/ˈmɑːrkər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "マーカー、フェルトペン",
+          "example": "The teacher wrote the main points on the whiteboard with a red marker.",
+          "exampleJa": "先生は赤いマーカーでホワイトボードに要点を書いた。"
+        }
+      ],
+      "note": "蛍光ペンは highlighter。油性ペンは permanent marker"
+    },
+    {
+      "id": "genre:eraser",
+      "headword": "eraser",
+      "kind": "word",
+      "ipa": "/ɪˈreɪsər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "消しゴム、黒板消し",
+          "example": "I made a mistake, so I used an eraser to fix my answer.",
+          "exampleJa": "間違えたので、消しゴムを使って答えを直した。"
+        }
+      ],
+      "note": "イギリスでは消しゴムを rubber とも言う"
+    },
+    {
+      "id": "genre:pencil-case",
+      "headword": "pencil case",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "筆箱、ペンケース",
+          "example": "She keeps pens, an eraser, and a small ruler in her pencil case.",
+          "exampleJa": "彼女は筆箱にペンと消しゴムと小さな定規を入れている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:pencil-sharpener",
+      "headword": "pencil sharpener",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "鉛筆削り",
+          "example": "My pencil broke during the test, but I had a small pencil sharpener with me.",
+          "exampleJa": "テスト中に鉛筆が折れたけど、小さな鉛筆削りを持っていた。"
+        }
+      ],
+      "note": "単に sharpener とも言う"
+    },
+    {
+      "id": "genre:ruler",
+      "headword": "ruler",
+      "kind": "word",
+      "ipa": "/ˈruːlər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "定規、ものさし",
+          "example": "Use a ruler to draw a straight line across the page.",
+          "exampleJa": "定規を使って、ページの端から端までまっすぐな線を引きなさい。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "支配者、統治者",
+          "example": "The young ruler made many changes to the country's laws.",
+          "exampleJa": "その若い支配者は国の法律を多く変えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:sticky-note",
+      "headword": "sticky note",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "付箋",
+          "example": "I put a sticky note on his desk to remind him about the meeting.",
+          "exampleJa": "会議のことを忘れないように、彼の机に付箋を貼っておいた。"
+        }
+      ],
+      "note": "Post-it（商品名）とも言う"
+    },
+    {
+      "id": "genre:correction-tape",
+      "headword": "correction tape",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "修正テープ",
+          "example": "I covered the wrong word with correction tape and wrote it again.",
+          "exampleJa": "間違えた単語を修正テープで消して、書き直した。"
+        }
+      ],
+      "note": "修正液は correction fluid"
+    },
+    {
+      "id": "genre:calculator",
+      "headword": "calculator",
+      "kind": "word",
+      "ipa": "/ˈkælkjəleɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "電卓、計算機",
+          "example": "You may use a calculator on the math test today.",
+          "exampleJa": "今日の数学のテストでは電卓を使ってよい。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}

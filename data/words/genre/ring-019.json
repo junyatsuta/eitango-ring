@@ -1,0 +1,703 @@
+{
+  "levelId": "genre",
+  "ring": 19,
+  "title": "地形・地理",
+  "words": [
+    {
+      "id": "genre:mountain",
+      "headword": "mountain",
+      "kind": "word",
+      "ipa": "/ˈmaʊntn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "山",
+          "example": "We climbed the mountain early in the morning to see the sunrise.",
+          "exampleJa": "日の出を見るために、朝早く山に登った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（a mountain of で）山のような量",
+          "example": "I have a mountain of homework to finish before Monday.",
+          "exampleJa": "月曜日までに終わらせなければならない宿題が山ほどある。"
+        }
+      ],
+      "note": "「〜山」は Mount Fuji のように Mount を使う"
+    },
+    {
+      "id": "genre:hill",
+      "headword": "hill",
+      "kind": "word",
+      "ipa": "/hɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "丘、小山",
+          "example": "Our school stands on a small hill above the town.",
+          "exampleJa": "私たちの学校は町を見下ろす小さな丘の上にある。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "坂、坂道",
+          "example": "Riding a bike up this hill is really hard work.",
+          "exampleJa": "この坂を自転車で上るのは本当にきつい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:volcano",
+      "headword": "volcano",
+      "kind": "word",
+      "ipa": "/vɑːlˈkeɪnoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "火山",
+          "example": "There is an active volcano near the town, but it is quite safe to visit.",
+          "exampleJa": "町の近くに活火山があるが、訪れても十分安全だ。"
+        }
+      ],
+      "note": "複数形は volcanoes（volcanos も可）。active volcano（活火山）"
+    },
+    {
+      "id": "genre:creek",
+      "headword": "creek",
+      "kind": "word",
+      "ipa": "/kriːk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "小川",
+          "example": "The kids caught small fish in the creek behind our house.",
+          "exampleJa": "子どもたちは家の裏の小川で小魚を捕まえた。"
+        }
+      ],
+      "note": "主にアメリカ英語。イギリス英語では「入り江」の意味にもなる"
+    },
+    {
+      "id": "genre:waterfall",
+      "headword": "waterfall",
+      "kind": "word",
+      "ipa": "/ˈwɔːtərfɔːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "滝",
+          "example": "We hiked for two hours to reach a beautiful waterfall in the forest.",
+          "exampleJa": "森の中の美しい滝にたどり着くまで2時間歩いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:pond",
+      "headword": "pond",
+      "kind": "word",
+      "ipa": "/pɑːnd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "池",
+          "example": "There are lots of colorful fish swimming in the pond in the park.",
+          "exampleJa": "公園の池にはカラフルな魚がたくさん泳いでいる。"
+        }
+      ],
+      "note": "湖（lake）より小さいものを指す"
+    },
+    {
+      "id": "genre:hot-spring",
+      "headword": "hot spring",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "温泉",
+          "example": "After skiing all day, we relaxed in a hot spring at the hotel.",
+          "exampleJa": "一日中スキーをした後、ホテルの温泉でくつろいだ。"
+        }
+      ],
+      "note": "複数形 hot springs で温泉地を指すことも多い"
+    },
+    {
+      "id": "genre:sea",
+      "headword": "sea",
+      "kind": "word",
+      "ipa": "/siː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "海",
+          "example": "We stayed at a hotel with a wonderful view of the sea.",
+          "exampleJa": "私たちは海の景色がすばらしいホテルに泊まった。"
+        }
+      ],
+      "note": "by the sea（海辺で）、at sea（航海中で）"
+    },
+    {
+      "id": "genre:bay",
+      "headword": "bay",
+      "kind": "word",
+      "ipa": "/beɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "湾、入り江",
+          "example": "Several fishing boats were floating quietly in the bay.",
+          "exampleJa": "何隻かの漁船が湾に静かに浮かんでいた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cape",
+      "headword": "cape",
+      "kind": "word",
+      "ipa": "/keɪp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "岬",
+          "example": "You can see the lighthouse at the end of the cape from here.",
+          "exampleJa": "ここから岬の先にある灯台が見える。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ケープ（袖のない短いマント）",
+          "example": "The little girl wore a red cape over her dress.",
+          "exampleJa": "その女の子はドレスの上に赤いケープを着ていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:strait",
+      "headword": "strait",
+      "kind": "word",
+      "ipa": "/streɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "海峡",
+          "example": "The ferry takes about an hour to cross the strait.",
+          "exampleJa": "フェリーでその海峡を渡るのに約1時間かかる。"
+        }
+      ],
+      "note": "地名では the Straits of ... と複数形になることもある。straight と同じ発音"
+    },
+    {
+      "id": "genre:reef",
+      "headword": "reef",
+      "kind": "word",
+      "ipa": "/riːf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "礁、岩礁",
+          "example": "We went snorkeling and saw many tropical fish around the coral reef.",
+          "exampleJa": "シュノーケリングをして、サンゴ礁の周りでたくさんの熱帯魚を見た。"
+        }
+      ],
+      "note": "coral reef（サンゴ礁）"
+    },
+    {
+      "id": "genre:prairie",
+      "headword": "prairie",
+      "kind": "word",
+      "ipa": "/ˈpreri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "大草原、プレーリー",
+          "example": "Wild horses once ran freely across the wide prairie.",
+          "exampleJa": "かつて野生の馬が広い大草原を自由に駆け回っていた。"
+        }
+      ],
+      "note": "主に北米の、木の少ない大草原を指す"
+    },
+    {
+      "id": "genre:woods",
+      "headword": "woods",
+      "kind": "word",
+      "ipa": "/wʊdz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "森、林",
+          "example": "We took a quiet walk in the woods behind the campsite.",
+          "exampleJa": "キャンプ場の裏の森を静かに散歩した。"
+        }
+      ],
+      "note": "forest より小さく、人里に近い林を指すことが多い。この意味ではふつう複数形で the woods"
+    },
+    {
+      "id": "genre:iceberg",
+      "headword": "iceberg",
+      "kind": "word",
+      "ipa": "/ˈaɪsbɜːrɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "氷山",
+          "example": "From the ship, we saw a huge iceberg floating in the cold sea.",
+          "exampleJa": "船から、冷たい海に浮かぶ巨大な氷山が見えた。"
+        }
+      ],
+      "note": "the tip of the iceberg（氷山の一角）"
+    },
+    {
+      "id": "genre:canyon",
+      "headword": "canyon",
+      "kind": "word",
+      "ipa": "/ˈkænjən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "峡谷",
+          "example": "The view from the edge of the canyon was breathtaking.",
+          "exampleJa": "峡谷の縁からの眺めは息をのむほどだった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:north-pole",
+      "headword": "north pole",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "北極（点）",
+          "example": "Many children believe that Santa Claus lives at the North Pole.",
+          "exampleJa": "多くの子どもたちは、サンタクロースが北極に住んでいると信じている。"
+        }
+      ],
+      "note": "通常 the North Pole と大文字で書く。北極地方全体は the Arctic"
+    },
+    {
+      "id": "genre:south-pole",
+      "headword": "south pole",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "南極（点）",
+          "example": "Only a few people have ever walked all the way to the South Pole.",
+          "exampleJa": "南極点まで歩いてたどり着いた人はほんのわずかしかいない。"
+        }
+      ],
+      "note": "通常 the South Pole と大文字で書く。南極大陸は Antarctica"
+    },
+    {
+      "id": "genre:northeast",
+      "headword": "northeast",
+      "kind": "word",
+      "ipa": "/ˌnɔːrθˈiːst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "北東",
+          "example": "The wind is blowing from the northeast today.",
+          "exampleJa": "今日は北東から風が吹いている。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "北東の",
+          "example": "The hotel is in the northeast part of the city.",
+          "exampleJa": "そのホテルは市の北東部にある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:southwest",
+      "headword": "southwest",
+      "kind": "word",
+      "ipa": "/ˌsaʊθˈwest/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "南西",
+          "example": "The airport is about ten kilometers to the southwest of the city.",
+          "exampleJa": "空港は市の南西約10キロのところにある。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "南西の",
+          "example": "A warm southwest wind brought rain in the afternoon.",
+          "exampleJa": "暖かい南西の風が午後に雨をもたらした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:mountain-range",
+      "headword": "mountain range",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "山脈、連山",
+          "example": "From the plane, we could see a long mountain range covered in snow.",
+          "exampleJa": "飛行機から、雪に覆われた長い山脈が見えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:mountain-pass",
+      "headword": "mountain pass",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "峠",
+          "example": "The mountain pass is closed in winter because of heavy snow.",
+          "exampleJa": "その峠は大雪のため冬は通行止めになる。"
+        }
+      ],
+      "note": "単に pass とも言う"
+    },
+    {
+      "id": "genre:foothill",
+      "headword": "foothill",
+      "kind": "word",
+      "ipa": "/ˈfʊthɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（山の）ふもとの丘陵",
+          "example": "We stayed in a small village in the foothills of the mountains.",
+          "exampleJa": "私たちは山のふもとの丘陵地帯にある小さな村に泊まった。"
+        }
+      ],
+      "note": "ふつう複数形 the foothills で使う"
+    },
+    {
+      "id": "genre:riverbank",
+      "headword": "riverbank",
+      "kind": "word",
+      "ipa": "/ˈrɪvərbæŋk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "川岸、川の土手",
+          "example": "We sat on the riverbank and ate our lunch in the sun.",
+          "exampleJa": "私たちは川岸に座り、日差しの中で昼食をとった。"
+        }
+      ],
+      "note": "river bank と2語で書くこともある"
+    },
+    {
+      "id": "genre:river-mouth",
+      "headword": "river mouth",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "河口",
+          "example": "Many birds gather at the river mouth to look for food.",
+          "exampleJa": "多くの鳥がえさを探しに河口に集まる。"
+        }
+      ],
+      "note": "the mouth of the river とも言う"
+    },
+    {
+      "id": "genre:seashore",
+      "headword": "seashore",
+      "kind": "word",
+      "ipa": "/ˈsiːʃɔːr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "海岸、海辺",
+          "example": "The children spent the afternoon collecting shells on the seashore.",
+          "exampleJa": "子どもたちは海辺で貝殻を集めて午後を過ごした。"
+        }
+      ],
+      "note": "shore（岸、海岸）とほぼ同じ意味で、海の岸であることをはっきり言う語"
+    },
+    {
+      "id": "genre:sandy-beach",
+      "headword": "sandy beach",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "砂浜",
+          "example": "The island is famous for its long white sandy beaches.",
+          "exampleJa": "その島は白く長い砂浜で有名だ。"
+        }
+      ],
+      "note": "beach（浜辺）のうち、砂でできたものを特に言う。rocky beach（岩場の浜）と対比される"
+    },
+    {
+      "id": "genre:cove",
+      "headword": "cove",
+      "kind": "word",
+      "ipa": "/koʊv/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（小さな）入り江",
+          "example": "We found a quiet little cove where we could swim alone.",
+          "exampleJa": "私たちは自分たちだけで泳げる静かな小さな入り江を見つけた。"
+        }
+      ],
+      "note": "bay より小さく、陸に囲まれたものを指す"
+    },
+    {
+      "id": "genre:rapids",
+      "headword": "rapids",
+      "kind": "word",
+      "ipa": "/ˈræpɪdz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "急流、早瀬",
+          "example": "Our rubber boat bounced wildly as we went down the rapids.",
+          "exampleJa": "急流を下るとき、ゴムボートは激しく跳ねた。"
+        }
+      ],
+      "note": "常に複数形で使う"
+    },
+    {
+      "id": "genre:hilltop",
+      "headword": "hilltop",
+      "kind": "word",
+      "ipa": "/ˈhɪltɑːp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "丘の上、丘の頂上",
+          "example": "There is a small shrine on the hilltop with a great view.",
+          "exampleJa": "丘の上に眺めのよい小さな神社がある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:mountaintop",
+      "headword": "mountaintop",
+      "kind": "word",
+      "ipa": "/ˈmaʊntntɑːp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "山頂",
+          "example": "We reached the mountaintop just before the clouds came in.",
+          "exampleJa": "雲がかかる直前に山頂にたどり着いた。"
+        }
+      ],
+      "note": "summit（頂上）とほぼ同じ意味の、より日常的な語"
+    },
+    {
+      "id": "genre:grassland",
+      "headword": "grassland",
+      "kind": "word",
+      "ipa": "/ˈɡræslænd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "草原、草地",
+          "example": "Cows were eating peacefully on the green grassland.",
+          "exampleJa": "牛たちが緑の草原でのんびりと草を食べていた。"
+        }
+      ],
+      "note": "広い地域を指すときは複数形 grasslands もよく使う"
+    },
+    {
+      "id": "genre:savanna",
+      "headword": "savanna",
+      "kind": "word",
+      "ipa": "/səˈvænə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サバンナ（熱帯の草原）",
+          "example": "On the safari, we watched lions resting in the savanna.",
+          "exampleJa": "サファリで、サバンナで休んでいるライオンを見た。"
+        }
+      ],
+      "note": "savannah とも書く"
+    },
+    {
+      "id": "genre:rice-paddy",
+      "headword": "rice paddy",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "水田、田んぼ",
+          "example": "Frogs were singing loudly in the rice paddies near my grandparents' house.",
+          "exampleJa": "祖父母の家の近くの田んぼでカエルがうるさく鳴いていた。"
+        }
+      ],
+      "note": "paddy field、rice field とも言う"
+    },
+    {
+      "id": "genre:farmland",
+      "headword": "farmland",
+      "kind": "word",
+      "ipa": "/ˈfɑːrmlænd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "農地、耕地",
+          "example": "The train passed through miles of flat farmland.",
+          "exampleJa": "列車は何マイルも続く平らな農地を通り抜けた。"
+        }
+      ],
+      "note": "数えられない名詞"
+    },
+    {
+      "id": "genre:pebble",
+      "headword": "pebble",
+      "kind": "word",
+      "ipa": "/ˈpebl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "小石",
+          "example": "The beach is covered with smooth pebbles instead of sand.",
+          "exampleJa": "その浜辺は砂の代わりにすべすべした小石で覆われている。"
+        }
+      ],
+      "note": "水に洗われて丸くなった小石を指すことが多い"
+    },
+    {
+      "id": "genre:seabed",
+      "headword": "seabed",
+      "kind": "word",
+      "ipa": "/ˈsiːbed/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "海底",
+          "example": "The divers found an old ship lying on the seabed.",
+          "exampleJa": "ダイバーたちは海底に沈んでいる古い船を見つけた。"
+        }
+      ],
+      "note": "ふつう the seabed。sea floor とも言う"
+    },
+    {
+      "id": "genre:deep-sea",
+      "headword": "deep sea",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "深海",
+          "example": "Strange fish that glow in the dark live in the deep sea.",
+          "exampleJa": "暗闇で光る奇妙な魚が深海に住んでいる。"
+        }
+      ],
+      "note": "形容詞的に deep-sea fish（深海魚）のようにハイフンを付けて使う"
+    },
+    {
+      "id": "genre:landform",
+      "headword": "landform",
+      "kind": "word",
+      "ipa": "/ˈlændfɔːrm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "地形",
+          "example": "The guide explained how rivers and ice created the landforms in this valley.",
+          "exampleJa": "ガイドは川と氷がこの谷の地形をどう作ったかを説明した。"
+        }
+      ],
+      "note": "山・谷・平野など個々の地形を指す数えられる名詞"
+    },
+    {
+      "id": "genre:highland",
+      "headword": "highland",
+      "kind": "word",
+      "ipa": "/ˈhaɪlənd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "高地、高原",
+          "example": "The tea is grown in the cool highlands of the island.",
+          "exampleJa": "その茶は島の涼しい高地で栽培されている。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "高地の",
+          "example": "We stayed in a small highland village with fresh air.",
+          "exampleJa": "私たちは空気のきれいな高地の小さな村に泊まった。"
+        }
+      ],
+      "note": "名詞はふつう複数形 the highlands で使う"
+    },
+    {
+      "id": "genre:time-zone",
+      "headword": "time zone",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（標準時が同じ）時間帯、標準時間帯",
+          "example": "Some large countries have several time zones, so the time differs from place to place.",
+          "exampleJa": "大きな国の中には複数の時間帯を持つ国もあり、場所によって時刻が異なる。"
+        }
+      ],
+      "note": "「時差」は time difference。jet lag は時差ぼけ"
+    },
+    {
+      "id": "genre:tropics",
+      "headword": "tropics",
+      "kind": "word",
+      "ipa": "/ˈtrɑːpɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "熱帯地方",
+          "example": "Many colorful birds and plants can be found in the tropics.",
+          "exampleJa": "熱帯地方では色鮮やかな鳥や植物がたくさん見られる。"
+        }
+      ],
+      "note": "ふつう the tropics。形容詞は tropical"
+    },
+    {
+      "id": "genre:high-tide",
+      "headword": "high tide",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "満潮",
+          "example": "At high tide, the water covers most of this beach.",
+          "exampleJa": "満潮になると、この浜辺のほとんどが水に覆われる。"
+        }
+      ],
+      "note": "tide（潮）を参照。反対は low tide"
+    },
+    {
+      "id": "genre:low-tide",
+      "headword": "low tide",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "干潮",
+          "example": "We walked out to the small island at low tide.",
+          "exampleJa": "干潮のときに歩いてその小島まで渡った。"
+        }
+      ],
+      "note": "tide（潮）を参照。反対は high tide"
+    }
+  ]
+}

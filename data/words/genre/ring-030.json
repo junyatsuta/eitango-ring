@@ -1,0 +1,823 @@
+{
+  "levelId": "genre",
+  "ring": 30,
+  "title": "趣味・スポーツ",
+  "words": [
+    {
+      "id": "genre:baseball",
+      "headword": "baseball",
+      "kind": "word",
+      "ipa": "/ˈbeɪsbɔːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "野球",
+          "example": "My brother plays baseball every Sunday with his friends from school.",
+          "exampleJa": "弟は毎週日曜日、学校の友達と野球をしている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "野球のボール",
+          "example": "The kids lost their baseball in the tall grass behind the park.",
+          "exampleJa": "子どもたちは公園の裏の背の高い草むらで野球のボールをなくした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:soccer",
+      "headword": "soccer",
+      "kind": "word",
+      "ipa": "/ˈsɑːkər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サッカー",
+          "example": "We watched a soccer game on TV and cheered for the home team.",
+          "exampleJa": "テレビでサッカーの試合を見て、地元チームを応援した。"
+        }
+      ],
+      "note": "主にアメリカ英語。イギリスでは football と言うことが多い"
+    },
+    {
+      "id": "genre:football",
+      "headword": "football",
+      "kind": "word",
+      "ipa": "/ˈfʊtbɔːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "アメリカンフットボール（米）",
+          "example": "In the fall, many American families watch football together on weekends.",
+          "exampleJa": "秋には、多くのアメリカの家族が週末にアメフトを一緒に見る。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "サッカー（英）",
+          "example": "After moving to England, he joined a local football team with his coworkers.",
+          "exampleJa": "イギリスに引っ越してから、彼は同僚と地元のサッカーチームに入った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "フットボール用のボール",
+          "example": "Can you throw the football to me? I want to practice catching.",
+          "exampleJa": "ボールを投げてくれる？ キャッチの練習をしたいんだ。"
+        }
+      ],
+      "note": "アメリカでは「アメフト」、イギリスなどでは「サッカー」を指すのが普通"
+    },
+    {
+      "id": "genre:basketball",
+      "headword": "basketball",
+      "kind": "word",
+      "ipa": "/ˈbæskɪtbɔːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "バスケットボール",
+          "example": "She joined the basketball team because she wanted to get taller.",
+          "exampleJa": "彼女は背を伸ばしたくてバスケットボール部に入った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:volleyball",
+      "headword": "volleyball",
+      "kind": "word",
+      "ipa": "/ˈvɑːlibɔːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "バレーボール",
+          "example": "We played beach volleyball all afternoon during our trip to the coast.",
+          "exampleJa": "海辺への旅行中、午後はずっとビーチバレーをした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:tennis",
+      "headword": "tennis",
+      "kind": "word",
+      "ipa": "/ˈtenɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "テニス",
+          "example": "Do you want to play tennis this weekend if the weather is nice?",
+          "exampleJa": "天気がよければ、今週末テニスをしない？"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:table-tennis",
+      "headword": "table tennis",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "卓球",
+          "example": "The hotel had a table tennis table, so we played after dinner.",
+          "exampleJa": "ホテルに卓球台があったので、夕食後に卓球をした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:badminton",
+      "headword": "badminton",
+      "kind": "word",
+      "ipa": "/ˈbædmɪntn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "バドミントン",
+          "example": "My sister and I often play badminton in the park near our house.",
+          "exampleJa": "姉と私は家の近くの公園でよくバドミントンをする。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:golf",
+      "headword": "golf",
+      "kind": "word",
+      "ipa": "/ɡɑːlf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ゴルフ",
+          "example": "My father plays golf with his clients almost every month.",
+          "exampleJa": "父はほぼ毎月、取引先の人とゴルフをする。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:rugby",
+      "headword": "rugby",
+      "kind": "word",
+      "ipa": "/ˈrʌɡbi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ラグビー",
+          "example": "Rugby looks rough, but the players show great respect for each other.",
+          "exampleJa": "ラグビーは荒っぽく見えるけれど、選手たちはお互いをとても尊重している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:swimming",
+      "headword": "swimming",
+      "kind": "word",
+      "ipa": "/ˈswɪmɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "水泳、泳ぐこと",
+          "example": "I go swimming at the city pool twice a week to stay in shape.",
+          "exampleJa": "健康を保つため、週2回市民プールに泳ぎに行く。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:skiing",
+      "headword": "skiing",
+      "kind": "word",
+      "ipa": "/ˈskiːɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スキー（をすること）",
+          "example": "We went skiing in the mountains during the winter vacation.",
+          "exampleJa": "冬休みに山へスキーに行った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:snowboarding",
+      "headword": "snowboarding",
+      "kind": "word",
+      "ipa": "/ˈsnoʊbɔːrdɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スノーボード（をすること）",
+          "example": "Snowboarding was hard at first, but by the second day I was falling less.",
+          "exampleJa": "スノーボードは最初は難しかったが、2日目には転ぶ回数が減っていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:skating",
+      "headword": "skating",
+      "kind": "word",
+      "ipa": "/ˈskeɪtɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スケート（をすること）",
+          "example": "The lake freezes in January, and people go skating on it.",
+          "exampleJa": "1月には湖が凍り、人々がその上でスケートをする。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:surfing",
+      "headword": "surfing",
+      "kind": "word",
+      "ipa": "/ˈsɜːrfɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サーフィン",
+          "example": "He wakes up early to go surfing before the beach gets crowded.",
+          "exampleJa": "彼はビーチが混む前にサーフィンに行くため、早起きする。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:jogging",
+      "headword": "jogging",
+      "kind": "word",
+      "ipa": "/ˈdʒɑːɡɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ジョギング",
+          "example": "I started jogging along the river every morning before work.",
+          "exampleJa": "仕事の前に毎朝、川沿いをジョギングし始めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:running",
+      "headword": "running",
+      "kind": "word",
+      "ipa": "/ˈrʌnɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ランニング、走ること",
+          "example": "Running is a cheap hobby because all you need is a good pair of shoes.",
+          "exampleJa": "ランニングは良い靴さえあればできるので、お金のかからない趣味だ。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "連続して、続けて",
+          "example": "Our team has won the tournament three years running.",
+          "exampleJa": "うちのチームは3年連続でその大会に優勝している。"
+        }
+      ],
+      "note": "「連続して」の意味は three years running のように期間を表す名詞の後に置く"
+    },
+    {
+      "id": "genre:marathon",
+      "headword": "marathon",
+      "kind": "word",
+      "ipa": "/ˈmærəθɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "マラソン",
+          "example": "She trained for six months to finish her first marathon.",
+          "exampleJa": "彼女は初めてのマラソンを完走するために6か月間練習した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "長時間続くもの",
+          "example": "We had a movie marathon and watched four films in a row.",
+          "exampleJa": "映画を立て続けに4本見る映画マラソンをした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cycling",
+      "headword": "cycling",
+      "kind": "word",
+      "ipa": "/ˈsaɪklɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サイクリング、自転車に乗ること",
+          "example": "Cycling along the coast is a great way to see the town.",
+          "exampleJa": "海岸沿いをサイクリングするのは、町を見て回るのにとても良い方法だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:mountain-climbing",
+      "headword": "mountain climbing",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "登山",
+          "example": "Mountain climbing is popular here, but check the weather before you go.",
+          "exampleJa": "ここでは登山が人気だが、行く前に天気を確認すること。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:camping",
+      "headword": "camping",
+      "kind": "word",
+      "ipa": "/ˈkæmpɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "キャンプ（をすること）",
+          "example": "We went camping by the lake and cooked dinner over a fire.",
+          "exampleJa": "湖のそばでキャンプをして、たき火で夕食を作った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:fishing",
+      "headword": "fishing",
+      "kind": "word",
+      "ipa": "/ˈfɪʃɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "釣り",
+          "example": "My grandfather takes me fishing at the river every summer.",
+          "exampleJa": "祖父は毎年夏、川へ釣りに連れて行ってくれる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:bowling",
+      "headword": "bowling",
+      "kind": "word",
+      "ipa": "/ˈboʊlɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ボウリング",
+          "example": "Let's go bowling after lunch. The place near the station is cheap.",
+          "exampleJa": "昼食の後にボウリングに行こうよ。駅の近くの店が安いんだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:boxing",
+      "headword": "boxing",
+      "kind": "word",
+      "ipa": "/ˈbɑːksɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ボクシング",
+          "example": "He started boxing at a local gym to get stronger and lose weight.",
+          "exampleJa": "彼は強くなって体重を減らすために、近所のジムでボクシングを始めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:wrestling",
+      "headword": "wrestling",
+      "kind": "word",
+      "ipa": "/ˈreslɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "レスリング",
+          "example": "My cousin was on the wrestling team in high school.",
+          "exampleJa": "いとこは高校でレスリング部に入っていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:judo",
+      "headword": "judo",
+      "kind": "word",
+      "ipa": "/ˈdʒuːdoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "柔道",
+          "example": "Many children in this town learn judo after school.",
+          "exampleJa": "この町では多くの子どもたちが放課後に柔道を習っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:karate",
+      "headword": "karate",
+      "kind": "word",
+      "ipa": "/kəˈrɑːti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "空手",
+          "example": "She has a black belt in karate and teaches a class for kids.",
+          "exampleJa": "彼女は空手の黒帯を持っていて、子ども向けの教室を教えている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:kendo",
+      "headword": "kendo",
+      "kind": "word",
+      "ipa": "/ˈkendoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "剣道",
+          "example": "In kendo, players wear heavy armor and fight with bamboo swords.",
+          "exampleJa": "剣道では、重い防具を着けて竹刀で戦う。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:sumo",
+      "headword": "sumo",
+      "kind": "word",
+      "ipa": "/ˈsuːmoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "相撲",
+          "example": "We bought tickets to watch sumo during our trip to Japan last spring.",
+          "exampleJa": "去年の春の日本旅行中に、相撲を見るためのチケットを買った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:yoga",
+      "headword": "yoga",
+      "kind": "word",
+      "ipa": "/ˈjoʊɡə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ヨガ",
+          "example": "I do yoga for ten minutes every morning to relax my body.",
+          "exampleJa": "体をほぐすために、毎朝10分間ヨガをする。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:gymnastics",
+      "headword": "gymnastics",
+      "kind": "word",
+      "ipa": "/dʒɪmˈnæstɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "体操（競技）",
+          "example": "She has done gymnastics since she was five, so she is very flexible.",
+          "exampleJa": "彼女は5歳から体操をしているので、とても体が柔らかい。"
+        }
+      ],
+      "note": "形は複数形だが、競技名としては単数扱い"
+    },
+    {
+      "id": "genre:track-and-field",
+      "headword": "track and field",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "陸上競技",
+          "example": "He was on the track and field team and ran the 100 meters.",
+          "exampleJa": "彼は陸上部に入っていて、100メートル走に出ていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:gardening",
+      "headword": "gardening",
+      "kind": "word",
+      "ipa": "/ˈɡɑːrdnɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ガーデニング、庭いじり",
+          "example": "My mother loves gardening and grows tomatoes on the balcony.",
+          "exampleJa": "母はガーデニングが大好きで、ベランダでトマトを育てている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cooking",
+      "headword": "cooking",
+      "kind": "word",
+      "ipa": "/ˈkʊkɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "料理（をすること）",
+          "example": "I enjoy cooking on weekends, but I'm too busy on weekdays.",
+          "exampleJa": "週末は料理を楽しむけれど、平日は忙しすぎてできない。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（ある人・地域の）料理、手料理",
+          "example": "Nothing tastes better than my grandmother's home cooking.",
+          "exampleJa": "祖母の家庭料理ほどおいしいものはない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:baking",
+      "headword": "baking",
+      "kind": "word",
+      "ipa": "/ˈbeɪkɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（パン・菓子を）焼くこと",
+          "example": "She got into baking and now makes bread every weekend.",
+          "exampleJa": "彼女はパンやお菓子作りにはまって、今では毎週末パンを焼いている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:knitting",
+      "headword": "knitting",
+      "kind": "word",
+      "ipa": "/ˈnɪtɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "編み物",
+          "example": "My aunt took up knitting and made me a scarf for my birthday.",
+          "exampleJa": "おばは編み物を始めて、私の誕生日にマフラーを編んでくれた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "編みかけのもの",
+          "example": "She put her knitting in a bag and took it on the train.",
+          "exampleJa": "彼女は編みかけのものを袋に入れて電車に持ち込んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:sewing",
+      "headword": "sewing",
+      "kind": "word",
+      "ipa": "/ˈsoʊɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "裁縫",
+          "example": "I'm not good at sewing, so my friend fixed the button for me.",
+          "exampleJa": "裁縫が苦手なので、友達がボタンを付け直してくれた。"
+        }
+      ],
+      "note": "発音は /soʊ/ で、/suː/ ではない"
+    },
+    {
+      "id": "genre:painting",
+      "headword": "painting",
+      "kind": "word",
+      "ipa": "/ˈpeɪntɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（絵の具で）絵を描くこと",
+          "example": "He took up painting after he retired and paints landscapes every day.",
+          "exampleJa": "彼は退職後に絵を始め、毎日風景画を描いている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "絵、絵画",
+          "example": "There is a beautiful painting of the sea in the hotel lobby.",
+          "exampleJa": "ホテルのロビーに海を描いた美しい絵がある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:drawing",
+      "headword": "drawing",
+      "kind": "word",
+      "ipa": "/ˈdrɔːɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（鉛筆などで）絵を描くこと",
+          "example": "I've liked drawing since I was little, and I always carry a sketchbook.",
+          "exampleJa": "小さいころから絵を描くのが好きで、いつもスケッチブックを持ち歩いている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（線で描いた）絵、スケッチ",
+          "example": "My son gave me a drawing of our family for Mother's Day.",
+          "exampleJa": "息子が母の日に家族の絵をくれた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "くじ引き、抽選",
+          "example": "The winner of the drawing will get two free tickets to the concert.",
+          "exampleJa": "抽選の当選者はコンサートの無料チケットを2枚もらえる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:photography",
+      "headword": "photography",
+      "kind": "word",
+      "ipa": "/fəˈtɑːɡrəfi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "写真撮影、写真術",
+          "example": "I got interested in photography after buying a new camera for my trip.",
+          "exampleJa": "旅行用に新しいカメラを買ってから、写真撮影に興味を持った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:reading",
+      "headword": "reading",
+      "kind": "word",
+      "ipa": "/ˈriːdɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "読書",
+          "example": "Reading is my favorite way to relax before going to bed.",
+          "exampleJa": "寝る前にくつろぐ方法としては、読書がいちばん好きだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "朗読会",
+          "example": "The author will give a reading from her new book at the bookstore.",
+          "exampleJa": "その作家は書店で新刊の朗読会を開く予定だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:chess",
+      "headword": "chess",
+      "kind": "word",
+      "ipa": "/tʃes/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "チェス",
+          "example": "My grandfather taught me how to play chess when I was seven.",
+          "exampleJa": "7歳のとき、祖父がチェスのやり方を教えてくれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:shogi",
+      "headword": "shogi",
+      "kind": "word",
+      "ipa": "/ˈʃoʊɡi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "将棋",
+          "example": "Shogi is similar to chess, but you can use the pieces you capture.",
+          "exampleJa": "将棋はチェスに似ているが、取った駒を使うことができる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:board-game",
+      "headword": "board game",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ボードゲーム",
+          "example": "On rainy days, our family plays board games in the living room.",
+          "exampleJa": "雨の日は、家族でリビングでボードゲームをする。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:video-game",
+      "headword": "video game",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "テレビゲーム、ビデオゲーム",
+          "example": "My kids spend too much time playing video games on weekends.",
+          "exampleJa": "うちの子たちは週末にテレビゲームをしすぎる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:jigsaw-puzzle",
+      "headword": "jigsaw puzzle",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ジグソーパズル",
+          "example": "We finished a thousand-piece jigsaw puzzle together over the holidays.",
+          "exampleJa": "休暇中に、みんなで千ピースのジグソーパズルを完成させた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:karaoke",
+      "headword": "karaoke",
+      "kind": "word",
+      "ipa": "/ˌkæriˈoʊki/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カラオケ",
+          "example": "After the party, we went out for karaoke and sang until midnight.",
+          "exampleJa": "パーティーの後、カラオケに行って夜中まで歌った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:dancing",
+      "headword": "dancing",
+      "kind": "word",
+      "ipa": "/ˈdænsɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ダンス、踊ること",
+          "example": "She loves dancing and takes a hip-hop class every Friday night.",
+          "exampleJa": "彼女は踊るのが大好きで、毎週金曜の夜にヒップホップの教室に通っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:collecting-stamps",
+      "headword": "collecting stamps",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "切手収集",
+          "example": "Collecting stamps was my father's hobby when he was a boy.",
+          "exampleJa": "切手収集は、父が子どものころの趣味だった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:bird-watching",
+      "headword": "bird-watching",
+      "kind": "word",
+      "ipa": "/ˈbɜːrdwɑːtʃɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "バードウォッチング、野鳥観察",
+          "example": "We went bird-watching in the forest early in the morning with binoculars.",
+          "exampleJa": "朝早く、双眼鏡を持って森へバードウォッチングに行った。"
+        }
+      ],
+      "note": "birdwatching と1語でつづることも多い"
+    }
+  ]
+}

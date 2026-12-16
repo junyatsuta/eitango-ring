@@ -1,0 +1,805 @@
+{
+  "levelId": "genre",
+  "ring": 29,
+  "title": "感情・性格",
+  "words": [
+    {
+      "id": "genre:happy",
+      "headword": "happy",
+      "kind": "word",
+      "ipa": "/ˈhæpi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "うれしい、幸せな",
+          "example": "I was so happy when my best friend called me on my birthday.",
+          "exampleJa": "誕生日に親友が電話をくれて、とてもうれしかった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（〜に）満足して",
+          "example": "Are you happy with your new apartment, or do you miss the old one?",
+          "exampleJa": "新しいアパートには満足している？それとも前の部屋が恋しい？"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "喜んで〜する",
+          "example": "I'd be happy to show you around the town this weekend.",
+          "exampleJa": "今週末、喜んで町を案内しますよ。"
+        }
+      ],
+      "note": "「満足して」は be happy with A、「喜んで〜する」は be happy to do の形で使う"
+    },
+    {
+      "id": "genre:glad",
+      "headword": "glad",
+      "kind": "word",
+      "ipa": "/ɡlæd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "うれしい、よかったと思う",
+          "example": "I'm glad you came to the party because everyone was hoping to see you.",
+          "exampleJa": "パーティーに来てくれてうれしいよ。みんな君に会いたがっていたんだ。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "喜んで〜する",
+          "example": "If you need help with your bags, I'd be glad to carry them.",
+          "exampleJa": "荷物の手伝いが必要なら、喜んで運びますよ。"
+        }
+      ],
+      "note": "名詞の前には置かず、be glad (that) ... / be glad to do の形で使う"
+    },
+    {
+      "id": "genre:sad",
+      "headword": "sad",
+      "kind": "word",
+      "ipa": "/sæd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "悲しい",
+          "example": "She felt sad when her family moved away from their old house.",
+          "exampleJa": "家族が前の家から引っ越したとき、彼女は悲しかった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（物事が）悲しい、残念な",
+          "example": "It's sad that the little bakery on our street closed last month.",
+          "exampleJa": "うちの通りの小さなパン屋が先月閉店したのは残念だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:worried",
+      "headword": "worried",
+      "kind": "word",
+      "ipa": "/ˈwɜːrid/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "心配して、不安な",
+          "example": "My mom gets worried if I don't text her when I arrive.",
+          "exampleJa": "着いたときにメッセージを送らないと、母は心配する。"
+        }
+      ],
+      "note": "be worried about A（Aを心配している）の形でよく使う"
+    },
+    {
+      "id": "genre:scared",
+      "headword": "scared",
+      "kind": "word",
+      "ipa": "/skerd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "怖がって、おびえて",
+          "example": "My little brother is scared of the dark, so he sleeps with a light on.",
+          "exampleJa": "弟は暗いのが怖いので、明かりをつけたまま寝る。"
+        }
+      ],
+      "note": "be scared of A（Aが怖い）の形でよく使う。frightened より口語的"
+    },
+    {
+      "id": "genre:frightened",
+      "headword": "frightened",
+      "kind": "word",
+      "ipa": "/ˈfraɪtnd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "おびえた、怖がった",
+          "example": "The frightened child held his mother's hand tightly during the storm.",
+          "exampleJa": "おびえた子どもは嵐の間、母親の手をぎゅっと握っていた。"
+        }
+      ],
+      "note": "scared よりやや改まった語"
+    },
+    {
+      "id": "genre:thrilled",
+      "headword": "thrilled",
+      "kind": "word",
+      "ipa": "/θrɪld/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "わくわくして、大喜びして",
+          "example": "We were thrilled to get tickets for the concert after waiting for hours.",
+          "exampleJa": "何時間も待ってコンサートのチケットが取れて、私たちは大喜びだった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:bored",
+      "headword": "bored",
+      "kind": "word",
+      "ipa": "/bɔːrd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "退屈した、うんざりした",
+          "example": "The kids got bored during the long drive and started asking for snacks.",
+          "exampleJa": "長いドライブの間に子どもたちは退屈して、おやつをねだり始めた。"
+        }
+      ],
+      "note": "「人が退屈している」は bored、「物事が退屈だ」は boring"
+    },
+    {
+      "id": "genre:envious",
+      "headword": "envious",
+      "kind": "word",
+      "ipa": "/ˈenviəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "うらやましがって",
+          "example": "I'm a little envious of my sister because she gets to travel so often.",
+          "exampleJa": "姉はしょっちゅう旅行に行けるので、少しうらやましい。"
+        }
+      ],
+      "note": "be envious of A の形で使う"
+    },
+    {
+      "id": "genre:embarrassed",
+      "headword": "embarrassed",
+      "kind": "word",
+      "ipa": "/ɪmˈbærəst/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "恥ずかしい、気まずい",
+          "example": "I was so embarrassed when I called my teacher \"Mom\" in class.",
+          "exampleJa": "授業中に先生を「お母さん」と呼んでしまい、とても恥ずかしかった。"
+        }
+      ],
+      "note": "人前でのうっかりミスなどの「恥ずかしさ」。道徳的な恥は ashamed"
+    },
+    {
+      "id": "genre:ashamed",
+      "headword": "ashamed",
+      "kind": "word",
+      "ipa": "/əˈʃeɪmd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（自分の行いを）恥じて",
+          "example": "He was ashamed of lying to his parents and decided to tell the truth.",
+          "exampleJa": "彼は両親にうそをついたことを恥じて、本当のことを話すことにした。"
+        }
+      ],
+      "note": "be ashamed of A の形で使う。悪いことをした後ろめたさを表す"
+    },
+    {
+      "id": "genre:disappointed",
+      "headword": "disappointed",
+      "kind": "word",
+      "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "がっかりした",
+          "example": "We were disappointed that the museum was closed on the day we visited.",
+          "exampleJa": "訪ねた日に博物館が休みで、私たちはがっかりした。"
+        }
+      ],
+      "note": "be disappointed with/in A（Aにがっかりする）の形でも使う"
+    },
+    {
+      "id": "genre:frustrated",
+      "headword": "frustrated",
+      "kind": "word",
+      "ipa": "/ˈfrʌstreɪtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（思いどおりにならず）いらいらした",
+          "example": "I get frustrated when my phone keeps freezing in the middle of a call.",
+          "exampleJa": "通話中にスマホが何度も固まると、いらいらする。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:confused",
+      "headword": "confused",
+      "kind": "word",
+      "ipa": "/kənˈfjuːzd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "混乱した、困惑した",
+          "example": "I was confused by the train map, so I asked a station worker for help.",
+          "exampleJa": "路線図がよく分からなかったので、駅員さんに助けを求めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:shocked",
+      "headword": "shocked",
+      "kind": "word",
+      "ipa": "/ʃɑːkt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ショックを受けた、ぎょっとした",
+          "example": "She was shocked to hear that her favorite café was closing.",
+          "exampleJa": "お気に入りのカフェが閉店すると聞いて、彼女はショックを受けた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:relieved",
+      "headword": "relieved",
+      "kind": "word",
+      "ipa": "/rɪˈliːvd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ほっとした、安心した",
+          "example": "I was relieved to find my wallet under the seat of the bus.",
+          "exampleJa": "バスの座席の下で財布が見つかって、ほっとした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:thankful",
+      "headword": "thankful",
+      "kind": "word",
+      "ipa": "/ˈθæŋkfl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ありがたく思って、感謝して",
+          "example": "I'm thankful for friends who always listen when I have a bad day.",
+          "exampleJa": "嫌なことがあった日にいつも話を聞いてくれる友達に感謝している。"
+        }
+      ],
+      "note": "be thankful for A / be thankful that ... の形で使う"
+    },
+    {
+      "id": "genre:annoyed",
+      "headword": "annoyed",
+      "kind": "word",
+      "ipa": "/əˈnɔɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "いらいらした、むっとした",
+          "example": "My dad gets annoyed when people talk loudly on their phones on the train.",
+          "exampleJa": "電車で大声で電話をする人がいると、父はいらいらする。"
+        }
+      ],
+      "note": "be annoyed with A（人）/ at A（事）の形でよく使う"
+    },
+    {
+      "id": "genre:irritated",
+      "headword": "irritated",
+      "kind": "word",
+      "ipa": "/ˈɪrɪteɪtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "いらいらした",
+          "example": "He looked irritated after waiting in line for almost an hour.",
+          "exampleJa": "1時間近く列に並んだあと、彼はいらいらした様子だった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（皮膚が）ひりひりした、炎症を起こした",
+          "example": "My skin gets irritated if I stay in the sun too long.",
+          "exampleJa": "日に当たりすぎると、肌がひりひりする。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:depressed",
+      "headword": "depressed",
+      "kind": "word",
+      "ipa": "/dɪˈprest/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "落ち込んだ、憂うつな",
+          "example": "She felt depressed for weeks after she failed her driving test.",
+          "exampleJa": "運転免許の試験に落ちてから、彼女は何週間も落ち込んでいた。"
+        }
+      ],
+      "note": "医学的な「うつ状態の」の意味もあるので、軽い落ち込みは feel down / feel low で表すことも多い"
+    },
+    {
+      "id": "genre:homesick",
+      "headword": "homesick",
+      "kind": "word",
+      "ipa": "/ˈhoʊmsɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ホームシックの、家が恋しい",
+          "example": "During my first month abroad, I was so homesick that I called home every night.",
+          "exampleJa": "留学して最初の1か月はホームシックがひどく、毎晩家に電話した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cheerful",
+      "headword": "cheerful",
+      "kind": "word",
+      "ipa": "/ˈtʃɪrfl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "明るい、陽気な",
+          "example": "Our neighbor is always cheerful and says hello to everyone in the morning.",
+          "exampleJa": "近所の人はいつも明るくて、朝はみんなにあいさつする。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hardworking",
+      "headword": "hardworking",
+      "kind": "word",
+      "ipa": "/ˌhɑːrdˈwɜːrkɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "勤勉な、よく働く",
+          "example": "My older brother is very hardworking and studies late into the night.",
+          "exampleJa": "兄はとても勤勉で、夜遅くまで勉強している。"
+        }
+      ],
+      "note": "hard-working とつづることもある"
+    },
+    {
+      "id": "genre:impatient",
+      "headword": "impatient",
+      "kind": "word",
+      "ipa": "/ɪmˈpeɪʃnt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "せっかちな、我慢できない",
+          "example": "I'm too impatient to wait in long lines at popular restaurants.",
+          "exampleJa": "私はせっかちなので、人気店の長い行列には並べない。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "しきりに〜したがって",
+          "example": "The children were impatient to open their presents on Christmas morning.",
+          "exampleJa": "クリスマスの朝、子どもたちはプレゼントを早く開けたくてうずうずしていた。"
+        }
+      ],
+      "note": "「しきりに〜したがる」は be impatient to do の形"
+    },
+    {
+      "id": "genre:cowardly",
+      "headword": "cowardly",
+      "kind": "word",
+      "ipa": "/ˈkaʊərdli/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "臆病な、卑怯な",
+          "example": "It was cowardly of him to break up with her by text message.",
+          "exampleJa": "メッセージで別れを告げるなんて、彼は卑怯だった。"
+        }
+      ],
+      "note": "-ly で終わるが副詞ではなく形容詞"
+    },
+    {
+      "id": "genre:moody",
+      "headword": "moody",
+      "kind": "word",
+      "ipa": "/ˈmuːdi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "気分屋の、機嫌が変わりやすい",
+          "example": "My teenage sister is so moody that I never know how she'll react.",
+          "exampleJa": "10代の妹は気分屋なので、どんな反応をするか全く分からない。"
+        }
+      ],
+      "note": "人に使うと「気分屋の」という悪い意味になる。照明や音楽などには「雰囲気のある」の意味でも使う"
+    },
+    {
+      "id": "genre:easygoing",
+      "headword": "easygoing",
+      "kind": "word",
+      "ipa": "/ˌiːziˈɡoʊɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "のんびりした、おおらかな",
+          "example": "My roommate is easygoing, so we rarely argue about anything.",
+          "exampleJa": "ルームメイトはおおらかなので、私たちはめったに言い争わない。"
+        }
+      ],
+      "note": "easy-going とつづることもある"
+    },
+    {
+      "id": "genre:talkative",
+      "headword": "talkative",
+      "kind": "word",
+      "ipa": "/ˈtɔːkətɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "おしゃべりな、話し好きな",
+          "example": "The taxi driver was very talkative and told us about the best places to eat.",
+          "exampleJa": "タクシーの運転手はとても話し好きで、おすすめの食事処を教えてくれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:bossy",
+      "headword": "bossy",
+      "kind": "word",
+      "ipa": "/ˈbɔːsi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "いばった、人に指図したがる",
+          "example": "Nobody wanted to work with him because he was so bossy in group projects.",
+          "exampleJa": "グループ課題でとてもいばるので、誰も彼と組みたがらなかった。"
+        }
+      ],
+      "note": "くだけた語で、悪い意味で使う"
+    },
+    {
+      "id": "genre:picky",
+      "headword": "picky",
+      "kind": "word",
+      "ipa": "/ˈpɪki/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "好みがうるさい、えり好みする",
+          "example": "My son is a picky eater and refuses to eat anything green.",
+          "exampleJa": "息子は好き嫌いが激しく、緑色のものは何も食べようとしない。"
+        }
+      ],
+      "note": "a picky eater（好き嫌いの多い人）の形でよく使う"
+    },
+    {
+      "id": "genre:grumpy",
+      "headword": "grumpy",
+      "kind": "word",
+      "ipa": "/ˈɡrʌmpi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "不機嫌な、気難しい",
+          "example": "I'm always grumpy in the morning until I've had my first cup of coffee.",
+          "exampleJa": "朝はコーヒーを1杯飲むまで、いつも機嫌が悪い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:heartbroken",
+      "headword": "heartbroken",
+      "kind": "word",
+      "ipa": "/ˈhɑːrtbroʊkən/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "悲しみに打ちひしがれた、失恋した",
+          "example": "She was heartbroken when her boyfriend moved to another country.",
+          "exampleJa": "恋人が外国へ引っ越してしまい、彼女はひどく悲しんだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:stressed-out",
+      "headword": "stressed out",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "ストレスでまいっている",
+          "example": "I've been stressed out all week because of my final exams.",
+          "exampleJa": "期末試験のせいで、今週はずっとストレスでまいっている。"
+        }
+      ],
+      "note": "単に stressed とも言う"
+    },
+    {
+      "id": "genre:burned-out",
+      "headword": "burned out",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "燃え尽きた、疲れ果てた",
+          "example": "After working every weekend for months, she felt completely burned out.",
+          "exampleJa": "何か月も毎週末働いたあと、彼女は完全に燃え尽きてしまった。"
+        }
+      ],
+      "note": "イギリス英語では burnt out とも書く。名詞は burnout"
+    },
+    {
+      "id": "genre:fed-up",
+      "headword": "fed up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "うんざりして、あきあきして",
+          "example": "I'm fed up with my neighbor's dog barking every night.",
+          "exampleJa": "近所の犬が毎晩ほえるのにはうんざりだ。"
+        }
+      ],
+      "note": "be fed up with A の形でよく使う"
+    },
+    {
+      "id": "genre:worn-out",
+      "headword": "worn out",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "疲れ果てた、くたくたの",
+          "example": "After walking around the city all day, we were completely worn out.",
+          "exampleJa": "一日中町を歩き回って、私たちはくたくただった。"
+        },
+        {
+          "pos": "形容詞句",
+          "meaning": "（物が）すり切れた、使い古した",
+          "example": "These sneakers are worn out, so I need to buy a new pair.",
+          "exampleJa": "このスニーカーはすり切れているので、新しいのを買わなければ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:sleepy",
+      "headword": "sleepy",
+      "kind": "word",
+      "ipa": "/ˈsliːpi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "眠い",
+          "example": "I always feel sleepy after lunch, especially on warm afternoons.",
+          "exampleJa": "昼食後はいつも眠くなる。暖かい午後は特にそうだ。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（町などが）ひっそりした、活気のない",
+          "example": "We stayed in a sleepy little town by the sea during our vacation.",
+          "exampleJa": "休暇中、私たちは海辺のひっそりした小さな町に滞在した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:touched",
+      "headword": "touched",
+      "kind": "word",
+      "ipa": "/tʌtʃt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "感動した、心を打たれた",
+          "example": "I was really touched by the kind letter my students wrote me.",
+          "exampleJa": "生徒たちが書いてくれた優しい手紙に、本当に心を打たれた。"
+        }
+      ],
+      "note": "動詞 touch の過去分詞から。be touched by A の形でよく使う"
+    },
+    {
+      "id": "genre:warm-hearted",
+      "headword": "warm-hearted",
+      "kind": "word",
+      "ipa": "/ˌwɔːrmˈhɑːrtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "心の温かい、思いやりのある",
+          "example": "My grandmother is a warm-hearted woman who always welcomes visitors with tea.",
+          "exampleJa": "祖母は心の温かい人で、いつもお茶で客を迎える。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:kindhearted",
+      "headword": "kindhearted",
+      "kind": "word",
+      "ipa": "/ˌkaɪndˈhɑːrtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "親切な、心の優しい",
+          "example": "A kindhearted stranger helped me carry my suitcase up the stairs.",
+          "exampleJa": "親切な見知らぬ人が、スーツケースを階段の上まで運ぶのを手伝ってくれた。"
+        }
+      ],
+      "note": "kind-hearted とつづることもある"
+    },
+    {
+      "id": "genre:cold-hearted",
+      "headword": "cold-hearted",
+      "kind": "word",
+      "ipa": "/ˌkoʊldˈhɑːrtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "冷たい、思いやりのない",
+          "example": "It seemed cold-hearted to leave the lost puppy alone in the rain.",
+          "exampleJa": "迷子の子犬を雨の中に置き去りにするのは冷たいように思えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:open-minded",
+      "headword": "open-minded",
+      "kind": "word",
+      "ipa": "/ˌoʊpənˈmaɪndɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "心の広い、偏見のない",
+          "example": "Traveling abroad has made me more open-minded about different ways of life.",
+          "exampleJa": "海外旅行のおかげで、いろいろな生き方に対して偏見がなくなった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:narrow-minded",
+      "headword": "narrow-minded",
+      "kind": "word",
+      "ipa": "/ˌnæroʊˈmaɪndɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "心の狭い、偏狭な",
+          "example": "It's narrow-minded to judge people only by the clothes they wear.",
+          "exampleJa": "着ている服だけで人を判断するのは心が狭い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:short-tempered",
+      "headword": "short-tempered",
+      "kind": "word",
+      "ipa": "/ˌʃɔːrtˈtempərd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "短気な、怒りっぽい",
+          "example": "My boss is short-tempered when he's hungry, so we avoid meetings before lunch.",
+          "exampleJa": "上司はおなかがすくと怒りっぽいので、昼食前の会議は避けている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hot-tempered",
+      "headword": "hot-tempered",
+      "kind": "word",
+      "ipa": "/ˌhɑːtˈtempərd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "かっとなりやすい、気性の激しい",
+          "example": "He's a bit hot-tempered, but he always apologizes after he calms down.",
+          "exampleJa": "彼は少しかっとなりやすいが、落ち着くといつも謝る。"
+        }
+      ],
+      "note": "short-tempered とほぼ同じ意味で、怒り方の激しさを強調する"
+    },
+    {
+      "id": "genre:absent-minded",
+      "headword": "absent-minded",
+      "kind": "word",
+      "ipa": "/ˌæbsəntˈmaɪndɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "うっかりした、忘れっぽい",
+          "example": "I'm so absent-minded that I often leave my umbrella on the train.",
+          "exampleJa": "私はとてもうっかりしていて、よく電車に傘を忘れる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:laid-back",
+      "headword": "laid-back",
+      "kind": "word",
+      "ipa": "/ˌleɪdˈbæk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "のんびりした、くつろいだ",
+          "example": "The café has a laid-back atmosphere, so people often stay for hours.",
+          "exampleJa": "そのカフェはのんびりした雰囲気なので、何時間もいる人が多い。"
+        }
+      ],
+      "note": "人にも場所・雰囲気にも使うくだけた語"
+    },
+    {
+      "id": "genre:two-faced",
+      "headword": "two-faced",
+      "kind": "word",
+      "ipa": "/ˌtuːˈfeɪst/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "裏表のある、二枚舌の",
+          "example": "Be careful with him; he's two-faced and talks about you behind your back.",
+          "exampleJa": "彼には気をつけて。裏表があって、陰であなたの悪口を言っているから。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:self-centered",
+      "headword": "self-centered",
+      "kind": "word",
+      "ipa": "/ˌselfˈsentərd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "自己中心的な",
+          "example": "He's so self-centered that he only talks about himself on dates.",
+          "exampleJa": "彼はとても自己中心的で、デート中は自分の話しかしない。"
+        }
+      ],
+      "note": "イギリス英語のつづりは self-centred"
+    },
+    {
+      "id": "genre:caring",
+      "headword": "caring",
+      "kind": "word",
+      "ipa": "/ˈkerɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "思いやりのある、面倒見のよい",
+          "example": "The nurses at the clinic were very caring and made me feel calm.",
+          "exampleJa": "診療所の看護師さんたちはとても思いやりがあって、私を安心させてくれた。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}

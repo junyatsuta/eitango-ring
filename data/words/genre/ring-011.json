@@ -1,0 +1,613 @@
+{
+  "levelId": "genre",
+  "ring": 11,
+  "title": "病気・症状・けが",
+  "words": [
+    {
+      "id": "genre:cold",
+      "headword": "cold",
+      "kind": "word",
+      "ipa": "/koʊld/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "風邪",
+          "example": "I caught a cold on the trip, so I stayed in the hotel.",
+          "exampleJa": "旅行中に風邪をひいたので、ホテルで休んでいた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "寒い、冷たい",
+          "example": "It was so cold that my hands were shaking.",
+          "exampleJa": "とても寒くて、手が震えていた。"
+        }
+      ],
+      "note": "catch a cold（風邪をひく）、have a cold（風邪をひいている）"
+    },
+    {
+      "id": "genre:flu",
+      "headword": "flu",
+      "kind": "word",
+      "ipa": "/fluː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "インフルエンザ",
+          "example": "Half of my class was absent because of the flu.",
+          "exampleJa": "インフルエンザでクラスの半分が欠席した。"
+        }
+      ],
+      "note": "influenza の短縮形。ふつう the flu の形で使う"
+    },
+    {
+      "id": "genre:runny-nose",
+      "headword": "runny nose",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "鼻水が出ること",
+          "example": "I have a runny nose, so I need some tissues.",
+          "exampleJa": "鼻水が出るので、ティッシュが必要だ。"
+        }
+      ],
+      "note": "have a runny nose（鼻水が出る）の形でよく使う"
+    },
+    {
+      "id": "genre:stuffy-nose",
+      "headword": "stuffy nose",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "鼻づまり",
+          "example": "I couldn't sleep well last night because of my stuffy nose.",
+          "exampleJa": "鼻づまりのせいで、昨夜はよく眠れなかった。"
+        }
+      ],
+      "note": "stuffed-up nose とも言う"
+    },
+    {
+      "id": "genre:sore-throat",
+      "headword": "sore throat",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "のどの痛み",
+          "example": "I have a sore throat, so warm tea would be nice.",
+          "exampleJa": "のどが痛いので、温かいお茶がありがたい。"
+        }
+      ],
+      "note": "have a sore throat（のどが痛い）"
+    },
+    {
+      "id": "genre:toothache",
+      "headword": "toothache",
+      "kind": "word",
+      "ipa": "/ˈtuːθeɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "歯痛",
+          "example": "I have a terrible toothache, so I'm going to the dentist today.",
+          "exampleJa": "歯がひどく痛いので、今日歯医者に行く。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:stomachache",
+      "headword": "stomachache",
+      "kind": "word",
+      "ipa": "/ˈstʌməkeɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "腹痛",
+          "example": "He got a stomachache after eating too much ice cream.",
+          "exampleJa": "彼はアイスクリームを食べすぎておなかが痛くなった。"
+        }
+      ],
+      "note": "stomach ache と2語でも書く"
+    },
+    {
+      "id": "genre:backache",
+      "headword": "backache",
+      "kind": "word",
+      "ipa": "/ˈbækeɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "腰痛、背中の痛み",
+          "example": "Sitting at a desk all day gives me a backache.",
+          "exampleJa": "一日中机に向かっていると、腰が痛くなる。"
+        }
+      ],
+      "note": "腰の痛みは lower back pain とも言う"
+    },
+    {
+      "id": "genre:diarrhea",
+      "headword": "diarrhea",
+      "kind": "word",
+      "ipa": "/ˌdaɪəˈriːə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "下痢",
+          "example": "The tap water there gave me diarrhea, so now I only drink bottled water.",
+          "exampleJa": "そこの水道水で下痢をしたので、今はボトル入りの水しか飲まない。"
+        }
+      ],
+      "note": "イギリス英語のつづりは diarrhoea。have diarrhea（下痢をしている）"
+    },
+    {
+      "id": "genre:constipation",
+      "headword": "constipation",
+      "kind": "word",
+      "ipa": "/ˌkɑːnstɪˈpeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "便秘",
+          "example": "Eating more vegetables and drinking water can help with constipation.",
+          "exampleJa": "野菜を多く食べて水を飲むと、便秘の解消に役立つ。"
+        }
+      ],
+      "note": "形容詞は constipated（便秘の）"
+    },
+    {
+      "id": "genre:nausea",
+      "headword": "nausea",
+      "kind": "word",
+      "ipa": "/ˈnɔːziə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "吐き気",
+          "example": "This medicine may cause mild nausea, so take it after meals.",
+          "exampleJa": "この薬は軽い吐き気を起こすことがあるので、食後に飲んでください。"
+        }
+      ],
+      "note": "日常会話では feel sick / feel nauseous（吐き気がする）もよく使う"
+    },
+    {
+      "id": "genre:vomit",
+      "headword": "vomit",
+      "kind": "word",
+      "ipa": "/ˈvɑːmɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "吐く、もどす",
+          "example": "The boy felt carsick and vomited on the way home.",
+          "exampleJa": "その男の子は車に酔って、帰り道で吐いた。"
+        }
+      ],
+      "note": "会話では throw up をよく使う"
+    },
+    {
+      "id": "genre:itch",
+      "headword": "itch",
+      "kind": "word",
+      "ipa": "/ɪtʃ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "かゆい、かゆくなる",
+          "example": "My arm itches where the mosquito bit me.",
+          "exampleJa": "蚊に刺されたところの腕がかゆい。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "かゆみ",
+          "example": "This cream will stop the itch in a few minutes.",
+          "exampleJa": "このクリームを塗れば、数分でかゆみが止まります。"
+        }
+      ],
+      "note": "体の部位を主語にすることが多い（My back itches.）"
+    },
+    {
+      "id": "genre:itchy",
+      "headword": "itchy",
+      "kind": "word",
+      "ipa": "/ˈɪtʃi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "かゆい",
+          "example": "My eyes get red and itchy every spring.",
+          "exampleJa": "毎年春になると、目が赤くなってかゆくなる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hives",
+      "headword": "hives",
+      "kind": "word",
+      "ipa": "/haɪvz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "じんましん",
+          "example": "She broke out in hives after eating some shrimp.",
+          "exampleJa": "彼女はエビを食べたあと、じんましんが出た。"
+        }
+      ],
+      "note": "ふつう複数形で使う。break out in hives（じんましんが出る）"
+    },
+    {
+      "id": "genre:hay-fever",
+      "headword": "hay fever",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "花粉症",
+          "example": "My hay fever is really bad when the wind is strong.",
+          "exampleJa": "風が強い日は、花粉症がとてもひどい。"
+        }
+      ],
+      "note": "pollen allergy とも言う"
+    },
+    {
+      "id": "genre:food-poisoning",
+      "headword": "food poisoning",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "食中毒",
+          "example": "I think I got food poisoning from the raw oysters.",
+          "exampleJa": "生ガキで食中毒になったみたいだ。"
+        }
+      ],
+      "note": "get food poisoning（食中毒になる）"
+    },
+    {
+      "id": "genre:indigestion",
+      "headword": "indigestion",
+      "kind": "word",
+      "ipa": "/ˌɪndɪˈdʒestʃən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "消化不良、胃もたれ",
+          "example": "Eating too fast at lunch often gives me indigestion.",
+          "exampleJa": "昼食を早食いすると、よく胃がもたれる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:heartburn",
+      "headword": "heartburn",
+      "kind": "word",
+      "ipa": "/ˈhɑːrtbɜːrn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "胸やけ",
+          "example": "Spicy food late at night always gives me heartburn.",
+          "exampleJa": "夜遅くに辛いものを食べると、いつも胸やけがする。"
+        }
+      ],
+      "note": "心臓の病気ではなく、胃酸による胸の焼けるような痛み"
+    },
+    {
+      "id": "genre:migraine",
+      "headword": "migraine",
+      "kind": "word",
+      "ipa": "/ˈmaɪɡreɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "片頭痛",
+          "example": "When I get a migraine, I have to lie down in a dark room.",
+          "exampleJa": "片頭痛が起きると、暗い部屋で横にならなければならない。"
+        }
+      ],
+      "note": "イギリス英語では /ˈmiːɡreɪn/ とも発音する"
+    },
+    {
+      "id": "genre:anemia",
+      "headword": "anemia",
+      "kind": "word",
+      "ipa": "/əˈniːmiə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "貧血（症）",
+          "example": "The doctor said my anemia was caused by a lack of iron.",
+          "exampleJa": "医者は、私の貧血は鉄分不足が原因だと言った。"
+        }
+      ],
+      "note": "イギリス英語のつづりは anaemia。形容詞は anemic。日本語の「貧血」が指す立ちくらみは feel dizzy / lightheaded で表す"
+    },
+    {
+      "id": "genre:pneumonia",
+      "headword": "pneumonia",
+      "kind": "word",
+      "ipa": "/nuːˈmoʊniə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "肺炎",
+          "example": "My grandfather was in the hospital for two weeks with pneumonia.",
+          "exampleJa": "祖父は肺炎で2週間入院していた。"
+        }
+      ],
+      "note": "語頭の p は発音しない"
+    },
+    {
+      "id": "genre:bronchitis",
+      "headword": "bronchitis",
+      "kind": "word",
+      "ipa": "/brɑːŋˈkaɪtɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "気管支炎",
+          "example": "His cold turned into bronchitis, and he coughed for weeks.",
+          "exampleJa": "彼の風邪は気管支炎になり、何週間もせきが続いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:high-blood-pressure",
+      "headword": "high blood pressure",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "高血圧",
+          "example": "My father eats less salt because he has high blood pressure.",
+          "exampleJa": "父は高血圧なので、塩分を控えている。"
+        }
+      ],
+      "note": "低血圧は low blood pressure"
+    },
+    {
+      "id": "genre:heat-stroke",
+      "headword": "heat stroke",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "熱中症、熱射病",
+          "example": "Drink plenty of water to avoid heat stroke on hot days.",
+          "exampleJa": "暑い日は熱中症にならないよう、水をたくさん飲んで。"
+        }
+      ],
+      "note": "heatstroke と1語でも書く。軽いものは heat exhaustion"
+    },
+    {
+      "id": "genre:dehydration",
+      "headword": "dehydration",
+      "kind": "word",
+      "ipa": "/ˌdiːhaɪˈdreɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "脱水（症状）",
+          "example": "Long hikes in summer can quickly lead to dehydration.",
+          "exampleJa": "夏の長いハイキングは、すぐに脱水症状につながることがある。"
+        }
+      ],
+      "note": "形容詞は dehydrated（脱水状態の）"
+    },
+    {
+      "id": "genre:sunburn",
+      "headword": "sunburn",
+      "kind": "word",
+      "ipa": "/ˈsʌnbɜːrn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（ひりひりする）日焼け",
+          "example": "I got a bad sunburn on my shoulders at the beach.",
+          "exampleJa": "ビーチで肩がひどく日焼けした。"
+        }
+      ],
+      "note": "赤くなって痛む日焼け。きれいに焼けた肌は suntan / tan"
+    },
+    {
+      "id": "genre:frostbite",
+      "headword": "frostbite",
+      "kind": "word",
+      "ipa": "/ˈfrɔːstbaɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "凍傷",
+          "example": "Wear thick gloves on the mountain, or you might get frostbite.",
+          "exampleJa": "山では厚い手袋をしないと、凍傷になるかもしれない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cut",
+      "headword": "cut",
+      "kind": "word",
+      "ipa": "/kʌt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "切り傷",
+          "example": "It's only a small cut, so a bandage will be enough.",
+          "exampleJa": "ただの小さな切り傷だから、ばんそうこうで十分だよ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を切る、（けがで）切ってしまう",
+          "example": "I cut my finger while I was slicing onions.",
+          "exampleJa": "タマネギを切っていて指を切ってしまった。"
+        }
+      ],
+      "note": "動詞の活用は cut - cut - cut"
+    },
+    {
+      "id": "genre:sprain",
+      "headword": "sprain",
+      "kind": "word",
+      "ipa": "/spreɪn/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をねんざする",
+          "example": "She sprained her ankle while running down the stairs.",
+          "exampleJa": "彼女は階段を駆け下りていて足首をねんざした。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ねんざ",
+          "example": "The doctor said it was just a sprain, not a broken bone.",
+          "exampleJa": "医者は、骨折ではなくただのねんざだと言った。"
+        }
+      ],
+      "note": "sprain one's ankle / wrist の形でよく使う"
+    },
+    {
+      "id": "genre:broken-bone",
+      "headword": "broken bone",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "骨折",
+          "example": "He fell off his bike and ended up with a broken bone.",
+          "exampleJa": "彼は自転車から落ちて、骨折してしまった。"
+        }
+      ],
+      "note": "「〜を骨折する」は break one's arm / leg などで表す"
+    },
+    {
+      "id": "genre:swelling",
+      "headword": "swelling",
+      "kind": "word",
+      "ipa": "/ˈswelɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "腫れ",
+          "example": "Put some ice on your knee to bring down the swelling.",
+          "exampleJa": "腫れを引かせるために、ひざに氷を当てて。"
+        }
+      ],
+      "note": "動詞 swell（腫れる）の名詞形"
+    },
+    {
+      "id": "genre:nosebleed",
+      "headword": "nosebleed",
+      "kind": "word",
+      "ipa": "/ˈnoʊzbliːd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "鼻血",
+          "example": "When you have a nosebleed, lean forward and pinch your nose.",
+          "exampleJa": "鼻血が出たら、前かがみになって鼻をつまんで。"
+        }
+      ],
+      "note": "have a nosebleed（鼻血が出る）"
+    },
+    {
+      "id": "genre:cramp",
+      "headword": "cramp",
+      "kind": "word",
+      "ipa": "/kræmp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（筋肉の）けいれん、こむら返り",
+          "example": "I got a cramp in my leg while swimming.",
+          "exampleJa": "泳いでいる最中に足がつった。"
+        }
+      ],
+      "note": "get a cramp（足などがつる）。複数形 cramps で生理痛・腹痛を指すこともある"
+    },
+    {
+      "id": "genre:stiff-shoulders",
+      "headword": "stiff shoulders",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "肩こり",
+          "example": "Working on a laptop for hours gives me stiff shoulders.",
+          "exampleJa": "何時間もノートパソコンで作業すると、肩がこる。"
+        }
+      ],
+      "note": "英語圏では首から肩のこりを stiff neck と言うことも多い"
+    },
+    {
+      "id": "genre:ache",
+      "headword": "ache",
+      "kind": "word",
+      "ipa": "/eɪk/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（鈍く）痛む",
+          "example": "My legs ached after walking around the city all day.",
+          "exampleJa": "一日中街を歩き回って、足が痛くなった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（鈍い・続く）痛み",
+          "example": "I've had a dull ache in my back since this morning.",
+          "exampleJa": "今朝から背中に鈍い痛みがある。"
+        }
+      ],
+      "note": "headache, toothache など「〜痛」の語を作る"
+    },
+    {
+      "id": "genre:sore",
+      "headword": "sore",
+      "kind": "word",
+      "ipa": "/sɔːr/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（触れると）痛い、ひりひりする",
+          "example": "My muscles are sore from yesterday's soccer practice.",
+          "exampleJa": "昨日のサッカーの練習で筋肉痛だ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ただれ、傷",
+          "example": "I have a sore in my mouth, so eating is painful.",
+          "exampleJa": "口内炎があって、食べるのがつらい。"
+        }
+      ],
+      "note": "sore muscles（筋肉痛）、sore eyes（目の痛み）。口内炎は mouth sore / canker sore"
+    },
+    {
+      "id": "genre:swollen",
+      "headword": "swollen",
+      "kind": "word",
+      "ipa": "/ˈswoʊlən/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "腫れた",
+          "example": "My ankle was swollen, so I couldn't put my shoe on.",
+          "exampleJa": "足首が腫れていて、靴が履けなかった。"
+        }
+      ],
+      "note": "swell（腫れる）の過去分詞から"
+    }
+  ]
+}

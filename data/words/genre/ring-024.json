@@ -1,0 +1,757 @@
+{
+  "levelId": "genre",
+  "ring": 24,
+  "title": "レストラン・カフェでの注文",
+  "words": [
+    {
+      "id": "genre:menu",
+      "headword": "menu",
+      "kind": "word",
+      "ipa": "/ˈmenjuː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "メニュー、献立表",
+          "example": "Could we see the menu, please? We haven't decided yet.",
+          "exampleJa": "メニューを見せてもらえますか。まだ決めていないんです。"
+        }
+      ],
+      "note": "on the menu で「メニューに載っている」"
+    },
+    {
+      "id": "genre:waiter",
+      "headword": "waiter",
+      "kind": "word",
+      "ipa": "/ˈweɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（男性の）給仕係、ウェイター",
+          "example": "The waiter brought us water and asked if we were ready to order.",
+          "exampleJa": "ウェイターが水を持ってきて、注文が決まったかたずねた。"
+        }
+      ],
+      "note": "性別を問わない語として server もよく使われる"
+    },
+    {
+      "id": "genre:waitress",
+      "headword": "waitress",
+      "kind": "word",
+      "ipa": "/ˈweɪtrəs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（女性の）給仕係、ウェイトレス",
+          "example": "The waitress recommended the fish soup, so I decided to try it.",
+          "exampleJa": "ウェイトレスが魚のスープを勧めてくれたので、それを試すことにした。"
+        }
+      ],
+      "note": "性別を問わない語として server もよく使われる"
+    },
+    {
+      "id": "genre:chef",
+      "headword": "chef",
+      "kind": "word",
+      "ipa": "/ʃef/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "料理人、シェフ、料理長",
+          "example": "The chef came out of the kitchen to ask how we liked the meal.",
+          "exampleJa": "シェフが厨房から出てきて、料理はいかがだったかとたずねた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:table-for-two",
+      "headword": "table for two",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "2人用の席",
+          "example": "Hi, do you have a table for two by the window?",
+          "exampleJa": "こんにちは、窓際に2人用の席はありますか。"
+        }
+      ],
+      "note": "人数に応じて a table for four などと言う"
+    },
+    {
+      "id": "genre:to-go",
+      "headword": "to go",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "持ち帰り用に、テイクアウトで",
+          "example": "Can I get a large coffee and two muffins to go, please?",
+          "exampleJa": "ラージサイズのコーヒーとマフィン2つを持ち帰りでお願いします。"
+        }
+      ],
+      "note": "主に米国。英国では to take away とも言う"
+    },
+    {
+      "id": "genre:for-here",
+      "headword": "for here",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "店内で（食べる・飲む）",
+          "example": "Is that for here or to go? — For here, please.",
+          "exampleJa": "店内でお召し上がりですか、お持ち帰りですか。―店内でお願いします。"
+        }
+      ],
+      "note": "For here or to go? は店員の決まり文句"
+    },
+    {
+      "id": "genre:eat-in",
+      "headword": "eat in",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "店内で食べる",
+          "example": "We decided to eat in because it was raining outside.",
+          "exampleJa": "外は雨が降っていたので、店内で食べることにした。"
+        }
+      ],
+      "note": "英国では Eat in or take away? と聞かれることが多い"
+    },
+    {
+      "id": "genre:today-s-special",
+      "headword": "today's special",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "本日のおすすめ料理",
+          "example": "What's today's special? — It's grilled salmon with rice and salad.",
+          "exampleJa": "本日のおすすめは何ですか。―ご飯とサラダ付きの焼き鮭です。"
+        }
+      ],
+      "note": "the special of the day とも言う"
+    },
+    {
+      "id": "genre:set-meal",
+      "headword": "set meal",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "定食、セットメニュー",
+          "example": "The lunch set meal comes with soup, salad, and a drink.",
+          "exampleJa": "ランチの定食にはスープ、サラダ、飲み物が付いてくる。"
+        }
+      ],
+      "note": "米国のファストフード店では combo（meal）と言うことが多い"
+    },
+    {
+      "id": "genre:starter",
+      "headword": "starter",
+      "kind": "word",
+      "ipa": "/ˈstɑːrtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "前菜、最初の料理",
+          "example": "I'll have the tomato soup as a starter and then the steak.",
+          "exampleJa": "前菜にトマトスープ、それからステーキをお願いします。"
+        }
+      ],
+      "note": "米国では appetizer がふつう"
+    },
+    {
+      "id": "genre:main-course",
+      "headword": "main course",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "メインディッシュ、主菜",
+          "example": "For the main course, I'd like the roast chicken, please.",
+          "exampleJa": "メインディッシュにはローストチキンをお願いします。"
+        }
+      ],
+      "note": "main dish とも言う"
+    },
+    {
+      "id": "genre:well-done",
+      "headword": "well-done",
+      "kind": "word",
+      "ipa": "/ˌwel ˈdʌn/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（肉が）よく焼けた、ウェルダンの",
+          "example": "How would you like your steak? — Well-done, please. I don't like it pink.",
+          "exampleJa": "ステーキの焼き加減はどうなさいますか。―ウェルダンでお願いします。赤いのは苦手なので。"
+        }
+      ],
+      "note": "名詞の後ろや補語では well done と離して書くことも多い"
+    },
+    {
+      "id": "genre:spicy",
+      "headword": "spicy",
+      "kind": "word",
+      "ipa": "/ˈspaɪsi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "辛い、香辛料のきいた",
+          "example": "Is this curry very spicy? I can't eat hot food very well.",
+          "exampleJa": "このカレーはとても辛いですか。辛い料理はあまり食べられないんです。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:salty",
+      "headword": "salty",
+      "kind": "word",
+      "ipa": "/ˈsɔːlti/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "塩辛い、しょっぱい",
+          "example": "The soup is a little too salty, so I'll ask for some water.",
+          "exampleJa": "スープが少ししょっぱすぎるので、水を頼もう。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:sweet",
+      "headword": "sweet",
+      "kind": "word",
+      "ipa": "/swiːt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "甘い",
+          "example": "This cake is too sweet for me. Do you have anything less sweet?",
+          "exampleJa": "このケーキは私には甘すぎます。もっと甘さ控えめのものはありますか。"
+        }
+      ],
+      "note": "「甘さ控えめ」は less sweet や not too sweet と言う"
+    },
+    {
+      "id": "genre:greasy",
+      "headword": "greasy",
+      "kind": "word",
+      "ipa": "/ˈɡriːsi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "油っこい、脂ぎった",
+          "example": "The fries were too greasy, so I only ate a few of them.",
+          "exampleJa": "フライドポテトが油っこすぎたので、少ししか食べなかった。"
+        }
+      ],
+      "note": "/ˈɡriːzi/ と発音されることもある"
+    },
+    {
+      "id": "genre:crispy",
+      "headword": "crispy",
+      "kind": "word",
+      "ipa": "/ˈkrɪspi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "カリッとした、パリパリの",
+          "example": "I love the crispy skin on this fried chicken.",
+          "exampleJa": "このフライドチキンのカリッとした皮が大好きだ。"
+        }
+      ],
+      "note": "crisp とも言う"
+    },
+    {
+      "id": "genre:chewy",
+      "headword": "chewy",
+      "kind": "word",
+      "ipa": "/ˈtʃuːi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "よくかむ必要のある、もちもちした",
+          "example": "The noodles here are thick and chewy, just the way I like them.",
+          "exampleJa": "ここの麺は太くてもちもちしていて、まさに私の好みだ。"
+        }
+      ],
+      "note": "よい意味（もちもち）にも悪い意味（かみ切りにくい）にも使う"
+    },
+    {
+      "id": "genre:separate-checks",
+      "headword": "separate checks",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "別々の会計、個別会計",
+          "example": "Excuse me, could we have separate checks, please?",
+          "exampleJa": "すみません、会計を別々にしてもらえますか。"
+        }
+      ],
+      "note": "英国では separate bills と言う"
+    },
+    {
+      "id": "genre:all-you-can-eat",
+      "headword": "all-you-can-eat",
+      "kind": "word",
+      "ipa": "/ˌɔːl juː kən ˈiːt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "食べ放題の",
+          "example": "We went to an all-you-can-eat buffet and ate way too much.",
+          "exampleJa": "食べ放題のビュッフェに行って、食べすぎてしまった。"
+        }
+      ],
+      "note": "名詞の前に置いて使う"
+    },
+    {
+      "id": "genre:serving",
+      "headword": "serving",
+      "kind": "word",
+      "ipa": "/ˈsɜːrvɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（料理の）1人前、1杯分",
+          "example": "One serving of fries here is big enough for two people to share.",
+          "exampleJa": "この店のフライドポテトは1人前で2人で分けられるほどの量がある。"
+        }
+      ],
+      "note": "portion とほぼ同じ意味でも使う"
+    },
+    {
+      "id": "genre:toothpick",
+      "headword": "toothpick",
+      "kind": "word",
+      "ipa": "/ˈtuːθpɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "つまようじ",
+          "example": "There's a small box of toothpicks next to the register.",
+          "exampleJa": "レジの横につまようじの入った小箱がある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:counter-seat",
+      "headword": "counter seat",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "カウンター席",
+          "example": "Is it okay if we take counter seats? The tables are all full.",
+          "exampleJa": "カウンター席でもいいですか。テーブルが全部埋まっているので。"
+        }
+      ],
+      "note": "英語では a seat at the counter や sit at the counter と言うことも多い"
+    },
+    {
+      "id": "genre:smoking-section",
+      "headword": "smoking section",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "喫煙席、喫煙エリア",
+          "example": "Many restaurants no longer have a smoking section at all.",
+          "exampleJa": "今では喫煙席がまったくないレストランも多い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:non-smoking",
+      "headword": "non-smoking",
+      "kind": "word",
+      "ipa": "/ˌnɑːn ˈsmoʊkɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "禁煙の",
+          "example": "We'd like a table in the non-smoking area, please.",
+          "exampleJa": "禁煙エリアの席をお願いします。"
+        }
+      ],
+      "note": "nonsmoking とつなげて書くこともある"
+    },
+    {
+      "id": "genre:waiting-list",
+      "headword": "waiting list",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "順番待ちの名簿、キャンセル待ちリスト",
+          "example": "There's no table now, but I can put your name on the waiting list.",
+          "exampleJa": "今は空いている席がありませんが、順番待ちのリストにお名前をお入れできます。"
+        }
+      ],
+      "note": "米国では waitlist とも言う"
+    },
+    {
+      "id": "genre:private-room",
+      "headword": "private room",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "個室",
+          "example": "We booked a private room for our family dinner on Saturday.",
+          "exampleJa": "土曜日の家族の夕食のために個室を予約した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:kids-menu",
+      "headword": "kids' menu",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "お子様メニュー",
+          "example": "Do you have a kids' menu? My son is only five.",
+          "exampleJa": "お子様メニューはありますか。息子はまだ5歳なんです。"
+        }
+      ],
+      "note": "children's menu とも言う"
+    },
+    {
+      "id": "genre:drink-menu",
+      "headword": "drink menu",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ドリンクメニュー、飲み物のメニュー",
+          "example": "Could I see the drink menu before we order our food?",
+          "exampleJa": "料理を注文する前に、ドリンクメニューを見せてもらえますか。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:wine-list",
+      "headword": "wine list",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ワインリスト",
+          "example": "The waiter handed us the wine list and recommended a red wine.",
+          "exampleJa": "ウェイターはワインリストを渡して、赤ワインを勧めてくれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:dessert-menu",
+      "headword": "dessert menu",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "デザートメニュー",
+          "example": "Could we see the dessert menu? We'd like something sweet.",
+          "exampleJa": "デザートメニューを見せてもらえますか。何か甘いものが欲しいです。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:house-wine",
+      "headword": "house wine",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ハウスワイン（店の定番の手ごろなワイン）",
+          "example": "I'll have a glass of the house wine, please. The red one, not the white.",
+          "exampleJa": "ハウスワインをグラスで1杯お願いします。白ではなく赤で。"
+        }
+      ],
+      "note": "the house red / the house white のように言うことも多い"
+    },
+    {
+      "id": "genre:chef-s-special",
+      "headword": "chef's special",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "シェフのおすすめ料理",
+          "example": "The chef's special tonight is a seafood pasta with fresh tomatoes.",
+          "exampleJa": "今夜のシェフのおすすめは、新鮮なトマトを使ったシーフードパスタです。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:side-order",
+      "headword": "side order",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（メインに追加する）サイドメニュー、追加の一品",
+          "example": "I'd like a side order of onion rings with my burger.",
+          "exampleJa": "ハンバーガーに付け合わせとしてオニオンリングを追加でお願いします。"
+        }
+      ],
+      "note": "a side of 〜 とも言う"
+    },
+    {
+      "id": "genre:large-size",
+      "headword": "large size",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "Lサイズ、大きいサイズ",
+          "example": "Is the large size much bigger than the medium?",
+          "exampleJa": "Lサイズはミディアムよりずっと大きいですか。"
+        }
+      ],
+      "note": "注文では A large coke, please. のように size を付けないことが多い"
+    },
+    {
+      "id": "genre:small-size",
+      "headword": "small size",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "Sサイズ、小さいサイズ",
+          "example": "The small size is enough for me, since I'm not very hungry.",
+          "exampleJa": "あまりおなかがすいていないので、Sサイズで十分だ。"
+        }
+      ],
+      "note": "注文では A small coffee, please. のように size を付けないことが多い"
+    },
+    {
+      "id": "genre:free-refill",
+      "headword": "free refill",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "無料のおかわり",
+          "example": "This café offers free refills on coffee, so I had three cups.",
+          "exampleJa": "このカフェはコーヒーのおかわりが無料なので、3杯飲んだ。"
+        }
+      ],
+      "note": "Free refills? と聞けば「おかわりは無料ですか」の意味になる"
+    },
+    {
+      "id": "genre:doggy-bag",
+      "headword": "doggy bag",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（食べ残しの）持ち帰り袋",
+          "example": "Could I have a doggy bag? I'd like to take the rest home.",
+          "exampleJa": "持ち帰り用の袋をもらえますか。残りを家に持って帰りたいので。"
+        }
+      ],
+      "note": "くだけた言い方。Can I get a box? と言うことも多い"
+    },
+    {
+      "id": "genre:to-go-box",
+      "headword": "to-go box",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "持ち帰り用の容器",
+          "example": "I couldn't finish my pasta, so I asked for a to-go box.",
+          "exampleJa": "パスタを食べきれなかったので、持ち帰り用の容器を頼んだ。"
+        }
+      ],
+      "note": "主に米国。takeout box とも言う"
+    },
+    {
+      "id": "genre:meal-ticket",
+      "headword": "meal ticket",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "食券",
+          "example": "At this noodle shop, you buy a meal ticket from the machine first.",
+          "exampleJa": "このラーメン屋では、まず券売機で食券を買う。"
+        }
+      ],
+      "note": "比喩的に「収入源、金づる」の意味もある"
+    },
+    {
+      "id": "genre:wet-towel",
+      "headword": "wet towel",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "おしぼり、濡れタオル",
+          "example": "The waiter gave each of us a warm wet towel before the meal.",
+          "exampleJa": "食事の前に、店員が一人一人に温かいおしぼりを渡してくれた。"
+        }
+      ],
+      "note": "hot towel とも言う。紙のものは wet wipe とも言う"
+    },
+    {
+      "id": "genre:cutlery",
+      "headword": "cutlery",
+      "kind": "word",
+      "ipa": "/ˈkʌtləri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（ナイフ・フォーク・スプーンなどの）食卓用金物",
+          "example": "Excuse me, could we get some clean cutlery? This fork is dirty.",
+          "exampleJa": "すみません、きれいなナイフやフォークをいただけますか。このフォークが汚れているので。"
+        }
+      ],
+      "note": "主に英国。不可算名詞"
+    },
+    {
+      "id": "genre:silverware",
+      "headword": "silverware",
+      "kind": "word",
+      "ipa": "/ˈsɪlvərwer/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（ナイフ・フォーク・スプーンなどの）食卓用金物",
+          "example": "The server set the silverware on the table and brought us some bread.",
+          "exampleJa": "給仕係がテーブルにナイフやフォークを並べ、パンを持ってきてくれた。"
+        }
+      ],
+      "note": "主に米国。銀製でなくても使う。不可算名詞"
+    },
+    {
+      "id": "genre:place-mat",
+      "headword": "place mat",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ランチョンマット、テーブルマット",
+          "example": "Each place mat had a small map of the town printed on it.",
+          "exampleJa": "どのランチョンマットにも町の小さな地図が印刷されていた。"
+        }
+      ],
+      "note": "placemat と1語でも書く"
+    },
+    {
+      "id": "genre:high-chair",
+      "headword": "high chair",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（幼児用の）脚の高いいす",
+          "example": "Could we get a high chair for our baby, please?",
+          "exampleJa": "赤ちゃん用のいすをお願いできますか。"
+        }
+      ],
+      "note": "highchair と1語でも書く"
+    },
+    {
+      "id": "genre:last-order",
+      "headword": "last order",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ラストオーダー、最終注文",
+          "example": "The last order for food is at nine thirty, so please order soon.",
+          "exampleJa": "料理のラストオーダーは9時半ですので、お早めにご注文ください。"
+        }
+      ],
+      "note": "英米では The kitchen closes at 〜. や last call（バーの最終注文）と言うことが多い"
+    },
+    {
+      "id": "genre:closing-time",
+      "headword": "closing time",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "閉店時間",
+          "example": "It's almost closing time, so we should finish our drinks.",
+          "exampleJa": "もうすぐ閉店時間なので、飲み物を飲み終えたほうがいい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:course-meal",
+      "headword": "course meal",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "コース料理",
+          "example": "We ordered a five-course meal to celebrate our anniversary.",
+          "exampleJa": "記念日を祝うために、5品のコース料理を注文した。"
+        }
+      ],
+      "note": "英語では a five-course meal のように品数を付けて言うのがふつう"
+    },
+    {
+      "id": "genre:medium-rare",
+      "headword": "medium rare",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "（肉が）ミディアムレアの",
+          "example": "How would you like your steak? — Medium rare, please, with extra sauce.",
+          "exampleJa": "ステーキの焼き加減はいかがなさいますか。―ミディアムレアで、ソースを多めにお願いします。"
+        }
+      ],
+      "note": "名詞の前では medium-rare とハイフンを付けることが多い"
+    }
+  ]
+}

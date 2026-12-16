@@ -1,0 +1,775 @@
+{
+  "levelId": "genre",
+  "ring": 22,
+  "title": "旅行・空港・ホテル",
+  "words": [
+    {
+      "id": "genre:passport",
+      "headword": "passport",
+      "kind": "word",
+      "ipa": "/ˈpæspɔːrt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パスポート、旅券",
+          "example": "Please have your passport ready when you reach the immigration desk.",
+          "exampleJa": "入国審査カウンターに着いたら、パスポートを用意しておいてください。"
+        }
+      ],
+      "note": "「パスポートを更新する」は renew one's passport"
+    },
+    {
+      "id": "genre:visa",
+      "headword": "visa",
+      "kind": "word",
+      "ipa": "/ˈviːzə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ビザ、査証",
+          "example": "You need a visa to stay in that country for more than ninety days.",
+          "exampleJa": "その国に90日を超えて滞在するにはビザが必要だ。"
+        }
+      ],
+      "note": "「ビザを申請する」は apply for a visa"
+    },
+    {
+      "id": "genre:boarding-pass",
+      "headword": "boarding pass",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "搭乗券",
+          "example": "Show your boarding pass and passport to the staff at the gate.",
+          "exampleJa": "搭乗口で係員に搭乗券とパスポートを見せてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:check-in-counter",
+      "headword": "check-in counter",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（空港・ホテルの）チェックインカウンター",
+          "example": "The line at the check-in counter was so long that we almost missed our flight.",
+          "exampleJa": "チェックインカウンターの列がとても長く、私たちは危うく飛行機に乗り遅れるところだった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:baggage-claim",
+      "headword": "baggage claim",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（空港の）手荷物受取所",
+          "example": "We waited at baggage claim for almost an hour, but my suitcase never came out.",
+          "exampleJa": "手荷物受取所で1時間近く待ったが、私のスーツケースは出てこなかった。"
+        }
+      ],
+      "note": "luggage と baggage はどちらも数えられない名詞"
+    },
+    {
+      "id": "genre:carry-on-bag",
+      "headword": "carry-on bag",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "機内持ち込み手荷物（のかばん）",
+          "example": "My carry-on bag was too big, so I had to check it at the gate.",
+          "exampleJa": "機内持ち込みのかばんが大きすぎたので、搭乗口で預けなければならなかった。"
+        }
+      ],
+      "note": "単に carry-on とも言う"
+    },
+    {
+      "id": "genre:suitcase",
+      "headword": "suitcase",
+      "kind": "word",
+      "ipa": "/ˈsuːtkeɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スーツケース",
+          "example": "I packed my suitcase the night before so I could leave early.",
+          "exampleJa": "早く出発できるように、前の晩にスーツケースに荷物を詰めた。"
+        }
+      ],
+      "note": "「荷物を詰める」は pack, 「荷ほどきする」は unpack"
+    },
+    {
+      "id": "genre:security-check",
+      "headword": "security check",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（空港の）保安検査",
+          "example": "Take your laptop out of your bag before you go through the security check.",
+          "exampleJa": "保安検査を通る前に、ノートパソコンをかばんから出してください。"
+        }
+      ],
+      "note": "go through security（保安検査を通る）の形でもよく使う"
+    },
+    {
+      "id": "genre:gate",
+      "headword": "gate",
+      "kind": "word",
+      "ipa": "/ɡeɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（空港の）搭乗口、ゲート",
+          "example": "Our flight to London leaves from Gate 12, at the far end of the terminal.",
+          "exampleJa": "ロンドン行きの便は、ターミナルのいちばん奥の12番ゲートから出発する。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "門、出入り口",
+          "example": "She closed the garden gate so the dog would not run out.",
+          "exampleJa": "犬が飛び出さないように、彼女は庭の門を閉めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:flight-attendant",
+      "headword": "flight attendant",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "客室乗務員",
+          "example": "The flight attendant brought me a blanket because I felt cold.",
+          "exampleJa": "寒かったので、客室乗務員が毛布を持ってきてくれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:pilot",
+      "headword": "pilot",
+      "kind": "word",
+      "ipa": "/ˈpaɪlət/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（飛行機の）パイロット、操縦士",
+          "example": "The pilot told us we would land about twenty minutes early.",
+          "exampleJa": "パイロットから、約20分早く着陸する予定だと案内があった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "試験的な、試行の",
+          "example": "The city started a pilot program for free buses in the summer.",
+          "exampleJa": "市は夏に無料バスの試験的な取り組みを始めた。"
+        }
+      ],
+      "note": "第2語義は pilot program / pilot project のように名詞の前で使う"
+    },
+    {
+      "id": "genre:aisle-seat",
+      "headword": "aisle seat",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "通路側の席",
+          "example": "I always ask for an aisle seat so I can stand up easily.",
+          "exampleJa": "すぐ立てるように、私はいつも通路側の席を頼む。"
+        }
+      ],
+      "note": "aisle の s は発音しない（/aɪl/）"
+    },
+    {
+      "id": "genre:window-seat",
+      "headword": "window seat",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "窓側の席",
+          "example": "From the window seat, I could see the mountains below the clouds.",
+          "exampleJa": "窓側の席から、雲の下に山々が見えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:connecting-flight",
+      "headword": "connecting flight",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "乗り継ぎ便",
+          "example": "Our first flight was late, and we nearly missed our connecting flight.",
+          "exampleJa": "最初の便が遅れて、乗り継ぎ便に危うく乗り遅れるところだった。"
+        }
+      ],
+      "note": "「乗り継ぐ」は make a connection / change planes"
+    },
+    {
+      "id": "genre:round-trip",
+      "headword": "round trip",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "往復旅行、往復",
+          "example": "A round trip to the island by ferry takes about three hours.",
+          "exampleJa": "フェリーでの島への往復は約3時間かかる。"
+        }
+      ],
+      "note": "名詞の前では round-trip ticket（往復切符）のようにハイフンを付けることが多い"
+    },
+    {
+      "id": "genre:one-way-ticket",
+      "headword": "one-way ticket",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "片道切符",
+          "example": "I bought a one-way ticket because I didn't know when I would return.",
+          "exampleJa": "いつ戻るか分からなかったので、片道切符を買った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:souvenir",
+      "headword": "souvenir",
+      "kind": "word",
+      "ipa": "/ˌsuːvəˈnɪr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（旅の）記念品、土産",
+          "example": "I bought a small wooden box as a souvenir of my trip to the mountains.",
+          "exampleJa": "山への旅の記念に、小さな木の箱を買った。"
+        }
+      ],
+      "note": "自分用にも人に渡す土産にも使う。人への土産は gift / present とも言う"
+    },
+    {
+      "id": "genre:tour-guide",
+      "headword": "tour guide",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ツアーガイド、観光案内人",
+          "example": "Our tour guide told us many interesting stories about the old castle.",
+          "exampleJa": "ツアーガイドが古い城について面白い話をたくさんしてくれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:front-desk",
+      "headword": "front desk",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（ホテルの）フロント、受付",
+          "example": "If you have any problems with your room, please call the front desk.",
+          "exampleJa": "お部屋に何か問題があれば、フロントにお電話ください。"
+        }
+      ],
+      "note": "日本語の「フロント」はこの略で、英語で front だけでは通じない。reception とも言う"
+    },
+    {
+      "id": "genre:room-service",
+      "headword": "room service",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ルームサービス",
+          "example": "We were too tired to go out, so we ordered room service.",
+          "exampleJa": "疲れて外出する気になれなかったので、ルームサービスを頼んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:wake-up-call",
+      "headword": "wake-up call",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（ホテルの）モーニングコール",
+          "example": "Could I have a wake-up call at six tomorrow morning, please?",
+          "exampleJa": "明日の朝6時にモーニングコールをお願いできますか。"
+        },
+        {
+          "pos": "名詞句",
+          "meaning": "警鐘、目を覚まさせる出来事",
+          "example": "Missing the bus was a wake-up call to start planning my mornings better.",
+          "exampleJa": "バスに乗り遅れたことで、朝の段取りを見直さなければと目が覚めた。"
+        }
+      ],
+      "note": "「モーニングコール」は和製英語"
+    },
+    {
+      "id": "genre:single-room",
+      "headword": "single room",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "シングルルーム（1人用の部屋）",
+          "example": "I booked a single room for three nights near the station.",
+          "exampleJa": "駅の近くにシングルルームを3泊予約した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:double-room",
+      "headword": "double room",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ダブルルーム（大きなベッド1台の2人部屋）",
+          "example": "We stayed in a double room with a view of the sea.",
+          "exampleJa": "私たちは海の見えるダブルルームに泊まった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:twin-room",
+      "headword": "twin room",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ツインルーム（ベッド2台の2人部屋）",
+          "example": "My friend and I shared a twin room to save money.",
+          "exampleJa": "お金を節約するために、友人と私はツインルームに一緒に泊まった。"
+        }
+      ],
+      "note": "アメリカでは a room with two beds と言うことも多い"
+    },
+    {
+      "id": "genre:key-card",
+      "headword": "key card",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（ホテルの）カードキー",
+          "example": "My key card stopped working, so I went back to the front desk.",
+          "exampleJa": "カードキーが使えなくなったので、フロントに戻った。"
+        }
+      ],
+      "note": "keycard と1語でも書く"
+    },
+    {
+      "id": "genre:inn",
+      "headword": "inn",
+      "kind": "word",
+      "ipa": "/ɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（小さな）宿屋、旅館",
+          "example": "We spent the night at a small inn run by an old couple.",
+          "exampleJa": "私たちは年配の夫婦が営む小さな宿に一晩泊まった。"
+        }
+      ],
+      "note": "日本の旅館は Japanese inn / ryokan と説明することが多い"
+    },
+    {
+      "id": "genre:guesthouse",
+      "headword": "guesthouse",
+      "kind": "word",
+      "ipa": "/ˈɡesthaʊs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ゲストハウス、民宿",
+          "example": "The guesthouse was cheap, clean, and only five minutes from the beach.",
+          "exampleJa": "そのゲストハウスは安くて清潔で、浜辺から5分しか離れていなかった。"
+        }
+      ],
+      "note": "guest house と2語でも書く"
+    },
+    {
+      "id": "genre:travel-agency",
+      "headword": "travel agency",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "旅行代理店",
+          "example": "I booked the whole trip through a travel agency near my office.",
+          "exampleJa": "職場の近くの旅行代理店を通して、旅行をまるごと予約した。"
+        }
+      ],
+      "note": "そこで働く人は travel agent"
+    },
+    {
+      "id": "genre:backpacking",
+      "headword": "backpacking",
+      "kind": "word",
+      "ipa": "/ˈbækpækɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "バックパック旅行",
+          "example": "He went backpacking around Southeast Asia for two months after graduation.",
+          "exampleJa": "彼は卒業後、2か月間東南アジアをバックパック旅行して回った。"
+        }
+      ],
+      "note": "go backpacking の形でよく使う"
+    },
+    {
+      "id": "genre:currency-exchange",
+      "headword": "currency exchange",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "両替、両替所",
+          "example": "The currency exchange at the airport gave us a poor rate.",
+          "exampleJa": "空港の両替所はレートが悪かった。"
+        }
+      ],
+      "note": "「両替する」は exchange money / change money"
+    },
+    {
+      "id": "genre:jet-lag",
+      "headword": "jet lag",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "時差ぼけ",
+          "example": "I had terrible jet lag and couldn't sleep until four in the morning.",
+          "exampleJa": "ひどい時差ぼけで、朝4時まで眠れなかった。"
+        }
+      ],
+      "note": "「時差ぼけだ」は be jet-lagged とも言う"
+    },
+    {
+      "id": "genre:boarding-gate",
+      "headword": "boarding gate",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "搭乗口",
+          "example": "Please be at the boarding gate at least thirty minutes before departure.",
+          "exampleJa": "出発の30分前までに搭乗口にお越しください。"
+        }
+      ],
+      "note": "会話では単に gate と言うことが多い"
+    },
+    {
+      "id": "genre:departure-lounge",
+      "headword": "departure lounge",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（空港の）出発ロビー、搭乗待合室",
+          "example": "We bought some snacks and waited in the departure lounge.",
+          "exampleJa": "私たちはお菓子を買って、出発ロビーで待った。"
+        }
+      ],
+      "note": "主にイギリス英語。アメリカでは gate area / waiting area と言うことが多い"
+    },
+    {
+      "id": "genre:arrival-lobby",
+      "headword": "arrival lobby",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（空港の）到着ロビー",
+          "example": "My uncle was waiting for us in the arrival lobby with a big sign.",
+          "exampleJa": "おじが大きな紙を持って到着ロビーで私たちを待っていた。"
+        }
+      ],
+      "note": "英語では arrivals hall / arrivals area のほうが一般的"
+    },
+    {
+      "id": "genre:checked-baggage",
+      "headword": "checked baggage",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（空港で）預けた荷物、受託手荷物",
+          "example": "Liquids over a certain amount must go in your checked baggage.",
+          "exampleJa": "一定量を超える液体は、預け荷物に入れなければならない。"
+        }
+      ],
+      "note": "「荷物を預ける」は check one's bags"
+    },
+    {
+      "id": "genre:baggage-allowance",
+      "headword": "baggage allowance",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "手荷物の許容量（無料で預けられる重さ・個数）",
+          "example": "The baggage allowance for this ticket is one bag of up to 23 kilograms.",
+          "exampleJa": "この航空券の手荷物許容量は、23キロまでのかばん1個だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:excess-baggage",
+      "headword": "excess baggage",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "超過手荷物",
+          "example": "I had to pay a fee for excess baggage because of all my souvenirs.",
+          "exampleJa": "お土産のせいで、超過手荷物の料金を払わなければならなかった。"
+        }
+      ],
+      "note": "料金は excess baggage fee / charge"
+    },
+    {
+      "id": "genre:overhead-bin",
+      "headword": "overhead bin",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（機内の）頭上の荷物入れ",
+          "example": "Please put your bag in the overhead bin or under the seat in front of you.",
+          "exampleJa": "かばんは頭上の荷物入れか、前の座席の下に入れてください。"
+        }
+      ],
+      "note": "overhead compartment とも言う"
+    },
+    {
+      "id": "genre:in-flight-meal",
+      "headword": "in-flight meal",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "機内食",
+          "example": "The in-flight meal was better than I expected, especially the bread.",
+          "exampleJa": "機内食は思っていたよりおいしく、特にパンが良かった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:economy-class",
+      "headword": "economy class",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "エコノミークラス",
+          "example": "We flew economy class to save money for hotels and food.",
+          "exampleJa": "ホテルや食事にお金を回すため、エコノミークラスで飛んだ。"
+        }
+      ],
+      "note": "fly economy class のように副詞的にも使う"
+    },
+    {
+      "id": "genre:business-class",
+      "headword": "business class",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ビジネスクラス",
+          "example": "The seats in business class turn into flat beds on long flights.",
+          "exampleJa": "長距離便では、ビジネスクラスの座席は平らなベッドになる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:first-class",
+      "headword": "first class",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（飛行機・列車の）ファーストクラス、一等",
+          "example": "She traveled first class for the first time on her honeymoon.",
+          "exampleJa": "彼女は新婚旅行で初めてファーストクラスに乗った。"
+        }
+      ],
+      "note": "名詞の前では first-class（一流の、最高の）の形でも使う"
+    },
+    {
+      "id": "genre:nonstop-flight",
+      "headword": "nonstop flight",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "直行便（途中で着陸しない便）",
+          "example": "There is a nonstop flight to Paris, but it is much more expensive.",
+          "exampleJa": "パリへの直行便はあるが、ずっと値段が高い。"
+        }
+      ],
+      "note": "direct flight は途中で着陸しても乗り換えのない便を含むことがある"
+    },
+    {
+      "id": "genre:direct-flight",
+      "headword": "direct flight",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "直行便（乗り換えなしで行ける便）",
+          "example": "I prefer a direct flight, even if it costs a little more.",
+          "exampleJa": "少し高くても、私は乗り換えのない便のほうがいい。"
+        }
+      ],
+      "note": "厳密には途中で着陸することもある。完全に無着陸の便は nonstop flight"
+    },
+    {
+      "id": "genre:red-eye-flight",
+      "headword": "red-eye flight",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "夜行便（深夜に出て早朝に着く便）",
+          "example": "I took a red-eye flight and went straight to a meeting in the morning.",
+          "exampleJa": "夜行便に乗って、朝そのまま会議に向かった。"
+        }
+      ],
+      "note": "口語的な言い方。単に red-eye とも言う"
+    },
+    {
+      "id": "genre:travel-insurance",
+      "headword": "travel insurance",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "旅行保険",
+          "example": "Travel insurance paid for my hospital bill when I got sick abroad.",
+          "exampleJa": "海外で病気になったとき、旅行保険で入院費が支払われた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:sightseeing-tour",
+      "headword": "sightseeing tour",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "観光ツアー",
+          "example": "We joined a half-day sightseeing tour of the old part of the city.",
+          "exampleJa": "私たちは旧市街を回る半日の観光ツアーに参加した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:day-trip",
+      "headword": "day trip",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "日帰り旅行",
+          "example": "We took a day trip to a hot spring town by train.",
+          "exampleJa": "私たちは電車で温泉町へ日帰り旅行をした。"
+        }
+      ],
+      "note": "take / go on a day trip の形でよく使う"
+    },
+    {
+      "id": "genre:package-tour",
+      "headword": "package tour",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "パック旅行、パッケージツアー",
+          "example": "The package tour included flights, hotels, and most of our meals.",
+          "exampleJa": "そのパック旅行には、飛行機、ホテル、食事のほとんどが含まれていた。"
+        }
+      ],
+      "note": "package holiday とも言う（主にイギリス）"
+    },
+    {
+      "id": "genre:homestay",
+      "headword": "homestay",
+      "kind": "word",
+      "ipa": "/ˈhoʊmsteɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ホームステイ",
+          "example": "During my homestay in Canada, my host family taught me to cook.",
+          "exampleJa": "カナダでのホームステイ中、ホストファミリーが料理を教えてくれた。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}

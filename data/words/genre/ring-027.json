@@ -1,0 +1,676 @@
+{
+  "levelId": "genre",
+  "ring": 27,
+  "title": "学校・教科",
+  "words": [
+    {
+      "id": "genre:elementary-school",
+      "headword": "elementary school",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "小学校",
+          "example": "My little sister started elementary school this spring and loves her new teacher.",
+          "exampleJa": "妹はこの春小学校に入学し、新しい先生が大好きだ。"
+        }
+      ],
+      "note": "イギリスでは primary school と言うことが多い"
+    },
+    {
+      "id": "genre:junior-high-school",
+      "headword": "junior high school",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "中学校",
+          "example": "I walked to junior high school with my best friend every morning.",
+          "exampleJa": "毎朝、親友と一緒に歩いて中学校に通っていた。"
+        }
+      ],
+      "note": "会話では junior high とも言う。アメリカでは middle school も一般的"
+    },
+    {
+      "id": "genre:high-school",
+      "headword": "high school",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "高校",
+          "example": "My brother is in his second year of high school and plays soccer.",
+          "exampleJa": "兄は高校2年生で、サッカーをしている。"
+        }
+      ],
+      "note": "「高校生」は high school student"
+    },
+    {
+      "id": "genre:university",
+      "headword": "university",
+      "kind": "word",
+      "ipa": "/ˌjuːnɪˈvɜːrsəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（総合）大学",
+          "example": "She wants to study medicine at a university in a big city after high school.",
+          "exampleJa": "彼女は高校卒業後、都会の大学で医学を学びたいと思っている。"
+        }
+      ],
+      "note": "アメリカの会話では「大学に行く」を go to college と言うことが多い。a university（/j/ で始まるので an ではない）"
+    },
+    {
+      "id": "genre:graduate-school",
+      "headword": "graduate school",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "大学院",
+          "example": "After college, my cousin went on to graduate school to study chemistry.",
+          "exampleJa": "いとこは大学卒業後、化学を学ぶために大学院に進んだ。"
+        }
+      ],
+      "note": "会話では grad school とも言う"
+    },
+    {
+      "id": "genre:cram-school",
+      "headword": "cram school",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "塾、予備校",
+          "example": "Many of my classmates go to cram school three times a week.",
+          "exampleJa": "クラスメートの多くは週に3回塾に通っている。"
+        }
+      ],
+      "note": "cram は「詰め込み勉強をする」。日本などの塾を説明するときに使う語で、英語圏では tutoring などと言うことも多い"
+    },
+    {
+      "id": "genre:homeroom-teacher",
+      "headword": "homeroom teacher",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "担任の先生",
+          "example": "Our homeroom teacher always checks attendance before the first class starts.",
+          "exampleJa": "担任の先生は、いつも1時間目が始まる前に出席をとる。"
+        }
+      ],
+      "note": "イギリスでは form teacher や class teacher と言うことが多い"
+    },
+    {
+      "id": "genre:classmate",
+      "headword": "classmate",
+      "kind": "word",
+      "ipa": "/ˈklæsmeɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "同級生、クラスメート",
+          "example": "I ran into an old classmate from junior high at the station yesterday.",
+          "exampleJa": "昨日、駅で中学時代の同級生にばったり会った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:student",
+      "headword": "student",
+      "kind": "word",
+      "ipa": "/ˈstuːdnt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "生徒、学生",
+          "example": "Students can get a discount at this museum if they show their ID card.",
+          "exampleJa": "この博物館では、学生証を見せると学生割引が受けられる。"
+        }
+      ],
+      "note": "英語では小学生から大学生まで student と言える（pupil は主に小学生）"
+    },
+    {
+      "id": "genre:freshman",
+      "headword": "freshman",
+      "kind": "word",
+      "ipa": "/ˈfreʃmən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（高校・大学の）1年生、新入生",
+          "example": "As a freshman, I got lost on campus several times during the first week.",
+          "exampleJa": "1年生のころ、最初の週はキャンパスで何度も迷った。"
+        }
+      ],
+      "note": "主にアメリカ英語。女子学生にも使う。形容詞的に freshman year（1年生の年）とも言う"
+    },
+    {
+      "id": "genre:sophomore",
+      "headword": "sophomore",
+      "kind": "word",
+      "ipa": "/ˈsɑːfəmɔːr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（高校・大学の）2年生",
+          "example": "My sister is a sophomore in college and lives in a dorm with three friends.",
+          "exampleJa": "姉は大学2年生で、友達3人と寮に住んでいる。"
+        }
+      ],
+      "note": "主にアメリカ英語。3年生は junior、4年生は senior"
+    },
+    {
+      "id": "genre:math",
+      "headword": "math",
+      "kind": "word",
+      "ipa": "/mæθ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "数学、算数",
+          "example": "Math was my weakest subject, but I started to enjoy it in high school.",
+          "exampleJa": "数学は一番苦手な教科だったが、高校で好きになり始めた。"
+        }
+      ],
+      "note": "mathematics の短縮形。イギリスでは maths"
+    },
+    {
+      "id": "genre:english",
+      "headword": "English",
+      "kind": "word",
+      "ipa": "/ˈɪŋɡlɪʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "英語、（教科の）英語",
+          "example": "We have English every day, and on Fridays we practice speaking in pairs.",
+          "exampleJa": "英語の授業は毎日あり、金曜日にはペアで話す練習をする。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "英語の、イングランドの",
+          "example": "Our English teacher gave us a short story to read over the weekend.",
+          "exampleJa": "英語の先生が、週末に読む短編小説を出した。"
+        }
+      ],
+      "note": "常に大文字で始める。English teacher は「英語の先生」と「イングランド人の先生」の両方に取れる"
+    },
+    {
+      "id": "genre:japanese",
+      "headword": "Japanese",
+      "kind": "word",
+      "ipa": "/ˌdʒæpəˈniːz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "日本語、（教科の）国語",
+          "example": "In Japanese class, we read old poems and wrote short essays about them.",
+          "exampleJa": "国語の授業で古い詩を読み、それについて短い作文を書いた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "日本の、日本人の、日本語の",
+          "example": "My host family abroad wanted to try some Japanese food at home.",
+          "exampleJa": "海外のホストファミリーは、家で日本の料理を食べてみたがった。"
+        }
+      ],
+      "note": "常に大文字で始める。「日本人」の意味の名詞は単複同形（a Japanese より a Japanese person が自然）"
+    },
+    {
+      "id": "genre:social-studies",
+      "headword": "social studies",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "社会科",
+          "example": "In social studies, we learned how the city council makes local rules.",
+          "exampleJa": "社会科で、市議会がどのように地域のルールを作るかを学んだ。"
+        }
+      ],
+      "note": "形は複数だが、教科名としては単数扱い"
+    },
+    {
+      "id": "genre:physics",
+      "headword": "physics",
+      "kind": "word",
+      "ipa": "/ˈfɪzɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "物理、物理学",
+          "example": "Physics is hard for me, but the experiments in the lab are fun.",
+          "exampleJa": "物理は難しいけれど、実験室での実験は楽しい。"
+        }
+      ],
+      "note": "-s で終わるが単数扱い（Physics is ...）"
+    },
+    {
+      "id": "genre:music",
+      "headword": "music",
+      "kind": "word",
+      "ipa": "/ˈmjuːzɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "音楽、（教科の）音楽",
+          "example": "We have music in the afternoon, so I need to bring my recorder.",
+          "exampleJa": "午後に音楽の授業があるので、リコーダーを持っていかないといけない。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "楽譜",
+          "example": "She can play the piano well, but she cannot read music yet.",
+          "exampleJa": "彼女はピアノを上手に弾けるが、まだ楽譜が読めない。"
+        }
+      ],
+      "note": "数えられない名詞。「1曲」は a song や a piece of music"
+    },
+    {
+      "id": "genre:physical-education",
+      "headword": "physical education",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "体育",
+          "example": "Physical education is required for all first-year students at this school.",
+          "exampleJa": "この学校では、1年生全員に体育が必修だ。"
+        }
+      ],
+      "note": "会話では P.E. と略すことが多い"
+    },
+    {
+      "id": "genre:p-e",
+      "headword": "P.E.",
+      "kind": "word",
+      "ipa": "/ˌpiːˈiː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "体育（の授業）",
+          "example": "I forgot my gym clothes, so I couldn't join P.E. today.",
+          "exampleJa": "体操服を忘れたので、今日は体育に参加できなかった。"
+        }
+      ],
+      "note": "physical education の略。PE とも書く"
+    },
+    {
+      "id": "genre:home-economics",
+      "headword": "home economics",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "家庭科",
+          "example": "We made curry and rice together in home economics class last week.",
+          "exampleJa": "先週の家庭科の授業で、みんなでカレーライスを作った。"
+        }
+      ],
+      "note": "会話では home ec とも言う。単数扱い"
+    },
+    {
+      "id": "genre:algebra",
+      "headword": "algebra",
+      "kind": "word",
+      "ipa": "/ˈældʒəbrə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "代数、代数学",
+          "example": "I need help with my algebra homework because I don't understand these equations.",
+          "exampleJa": "この方程式が分からないので、代数の宿題を手伝ってほしい。"
+        }
+      ],
+      "note": "「幾何」は geometry"
+    },
+    {
+      "id": "genre:homework",
+      "headword": "homework",
+      "kind": "word",
+      "ipa": "/ˈhoʊmwɜːrk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "宿題",
+          "example": "I have a lot of homework tonight, so I can't go out with you.",
+          "exampleJa": "今夜は宿題がたくさんあるから、一緒に出かけられない。"
+        }
+      ],
+      "note": "数えられない名詞（homeworks とは言わない）。do one's homework（宿題をする）"
+    },
+    {
+      "id": "genre:textbook",
+      "headword": "textbook",
+      "kind": "word",
+      "ipa": "/ˈtekstbʊk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "教科書",
+          "example": "Please open your textbooks to page forty and look at the chart.",
+          "exampleJa": "教科書の40ページを開いて、図表を見てください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:workbook",
+      "headword": "workbook",
+      "kind": "word",
+      "ipa": "/ˈwɜːrkbʊk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ワークブック、問題集",
+          "example": "For homework, finish the exercises on pages twelve and thirteen of your workbook.",
+          "exampleJa": "宿題として、ワークブックの12ページと13ページの問題を終わらせてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:blackboard",
+      "headword": "blackboard",
+      "kind": "word",
+      "ipa": "/ˈblækbɔːrd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "黒板",
+          "example": "The teacher wrote the date and the homework on the blackboard.",
+          "exampleJa": "先生は黒板に日付と宿題を書いた。"
+        }
+      ],
+      "note": "アメリカでは chalkboard とも言う。ホワイトボードは whiteboard"
+    },
+    {
+      "id": "genre:chalk",
+      "headword": "chalk",
+      "kind": "word",
+      "ipa": "/tʃɔːk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "チョーク",
+          "example": "Could you get some more chalk from the teachers' room for me?",
+          "exampleJa": "職員室からチョークをもう少し取ってきてくれる？"
+        }
+      ],
+      "note": "数えられない名詞。「1本」は a piece of chalk"
+    },
+    {
+      "id": "genre:classroom",
+      "headword": "classroom",
+      "kind": "word",
+      "ipa": "/ˈklæsruːm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "教室",
+          "example": "Our classroom is on the third floor, next to the science lab.",
+          "exampleJa": "私たちの教室は3階の理科室の隣にある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:schoolyard",
+      "headword": "schoolyard",
+      "kind": "word",
+      "ipa": "/ˈskuːljɑːrd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "校庭",
+          "example": "During lunch break, the kids played tag in the schoolyard.",
+          "exampleJa": "昼休みに、子どもたちは校庭で鬼ごっこをした。"
+        }
+      ],
+      "note": "「運動場」は athletic field、遊具のある「遊び場」は playground"
+    },
+    {
+      "id": "genre:nurse-s-office",
+      "headword": "nurse's office",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "保健室",
+          "example": "I felt sick during math, so I went to the nurse's office to lie down.",
+          "exampleJa": "数学の時間に気分が悪くなったので、保健室に行って横になった。"
+        }
+      ],
+      "note": "school nurse は「保健の先生」"
+    },
+    {
+      "id": "genre:locker",
+      "headword": "locker",
+      "kind": "word",
+      "ipa": "/ˈlɑːkər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ロッカー",
+          "example": "I left my textbook in my locker, so I have to go back for it.",
+          "exampleJa": "教科書をロッカーに置いてきたので、取りに戻らないといけない。"
+        }
+      ],
+      "note": "locker room は「更衣室」"
+    },
+    {
+      "id": "genre:quiz",
+      "headword": "quiz",
+      "kind": "word",
+      "ipa": "/kwɪz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "小テスト",
+          "example": "We have a vocabulary quiz every Monday, so I study on Sunday night.",
+          "exampleJa": "毎週月曜日に単語の小テストがあるので、日曜の夜に勉強する。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "クイズ",
+          "example": "My family watches a quiz show on TV every Saturday evening.",
+          "exampleJa": "私の家族は毎週土曜の夜、テレビのクイズ番組を見る。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜に質問する、〜に小テストをする",
+          "example": "My mom quizzed me on the history dates while she was cooking dinner.",
+          "exampleJa": "母は夕食を作りながら、歴史の年号について私に問題を出した。"
+        }
+      ],
+      "note": "複数形は quizzes。動詞の過去形は quizzed"
+    },
+    {
+      "id": "genre:test",
+      "headword": "test",
+      "kind": "word",
+      "ipa": "/test/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "テスト、試験",
+          "example": "I studied hard all week, so I think I did well on the test.",
+          "exampleJa": "1週間ずっと一生懸命勉強したので、テストはよくできたと思う。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "検査",
+          "example": "The doctor said I need a blood test before the operation.",
+          "exampleJa": "医者は、手術の前に血液検査が必要だと言った。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜にテストをする、〜を検査する",
+          "example": "Our teacher tested us on the new words at the start of class.",
+          "exampleJa": "先生は授業の始めに、新出単語について私たちにテストをした。"
+        }
+      ],
+      "note": "take a test（テストを受ける）、pass / fail a test（合格する／落ちる）"
+    },
+    {
+      "id": "genre:exam",
+      "headword": "exam",
+      "kind": "word",
+      "ipa": "/ɪɡˈzæm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "試験",
+          "example": "Our math exam is next Tuesday, so let's study together at the library.",
+          "exampleJa": "数学の試験は来週の火曜日だから、図書館で一緒に勉強しよう。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "診察、検査",
+          "example": "I go to the eye doctor for an exam once a year.",
+          "exampleJa": "年に1回、眼科に検査に行く。"
+        }
+      ],
+      "note": "examination の短縮形。test より大きく正式な試験を指すことが多い"
+    },
+    {
+      "id": "genre:midterm",
+      "headword": "midterm",
+      "kind": "word",
+      "ipa": "/ˈmɪdtɜːrm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "中間試験",
+          "example": "I stayed up late studying for my history midterm and felt tired all day.",
+          "exampleJa": "歴史の中間試験の勉強で夜更かしして、一日中眠かった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（学期・任期の）中間の",
+          "example": "The midterm exams start next week, so the club is taking a break.",
+          "exampleJa": "来週から中間試験が始まるので、部活は休みになる。"
+        }
+      ],
+      "note": "名詞は midterm exam の略。複数形 midterms で中間試験全体を指すことも多い"
+    },
+    {
+      "id": "genre:final-exam",
+      "headword": "final exam",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "期末試験",
+          "example": "After the final exam, the whole class went out for karaoke together.",
+          "exampleJa": "期末試験のあと、クラスのみんなでカラオケに行った。"
+        }
+      ],
+      "note": "会話では複数形で finals（期末試験）とも言う"
+    },
+    {
+      "id": "genre:report-card",
+      "headword": "report card",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "通知表、成績表",
+          "example": "I was nervous about showing my report card to my parents this term.",
+          "exampleJa": "今学期は、通知表を両親に見せるのが不安だった。"
+        }
+      ],
+      "note": "イギリスでは school report と言う"
+    },
+    {
+      "id": "genre:entrance-exam",
+      "headword": "entrance exam",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "入学試験、入試",
+          "example": "My brother passed the entrance exam for the university he wanted to attend.",
+          "exampleJa": "兄は行きたかった大学の入学試験に合格した。"
+        }
+      ],
+      "note": "entrance examination とも言う"
+    },
+    {
+      "id": "genre:entrance-ceremony",
+      "headword": "entrance ceremony",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "入学式",
+          "example": "The cherry blossoms were in full bloom on the day of our entrance ceremony.",
+          "exampleJa": "入学式の日、桜が満開だった。"
+        }
+      ],
+      "note": "英語圏の学校には入学式の習慣があまりないため、日本の行事を説明するときに使うことが多い"
+    },
+    {
+      "id": "genre:graduation-ceremony",
+      "headword": "graduation ceremony",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "卒業式",
+          "example": "My grandparents came all the way by train for my graduation ceremony.",
+          "exampleJa": "祖父母は私の卒業式のために、はるばる電車で来てくれた。"
+        }
+      ],
+      "note": "単に graduation とも言う。アメリカの大学では commencement とも言う"
+    },
+    {
+      "id": "genre:school-trip",
+      "headword": "school trip",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "修学旅行、遠足",
+          "example": "We visited many old temples and shrines on our school trip last year.",
+          "exampleJa": "去年の修学旅行で、古いお寺や神社をたくさん訪れた。"
+        }
+      ],
+      "note": "日帰りの校外学習は field trip とも言う"
+    },
+    {
+      "id": "genre:club-activity",
+      "headword": "club activity",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "部活動、クラブ活動",
+          "example": "I usually get home around seven because of my club activities.",
+          "exampleJa": "部活動があるので、たいてい7時ごろに帰宅する。"
+        }
+      ],
+      "note": "複数形 club activities で使うことが多い。英語圏では after-school activities とも言う"
+    }
+  ]
+}

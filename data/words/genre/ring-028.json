@@ -1,0 +1,763 @@
+{
+  "levelId": "genre",
+  "ring": 28,
+  "title": "家族・人間関係",
+  "words": [
+    {
+      "id": "genre:parents",
+      "headword": "parents",
+      "kind": "word",
+      "ipa": "/ˈperənts/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "両親",
+          "example": "My parents are coming to visit us this weekend.",
+          "exampleJa": "今週末、両親がうちに遊びに来る。"
+        }
+      ],
+      "note": "parent（親）の複数形。「両親」の意味でよく使う"
+    },
+    {
+      "id": "genre:grandparents",
+      "headword": "grandparents",
+      "kind": "word",
+      "ipa": "/ˈɡrænperənts/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "祖父母",
+          "example": "We spend every summer vacation at my grandparents' house in the country.",
+          "exampleJa": "毎年夏休みは田舎の祖父母の家で過ごす。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:grandfather",
+      "headword": "grandfather",
+      "kind": "word",
+      "ipa": "/ˈɡrænfɑːðər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "祖父",
+          "example": "My grandfather still goes fishing every morning at the age of eighty.",
+          "exampleJa": "祖父は80歳になった今も毎朝釣りに行く。"
+        }
+      ],
+      "note": "くだけた呼び方は grandpa"
+    },
+    {
+      "id": "genre:grandmother",
+      "headword": "grandmother",
+      "kind": "word",
+      "ipa": "/ˈɡrænmʌðər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "祖母",
+          "example": "My grandmother taught me how to make her famous apple pie.",
+          "exampleJa": "祖母が自慢のアップルパイの作り方を教えてくれた。"
+        }
+      ],
+      "note": "くだけた呼び方は grandma"
+    },
+    {
+      "id": "genre:grandchild",
+      "headword": "grandchild",
+      "kind": "word",
+      "ipa": "/ˈɡræntʃaɪld/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "孫",
+          "example": "She loves showing photos of her first grandchild to everyone she meets.",
+          "exampleJa": "彼女は会う人みんなに初孫の写真を見せるのが大好きだ。"
+        }
+      ],
+      "note": "複数形は grandchildren"
+    },
+    {
+      "id": "genre:grandson",
+      "headword": "grandson",
+      "kind": "word",
+      "ipa": "/ˈɡrænsʌn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "孫息子、（男の）孫",
+          "example": "Their grandson is starting elementary school next April.",
+          "exampleJa": "彼らの孫息子は来年の4月に小学校に入学する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:granddaughter",
+      "headword": "granddaughter",
+      "kind": "word",
+      "ipa": "/ˈɡrændɔːtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "孫娘、（女の）孫",
+          "example": "He knitted a scarf for his granddaughter's birthday.",
+          "exampleJa": "彼は孫娘の誕生日にマフラーを編んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:aunt",
+      "headword": "aunt",
+      "kind": "word",
+      "ipa": "/ænt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "おば（伯母・叔母）",
+          "example": "My aunt lives in Osaka, so I stay with her when I travel there.",
+          "exampleJa": "おばが大阪に住んでいるので、旅行のときは泊めてもらう。"
+        }
+      ],
+      "note": "/ɑːnt/ と発音する人もいる"
+    },
+    {
+      "id": "genre:uncle",
+      "headword": "uncle",
+      "kind": "word",
+      "ipa": "/ˈʌŋkl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "おじ（伯父・叔父）",
+          "example": "My uncle took us to the zoo when we were kids.",
+          "exampleJa": "子どものころ、おじが動物園に連れていってくれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:husband",
+      "headword": "husband",
+      "kind": "word",
+      "ipa": "/ˈhʌzbənd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "夫",
+          "example": "My husband usually cooks dinner for the family on weekends.",
+          "exampleJa": "週末はたいてい夫が家族の夕食を作ってくれる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:wife",
+      "headword": "wife",
+      "kind": "word",
+      "ipa": "/waɪf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "妻",
+          "example": "He met his wife at a friend's birthday party ten years ago.",
+          "exampleJa": "彼は10年前、友人の誕生日パーティーで妻と出会った。"
+        }
+      ],
+      "note": "複数形は wives"
+    },
+    {
+      "id": "genre:son",
+      "headword": "son",
+      "kind": "word",
+      "ipa": "/sʌn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "息子",
+          "example": "Our son just started his first job in Tokyo.",
+          "exampleJa": "うちの息子は東京で初めての仕事を始めたばかりだ。"
+        }
+      ],
+      "note": "sun（太陽）と同じ発音"
+    },
+    {
+      "id": "genre:only-child",
+      "headword": "only child",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "一人っ子",
+          "example": "As an only child, I always wanted a brother or sister to play with.",
+          "exampleJa": "一人っ子だったので、いつも一緒に遊べる兄弟がほしかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:stepfather",
+      "headword": "stepfather",
+      "kind": "word",
+      "ipa": "/ˈstepfɑːðər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "継父（母の再婚相手）",
+          "example": "My stepfather has been kind to me since he married my mother.",
+          "exampleJa": "継父は母と結婚して以来、ずっと私に優しくしてくれる。"
+        }
+      ],
+      "note": "配偶者の父は father-in-law"
+    },
+    {
+      "id": "genre:stepmother",
+      "headword": "stepmother",
+      "kind": "word",
+      "ipa": "/ˈstepmʌðər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "継母（父の再婚相手）",
+          "example": "She gets along well with her stepmother and often goes shopping with her.",
+          "exampleJa": "彼女は継母と仲が良く、よく一緒に買い物に行く。"
+        }
+      ],
+      "note": "配偶者の母は mother-in-law"
+    },
+    {
+      "id": "genre:stepson",
+      "headword": "stepson",
+      "kind": "word",
+      "ipa": "/ˈstepsʌn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "継息子（配偶者の連れ子の男の子）",
+          "example": "He helps his stepson with his homework every evening.",
+          "exampleJa": "彼は毎晩、妻の連れ子である息子の宿題を手伝っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:stepdaughter",
+      "headword": "stepdaughter",
+      "kind": "word",
+      "ipa": "/ˈstepdɔːtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "継娘（配偶者の連れ子の女の子）",
+          "example": "She went to her stepdaughter's school play last Friday.",
+          "exampleJa": "彼女は先週の金曜日、夫の連れ子である娘の学校の劇を見に行った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:half-brother",
+      "headword": "half brother",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "異母兄弟、異父兄弟（片親が同じ兄弟）",
+          "example": "My half brother is ten years younger than me, but we are very close.",
+          "exampleJa": "片親が違う弟は私より10歳年下だが、とても仲が良い。"
+        }
+      ],
+      "note": "姉妹は half sister"
+    },
+    {
+      "id": "genre:father-in-law",
+      "headword": "father-in-law",
+      "kind": "word",
+      "ipa": "/ˈfɑːðər ɪn lɔː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "義父、しゅうと（配偶者の父）",
+          "example": "My father-in-law loves gardening and grows tomatoes every year.",
+          "exampleJa": "義父はガーデニングが好きで、毎年トマトを育てている。"
+        }
+      ],
+      "note": "複数形は fathers-in-law"
+    },
+    {
+      "id": "genre:mother-in-law",
+      "headword": "mother-in-law",
+      "kind": "word",
+      "ipa": "/ˈmʌðər ɪn lɔː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "義母、しゅうとめ（配偶者の母）",
+          "example": "My mother-in-law often sends us homemade pickles from her garden.",
+          "exampleJa": "義母はよく畑の野菜で作った漬物を送ってくれる。"
+        }
+      ],
+      "note": "複数形は mothers-in-law"
+    },
+    {
+      "id": "genre:son-in-law",
+      "headword": "son-in-law",
+      "kind": "word",
+      "ipa": "/ˈsʌn ɪn lɔː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "娘の夫、義理の息子",
+          "example": "Their son-in-law helped them move into their new apartment.",
+          "exampleJa": "娘の夫が、彼らの新しいアパートへの引っ越しを手伝った。"
+        }
+      ],
+      "note": "複数形は sons-in-law"
+    },
+    {
+      "id": "genre:daughter-in-law",
+      "headword": "daughter-in-law",
+      "kind": "word",
+      "ipa": "/ˈdɔːtər ɪn lɔː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "息子の妻、義理の娘",
+          "example": "She gets along very well with her daughter-in-law.",
+          "exampleJa": "彼女は息子の妻ととても仲が良い。"
+        }
+      ],
+      "note": "複数形は daughters-in-law"
+    },
+    {
+      "id": "genre:brother-in-law",
+      "headword": "brother-in-law",
+      "kind": "word",
+      "ipa": "/ˈbrʌðər ɪn lɔː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "義理の兄弟（配偶者の兄弟・姉妹の夫）",
+          "example": "My brother-in-law is a chef, so family dinners are always delicious.",
+          "exampleJa": "義兄が料理人なので、家族の食事会はいつもおいしい。"
+        }
+      ],
+      "note": "複数形は brothers-in-law"
+    },
+    {
+      "id": "genre:sister-in-law",
+      "headword": "sister-in-law",
+      "kind": "word",
+      "ipa": "/ˈsɪstər ɪn lɔː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "義理の姉妹（配偶者の姉妹・兄弟の妻）",
+          "example": "My sister-in-law and I often chat on the phone for hours.",
+          "exampleJa": "義姉と私はよく何時間も電話でおしゃべりする。"
+        }
+      ],
+      "note": "複数形は sisters-in-law"
+    },
+    {
+      "id": "genre:boyfriend",
+      "headword": "boyfriend",
+      "kind": "word",
+      "ipa": "/ˈbɔɪfrend/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（交際相手の）彼氏、恋人",
+          "example": "She is going to introduce her boyfriend to her parents tonight.",
+          "exampleJa": "彼女は今夜、彼氏を両親に紹介する予定だ。"
+        }
+      ],
+      "note": "単なる男友達は a male friend / a friend と言う"
+    },
+    {
+      "id": "genre:girlfriend",
+      "headword": "girlfriend",
+      "kind": "word",
+      "ipa": "/ˈɡɜːrlfrend/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（交際相手の）彼女、恋人",
+          "example": "He is planning a surprise trip for his girlfriend's birthday.",
+          "exampleJa": "彼は彼女の誕生日にサプライズ旅行を計画している。"
+        }
+      ],
+      "note": "女性が同性の女友達を指して使うこともある"
+    },
+    {
+      "id": "genre:fiance",
+      "headword": "fiance",
+      "kind": "word",
+      "ipa": "/ˌfiːɑːnˈseɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "婚約者（男性）",
+          "example": "Her fiance proposed to her on the beach where they first met.",
+          "exampleJa": "彼女の婚約者は、二人が初めて出会った浜辺でプロポーズした。"
+        }
+      ],
+      "note": "fiancé とも書く。女性の婚約者は fiancee（同じ発音）"
+    },
+    {
+      "id": "genre:fiancee",
+      "headword": "fiancee",
+      "kind": "word",
+      "ipa": "/ˌfiːɑːnˈseɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "婚約者（女性）",
+          "example": "He and his fiancee are looking for a place to hold the wedding.",
+          "exampleJa": "彼と婚約者は結婚式の会場を探している。"
+        }
+      ],
+      "note": "fiancée とも書く。男性の婚約者は fiance（同じ発音）"
+    },
+    {
+      "id": "genre:groom",
+      "headword": "groom",
+      "kind": "word",
+      "ipa": "/ɡruːm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "花婿、新郎",
+          "example": "The groom looked nervous as he waited for the bride to arrive.",
+          "exampleJa": "花嫁の到着を待つ新郎は緊張しているようだった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜（ペットなど）の毛並みを整える",
+          "example": "She grooms her dog every Sunday to keep its coat clean.",
+          "exampleJa": "彼女は毎週日曜日に犬の毛並みを整えて清潔に保っている。"
+        }
+      ],
+      "note": "花婿の意味では bridegroom とも言う"
+    },
+    {
+      "id": "genre:wedding",
+      "headword": "wedding",
+      "kind": "word",
+      "ipa": "/ˈwedɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "結婚式",
+          "example": "We are invited to my cousin's wedding in Hawaii next month.",
+          "exampleJa": "来月ハワイで行われるいとこの結婚式に招待されている。"
+        }
+      ],
+      "note": "wedding ring（結婚指輪）、wedding anniversary（結婚記念日）"
+    },
+    {
+      "id": "genre:married",
+      "headword": "married",
+      "kind": "word",
+      "ipa": "/ˈmærid/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "結婚している、既婚の",
+          "example": "My older sister is married and has two young children.",
+          "exampleJa": "姉は結婚していて、小さな子どもが二人いる。"
+        }
+      ],
+      "note": "get married（結婚する）、be married to A（Aと結婚している）"
+    },
+    {
+      "id": "genre:widow",
+      "headword": "widow",
+      "kind": "word",
+      "ipa": "/ˈwɪdoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "未亡人（夫を亡くした女性）",
+          "example": "She became a widow at fifty and raised her three children alone.",
+          "exampleJa": "彼女は50歳で夫を亡くし、一人で3人の子どもを育てた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:widower",
+      "headword": "widower",
+      "kind": "word",
+      "ipa": "/ˈwɪdoʊər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "男やもめ（妻を亡くした男性）",
+          "example": "He has been a widower for five years and lives alone with his cat.",
+          "exampleJa": "彼は妻を亡くして5年になり、猫と二人きりで暮らしている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:best-friend",
+      "headword": "best friend",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "親友、一番の友達",
+          "example": "My best friend and I have known each other since kindergarten.",
+          "exampleJa": "親友とは幼稚園のころからの付き合いだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:grandpa",
+      "headword": "grandpa",
+      "kind": "word",
+      "ipa": "/ˈɡrænpɑː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "おじいちゃん",
+          "example": "Grandpa always tells funny stories about his childhood.",
+          "exampleJa": "おじいちゃんはいつも子どものころの面白い話をしてくれる。"
+        }
+      ],
+      "note": "grandfather のくだけた言い方。呼びかけにも使う"
+    },
+    {
+      "id": "genre:grandma",
+      "headword": "grandma",
+      "kind": "word",
+      "ipa": "/ˈɡrænmɑː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "おばあちゃん",
+          "example": "Let's call Grandma and wish her a happy birthday.",
+          "exampleJa": "おばあちゃんに電話して誕生日おめでとうと言おう。"
+        }
+      ],
+      "note": "grandmother のくだけた言い方。呼びかけにも使う"
+    },
+    {
+      "id": "genre:mom",
+      "headword": "mom",
+      "kind": "word",
+      "ipa": "/mɑːm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "お母さん、ママ",
+          "example": "Mom, can you pick me up from the station after practice?",
+          "exampleJa": "お母さん、練習の後に駅まで迎えに来てくれる？"
+        }
+      ],
+      "note": "主に米国。英国では mum"
+    },
+    {
+      "id": "genre:dad",
+      "headword": "dad",
+      "kind": "word",
+      "ipa": "/dæd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "お父さん、パパ",
+          "example": "My dad taught me how to ride a bike when I was six.",
+          "exampleJa": "6歳のとき、父が自転車の乗り方を教えてくれた。"
+        }
+      ],
+      "note": "father のくだけた言い方。呼びかけにも使う"
+    },
+    {
+      "id": "genre:older-brother",
+      "headword": "older brother",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "兄",
+          "example": "My older brother works at a bank and lives near our parents.",
+          "exampleJa": "兄は銀行で働いていて、両親の家の近くに住んでいる。"
+        }
+      ],
+      "note": "英語では兄・弟を区別せず brother と言うことが多い"
+    },
+    {
+      "id": "genre:younger-sister",
+      "headword": "younger sister",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "妹",
+          "example": "My younger sister is three years younger than me and still in high school.",
+          "exampleJa": "妹は私より3歳下で、まだ高校生だ。"
+        }
+      ],
+      "note": "英語では姉・妹を区別せず sister と言うことが多い"
+    },
+    {
+      "id": "genre:big-sister",
+      "headword": "big sister",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "お姉ちゃん、姉",
+          "example": "My big sister always helped me with my homework when I was little.",
+          "exampleJa": "小さいころ、姉がいつも宿題を手伝ってくれた。"
+        }
+      ],
+      "note": "older sister よりくだけた言い方"
+    },
+    {
+      "id": "genre:little-brother",
+      "headword": "little brother",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "弟",
+          "example": "My little brother keeps borrowing my video games without asking.",
+          "exampleJa": "弟が勝手に私のゲームを借りていってばかりいる。"
+        }
+      ],
+      "note": "younger brother よりくだけた言い方"
+    },
+    {
+      "id": "genre:eldest-son",
+      "headword": "eldest son",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "長男",
+          "example": "Their eldest son is getting married next spring.",
+          "exampleJa": "彼らの長男は来年の春に結婚する。"
+        }
+      ],
+      "note": "oldest son とも言う"
+    },
+    {
+      "id": "genre:adopted-child",
+      "headword": "adopted child",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "養子",
+          "example": "They welcomed an adopted child into their family two years ago.",
+          "exampleJa": "彼らは2年前に養子を家族に迎えた。"
+        }
+      ],
+      "note": "adopt（〜を養子にする）"
+    },
+    {
+      "id": "genre:foster-parent",
+      "headword": "foster parent",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "里親",
+          "example": "She has been a foster parent to several children over the years.",
+          "exampleJa": "彼女は長年にわたって何人もの子どもの里親を務めてきた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:single-parent",
+      "headword": "single parent",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ひとり親、シングルマザー・シングルファーザー",
+          "example": "As a single parent, he works hard to balance his job and childcare.",
+          "exampleJa": "ひとり親として、彼は仕事と子育ての両立に励んでいる。"
+        }
+      ],
+      "note": "single mother / single father とも言う"
+    },
+    {
+      "id": "genre:in-laws",
+      "headword": "in-laws",
+      "kind": "word",
+      "ipa": "/ˈɪnlɔːz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "義理の家族、配偶者の両親",
+          "example": "We are spending New Year's with my in-laws this year.",
+          "exampleJa": "今年のお正月は義理の両親の家で過ごす。"
+        }
+      ],
+      "note": "通例複数形で使う"
+    },
+    {
+      "id": "genre:extended-family",
+      "headword": "extended family",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "親族全体、（祖父母・おじおばなどを含む）大家族",
+          "example": "Our whole extended family gets together at my grandparents' house every New Year.",
+          "exampleJa": "毎年お正月には、親族みんなが祖父母の家に集まる。"
+        }
+      ],
+      "note": "nuclear family（核家族）と対になる語"
+    },
+    {
+      "id": "genre:nuclear-family",
+      "headword": "nuclear family",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "核家族",
+          "example": "More and more people in cities now live in a nuclear family.",
+          "exampleJa": "都会では核家族で暮らす人がますます増えている。"
+        }
+      ],
+      "note": "extended family と対になる語"
+    },
+    {
+      "id": "genre:newlywed",
+      "headword": "newlywed",
+      "kind": "word",
+      "ipa": "/ˈnuːliwed/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "新婚の人",
+          "example": "The newlyweds left for their honeymoon right after the wedding party.",
+          "exampleJa": "新婚夫婦は結婚披露宴の直後に新婚旅行へ出発した。"
+        }
+      ],
+      "note": "通例複数形 newlyweds で「新婚夫婦」"
+    }
+  ]
+}

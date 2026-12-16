@@ -1,0 +1,817 @@
+{
+  "levelId": "genre",
+  "ring": 12,
+  "title": "病院・薬局",
+  "words": [
+    {
+      "id": "genre:doctor",
+      "headword": "doctor",
+      "kind": "word",
+      "ipa": "/ˈdɑːktər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "医者、医師",
+          "example": "You should see a doctor if the fever doesn't go down by tomorrow.",
+          "exampleJa": "明日までに熱が下がらなければ、医者に診てもらったほうがいい。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "博士",
+          "example": "She earned the title of doctor after years of research in chemistry.",
+          "exampleJa": "彼女は長年の化学の研究のあと、博士の称号を得た。"
+        }
+      ],
+      "note": "see a doctor（医者に診てもらう）、go to the doctor（病院に行く）"
+    },
+    {
+      "id": "genre:nurse",
+      "headword": "nurse",
+      "kind": "word",
+      "ipa": "/nɜːrs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "看護師",
+          "example": "The nurse took my temperature and asked me a few questions.",
+          "exampleJa": "看護師が私の体温を測り、いくつか質問をした。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を看病する",
+          "example": "She nursed her son back to health after his long illness.",
+          "exampleJa": "彼女は長い病気のあと、息子を看病して元気にした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:pharmacy",
+      "headword": "pharmacy",
+      "kind": "word",
+      "ipa": "/ˈfɑːrməsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "薬局",
+          "example": "Is there a pharmacy near the hotel that's open late at night?",
+          "exampleJa": "ホテルの近くに夜遅くまで開いている薬局はありますか。"
+        }
+      ],
+      "note": "アメリカでは drugstore、イギリスでは chemist('s) もよく使う"
+    },
+    {
+      "id": "genre:waiting-room",
+      "headword": "waiting room",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "待合室",
+          "example": "We sat in the waiting room for almost an hour before my name was called.",
+          "exampleJa": "名前を呼ばれるまで、私たちは待合室で1時間近く座っていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:health-insurance",
+      "headword": "health insurance",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "健康保険",
+          "example": "Do you have health insurance, or will you be paying the full cost yourself?",
+          "exampleJa": "健康保険に入っていますか、それとも全額ご自身で払いますか。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:insurance-card",
+      "headword": "insurance card",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "保険証",
+          "example": "Please show your insurance card at the front desk when you check in.",
+          "exampleJa": "受付の際は、窓口で保険証を見せてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:medical-certificate",
+      "headword": "medical certificate",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "診断書",
+          "example": "My school asked me to bring a medical certificate after I missed a week.",
+          "exampleJa": "1週間休んだあと、学校から診断書を持ってくるように言われた。"
+        }
+      ],
+      "note": "口語では doctor's note とも言う"
+    },
+    {
+      "id": "genre:stethoscope",
+      "headword": "stethoscope",
+      "kind": "word",
+      "ipa": "/ˈsteθəskoʊp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "聴診器",
+          "example": "The doctor listened to my chest with a cold stethoscope.",
+          "exampleJa": "医者は冷たい聴診器で私の胸の音を聞いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:x-ray",
+      "headword": "x-ray",
+      "kind": "word",
+      "ipa": "/ˈeksreɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "レントゲン（写真）、X線",
+          "example": "The x-ray showed that my wrist was not broken, just badly sprained.",
+          "exampleJa": "レントゲンで、手首は折れておらず、ひどくねんざしただけだと分かった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜のレントゲンを撮る",
+          "example": "They x-rayed my ankle to make sure nothing was broken.",
+          "exampleJa": "骨折していないか確かめるため、足首のレントゲンを撮られた。"
+        }
+      ],
+      "note": "X-ray とも書く。take an x-ray（レントゲンを撮る）"
+    },
+    {
+      "id": "genre:blood-test",
+      "headword": "blood test",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "血液検査",
+          "example": "The doctor wants me to have a blood test before breakfast tomorrow.",
+          "exampleJa": "医者は私に、明日の朝食前に血液検査を受けてほしいそうだ。"
+        }
+      ],
+      "note": "have [get] a blood test（血液検査を受ける）"
+    },
+    {
+      "id": "genre:injection",
+      "headword": "injection",
+      "kind": "word",
+      "ipa": "/ɪnˈdʒekʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "注射",
+          "example": "The nurse gave me an injection in my arm, and it barely hurt.",
+          "exampleJa": "看護師が腕に注射をしてくれたが、ほとんど痛くなかった。"
+        }
+      ],
+      "note": "会話では shot のほうがよく使われる"
+    },
+    {
+      "id": "genre:shot",
+      "headword": "shot",
+      "kind": "word",
+      "ipa": "/ʃɑːt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "注射、予防接種",
+          "example": "Did you get your flu shot this year?",
+          "exampleJa": "今年はインフルエンザの予防接種を受けた？"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（写真の）1枚、ショット",
+          "example": "She got a great shot of the mountains from the train window.",
+          "exampleJa": "彼女は電車の窓から山のすばらしい写真を撮った。"
+        }
+      ],
+      "note": "注射の意味は口語的。flu shot（インフルエンザの予防接種）"
+    },
+    {
+      "id": "genre:stitches",
+      "headword": "stitches",
+      "kind": "word",
+      "ipa": "/ˈstɪtʃɪz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（傷の）縫い目、縫合",
+          "example": "I needed five stitches after cutting my hand on a broken glass.",
+          "exampleJa": "割れたコップで手を切って、5針縫う必要があった。"
+        }
+      ],
+      "note": "単数形は stitch。get stitches（縫ってもらう）"
+    },
+    {
+      "id": "genre:crutches",
+      "headword": "crutches",
+      "kind": "word",
+      "ipa": "/ˈkrʌtʃɪz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "松葉づえ",
+          "example": "He had to walk on crutches for six weeks after the accident.",
+          "exampleJa": "彼は事故のあと6週間、松葉づえで歩かなければならなかった。"
+        }
+      ],
+      "note": "単数形は crutch。on crutches（松葉づえをついて）"
+    },
+    {
+      "id": "genre:stretcher",
+      "headword": "stretcher",
+      "kind": "word",
+      "ipa": "/ˈstretʃər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "担架",
+          "example": "The injured player was carried off the field on a stretcher.",
+          "exampleJa": "けがをした選手は担架でフィールドから運び出された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:emergency-room",
+      "headword": "emergency room",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "救急外来、救急処置室",
+          "example": "We rushed my father to the emergency room late last night.",
+          "exampleJa": "昨夜遅く、私たちは父を急いで救急外来に連れて行った。"
+        }
+      ],
+      "note": "ER と略す。イギリスでは A&E"
+    },
+    {
+      "id": "genre:ward",
+      "headword": "ward",
+      "kind": "word",
+      "ipa": "/wɔːrd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "病棟、病室",
+          "example": "After surgery, she was moved to a quiet ward on the fifth floor.",
+          "exampleJa": "手術のあと、彼女は5階の静かな病棟に移された。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（都市の）区",
+          "example": "We live in a quiet ward on the edge of the city.",
+          "exampleJa": "私たちは市のはずれにある静かな区に住んでいる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:tablet",
+      "headword": "tablet",
+      "kind": "word",
+      "ipa": "/ˈtæblət/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "錠剤",
+          "example": "Take two tablets after each meal with a glass of water.",
+          "exampleJa": "毎食後、コップ1杯の水で2錠飲んでください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "タブレット（端末）",
+          "example": "I read e-books on my tablet during the long train ride.",
+          "exampleJa": "長い電車の移動中、タブレットで電子書籍を読む。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:painkiller",
+      "headword": "painkiller",
+      "kind": "word",
+      "ipa": "/ˈpeɪnkɪlər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "痛み止め、鎮痛剤",
+          "example": "I took a painkiller, but my headache still hasn't gone away.",
+          "exampleJa": "痛み止めを飲んだが、頭痛がまだ治まらない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cold-medicine",
+      "headword": "cold medicine",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "風邪薬",
+          "example": "This cold medicine might make you sleepy, so don't drive after taking it.",
+          "exampleJa": "この風邪薬は眠くなることがあるので、飲んだあとは運転しないでください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:eye-drops",
+      "headword": "eye drops",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "目薬",
+          "example": "Use these eye drops three times a day, two drops in each eye.",
+          "exampleJa": "この目薬は1日3回、両目に2滴ずつさしてください。"
+        }
+      ],
+      "note": "ふつう複数形で使う"
+    },
+    {
+      "id": "genre:ointment",
+      "headword": "ointment",
+      "kind": "word",
+      "ipa": "/ˈɔɪntmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "軟膏、塗り薬",
+          "example": "Apply a thin layer of this ointment to the rash twice a day.",
+          "exampleJa": "この軟膏を1日2回、発疹に薄く塗ってください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:band-aid",
+      "headword": "band-aid",
+      "kind": "word",
+      "ipa": "/ˈbændeɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ばんそうこう",
+          "example": "Do you have a band-aid? I cut my finger on some paper.",
+          "exampleJa": "ばんそうこう持ってる？紙で指を切っちゃった。"
+        }
+      ],
+      "note": "商標名 Band-Aid から。イギリスでは plaster"
+    },
+    {
+      "id": "genre:gauze",
+      "headword": "gauze",
+      "kind": "word",
+      "ipa": "/ɡɔːz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ガーゼ",
+          "example": "The nurse covered the wound with gauze and taped it in place.",
+          "exampleJa": "看護師は傷口をガーゼで覆い、テープで留めた。"
+        }
+      ],
+      "note": "数えられない名詞"
+    },
+    {
+      "id": "genre:mask",
+      "headword": "mask",
+      "kind": "word",
+      "ipa": "/mæsk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "マスク",
+          "example": "Please wear a mask in the waiting room if you have a cough.",
+          "exampleJa": "せきが出る場合は、待合室でマスクを着けてください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "仮面、お面",
+          "example": "The children wore animal masks at the school festival.",
+          "exampleJa": "子どもたちは学校の祭りで動物のお面をかぶった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cough-drop",
+      "headword": "cough drop",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "せき止めドロップ、のど飴",
+          "example": "I keep a few cough drops in my bag during the winter.",
+          "exampleJa": "冬の間はバッグにのど飴をいくつか入れている。"
+        }
+      ],
+      "note": "lozenge とも言う"
+    },
+    {
+      "id": "genre:side-effect",
+      "headword": "side effect",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "副作用",
+          "example": "Feeling sleepy is a common side effect of this medicine.",
+          "exampleJa": "眠気はこの薬によくある副作用だ。"
+        }
+      ],
+      "note": "複数形 side effects でよく使う"
+    },
+    {
+      "id": "genre:vitamin",
+      "headword": "vitamin",
+      "kind": "word",
+      "ipa": "/ˈvaɪtəmɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ビタミン、ビタミン剤",
+          "example": "My doctor told me to take vitamin D during the winter.",
+          "exampleJa": "冬の間はビタミンDを飲むよう医者に言われた。"
+        }
+      ],
+      "note": "イギリス英語では /ˈvɪtəmɪn/"
+    },
+    {
+      "id": "genre:eye-doctor",
+      "headword": "eye doctor",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "眼科医",
+          "example": "I went to the eye doctor because things looked blurry far away.",
+          "exampleJa": "遠くのものがぼやけて見えたので、眼科に行った。"
+        }
+      ],
+      "note": "正式には ophthalmologist"
+    },
+    {
+      "id": "genre:medical-checkup",
+      "headword": "medical checkup",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "健康診断",
+          "example": "Our company gives every employee a free medical checkup once a year.",
+          "exampleJa": "うちの会社は年に1回、全社員に無料で健康診断を行う。"
+        }
+      ],
+      "note": "checkup だけでも同じ意味で使う"
+    },
+    {
+      "id": "genre:blood-pressure",
+      "headword": "blood pressure",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "血圧",
+          "example": "The nurse checked my blood pressure before the doctor came in.",
+          "exampleJa": "医者が来る前に、看護師が私の血圧を測った。"
+        }
+      ],
+      "note": "high [low] blood pressure（高[低]血圧）"
+    },
+    {
+      "id": "genre:urine-test",
+      "headword": "urine test",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "尿検査",
+          "example": "The doctor ordered a urine test to check my kidneys.",
+          "exampleJa": "医者は腎臓を調べるために尿検査を指示した。"
+        }
+      ],
+      "note": "urine の発音は /ˈjʊrɪn/"
+    },
+    {
+      "id": "genre:cough-syrup",
+      "headword": "cough syrup",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "せき止めシロップ",
+          "example": "Take one spoonful of cough syrup before you go to bed.",
+          "exampleJa": "寝る前にせき止めシロップをスプーン1杯飲んでください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:sleeping-pill",
+      "headword": "sleeping pill",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "睡眠薬",
+          "example": "He sometimes takes a sleeping pill on long overnight flights.",
+          "exampleJa": "彼は長い夜行便で睡眠薬を飲むことがある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:nasal-spray",
+      "headword": "nasal spray",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "点鼻薬",
+          "example": "This nasal spray helps when my nose is stuffy from allergies.",
+          "exampleJa": "アレルギーで鼻が詰まったとき、この点鼻薬が効く。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:inhaler",
+      "headword": "inhaler",
+      "kind": "word",
+      "ipa": "/ɪnˈheɪlər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "吸入器",
+          "example": "She always carries an inhaler in case she has an asthma attack.",
+          "exampleJa": "彼女はぜんそくの発作に備えて、いつも吸入器を持ち歩いている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:iv-drip",
+      "headword": "IV drip",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "点滴",
+          "example": "He was so dehydrated that the nurse put him on an IV drip.",
+          "exampleJa": "彼はひどい脱水状態だったので、看護師が点滴をつないだ。"
+        }
+      ],
+      "note": "IV は intravenous（静脈内の）の略で、IV だけでも点滴の意味。イギリスでは drip とも"
+    },
+    {
+      "id": "genre:outpatient",
+      "headword": "outpatient",
+      "kind": "word",
+      "ipa": "/ˈaʊtpeɪʃnt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "外来患者",
+          "example": "Outpatients should check in at the front desk on the first floor.",
+          "exampleJa": "外来患者の方は、1階の受付で手続きをしてください。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "外来の",
+          "example": "The outpatient clinic is closed on Sundays and holidays.",
+          "exampleJa": "外来診療は日曜・祝日は休みです。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:inpatient",
+      "headword": "inpatient",
+      "kind": "word",
+      "ipa": "/ˈɪnpeɪʃnt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "入院患者",
+          "example": "The hospital has room for about two hundred inpatients.",
+          "exampleJa": "その病院は約200人の入院患者を受け入れられる。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "入院の",
+          "example": "She needs inpatient care for at least a week.",
+          "exampleJa": "彼女は少なくとも1週間、入院での治療が必要だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:internal-medicine",
+      "headword": "internal medicine",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "内科",
+          "example": "If you have a fever and a cough, go to the internal medicine department first.",
+          "exampleJa": "熱とせきがあるなら、まず内科に行ってください。"
+        }
+      ],
+      "note": "外科は surgery"
+    },
+    {
+      "id": "genre:dental-clinic",
+      "headword": "dental clinic",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "歯科医院",
+          "example": "I made an appointment at the dental clinic near my office.",
+          "exampleJa": "会社の近くの歯科医院に予約を入れた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:over-the-counter",
+      "headword": "over-the-counter",
+      "kind": "word",
+      "ipa": "/ˌoʊvər ðə ˈkaʊntər/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（薬が）処方箋なしで買える、市販の",
+          "example": "You can buy this over-the-counter painkiller at any pharmacy.",
+          "exampleJa": "この市販の痛み止めは、どの薬局でも買える。"
+        }
+      ],
+      "note": "OTC と略す。副詞的に使うときは over the counter（ハイフンなし）"
+    },
+    {
+      "id": "genre:medical-record",
+      "headword": "medical record",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "診療記録、カルテ",
+          "example": "The new doctor looked through my medical records before the exam.",
+          "exampleJa": "新しい医者は診察の前に私の診療記録に目を通した。"
+        }
+      ],
+      "note": "ふつう複数形で使う"
+    },
+    {
+      "id": "genre:filling",
+      "headword": "filling",
+      "kind": "word",
+      "ipa": "/ˈfɪlɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（歯の）詰め物",
+          "example": "One of my fillings came out while I was eating candy.",
+          "exampleJa": "あめを食べていたら、歯の詰め物が1つ取れた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（パイなどの）中身、具",
+          "example": "My favorite part of the pie is the sweet apple filling.",
+          "exampleJa": "そのパイでいちばん好きなのは、甘いリンゴの中身だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:braces",
+      "headword": "braces",
+      "kind": "word",
+      "ipa": "/ˈbreɪsɪz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "歯列矯正器",
+          "example": "My daughter has to wear braces on her teeth for two years.",
+          "exampleJa": "娘は2年間、歯の矯正器を着けなければならない。"
+        }
+      ],
+      "note": "複数形で使う。イギリスではズボンつり（サスペンダー）の意味もある"
+    },
+    {
+      "id": "genre:sling",
+      "headword": "sling",
+      "kind": "word",
+      "ipa": "/slɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "三角巾、つり包帯",
+          "example": "He wore his arm in a sling after hurting his shoulder.",
+          "exampleJa": "彼は肩を痛めたあと、腕を三角巾でつっていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:splint",
+      "headword": "splint",
+      "kind": "word",
+      "ipa": "/splɪnt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "添え木、副木",
+          "example": "The doctor put a splint on my finger to keep it straight.",
+          "exampleJa": "医者は指をまっすぐに保つため添え木を当てた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cotton-ball",
+      "headword": "cotton ball",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "綿球、丸めた脱脂綿",
+          "example": "The nurse cleaned the cut with a cotton ball and some alcohol.",
+          "exampleJa": "看護師は綿球とアルコールで切り傷を消毒した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:laxative",
+      "headword": "laxative",
+      "kind": "word",
+      "ipa": "/ˈlæksətɪv/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "下剤、便秘薬",
+          "example": "The pharmacist recommended a gentle laxative for my stomach problems.",
+          "exampleJa": "薬剤師は私のおなかの不調に、穏やかな下剤を勧めてくれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:allergy-medicine",
+      "headword": "allergy medicine",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "アレルギーの薬",
+          "example": "I take allergy medicine every spring when pollen season begins.",
+          "exampleJa": "毎年春、花粉の季節が始まるとアレルギーの薬を飲んでいる。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}

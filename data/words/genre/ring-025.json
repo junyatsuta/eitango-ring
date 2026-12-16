@@ -1,0 +1,763 @@
+{
+  "levelId": "genre",
+  "ring": 25,
+  "title": "仕事・職業",
+  "words": [
+    {
+      "id": "genre:teacher",
+      "headword": "teacher",
+      "kind": "word",
+      "ipa": "/ˈtiːtʃər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "教師、先生",
+          "example": "My sister works as a math teacher at a junior high school.",
+          "exampleJa": "姉は中学校で数学の教師をしている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:police-officer",
+      "headword": "police officer",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "警察官",
+          "example": "A police officer helped the lost child find her parents at the station.",
+          "exampleJa": "駅で警察官が迷子の子どもの両親探しを手伝った。"
+        }
+      ],
+      "note": "officer 単独でも「警察官」の意味がある（toeic600 で既出）。性別を問わない言い方"
+    },
+    {
+      "id": "genre:farmer",
+      "headword": "farmer",
+      "kind": "word",
+      "ipa": "/ˈfɑːrmər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "農家、農場経営者",
+          "example": "The farmer gets up before sunrise to check on his rice fields.",
+          "exampleJa": "その農家の人は日の出前に起きて田んぼを見回る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:fisherman",
+      "headword": "fisherman",
+      "kind": "word",
+      "ipa": "/ˈfɪʃərmən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "漁師、釣り人",
+          "example": "The fisherman brings his fresh catch to the market every morning.",
+          "exampleJa": "その漁師は毎朝、とれたての魚を市場に運ぶ。"
+        }
+      ],
+      "note": "複数形は fishermen。性別を問わない語として fisher もある"
+    },
+    {
+      "id": "genre:cook",
+      "headword": "cook",
+      "kind": "word",
+      "ipa": "/kʊk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "料理人、コック",
+          "example": "He worked as a cook at a small Italian restaurant for ten years.",
+          "exampleJa": "彼は小さなイタリア料理店で10年間料理人として働いた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を料理する",
+          "example": "My father cooks dinner for the whole family on Sundays.",
+          "exampleJa": "父は日曜日に家族全員の夕食を作る。"
+        }
+      ],
+      "note": "「料理が上手だ」は be a good cook。cooker は「調理器具・コンロ」で人ではないので注意"
+    },
+    {
+      "id": "genre:baker",
+      "headword": "baker",
+      "kind": "word",
+      "ipa": "/ˈbeɪkər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パン屋（の職人）",
+          "example": "The baker starts making bread at four o'clock every morning.",
+          "exampleJa": "そのパン職人は毎朝4時にパンを焼き始める。"
+        }
+      ],
+      "note": "店は bakery、または the baker's（主にイギリス英語）"
+    },
+    {
+      "id": "genre:reporter",
+      "headword": "reporter",
+      "kind": "word",
+      "ipa": "/rɪˈpɔːrtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "記者、レポーター",
+          "example": "A reporter from the local newspaper interviewed the new mayor.",
+          "exampleJa": "地元紙の記者が新しい市長にインタビューした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:professor",
+      "headword": "professor",
+      "kind": "word",
+      "ipa": "/prəˈfesər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（大学の）教授",
+          "example": "Our history professor always makes her lectures interesting and easy to follow.",
+          "exampleJa": "私たちの歴史の教授は、いつも講義を面白く分かりやすくしてくれる。"
+        }
+      ],
+      "note": "肩書きとして名前の前に付けるときは大文字で Professor"
+    },
+    {
+      "id": "genre:vet",
+      "headword": "vet",
+      "kind": "word",
+      "ipa": "/vet/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "獣医",
+          "example": "We took our sick cat to the vet yesterday evening.",
+          "exampleJa": "昨日の夕方、具合の悪い猫を獣医に連れて行った。"
+        }
+      ],
+      "note": "veterinarian の短縮形。「動物病院に行く」は go to the vet"
+    },
+    {
+      "id": "genre:actor",
+      "headword": "actor",
+      "kind": "word",
+      "ipa": "/ˈæktər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "俳優",
+          "example": "He dreamed of becoming an actor since he was a child.",
+          "exampleJa": "彼は子どもの頃から俳優になることを夢見ていた。"
+        }
+      ],
+      "note": "現在は女性にも actor を使うことが多い"
+    },
+    {
+      "id": "genre:actress",
+      "headword": "actress",
+      "kind": "word",
+      "ipa": "/ˈæktrəs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "女優",
+          "example": "The actress won an award for her role in the movie.",
+          "exampleJa": "その女優は映画での役で賞を受けた。"
+        }
+      ],
+      "note": "女性の俳優にも actor を使うことが多くなっている"
+    },
+    {
+      "id": "genre:musician",
+      "headword": "musician",
+      "kind": "word",
+      "ipa": "/mjuˈzɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "音楽家、ミュージシャン",
+          "example": "My uncle is a musician who plays the guitar in a jazz band.",
+          "exampleJa": "おじはジャズバンドでギターを弾くミュージシャンだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:singer",
+      "headword": "singer",
+      "kind": "word",
+      "ipa": "/ˈsɪŋər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "歌手",
+          "example": "She works as a singer and performs at weddings on weekends.",
+          "exampleJa": "彼女は歌手として働いていて、週末は結婚式で歌っている。"
+        }
+      ],
+      "note": "「歌がうまい」は be a good singer とも言う"
+    },
+    {
+      "id": "genre:writer",
+      "headword": "writer",
+      "kind": "word",
+      "ipa": "/ˈraɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "作家、書き手",
+          "example": "He quit his office job to become a full-time writer.",
+          "exampleJa": "彼は会社勤めを辞めて専業の作家になった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:civil-servant",
+      "headword": "civil servant",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "公務員",
+          "example": "My brother became a civil servant and now works at the city office.",
+          "exampleJa": "兄は公務員になって、今は市役所で働いている。"
+        }
+      ],
+      "note": "public servant とも言う"
+    },
+    {
+      "id": "genre:politician",
+      "headword": "politician",
+      "kind": "word",
+      "ipa": "/ˌpɑːləˈtɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "政治家",
+          "example": "The young politician promised to build more parks in the town.",
+          "exampleJa": "その若い政治家は町に公園をもっと造ると約束した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:part-time-job",
+      "headword": "part-time job",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "アルバイト、パート（の仕事）",
+          "example": "I have a part-time job at a convenience store on weekends.",
+          "exampleJa": "週末はコンビニでアルバイトをしている。"
+        }
+      ],
+      "note": "「アルバイト」はドイツ語由来で英語では通じない。正社員の仕事は full-time job"
+    },
+    {
+      "id": "genre:nursery-teacher",
+      "headword": "nursery teacher",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "保育士",
+          "example": "She became a nursery teacher because she loves working with small children.",
+          "exampleJa": "彼女は小さい子どもと関わるのが好きで保育士になった。"
+        }
+      ],
+      "note": "nursery school teacher とも言う"
+    },
+    {
+      "id": "genre:kindergarten-teacher",
+      "headword": "kindergarten teacher",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "幼稚園の先生",
+          "example": "Our kindergarten teacher taught us many songs and games.",
+          "exampleJa": "幼稚園の先生は私たちにたくさんの歌や遊びを教えてくれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:care-worker",
+      "headword": "care worker",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "介護士、介護職員",
+          "example": "My aunt is a care worker at a home for elderly people.",
+          "exampleJa": "おばは高齢者施設で介護士をしている。"
+        }
+      ],
+      "note": "主にイギリス英語。アメリカ英語では caregiver などと言うことが多い"
+    },
+    {
+      "id": "genre:social-worker",
+      "headword": "social worker",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ソーシャルワーカー、社会福祉士",
+          "example": "A social worker visits families who need help with daily life.",
+          "exampleJa": "ソーシャルワーカーは日常生活に支援が必要な家庭を訪問する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:nanny",
+      "headword": "nanny",
+      "kind": "word",
+      "ipa": "/ˈnæni/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（専属で雇う）ベビーシッター、子守",
+          "example": "The family hired a nanny to look after their baby during the day.",
+          "exampleJa": "その家族は日中赤ちゃんの世話をしてもらうためにナニーを雇った。"
+        }
+      ],
+      "note": "babysitter は一時的に頼む人、nanny は継続して雇う人を指すことが多い"
+    },
+    {
+      "id": "genre:security-guard",
+      "headword": "security guard",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "警備員",
+          "example": "A security guard stands at the entrance of the bank all day.",
+          "exampleJa": "警備員が一日中、銀行の入り口に立っている。"
+        }
+      ],
+      "note": "guard 単独でも「警備員」の意味がある（hs2 で既出）"
+    },
+    {
+      "id": "genre:delivery-person",
+      "headword": "delivery person",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "配達員",
+          "example": "The delivery person left the package at my front door.",
+          "exampleJa": "配達員が荷物を玄関先に置いていった。"
+        }
+      ],
+      "note": "delivery driver とも言う"
+    },
+    {
+      "id": "genre:mail-carrier",
+      "headword": "mail carrier",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "郵便配達員",
+          "example": "The mail carrier comes to our street around noon every day.",
+          "exampleJa": "郵便配達員は毎日お昼ごろうちの通りに来る。"
+        }
+      ],
+      "note": "主にアメリカ英語。イギリス英語では postman / postal worker"
+    },
+    {
+      "id": "genre:bus-driver",
+      "headword": "bus driver",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "バスの運転手",
+          "example": "The bus driver waited for the old man to sit down before leaving.",
+          "exampleJa": "バスの運転手は、お年寄りが座るのを待ってから発車した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:taxi-driver",
+      "headword": "taxi driver",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "タクシー運転手",
+          "example": "The taxi driver knew a faster way to the airport.",
+          "exampleJa": "タクシー運転手は空港への近道を知っていた。"
+        }
+      ],
+      "note": "cab driver とも言う"
+    },
+    {
+      "id": "genre:truck-driver",
+      "headword": "truck driver",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "トラック運転手",
+          "example": "As a truck driver, he often drives at night to deliver goods.",
+          "exampleJa": "トラック運転手として、彼はよく夜に荷物を運ぶ。"
+        }
+      ],
+      "note": "イギリス英語では lorry driver"
+    },
+    {
+      "id": "genre:train-conductor",
+      "headword": "train conductor",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（列車の）車掌",
+          "example": "The train conductor checked our tickets after we left the station.",
+          "exampleJa": "駅を出た後、車掌が私たちの切符を確認した。"
+        }
+      ],
+      "note": "conductor 単独でも「車掌」の意味がある（toeic600 で既出）"
+    },
+    {
+      "id": "genre:pastry-chef",
+      "headword": "pastry chef",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "パティシエ、菓子職人",
+          "example": "She trained in France for years to become a pastry chef.",
+          "exampleJa": "彼女はパティシエになるため何年もフランスで修業した。"
+        }
+      ],
+      "note": "pâtissier（フランス語）より pastry chef が一般的"
+    },
+    {
+      "id": "genre:hairstylist",
+      "headword": "hairstylist",
+      "kind": "word",
+      "ipa": "/ˈherstaɪlɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "美容師、ヘアスタイリスト",
+          "example": "My hairstylist always knows exactly how I want my hair cut.",
+          "exampleJa": "私の美容師は、私がどう髪を切ってほしいかいつもよく分かっている。"
+        }
+      ],
+      "note": "hairdresser とも言う。hair stylist と2語でも書く"
+    },
+    {
+      "id": "genre:beautician",
+      "headword": "beautician",
+      "kind": "word",
+      "ipa": "/bjuːˈtɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "美容師、エステティシャン",
+          "example": "The beautician gave her a facial and did her nails.",
+          "exampleJa": "エステティシャンが彼女に顔のお手入れをしてネイルもしてくれた。"
+        }
+      ],
+      "note": "肌・爪・化粧などの手入れをする人を指すことが多い"
+    },
+    {
+      "id": "genre:makeup-artist",
+      "headword": "makeup artist",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "メイクアップアーティスト",
+          "example": "The makeup artist got the actors ready before the show started.",
+          "exampleJa": "メイクアップアーティストがショーの開始前に俳優たちの準備を整えた。"
+        }
+      ],
+      "note": "make-up artist ともつづる"
+    },
+    {
+      "id": "genre:fashion-designer",
+      "headword": "fashion designer",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ファッションデザイナー",
+          "example": "She studied art in college and later became a fashion designer.",
+          "exampleJa": "彼女は大学で美術を学び、のちにファッションデザイナーになった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:web-designer",
+      "headword": "web designer",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ウェブデザイナー",
+          "example": "The company hired a web designer to make its website easier to use.",
+          "exampleJa": "その会社はサイトを使いやすくするためにウェブデザイナーを雇った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:graphic-designer",
+      "headword": "graphic designer",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "グラフィックデザイナー",
+          "example": "A graphic designer created the logo and posters for our café.",
+          "exampleJa": "グラフィックデザイナーが私たちのカフェのロゴとポスターを作った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:software-engineer",
+      "headword": "software engineer",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ソフトウェアエンジニア",
+          "example": "He works as a software engineer and builds apps for smartphones.",
+          "exampleJa": "彼はソフトウェアエンジニアとして働き、スマホのアプリを作っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:office-worker",
+      "headword": "office worker",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "会社員、事務職員",
+          "example": "Many office workers eat lunch in the park near the station.",
+          "exampleJa": "多くの会社員が駅の近くの公園で昼食をとる。"
+        }
+      ],
+      "note": "「サラリーマン」は和製英語。英語ではふつう具体的な職種で言う"
+    },
+    {
+      "id": "genre:company-employee",
+      "headword": "company employee",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "会社員",
+          "example": "My father is a company employee and commutes to Tokyo by train.",
+          "exampleJa": "父は会社員で、電車で東京に通勤している。"
+        }
+      ],
+      "note": "自己紹介では I work for a ... company. のように言うほうが自然"
+    },
+    {
+      "id": "genre:homemaker",
+      "headword": "homemaker",
+      "kind": "word",
+      "ipa": "/ˈhoʊmmeɪkər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "主婦、主夫（家事をする人）",
+          "example": "After her children were born, she became a full-time homemaker.",
+          "exampleJa": "子どもが生まれてから、彼女は専業主婦になった。"
+        }
+      ],
+      "note": "性別を問わない言い方。stay-at-home mom/dad とも言う"
+    },
+    {
+      "id": "genre:construction-worker",
+      "headword": "construction worker",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "建設作業員",
+          "example": "Construction workers started building the new bridge last month.",
+          "exampleJa": "建設作業員たちが先月、新しい橋の建設を始めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:factory-worker",
+      "headword": "factory worker",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "工場労働者、工員",
+          "example": "She worked as a factory worker making car parts for five years.",
+          "exampleJa": "彼女は工場で車の部品を作る仕事を5年間していた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:dairy-farmer",
+      "headword": "dairy farmer",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "酪農家",
+          "example": "The dairy farmer milks his cows twice a day.",
+          "exampleJa": "その酪農家は1日2回、牛の乳を搾る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:midwife",
+      "headword": "midwife",
+      "kind": "word",
+      "ipa": "/ˈmɪdwaɪf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "助産師",
+          "example": "The midwife stayed with her through the night until the baby was born.",
+          "exampleJa": "助産師は赤ちゃんが生まれるまで夜通し彼女に付き添った。"
+        }
+      ],
+      "note": "複数形は midwives"
+    },
+    {
+      "id": "genre:cartoonist",
+      "headword": "cartoonist",
+      "kind": "word",
+      "ipa": "/kɑːrˈtuːnɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "漫画家",
+          "example": "The cartoonist draws a short comic for the newspaper every week.",
+          "exampleJa": "その漫画家は毎週、新聞に短い漫画を描いている。"
+        }
+      ],
+      "note": "日本の漫画家は manga artist と言うことも多い"
+    },
+    {
+      "id": "genre:voice-actor",
+      "headword": "voice actor",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "声優",
+          "example": "The voice actor plays a brave hero in the popular anime series.",
+          "exampleJa": "その声優は人気アニメシリーズで勇敢な主人公を演じている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:comedian",
+      "headword": "comedian",
+      "kind": "word",
+      "ipa": "/kəˈmiːdiən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "お笑い芸人、コメディアン",
+          "example": "The comedian told jokes that made the whole audience laugh.",
+          "exampleJa": "そのお笑い芸人の冗談に観客全員が笑った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:professional-athlete",
+      "headword": "professional athlete",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "プロのスポーツ選手",
+          "example": "Becoming a professional athlete takes years of hard training.",
+          "exampleJa": "プロのスポーツ選手になるには何年もの厳しい練習が必要だ。"
+        }
+      ],
+      "note": "「プロ野球選手」は professional baseball player"
+    },
+    {
+      "id": "genre:zookeeper",
+      "headword": "zookeeper",
+      "kind": "word",
+      "ipa": "/ˈzuːkiːpər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "動物園の飼育員",
+          "example": "The zookeeper feeds the elephants every morning and cleans their area.",
+          "exampleJa": "その飼育員は毎朝ゾウに餌をやり、飼育場を掃除する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:job-hunting",
+      "headword": "job hunting",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "就職活動、職探し",
+          "example": "My cousin is busy with job hunting during her last year of college.",
+          "exampleJa": "いとこは大学4年生で、就職活動に忙しい。"
+        }
+      ],
+      "note": "go job hunting（就職活動をする）の形でもよく使う"
+    }
+  ]
+}

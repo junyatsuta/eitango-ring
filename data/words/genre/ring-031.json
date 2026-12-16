@@ -1,0 +1,832 @@
+{
+  "levelId": "genre",
+  "ring": 31,
+  "title": "時間・日付・頻度",
+  "words": [
+    {
+      "id": "genre:minute",
+      "headword": "minute",
+      "kind": "word",
+      "ipa": "/ˈmɪnɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（時間の）分",
+          "example": "The next bus comes in ten minutes, so let's wait here.",
+          "exampleJa": "次のバスは10分後に来るから、ここで待とう。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ちょっとの間、少しの時間",
+          "example": "Can you wait a minute? I need to find my phone.",
+          "exampleJa": "ちょっと待ってくれる？携帯を探さないといけないんだ。"
+        }
+      ],
+      "note": "Wait a minute. / Just a minute. の形でよく使う。形容詞「ごく小さい」は /maɪˈnuːt/ と発音が異なる"
+    },
+    {
+      "id": "genre:hour",
+      "headword": "hour",
+      "kind": "word",
+      "ipa": "/ˈaʊər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "1時間",
+          "example": "The flight from Tokyo to Osaka takes a little over an hour.",
+          "exampleJa": "東京から大阪までの飛行機は1時間ちょっとかかる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（特定の）時間、時間帯",
+          "example": "The shop is very crowded during the lunch hour on weekdays.",
+          "exampleJa": "その店は平日の昼の時間帯はとても混んでいる。"
+        }
+      ],
+      "note": "h は発音しないので an hour となる。営業時間は business hours / opening hours"
+    },
+    {
+      "id": "genre:day",
+      "headword": "day",
+      "kind": "word",
+      "ipa": "/deɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "日、1日",
+          "example": "We stayed in Kyoto for three days during the summer vacation.",
+          "exampleJa": "夏休みに京都に3日間滞在した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "昼間、日中",
+          "example": "My father works during the day and studies at night.",
+          "exampleJa": "父は昼間は働き、夜は勉強している。"
+        }
+      ],
+      "note": "one day は「（過去の）ある日・（未来の）いつか」"
+    },
+    {
+      "id": "genre:week",
+      "headword": "week",
+      "kind": "word",
+      "ipa": "/wiːk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "週、1週間",
+          "example": "I go to the gym three times a week after work.",
+          "exampleJa": "私は週に3回、仕事の後にジムに行く。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "平日（の期間）",
+          "example": "I'm too busy during the week, so let's meet on Saturday.",
+          "exampleJa": "平日は忙しすぎるから、土曜日に会おう。"
+        }
+      ],
+      "note": "this week / next week / last week には前置詞を付けない"
+    },
+    {
+      "id": "genre:month",
+      "headword": "month",
+      "kind": "word",
+      "ipa": "/mʌnθ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（暦の）月、1か月",
+          "example": "My sister is moving to a new apartment next month.",
+          "exampleJa": "姉は来月、新しいアパートに引っ越す。"
+        }
+      ],
+      "note": "複数形 months の発音 /mʌnθs/ に注意"
+    },
+    {
+      "id": "genre:year",
+      "headword": "year",
+      "kind": "word",
+      "ipa": "/jɪr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "年、1年",
+          "example": "We have lived in this town for almost five years.",
+          "exampleJa": "私たちはこの町に5年近く住んでいる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "〜歳（年齢）",
+          "example": "My little brother is eight years old and loves trains.",
+          "exampleJa": "弟は8歳で、電車が大好きだ。"
+        }
+      ],
+      "note": "this year / next year / last year には前置詞を付けない"
+    },
+    {
+      "id": "genre:morning",
+      "headword": "morning",
+      "kind": "word",
+      "ipa": "/ˈmɔːrnɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "朝、午前",
+          "example": "I usually drink a cup of coffee in the morning before work.",
+          "exampleJa": "私はふだん仕事の前の朝にコーヒーを1杯飲む。"
+        }
+      ],
+      "note": "in the morning だが、特定の日の朝は on Monday morning のように on を使う"
+    },
+    {
+      "id": "genre:afternoon",
+      "headword": "afternoon",
+      "kind": "word",
+      "ipa": "/ˌæftərˈnuːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "午後",
+          "example": "Let's go shopping this afternoon if the rain stops.",
+          "exampleJa": "雨がやんだら、今日の午後に買い物に行こう。"
+        }
+      ],
+      "note": "in the afternoon。this afternoon には前置詞を付けない"
+    },
+    {
+      "id": "genre:evening",
+      "headword": "evening",
+      "kind": "word",
+      "ipa": "/ˈiːvnɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "夕方、晩",
+          "example": "We often take a walk by the river in the evening.",
+          "exampleJa": "私たちは夕方によく川沿いを散歩する。"
+        }
+      ],
+      "note": "日没から寝るころまでを指す。あいさつは Good evening."
+    },
+    {
+      "id": "genre:night",
+      "headword": "night",
+      "kind": "word",
+      "ipa": "/naɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "夜",
+          "example": "It was so hot last night that I couldn't sleep well.",
+          "exampleJa": "昨夜はとても暑くて、よく眠れなかった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（宿泊の）〜泊",
+          "example": "We booked a hotel room for two nights near the station.",
+          "exampleJa": "駅の近くのホテルを2泊予約した。"
+        }
+      ],
+      "note": "at night（夜に）、last night（昨夜）、tonight（今夜）"
+    },
+    {
+      "id": "genre:midnight",
+      "headword": "midnight",
+      "kind": "word",
+      "ipa": "/ˈmɪdnaɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "真夜中、夜の12時",
+          "example": "The last train leaves the station just before midnight.",
+          "exampleJa": "終電は夜の12時少し前に駅を出る。"
+        }
+      ],
+      "note": "at midnight の形でよく使う。冠詞は付けない"
+    },
+    {
+      "id": "genre:noon",
+      "headword": "noon",
+      "kind": "word",
+      "ipa": "/nuːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "正午、昼の12時",
+          "example": "Check-out time at this hotel is twelve noon.",
+          "exampleJa": "このホテルのチェックアウトは昼の12時です。"
+        }
+      ],
+      "note": "at noon の形でよく使う"
+    },
+    {
+      "id": "genre:today",
+      "headword": "today",
+      "kind": "word",
+      "ipa": "/təˈdeɪ/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "今日（は）",
+          "example": "I have a lot of homework today, so I can't go out.",
+          "exampleJa": "今日は宿題がたくさんあるので出かけられない。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "今日",
+          "example": "Today is my mother's birthday, so I bought her some flowers.",
+          "exampleJa": "今日は母の誕生日なので、花を買った。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "今日では、現在では",
+          "example": "Today, many people buy train tickets on their phones.",
+          "exampleJa": "今日では、多くの人が電車の切符をスマホで買う。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:tomorrow",
+      "headword": "tomorrow",
+      "kind": "word",
+      "ipa": "/təˈmɑːroʊ/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "明日（は）",
+          "example": "I'll call you tomorrow after I finish work.",
+          "exampleJa": "明日、仕事が終わったら電話するね。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "明日",
+          "example": "Tomorrow will be sunny, so let's go to the beach.",
+          "exampleJa": "明日は晴れるから、海に行こう。"
+        }
+      ],
+      "note": "tomorrow morning（明日の朝）のように前置詞なしで使う"
+    },
+    {
+      "id": "genre:yesterday",
+      "headword": "yesterday",
+      "kind": "word",
+      "ipa": "/ˈjestərdeɪ/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "昨日（は）",
+          "example": "I saw your brother at the supermarket yesterday.",
+          "exampleJa": "昨日スーパーで君のお兄さんを見かけたよ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "昨日",
+          "example": "Yesterday was the coldest day of the winter so far.",
+          "exampleJa": "昨日はこの冬いちばんの寒さだった。"
+        }
+      ],
+      "note": "yesterday afternoon（昨日の午後）のように使う。「昨夜」は last night"
+    },
+    {
+      "id": "genre:the-day-after-tomorrow",
+      "headword": "the day after tomorrow",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "明後日（あさって）",
+          "example": "We're leaving on our trip the day after tomorrow, so I'm packing now.",
+          "exampleJa": "あさって旅行に出発するので、今荷造りをしている。"
+        }
+      ],
+      "note": "前置詞なしで副詞的に使うことが多い"
+    },
+    {
+      "id": "genre:the-day-before-yesterday",
+      "headword": "the day before yesterday",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "一昨日（おととい）",
+          "example": "I bought this jacket the day before yesterday, but it's already torn.",
+          "exampleJa": "このジャケットはおととい買ったのに、もう破れている。"
+        }
+      ],
+      "note": "前置詞なしで副詞的に使うことが多い"
+    },
+    {
+      "id": "genre:weekend",
+      "headword": "weekend",
+      "kind": "word",
+      "ipa": "/ˈwiːkend/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "週末",
+          "example": "What are you going to do this weekend?",
+          "exampleJa": "今週末は何をする予定ですか？"
+        }
+      ],
+      "note": "「週末に」は on the weekend（米）/ at the weekend（英）"
+    },
+    {
+      "id": "genre:national-holiday",
+      "headword": "national holiday",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "国民の祝日",
+          "example": "Most banks are closed on national holidays in Japan.",
+          "exampleJa": "日本ではほとんどの銀行が国民の祝日は休みだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:leap-year",
+      "headword": "leap year",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "うるう年",
+          "example": "February has twenty-nine days in a leap year.",
+          "exampleJa": "うるう年には2月が29日ある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:monday",
+      "headword": "Monday",
+      "kind": "word",
+      "ipa": "/ˈmʌndeɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "月曜日",
+          "example": "I have an important meeting on Monday morning.",
+          "exampleJa": "月曜日の朝に大事な会議がある。"
+        }
+      ],
+      "note": "曜日は大文字で始め、前置詞は on を使う。略記は Mon."
+    },
+    {
+      "id": "genre:tuesday",
+      "headword": "Tuesday",
+      "kind": "word",
+      "ipa": "/ˈtuːzdeɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "火曜日",
+          "example": "The museum is closed on Tuesdays, so let's go another day.",
+          "exampleJa": "その博物館は火曜日が休館だから、別の日に行こう。"
+        }
+      ],
+      "note": "on Tuesdays（毎週火曜日に）のように複数形で習慣を表せる。略記は Tue."
+    },
+    {
+      "id": "genre:wednesday",
+      "headword": "Wednesday",
+      "kind": "word",
+      "ipa": "/ˈwenzdeɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "水曜日",
+          "example": "I have a piano lesson every Wednesday after school.",
+          "exampleJa": "毎週水曜日の放課後にピアノのレッスンがある。"
+        }
+      ],
+      "note": "最初の d は発音しない。略記は Wed."
+    },
+    {
+      "id": "genre:thursday",
+      "headword": "Thursday",
+      "kind": "word",
+      "ipa": "/ˈθɜːrzdeɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "木曜日",
+          "example": "Can we move our dinner from Thursday to Friday?",
+          "exampleJa": "夕食の約束を木曜日から金曜日に変えられる？"
+        }
+      ],
+      "note": "略記は Thu. / Thurs."
+    },
+    {
+      "id": "genre:friday",
+      "headword": "Friday",
+      "kind": "word",
+      "ipa": "/ˈfraɪdeɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "金曜日",
+          "example": "On Friday night, we usually order pizza and watch a movie.",
+          "exampleJa": "金曜日の夜は、たいていピザを頼んで映画を見る。"
+        }
+      ],
+      "note": "略記は Fri."
+    },
+    {
+      "id": "genre:saturday",
+      "headword": "Saturday",
+      "kind": "word",
+      "ipa": "/ˈsætərdeɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "土曜日",
+          "example": "The farmers' market is open every Saturday morning near the park.",
+          "exampleJa": "公園の近くで毎週土曜日の朝にファーマーズマーケット（農産物の市場）が開かれている。"
+        }
+      ],
+      "note": "略記は Sat."
+    },
+    {
+      "id": "genre:sunday",
+      "headword": "Sunday",
+      "kind": "word",
+      "ipa": "/ˈsʌndeɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "日曜日",
+          "example": "I like to sleep late on Sundays and have a slow breakfast.",
+          "exampleJa": "日曜日は遅くまで寝て、ゆっくり朝食をとるのが好きだ。"
+        }
+      ],
+      "note": "略記は Sun."
+    },
+    {
+      "id": "genre:january",
+      "headword": "January",
+      "kind": "word",
+      "ipa": "/ˈdʒænjueri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "1月",
+          "example": "The new school term starts in January after the winter break.",
+          "exampleJa": "新学期は冬休みのあと1月に始まる。"
+        }
+      ],
+      "note": "月の名前は大文字で始め、月には in、日付には on を使う。略記は Jan."
+    },
+    {
+      "id": "genre:february",
+      "headword": "February",
+      "kind": "word",
+      "ipa": "/ˈfebrueri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "2月",
+          "example": "It usually snows a lot here in February.",
+          "exampleJa": "ここでは2月にたいてい雪がたくさん降る。"
+        }
+      ],
+      "note": "/ˈfebjueri/ とも発音する。略記は Feb."
+    },
+    {
+      "id": "genre:march",
+      "headword": "March",
+      "kind": "word",
+      "ipa": "/mɑːrtʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "3月",
+          "example": "My cousin will graduate from high school in March.",
+          "exampleJa": "いとこは3月に高校を卒業する。"
+        }
+      ],
+      "note": "小文字の march は「行進（する）」。略記は Mar."
+    },
+    {
+      "id": "genre:april",
+      "headword": "April",
+      "kind": "word",
+      "ipa": "/ˈeɪprəl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "4月",
+          "example": "Cherry blossoms are usually at their best in early April.",
+          "exampleJa": "桜はたいてい4月の初めに見ごろを迎える。"
+        }
+      ],
+      "note": "略記は Apr."
+    },
+    {
+      "id": "genre:may",
+      "headword": "May",
+      "kind": "word",
+      "ipa": "/meɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "5月",
+          "example": "We're planning a family trip to the mountains in May.",
+          "exampleJa": "5月に家族で山へ旅行する計画を立てている。"
+        }
+      ],
+      "note": "月の名前なので大文字で始める。小文字の may は助動詞（〜かもしれない）"
+    },
+    {
+      "id": "genre:june",
+      "headword": "June",
+      "kind": "word",
+      "ipa": "/dʒuːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "6月",
+          "example": "It rains almost every day in June in many parts of Japan.",
+          "exampleJa": "日本の多くの地域では、6月はほとんど毎日雨が降る。"
+        }
+      ],
+      "note": "略記は Jun."
+    },
+    {
+      "id": "genre:july",
+      "headword": "July",
+      "kind": "word",
+      "ipa": "/dʒuˈlaɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "7月",
+          "example": "My birthday is on July 7, so it's easy to remember.",
+          "exampleJa": "私の誕生日は7月7日なので覚えやすい。"
+        }
+      ],
+      "note": "第2音節に強勢がある。略記は Jul."
+    },
+    {
+      "id": "genre:august",
+      "headword": "August",
+      "kind": "word",
+      "ipa": "/ˈɔːɡəst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "8月",
+          "example": "Many people go back to their hometowns in August.",
+          "exampleJa": "8月には多くの人が故郷に帰る。"
+        }
+      ],
+      "note": "小文字の august（威厳のある）は /ɔːˈɡʌst/。略記は Aug."
+    },
+    {
+      "id": "genre:september",
+      "headword": "September",
+      "kind": "word",
+      "ipa": "/sepˈtembər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "9月",
+          "example": "The weather finally starts to get cooler in late September.",
+          "exampleJa": "9月の終わりごろになると、ようやく涼しくなり始める。"
+        }
+      ],
+      "note": "略記は Sep. / Sept."
+    },
+    {
+      "id": "genre:october",
+      "headword": "October",
+      "kind": "word",
+      "ipa": "/ɑːkˈtoʊbər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "10月",
+          "example": "Our school sports day is held on the second Sunday of October.",
+          "exampleJa": "学校の運動会は10月の第2日曜日に行われる。"
+        }
+      ],
+      "note": "略記は Oct."
+    },
+    {
+      "id": "genre:november",
+      "headword": "November",
+      "kind": "word",
+      "ipa": "/noʊˈvembər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "11月",
+          "example": "The leaves in this park turn red and yellow in November.",
+          "exampleJa": "この公園の木の葉は11月に赤や黄色に色づく。"
+        }
+      ],
+      "note": "略記は Nov."
+    },
+    {
+      "id": "genre:december",
+      "headword": "December",
+      "kind": "word",
+      "ipa": "/dɪˈsembər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "12月",
+          "example": "The streets are full of lights and music in December.",
+          "exampleJa": "12月は通りが明かりと音楽であふれる。"
+        }
+      ],
+      "note": "略記は Dec."
+    },
+    {
+      "id": "genre:always",
+      "headword": "always",
+      "kind": "word",
+      "ipa": "/ˈɔːlweɪz/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "いつも、常に",
+          "example": "My grandmother always gets up at five in the morning.",
+          "exampleJa": "祖母はいつも朝5時に起きる。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "ずっと、昔から",
+          "example": "I've always wanted to visit Italy and eat real pizza.",
+          "exampleJa": "ずっとイタリアに行って本場のピザを食べたいと思っていた。"
+        }
+      ],
+      "note": "not always は「いつも〜とは限らない」（部分否定）。一般動詞の前、be動詞の後に置く"
+    },
+    {
+      "id": "genre:often",
+      "headword": "often",
+      "kind": "word",
+      "ipa": "/ˈɔːfn/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "よく、しばしば",
+          "example": "I often meet my friends at this café on weekends.",
+          "exampleJa": "週末はよくこのカフェで友達と会う。"
+        }
+      ],
+      "note": "/ˈɔːftən/ とも発音する。How often ...? は「どのくらいの頻度で〜？」"
+    },
+    {
+      "id": "genre:never",
+      "headword": "never",
+      "kind": "word",
+      "ipa": "/ˈnevər/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "一度も〜ない",
+          "example": "I have never been to a foreign country.",
+          "exampleJa": "私は一度も外国に行ったことがない。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "決して〜ない、まったく〜しない",
+          "example": "My father never eats breakfast on weekdays because he is too busy.",
+          "exampleJa": "父は忙しすぎて、平日は朝食をまったく食べない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:twice",
+      "headword": "twice",
+      "kind": "word",
+      "ipa": "/twaɪs/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "2回、2度",
+          "example": "I brush my teeth twice a day, in the morning and at night.",
+          "exampleJa": "私は1日2回、朝と夜に歯を磨く。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "2倍",
+          "example": "This hotel room is twice as big as the one we had last year.",
+          "exampleJa": "このホテルの部屋は去年泊まった部屋の2倍の広さだ。"
+        }
+      ],
+      "note": "3回以上は three times のように times を使う。twice as 〜 as A で「Aの2倍〜」"
+    },
+    {
+      "id": "genre:late",
+      "headword": "late",
+      "kind": "word",
+      "ipa": "/leɪt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "遅れた、遅刻した",
+          "example": "Sorry I'm late. The train stopped for ten minutes.",
+          "exampleJa": "遅れてごめん。電車が10分止まったんだ。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "遅く、遅くまで",
+          "example": "My father came home late last night because of work.",
+          "exampleJa": "父は昨夜、仕事で遅く帰ってきた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（時期の）終わりごろの、後半の",
+          "example": "We visited Hokkaido in late August when it was still warm.",
+          "exampleJa": "まだ暖かい8月の終わりごろに北海道を訪れた。"
+        }
+      ],
+      "note": "be late for（〜に遅れる）は別項目。「最近」は lately"
+    },
+    {
+      "id": "genre:someday",
+      "headword": "someday",
+      "kind": "word",
+      "ipa": "/ˈsʌmdeɪ/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "（未来の）いつか",
+          "example": "I want to travel around the world someday.",
+          "exampleJa": "いつか世界中を旅したい。"
+        }
+      ],
+      "note": "未来についてだけ使う。some day と2語で書くこともある"
+    },
+    {
+      "id": "genre:a-quarter-past",
+      "headword": "a quarter past",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "（〜時）15分過ぎ",
+          "example": "The movie starts at a quarter past seven, so let's eat first.",
+          "exampleJa": "映画は7時15分に始まるから、先に食事をしよう。"
+        }
+      ],
+      "note": "a quarter past + 時刻の形で使う。「〜時15分前」は a quarter to"
+    },
+    {
+      "id": "genre:half-past",
+      "headword": "half past",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "（〜時）30分過ぎ、〜時半",
+          "example": "I usually leave home for school at half past eight.",
+          "exampleJa": "私はふだん8時半に学校へ行くために家を出る。"
+        }
+      ],
+      "note": "half past + 時刻の形で使う。eight thirty のように数字で言うことも多い"
+    },
+    {
+      "id": "genre:a-m",
+      "headword": "a.m.",
+      "kind": "word",
+      "ipa": "/ˌeɪ ˈem/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "午前",
+          "example": "The bakery opens at 7 a.m., so we can get fresh bread.",
+          "exampleJa": "そのパン屋は午前7時に開くので、焼きたてのパンが買える。"
+        }
+      ],
+      "note": "数字の後に置く。o'clock とは一緒に使わない。AM とも書く"
+    },
+    {
+      "id": "genre:p-m",
+      "headword": "p.m.",
+      "kind": "word",
+      "ipa": "/ˌpiː ˈem/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "午後",
+          "example": "Our flight leaves at 3 p.m., so we should leave the hotel by noon.",
+          "exampleJa": "飛行機は午後3時発だから、昼までにホテルを出たほうがいい。"
+        }
+      ],
+      "note": "数字の後に置く。o'clock とは一緒に使わない。PM とも書く"
+    }
+  ]
+}

@@ -1,0 +1,883 @@
+{
+  "levelId": "genre",
+  "ring": 32,
+  "title": "数・単位・量",
+  "words": [
+    {
+      "id": "genre:zero",
+      "headword": "zero",
+      "kind": "word",
+      "ipa": "/ˈzɪroʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ゼロ、0",
+          "example": "Press zero on the room phone to call the front desk.",
+          "exampleJa": "部屋の電話で0を押すとフロントにつながります。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（気温の）零度",
+          "example": "It was ten degrees below zero this morning in the mountains.",
+          "exampleJa": "今朝、山の中では氷点下10度だった。"
+        }
+      ],
+      "note": "電話番号などで 0 を oh /oʊ/ と読むことも多い"
+    },
+    {
+      "id": "genre:hundred",
+      "headword": "hundred",
+      "kind": "word",
+      "ipa": "/ˈhʌndrəd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "100、百",
+          "example": "The ticket costs two hundred dollars, including the hotel.",
+          "exampleJa": "そのチケットはホテル代込みで200ドルだ。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "100の、たくさんの",
+          "example": "I've told you a hundred times to lock the door.",
+          "exampleJa": "ドアに鍵をかけるよう何度も言ったでしょう。"
+        }
+      ],
+      "note": "two hundred のように数詞の後では -s を付けない。hundreds of で「何百もの」"
+    },
+    {
+      "id": "genre:thousand",
+      "headword": "thousand",
+      "kind": "word",
+      "ipa": "/ˈθaʊznd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "1000、千",
+          "example": "About three thousand people came to the summer festival.",
+          "exampleJa": "約3000人が夏祭りに来た。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "1000の、無数の",
+          "example": "I have a thousand things to do before the trip.",
+          "exampleJa": "旅行の前にやることが山ほどある。"
+        }
+      ],
+      "note": "three thousand のように数詞の後では -s を付けない。thousands of で「何千もの」"
+    },
+    {
+      "id": "genre:million",
+      "headword": "million",
+      "kind": "word",
+      "ipa": "/ˈmɪljən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "100万",
+          "example": "The city has a population of about two million people.",
+          "exampleJa": "その市の人口は約200万人だ。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "100万の、無数の",
+          "example": "The museum has a million interesting things to see.",
+          "exampleJa": "その博物館には見どころが数えきれないほどある。"
+        }
+      ],
+      "note": "millions of で「何百万もの」。Thanks a million. は口語の強い感謝"
+    },
+    {
+      "id": "genre:billion",
+      "headword": "billion",
+      "kind": "word",
+      "ipa": "/ˈbɪljən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "10億",
+          "example": "Over a billion people around the world use this app.",
+          "exampleJa": "世界中で10億人以上がこのアプリを使っている。"
+        }
+      ],
+      "note": "日本語の「億」とずれるので注意（1 billion = 10億）"
+    },
+    {
+      "id": "genre:trillion",
+      "headword": "trillion",
+      "kind": "word",
+      "ipa": "/ˈtrɪljən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "1兆",
+          "example": "The country's national debt is more than a trillion dollars.",
+          "exampleJa": "その国の借金は1兆ドルを超えている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:third",
+      "headword": "third",
+      "kind": "word",
+      "ipa": "/θɜːrd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "3分の1",
+          "example": "About a third of the students walk to school.",
+          "exampleJa": "生徒の約3分の1は歩いて通学している。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "3番目の、第3の",
+          "example": "Our room is on the third floor, next to the elevator.",
+          "exampleJa": "私たちの部屋はエレベーターの隣、3階にある。"
+        }
+      ],
+      "note": "two thirds（3分の2）のように分子が2以上だと複数形"
+    },
+    {
+      "id": "genre:double",
+      "headword": "double",
+      "kind": "word",
+      "ipa": "/ˈdʌbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "2倍の、二重の、2人用の",
+          "example": "I'd like to book a double room for two nights.",
+          "exampleJa": "ダブルルームを2泊予約したいのですが。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "倍になる、〜を倍にする",
+          "example": "The price of vegetables almost doubled after the storm.",
+          "exampleJa": "嵐のあと、野菜の値段はほぼ倍になった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "2倍の量",
+          "example": "He paid double for a seat near the stage.",
+          "exampleJa": "彼はステージ近くの席に倍の料金を払った。"
+        }
+      ],
+      "note": "電話番号などで 33 を double three と読むことがある"
+    },
+    {
+      "id": "genre:triple",
+      "headword": "triple",
+      "kind": "word",
+      "ipa": "/ˈtrɪpl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "3倍の、三重の、3人用の",
+          "example": "We booked a triple room for the three of us.",
+          "exampleJa": "私たち3人のためにトリプルルームを予約した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "3倍になる、〜を3倍にする",
+          "example": "The number of visitors tripled after the new station opened.",
+          "exampleJa": "新しい駅ができてから、訪問者の数は3倍になった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:pair",
+      "headword": "pair",
+      "kind": "word",
+      "ipa": "/per/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "1組、1対",
+          "example": "I bought a new pair of running shoes at the mall.",
+          "exampleJa": "ショッピングモールで新しいランニングシューズを1足買った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "2人組",
+          "example": "The teacher asked us to work in pairs.",
+          "exampleJa": "先生は私たちにペアで作業するよう言った。"
+        }
+      ],
+      "note": "a pair of glasses / scissors / jeans のように、2つの部分からなる物にも使う"
+    },
+    {
+      "id": "genre:plus",
+      "headword": "plus",
+      "kind": "word",
+      "ipa": "/plʌs/",
+      "senses": [
+        {
+          "pos": "前置詞",
+          "meaning": "〜を足して、〜に加えて",
+          "example": "The room is eighty dollars a night, plus tax.",
+          "exampleJa": "その部屋は1泊80ドルで、それに税金が加わる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "利点、プラス",
+          "example": "The hotel is close to the beach, which is a big plus.",
+          "exampleJa": "そのホテルはビーチに近く、それが大きな利点だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:minus",
+      "headword": "minus",
+      "kind": "word",
+      "ipa": "/ˈmaɪnəs/",
+      "senses": [
+        {
+          "pos": "前置詞",
+          "meaning": "〜を引いて",
+          "example": "Ten minus four is six, so we have six left.",
+          "exampleJa": "10引く4は6なので、6個残っている。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "マイナスの、零下の",
+          "example": "The temperature dropped to minus five degrees last night.",
+          "exampleJa": "昨夜、気温はマイナス5度まで下がった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:times",
+      "headword": "times",
+      "kind": "word",
+      "ipa": "/taɪmz/",
+      "senses": [
+        {
+          "pos": "前置詞",
+          "meaning": "〜掛ける",
+          "example": "My son already knows that three times four is twelve.",
+          "exampleJa": "息子は3掛ける4が12だともう知っている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "〜倍",
+          "example": "This room is three times bigger than my old one.",
+          "exampleJa": "この部屋は前の部屋の3倍の広さだ。"
+        }
+      ],
+      "note": "「〜回」の意味の time の複数形と同じ形"
+    },
+    {
+      "id": "genre:divided-by",
+      "headword": "divided by",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "前置詞句",
+          "meaning": "〜で割る",
+          "example": "Eighty dollars divided by four people is twenty dollars each.",
+          "exampleJa": "80ドルを4人で割ると、1人20ドルだ。"
+        }
+      ],
+      "note": "divide（〜を割る）の過去分詞を使った計算の言い方"
+    },
+    {
+      "id": "genre:equals",
+      "headword": "equals",
+      "kind": "word",
+      "ipa": "/ˈiːkwəlz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（計算の結果が）〜になる、＝",
+          "example": "Quick, can you tell me what seven times eight equals?",
+          "exampleJa": "すぐに答えて、7掛ける8はいくつ？"
+        }
+      ],
+      "note": "計算式で「＝」を読むときの言い方。is でも言える"
+    },
+    {
+      "id": "genre:sum",
+      "headword": "sum",
+      "kind": "word",
+      "ipa": "/sʌm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "合計、和",
+          "example": "The sum of all the bills came to about fifty dollars.",
+          "exampleJa": "請求書の合計は約50ドルになった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "金額",
+          "example": "He spent a large sum of money on his new car.",
+          "exampleJa": "彼は新しい車に大金を使った。"
+        }
+      ],
+      "note": "sum up で「要約する」"
+    },
+    {
+      "id": "genre:decimal",
+      "headword": "decimal",
+      "kind": "word",
+      "ipa": "/ˈdesɪml/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "小数の、十進法の",
+          "example": "Round the answer to one decimal place, please.",
+          "exampleJa": "答えは小数第1位まで四捨五入してください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "小数",
+          "example": "Write the fraction as a decimal, like 0.5.",
+          "exampleJa": "その分数を0.5のように小数で書きなさい。"
+        }
+      ],
+      "note": "decimal point は「小数点」。0.5 は zero point five と読む"
+    },
+    {
+      "id": "genre:odd-number",
+      "headword": "odd number",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "奇数",
+          "example": "Three, five, and seven are all odd numbers.",
+          "exampleJa": "3、5、7はどれも奇数だ。"
+        }
+      ],
+      "note": "odd 単独の「奇数の」は hs2 に収録"
+    },
+    {
+      "id": "genre:even-number",
+      "headword": "even number",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "偶数",
+          "example": "Rooms with even numbers are on the left side of the hall.",
+          "exampleJa": "偶数番号の部屋は廊下の左側にある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:digit",
+      "headword": "digit",
+      "kind": "word",
+      "ipa": "/ˈdɪdʒɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（0〜9の）数字、桁",
+          "example": "Please enter the four-digit code on the screen.",
+          "exampleJa": "画面に4桁のコードを入力してください。"
+        }
+      ],
+      "note": "four-digit（4桁の）のように形容詞的に使うことが多い"
+    },
+    {
+      "id": "genre:number",
+      "headword": "number",
+      "kind": "word",
+      "ipa": "/ˈnʌmbər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "数、数字",
+          "example": "Please write the number in the box below.",
+          "exampleJa": "下の枠にその数字を書いてください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（電話などの）番号",
+          "example": "Can I have your phone number, just in case?",
+          "exampleJa": "念のため電話番号を教えてもらえますか。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（人・物の）数",
+          "example": "The number of tourists has increased this year.",
+          "exampleJa": "今年は観光客の数が増えた。"
+        }
+      ],
+      "note": "the number of 〜 は「〜の数」（単数扱い）、a number of 〜 は「いくつかの〜」（複数扱い）"
+    },
+    {
+      "id": "genre:meter",
+      "headword": "meter",
+      "kind": "word",
+      "ipa": "/ˈmiːtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "メートル",
+          "example": "The pool at our hotel is twenty-five meters long.",
+          "exampleJa": "私たちのホテルのプールは長さ25メートルだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（ガス・タクシーなどの）メーター",
+          "example": "The taxi driver forgot to turn on the meter.",
+          "exampleJa": "タクシーの運転手はメーターを入れ忘れた。"
+        }
+      ],
+      "note": "イギリス英語では「メートル」は metre とつづる"
+    },
+    {
+      "id": "genre:centimeter",
+      "headword": "centimeter",
+      "kind": "word",
+      "ipa": "/ˈsentəmiːtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "センチメートル",
+          "example": "My little sister grew five centimeters this year.",
+          "exampleJa": "妹は今年5センチ背が伸びた。"
+        }
+      ],
+      "note": "略は cm。イギリス英語では centimetre"
+    },
+    {
+      "id": "genre:millimeter",
+      "headword": "millimeter",
+      "kind": "word",
+      "ipa": "/ˈmɪləmiːtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ミリメートル",
+          "example": "We had only a few millimeters of rain last month.",
+          "exampleJa": "先月は数ミリしか雨が降らなかった。"
+        }
+      ],
+      "note": "略は mm。イギリス英語では millimetre"
+    },
+    {
+      "id": "genre:kilometer",
+      "headword": "kilometer",
+      "kind": "word",
+      "ipa": "/kɪˈlɑːmɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "キロメートル",
+          "example": "The hotel is about two kilometers from the airport.",
+          "exampleJa": "ホテルは空港から約2キロのところにある。"
+        }
+      ],
+      "note": "/ˈkɪləmiːtər/ とも発音する。略は km"
+    },
+    {
+      "id": "genre:inch",
+      "headword": "inch",
+      "kind": "word",
+      "ipa": "/ɪntʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "インチ（約2.54センチ）",
+          "example": "I want a laptop with a fifteen-inch screen.",
+          "exampleJa": "15インチの画面のノートパソコンが欲しい。"
+        }
+      ],
+      "note": "inch by inch で「少しずつ」"
+    },
+    {
+      "id": "genre:mile",
+      "headword": "mile",
+      "kind": "word",
+      "ipa": "/maɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "マイル（約1.6キロ）",
+          "example": "The nearest gas station is about ten miles away.",
+          "exampleJa": "一番近いガソリンスタンドは約10マイル先だ。"
+        }
+      ],
+      "note": "miles per hour（時速〜マイル）は mph と略す"
+    },
+    {
+      "id": "genre:gram",
+      "headword": "gram",
+      "kind": "word",
+      "ipa": "/ɡræm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "グラム",
+          "example": "Add two hundred grams of flour to the bowl.",
+          "exampleJa": "ボウルに小麦粉を200グラム加えてください。"
+        }
+      ],
+      "note": "略は g"
+    },
+    {
+      "id": "genre:kilogram",
+      "headword": "kilogram",
+      "kind": "word",
+      "ipa": "/ˈkɪləɡræm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "キログラム",
+          "example": "Your suitcase must weigh less than twenty kilograms.",
+          "exampleJa": "スーツケースは20キロ未満でなければならない。"
+        }
+      ],
+      "note": "略は kg。口語では kilo とも言う"
+    },
+    {
+      "id": "genre:ton",
+      "headword": "ton",
+      "kind": "word",
+      "ipa": "/tʌn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "トン（重さの単位）",
+          "example": "This truck can carry up to five tons.",
+          "exampleJa": "このトラックは5トンまで運べる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（a ton of / tons of で）大量（の〜）",
+          "example": "I have tons of homework to do this weekend.",
+          "exampleJa": "今週末はやらなければならない宿題が山ほどある。"
+        }
+      ],
+      "note": "米国の ton は約907kg、メートル法の tonne は1000kg"
+    },
+    {
+      "id": "genre:pound",
+      "headword": "pound",
+      "kind": "word",
+      "ipa": "/paʊnd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ポンド（重さ、約454グラム）",
+          "example": "I bought two pounds of potatoes at the market.",
+          "exampleJa": "市場でジャガイモを2ポンド買った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ポンド（英国の通貨単位）",
+          "example": "A cup of coffee costs about three pounds in London.",
+          "exampleJa": "ロンドンではコーヒー1杯が約3ポンドする。"
+        }
+      ],
+      "note": "重さの略は lb、通貨の記号は £"
+    },
+    {
+      "id": "genre:ounce",
+      "headword": "ounce",
+      "kind": "word",
+      "ipa": "/aʊns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "オンス（約28グラム）",
+          "example": "The recipe calls for eight ounces of cheese.",
+          "exampleJa": "そのレシピではチーズを8オンス使う。"
+        }
+      ],
+      "note": "略は oz。液量の fluid ounce もある"
+    },
+    {
+      "id": "genre:liter",
+      "headword": "liter",
+      "kind": "word",
+      "ipa": "/ˈliːtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "リットル",
+          "example": "Try to drink about two liters of water a day.",
+          "exampleJa": "1日に約2リットルの水を飲むようにしてください。"
+        }
+      ],
+      "note": "略は L。イギリス英語では litre"
+    },
+    {
+      "id": "genre:milliliter",
+      "headword": "milliliter",
+      "kind": "word",
+      "ipa": "/ˈmɪləliːtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ミリリットル",
+          "example": "You can't bring bottles over one hundred milliliters on the plane.",
+          "exampleJa": "100ミリリットルを超えるボトルは機内に持ち込めない。"
+        }
+      ],
+      "note": "略は mL / ml。イギリス英語では millilitre"
+    },
+    {
+      "id": "genre:gallon",
+      "headword": "gallon",
+      "kind": "word",
+      "ipa": "/ˈɡælən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ガロン（米国で約3.8リットル）",
+          "example": "Gas prices went up by fifty cents a gallon.",
+          "exampleJa": "ガソリン価格は1ガロンあたり50セント上がった。"
+        }
+      ],
+      "note": "英国のガロンは約4.5リットル"
+    },
+    {
+      "id": "genre:celsius",
+      "headword": "celsius",
+      "kind": "word",
+      "ipa": "/ˈselsiəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "摂氏の",
+          "example": "It's about thirty degrees Celsius outside today, so drink plenty of water.",
+          "exampleJa": "今日の外の気温は摂氏約30度なので、水をたくさん飲んでね。"
+        }
+      ],
+      "note": "通常は大文字で Celsius と書く。略は ℃"
+    },
+    {
+      "id": "genre:fahrenheit",
+      "headword": "fahrenheit",
+      "kind": "word",
+      "ipa": "/ˈfærənhaɪt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "華氏の",
+          "example": "The weather report said it would be 90 degrees Fahrenheit tomorrow.",
+          "exampleJa": "天気予報では、明日は華氏90度になるそうだ。"
+        }
+      ],
+      "note": "通常は大文字で Fahrenheit と書く。米国の天気予報で使う。略は ℉"
+    },
+    {
+      "id": "genre:calorie",
+      "headword": "calorie",
+      "kind": "word",
+      "ipa": "/ˈkæləri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カロリー",
+          "example": "This salad has fewer calories than the burger.",
+          "exampleJa": "このサラダはハンバーガーよりカロリーが低い。"
+        }
+      ],
+      "note": "low-calorie（低カロリーの）"
+    },
+    {
+      "id": "genre:width",
+      "headword": "width",
+      "kind": "word",
+      "ipa": "/wɪdθ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "幅、横幅",
+          "example": "Measure the width of the window before you buy curtains.",
+          "exampleJa": "カーテンを買う前に窓の幅を測ってね。"
+        }
+      ],
+      "note": "形容詞 wide の名詞形。length（長さ）、height（高さ）と合わせて覚える"
+    },
+    {
+      "id": "genre:speed",
+      "headword": "speed",
+      "kind": "word",
+      "ipa": "/spiːd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "速度、速さ",
+          "example": "The train runs at a speed of 300 kilometers per hour.",
+          "exampleJa": "その列車は時速300キロで走る。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "スピード違反をする、急いで進む",
+          "example": "He got a ticket for speeding on the highway.",
+          "exampleJa": "彼は高速道路でスピード違反の切符を切られた。"
+        }
+      ],
+      "note": "speed limit は「制限速度」。過去形は sped または speeded"
+    },
+    {
+      "id": "genre:a-slice-of",
+      "headword": "a slice of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "一切れの〜、1枚の〜",
+          "example": "Can I have a slice of pizza and a soda?",
+          "exampleJa": "ピザを一切れとソーダをもらえますか。"
+        }
+      ],
+      "note": "slice 単独（一切れ）は hs3 に収録。two slices of bread のように数える"
+    },
+    {
+      "id": "genre:a-cup-of",
+      "headword": "a cup of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "カップ1杯の〜",
+          "example": "Would you like a cup of tea before the meeting?",
+          "exampleJa": "会議の前に紅茶を1杯いかがですか。"
+        }
+      ],
+      "note": "温かい飲み物に使うことが多い"
+    },
+    {
+      "id": "genre:a-glass-of",
+      "headword": "a glass of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "コップ（グラス）1杯の〜",
+          "example": "I always drink a glass of water when I wake up.",
+          "exampleJa": "私は起きるといつもコップ1杯の水を飲む。"
+        }
+      ],
+      "note": "冷たい飲み物やワインなどに使う"
+    },
+    {
+      "id": "genre:a-bottle-of",
+      "headword": "a bottle of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "1本の〜、1瓶の〜",
+          "example": "We ordered a bottle of red wine to share.",
+          "exampleJa": "みんなで分けるために赤ワインを1本注文した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:a-can-of",
+      "headword": "a can of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "1缶の〜",
+          "example": "He grabbed a can of soda from the fridge.",
+          "exampleJa": "彼は冷蔵庫から炭酸飲料を1缶取った。"
+        }
+      ],
+      "note": "イギリス英語では a tin of も使う"
+    },
+    {
+      "id": "genre:a-loaf-of",
+      "headword": "a loaf of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "（パン）1斤の〜、ひと塊の〜",
+          "example": "Could you pick up a loaf of bread on your way home?",
+          "exampleJa": "帰りにパンを1斤買ってきてくれる？"
+        }
+      ],
+      "note": "複数は two loaves of bread"
+    },
+    {
+      "id": "genre:a-pinch-of",
+      "headword": "a pinch of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "ひとつまみの〜",
+          "example": "Add a pinch of salt to the boiling water.",
+          "exampleJa": "沸騰したお湯に塩をひとつまみ入れてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:a-bunch-of",
+      "headword": "a bunch of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "1房の〜、1束の〜",
+          "example": "She brought a bunch of flowers to the hospital.",
+          "exampleJa": "彼女は病院に花束を持ってきた。"
+        },
+        {
+          "pos": "形容詞句",
+          "meaning": "たくさんの〜",
+          "example": "I have a bunch of emails to answer this morning.",
+          "exampleJa": "今朝は返信しなければならないメールがたくさんある。"
+        }
+      ],
+      "note": "a bunch of bananas / grapes のように使う。「たくさんの」は口語"
+    },
+    {
+      "id": "genre:a-pack-of",
+      "headword": "a pack of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "1箱の〜、1パックの〜",
+          "example": "I bought a pack of gum at the convenience store.",
+          "exampleJa": "コンビニでガムを1パック買った。"
+        }
+      ],
+      "note": "a six-pack of beer（ビール6本パック）のようにも言う"
+    },
+    {
+      "id": "genre:a-sheet-of",
+      "headword": "a sheet of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "（紙など）1枚の〜",
+          "example": "Please take a sheet of paper and write your name.",
+          "exampleJa": "紙を1枚取って名前を書いてください。"
+        }
+      ],
+      "note": "sheet 単独（1枚）は hs3 に収録。two sheets of paper のように数える"
+    }
+  ]
+}

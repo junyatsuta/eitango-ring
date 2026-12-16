@@ -1,0 +1,583 @@
+{
+  "levelId": "genre",
+  "ring": 10,
+  "title": "体の部位",
+  "words": [
+    {
+      "id": "genre:forehead",
+      "headword": "forehead",
+      "kind": "word",
+      "ipa": "/ˈfɔːrhed/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "額（ひたい）",
+          "example": "The nurse touched my forehead and said I had a slight fever.",
+          "exampleJa": "看護師は私の額に触れて、少し熱があると言った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:eyebrow",
+      "headword": "eyebrow",
+      "kind": "word",
+      "ipa": "/ˈaɪbraʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "まゆ毛",
+          "example": "He raised his eyebrows when he saw the price of the hotel room.",
+          "exampleJa": "彼はホテルの部屋の値段を見て、まゆを上げた。"
+        }
+      ],
+      "note": "raise one's eyebrows で「（驚き・疑いで）まゆを上げる」"
+    },
+    {
+      "id": "genre:eyelash",
+      "headword": "eyelash",
+      "kind": "word",
+      "ipa": "/ˈaɪlæʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "まつ毛",
+          "example": "I think there's an eyelash in my eye, and it really hurts.",
+          "exampleJa": "目にまつ毛が入ったみたいで、すごく痛い。"
+        }
+      ],
+      "note": "体の部位として言うときはふつう複数形 eyelashes"
+    },
+    {
+      "id": "genre:eyelid",
+      "headword": "eyelid",
+      "kind": "word",
+      "ipa": "/ˈaɪlɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "まぶた",
+          "example": "My left eyelid is a little swollen this morning.",
+          "exampleJa": "今朝は左のまぶたが少し腫れている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cheek",
+      "headword": "cheek",
+      "kind": "word",
+      "ipa": "/tʃiːk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ほお",
+          "example": "She kissed her grandson on the cheek before he left.",
+          "exampleJa": "彼女は孫が出かける前に、ほおにキスをした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:chin",
+      "headword": "chin",
+      "kind": "word",
+      "ipa": "/tʃɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "あご（の先）",
+          "example": "He rested his chin on his hand and stared out the window.",
+          "exampleJa": "彼はほおづえをついて窓の外をじっと見ていた。"
+        }
+      ],
+      "note": "あご全体は jaw"
+    },
+    {
+      "id": "genre:lip",
+      "headword": "lip",
+      "kind": "word",
+      "ipa": "/lɪp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "唇",
+          "example": "My lips get dry and cracked in winter, so I always carry lip balm.",
+          "exampleJa": "冬は唇が乾いて荒れるので、いつもリップクリームを持ち歩いている。"
+        }
+      ],
+      "note": "上唇は upper lip、下唇は lower lip"
+    },
+    {
+      "id": "genre:gum",
+      "headword": "gum",
+      "kind": "word",
+      "ipa": "/ɡʌm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "歯ぐき",
+          "example": "My gums bleed a little when I brush my teeth too hard.",
+          "exampleJa": "歯を強く磨きすぎると、歯ぐきから少し血が出る。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "チューインガム",
+          "example": "Could I have a piece of gum? My ears hurt on the plane.",
+          "exampleJa": "ガムを1つもらえますか。飛行機で耳が痛くて。"
+        }
+      ],
+      "note": "歯ぐきの意味ではふつう複数形 gums"
+    },
+    {
+      "id": "genre:nostril",
+      "headword": "nostril",
+      "kind": "word",
+      "ipa": "/ˈnɑːstrəl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "鼻の穴",
+          "example": "The cold air made my nostrils sting as I walked to the station.",
+          "exampleJa": "駅まで歩いていると、冷たい空気で鼻の穴がひりひりした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:earlobe",
+      "headword": "earlobe",
+      "kind": "word",
+      "ipa": "/ˈɪrloʊb/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "耳たぶ",
+          "example": "She had her earlobes pierced on her eighteenth birthday.",
+          "exampleJa": "彼女は18歳の誕生日に耳たぶにピアスの穴を開けた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:scalp",
+      "headword": "scalp",
+      "kind": "word",
+      "ipa": "/skælp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "頭皮",
+          "example": "This shampoo is gentle on a dry, itchy scalp.",
+          "exampleJa": "このシャンプーは乾燥してかゆい頭皮にやさしい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:neck",
+      "headword": "neck",
+      "kind": "word",
+      "ipa": "/nek/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "首",
+          "example": "I slept in a strange position and now my neck is stiff.",
+          "exampleJa": "変な姿勢で寝たので、首が凝って回らない。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（服の）襟ぐり、首回り",
+          "example": "This sweater has a high neck, so it keeps me warm.",
+          "exampleJa": "このセーターはハイネックなので暖かい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:belly",
+      "headword": "belly",
+      "kind": "word",
+      "ipa": "/ˈbeli/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "おなか、腹",
+          "example": "The baby laughed when his father tickled his belly.",
+          "exampleJa": "父親がおなかをくすぐると、赤ちゃんは笑った。"
+        }
+      ],
+      "note": "stomach より口語的。belly button は「へそ」"
+    },
+    {
+      "id": "genre:navel",
+      "headword": "navel",
+      "kind": "word",
+      "ipa": "/ˈneɪvl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "へそ",
+          "example": "The doctor pressed gently on the area just below my navel.",
+          "exampleJa": "医者は私のへその少し下のあたりをそっと押した。"
+        }
+      ],
+      "note": "日常会話では belly button が普通"
+    },
+    {
+      "id": "genre:hip",
+      "headword": "hip",
+      "kind": "word",
+      "ipa": "/hɪp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "腰（左右に張り出した部分）",
+          "example": "She fell on the ice and hurt her hip.",
+          "exampleJa": "彼女は氷の上で転んで、腰を痛めた。"
+        }
+      ],
+      "note": "日本語の「腰」に当たる背中側の部分は lower back。複数形 hips で「腰回り」"
+    },
+    {
+      "id": "genre:back",
+      "headword": "back",
+      "kind": "word",
+      "ipa": "/bæk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "背中",
+          "example": "Could you put some sunscreen on my back? I can't reach it.",
+          "exampleJa": "背中に日焼け止めを塗ってくれる？手が届かないんだ。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "戻って、元の場所へ",
+          "example": "I'll be back in ten minutes, so please wait here.",
+          "exampleJa": "10分で戻るから、ここで待っていてね。"
+        }
+      ],
+      "note": "副詞の back は come back / go back / give back などの形でよく使う"
+    },
+    {
+      "id": "genre:lower-back",
+      "headword": "lower back",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "腰（背中の下の部分）",
+          "example": "Lifting heavy boxes all day gave me pain in my lower back.",
+          "exampleJa": "一日中重い箱を持ち上げていたら、腰が痛くなった。"
+        }
+      ],
+      "note": "「腰痛」は lower back pain。hip とは部位が違う"
+    },
+    {
+      "id": "genre:wrist",
+      "headword": "wrist",
+      "kind": "word",
+      "ipa": "/rɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "手首",
+          "example": "I sprained my wrist while playing volleyball yesterday.",
+          "exampleJa": "昨日バレーボールをしていて手首をねんざした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:index-finger",
+      "headword": "index finger",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "人差し指",
+          "example": "Place your index finger on the sensor to unlock the phone.",
+          "exampleJa": "スマホのロックを解除するには、人差し指をセンサーに当ててください。"
+        }
+      ],
+      "note": "forefinger とも言う。中指は middle finger、薬指は ring finger、小指は little finger"
+    },
+    {
+      "id": "genre:fingernail",
+      "headword": "fingernail",
+      "kind": "word",
+      "ipa": "/ˈfɪŋɡərneɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "手の爪",
+          "example": "I broke a fingernail while opening a can of tuna.",
+          "exampleJa": "ツナ缶を開けているときに爪が割れた。"
+        }
+      ],
+      "note": "単に nail と言うことも多い"
+    },
+    {
+      "id": "genre:knuckle",
+      "headword": "knuckle",
+      "kind": "word",
+      "ipa": "/ˈnʌkl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "指の関節",
+          "example": "He knocked on the door lightly with his knuckles.",
+          "exampleJa": "彼は指の関節で軽くドアをノックした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:thigh",
+      "headword": "thigh",
+      "kind": "word",
+      "ipa": "/θaɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "太もも",
+          "example": "My thighs were sore after hiking up the mountain.",
+          "exampleJa": "山を登ったあと、太ももが筋肉痛になった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:ankle",
+      "headword": "ankle",
+      "kind": "word",
+      "ipa": "/ˈæŋkl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "足首",
+          "example": "I twisted my ankle on the stairs at the station.",
+          "exampleJa": "駅の階段で足首をひねった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:heel",
+      "headword": "heel",
+      "kind": "word",
+      "ipa": "/hiːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "かかと",
+          "example": "These new shoes rub against my heel and give me blisters.",
+          "exampleJa": "この新しい靴はかかとがこすれて、靴ずれができる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（靴の）かかと、ヒール",
+          "example": "She can't walk far in shoes with such high heels.",
+          "exampleJa": "彼女はそんなに高いヒールの靴では遠くまで歩けない。"
+        }
+      ],
+      "note": "ハイヒールの靴は high heels"
+    },
+    {
+      "id": "genre:toe",
+      "headword": "toe",
+      "kind": "word",
+      "ipa": "/toʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "足の指",
+          "example": "I stubbed my toe on the corner of the bed.",
+          "exampleJa": "ベッドの角に足の指をぶつけた。"
+        }
+      ],
+      "note": "手の指は finger。足の親指は big toe"
+    },
+    {
+      "id": "genre:toenail",
+      "headword": "toenail",
+      "kind": "word",
+      "ipa": "/ˈtoʊneɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "足の爪",
+          "example": "You should cut your toenails straight across to keep them healthy.",
+          "exampleJa": "健康に保つために、足の爪はまっすぐに切ったほうがいい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:shin",
+      "headword": "shin",
+      "kind": "word",
+      "ipa": "/ʃɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "すね",
+          "example": "I bumped my shin on the table in the dark.",
+          "exampleJa": "暗い中でテーブルにすねをぶつけた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:armpit",
+      "headword": "armpit",
+      "kind": "word",
+      "ipa": "/ˈɑːrmpɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "わきの下",
+          "example": "Put the thermometer under your armpit for one minute.",
+          "exampleJa": "体温計を1分間わきの下に挟んでください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:liver",
+      "headword": "liver",
+      "kind": "word",
+      "ipa": "/ˈlɪvər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "肝臓",
+          "example": "Drinking too much alcohol can damage your liver.",
+          "exampleJa": "お酒を飲みすぎると肝臓を傷めることがある。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（食用の）レバー",
+          "example": "My father loves liver and onions, but I can't stand the taste.",
+          "exampleJa": "父はレバーと玉ねぎの炒め物が大好きだが、私はあの味が苦手だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:kidney",
+      "headword": "kidney",
+      "kind": "word",
+      "ipa": "/ˈkɪdni/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "腎臓",
+          "example": "The doctor told him to drink more water to protect his kidneys.",
+          "exampleJa": "医者は腎臓を守るために、もっと水を飲むよう彼に言った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:intestine",
+      "headword": "intestine",
+      "kind": "word",
+      "ipa": "/ɪnˈtestɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "腸",
+          "example": "Food passes from the stomach into the small intestine.",
+          "exampleJa": "食べ物は胃から小腸へ送られる。"
+        }
+      ],
+      "note": "小腸は small intestine、大腸は large intestine。腸全体を指すときは複数形 intestines が多い"
+    },
+    {
+      "id": "genre:bladder",
+      "headword": "bladder",
+      "kind": "word",
+      "ipa": "/ˈblædər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "膀胱（ぼうこう）",
+          "example": "I drank too much tea, and now my bladder feels full.",
+          "exampleJa": "お茶を飲みすぎて、トイレに行きたくなってきた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:skull",
+      "headword": "skull",
+      "kind": "word",
+      "ipa": "/skʌl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "頭蓋骨（ずがいこつ）",
+          "example": "The helmet protects your skull if you fall off your bike.",
+          "exampleJa": "自転車で転んでも、ヘルメットが頭蓋骨を守ってくれる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:rib",
+      "headword": "rib",
+      "kind": "word",
+      "ipa": "/rɪb/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "肋骨（ろっこつ）、あばら骨",
+          "example": "He cracked a rib when he fell while skiing.",
+          "exampleJa": "彼はスキーで転んで肋骨にひびが入った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（料理の）リブ、あばら肉",
+          "example": "We ordered grilled pork ribs at the barbecue restaurant.",
+          "exampleJa": "私たちはバーベキューの店で、焼いた豚のスペアリブを注文した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:eardrum",
+      "headword": "eardrum",
+      "kind": "word",
+      "ipa": "/ˈɪrdrʌm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "鼓膜",
+          "example": "Loud music at concerts can damage your eardrums.",
+          "exampleJa": "コンサートの大音量の音楽は鼓膜を傷めることがある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:wisdom-tooth",
+      "headword": "wisdom tooth",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "親知らず",
+          "example": "I had a wisdom tooth pulled, so I can only eat soup today.",
+          "exampleJa": "親知らずを抜いたので、今日はスープしか飲めない。"
+        }
+      ],
+      "note": "複数形は wisdom teeth"
+    }
+  ]
+}

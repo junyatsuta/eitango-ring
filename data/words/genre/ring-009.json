@@ -1,0 +1,799 @@
+{
+  "levelId": "genre",
+  "ring": 9,
+  "title": "植物・花",
+  "words": [
+    {
+      "id": "genre:rose",
+      "headword": "rose",
+      "kind": "word",
+      "ipa": "/roʊz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "バラ",
+          "example": "He gave her a single red rose on their first anniversary.",
+          "exampleJa": "彼は最初の記念日に、彼女に赤いバラを1本贈った。"
+        }
+      ],
+      "note": "rise（上がる）の過去形 rose と同じ形"
+    },
+    {
+      "id": "genre:tulip",
+      "headword": "tulip",
+      "kind": "word",
+      "ipa": "/ˈtuːlɪp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "チューリップ",
+          "example": "We planted tulip bulbs in the fall, and they bloomed in April.",
+          "exampleJa": "秋にチューリップの球根を植えたら、4月に花が咲いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:sunflower",
+      "headword": "sunflower",
+      "kind": "word",
+      "ipa": "/ˈsʌnflaʊər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ヒマワリ",
+          "example": "The sunflowers in the field were taller than my little brother.",
+          "exampleJa": "畑のヒマワリは、弟よりも背が高かった。"
+        }
+      ],
+      "note": "sunflower seeds（ヒマワリの種）"
+    },
+    {
+      "id": "genre:lily",
+      "headword": "lily",
+      "kind": "word",
+      "ipa": "/ˈlɪli/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ユリ",
+          "example": "The white lilies on the table filled the room with a sweet smell.",
+          "exampleJa": "テーブルの白いユリが、部屋を甘い香りで満たしていた。"
+        }
+      ],
+      "note": "water lily（スイレン）"
+    },
+    {
+      "id": "genre:daisy",
+      "headword": "daisy",
+      "kind": "word",
+      "ipa": "/ˈdeɪzi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ヒナギク、デイジー",
+          "example": "The kids picked daisies in the park and made a little crown.",
+          "exampleJa": "子どもたちは公園でデイジーを摘んで、小さな花冠を作った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cherry-blossom",
+      "headword": "cherry blossom",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "桜の花",
+          "example": "Many tourists visit Japan in spring to see the cherry blossoms.",
+          "exampleJa": "多くの観光客が、桜の花を見に春の日本を訪れる。"
+        }
+      ],
+      "note": "ふつう複数形 cherry blossoms で使う"
+    },
+    {
+      "id": "genre:dandelion",
+      "headword": "dandelion",
+      "kind": "word",
+      "ipa": "/ˈdændɪlaɪən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "タンポポ",
+          "example": "My daughter loves blowing on dandelions and watching the seeds fly away.",
+          "exampleJa": "娘はタンポポに息を吹きかけて、種が飛んでいくのを見るのが大好きだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:morning-glory",
+      "headword": "morning glory",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "アサガオ",
+          "example": "Our morning glories open early and close again by noon.",
+          "exampleJa": "うちのアサガオは朝早く開いて、昼までにまた閉じる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:lavender",
+      "headword": "lavender",
+      "kind": "word",
+      "ipa": "/ˈlævəndər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ラベンダー",
+          "example": "The lavender fields were in full bloom when we visited in July.",
+          "exampleJa": "7月に訪れたとき、ラベンダー畑は満開だった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "薄紫色、ラベンダー色",
+          "example": "She wore a light lavender dress to the garden party.",
+          "exampleJa": "彼女はガーデンパーティーに淡いラベンダー色のドレスを着ていった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:violet",
+      "headword": "violet",
+      "kind": "word",
+      "ipa": "/ˈvaɪələt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スミレ",
+          "example": "Small purple violets were growing along the path in the woods.",
+          "exampleJa": "森の小道沿いに、小さな紫色のスミレが咲いていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "すみれ色、青紫色",
+          "example": "The sky turned a deep violet just after the sun went down.",
+          "exampleJa": "日が沈んだ直後、空は濃いすみれ色に変わった。"
+        }
+      ],
+      "note": "色の意味では形容詞としても使う"
+    },
+    {
+      "id": "genre:carnation",
+      "headword": "carnation",
+      "kind": "word",
+      "ipa": "/kɑːrˈneɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カーネーション",
+          "example": "I bought a pink carnation for my mother on Mother's Day.",
+          "exampleJa": "母の日に、母にピンクのカーネーションを買った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:orchid",
+      "headword": "orchid",
+      "kind": "word",
+      "ipa": "/ˈɔːrkɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ラン（蘭）",
+          "example": "Orchids need bright light, but not too much direct sun.",
+          "exampleJa": "ランには明るい光が必要だが、直射日光は当てすぎないほうがいい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:hydrangea",
+      "headword": "hydrangea",
+      "kind": "word",
+      "ipa": "/haɪˈdreɪndʒə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "アジサイ",
+          "example": "The hydrangeas in the temple garden look beautiful in the rainy season.",
+          "exampleJa": "寺の庭のアジサイは、梅雨の時期にとても美しい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:chrysanthemum",
+      "headword": "chrysanthemum",
+      "kind": "word",
+      "ipa": "/krɪˈsænθəməm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "キク（菊）",
+          "example": "In Japan, chrysanthemums are often placed on graves.",
+          "exampleJa": "日本では、菊の花がよくお墓に供えられる。"
+        }
+      ],
+      "note": "口語では mum と略すこともある"
+    },
+    {
+      "id": "genre:lotus",
+      "headword": "lotus",
+      "kind": "word",
+      "ipa": "/ˈloʊtəs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ハス（蓮）",
+          "example": "Pink lotus flowers covered the surface of the pond.",
+          "exampleJa": "ピンクのハスの花が、池の水面を覆っていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:iris",
+      "headword": "iris",
+      "kind": "word",
+      "ipa": "/ˈaɪrɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "アヤメ、アイリス",
+          "example": "Purple irises were blooming beside the stream in the garden.",
+          "exampleJa": "庭の小川のそばで、紫のアヤメが咲いていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（目の）虹彩",
+          "example": "The color of your eyes comes from the iris.",
+          "exampleJa": "目の色は虹彩によって決まる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:poppy",
+      "headword": "poppy",
+      "kind": "word",
+      "ipa": "/ˈpɑːpi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ケシ、ポピー",
+          "example": "The hillside was covered with bright red poppies in early summer.",
+          "exampleJa": "初夏、丘の斜面は真っ赤なポピーで覆われていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:azalea",
+      "headword": "azalea",
+      "kind": "word",
+      "ipa": "/əˈzeɪliə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ツツジ、アザレア",
+          "example": "The azaleas along the road bloom in pink and white every May.",
+          "exampleJa": "道沿いのツツジは、毎年5月にピンクや白の花を咲かせる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:camellia",
+      "headword": "camellia",
+      "kind": "word",
+      "ipa": "/kəˈmiːliə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ツバキ",
+          "example": "Camellias bloom in winter, when few other flowers are out.",
+          "exampleJa": "ツバキは、ほかの花がほとんど咲いていない冬に咲く。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:plum-blossom",
+      "headword": "plum blossom",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "梅の花",
+          "example": "The plum blossoms come out a few weeks before the cherry blossoms.",
+          "exampleJa": "梅の花は、桜より数週間早く咲く。"
+        }
+      ],
+      "note": "ふつう複数形 plum blossoms で使う"
+    },
+    {
+      "id": "genre:wisteria",
+      "headword": "wisteria",
+      "kind": "word",
+      "ipa": "/wɪˈstɪriə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "フジ（藤）",
+          "example": "We sat under the wisteria and enjoyed its long purple flowers.",
+          "exampleJa": "私たちは藤棚の下に座って、長く垂れた紫の花を楽しんだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:marigold",
+      "headword": "marigold",
+      "kind": "word",
+      "ipa": "/ˈmærɪɡoʊld/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "マリーゴールド",
+          "example": "She grows orange marigolds next to her tomatoes in the garden.",
+          "exampleJa": "彼女は庭のトマトの横で、オレンジ色のマリーゴールドを育てている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:pansy",
+      "headword": "pansy",
+      "kind": "word",
+      "ipa": "/ˈpænzi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パンジー",
+          "example": "I put some yellow pansies in the pots by the front door.",
+          "exampleJa": "玄関の横の鉢に、黄色いパンジーを植えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:maple",
+      "headword": "maple",
+      "kind": "word",
+      "ipa": "/ˈmeɪpl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カエデ、モミジ",
+          "example": "The maple leaves turn bright red in the mountains in November.",
+          "exampleJa": "山では11月にカエデの葉が真っ赤に色づく。"
+        }
+      ],
+      "note": "maple syrup（メープルシロップ）"
+    },
+    {
+      "id": "genre:oak",
+      "headword": "oak",
+      "kind": "word",
+      "ipa": "/oʊk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "オーク、ナラ（の木）",
+          "example": "A huge old oak stands in the middle of the park.",
+          "exampleJa": "公園の真ん中に、大きなオークの古木が立っている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "オーク材",
+          "example": "We bought a dining table made of solid oak.",
+          "exampleJa": "私たちは無垢のオーク材でできたダイニングテーブルを買った。"
+        }
+      ],
+      "note": "オークの実は acorn（ドングリ）"
+    },
+    {
+      "id": "genre:bamboo",
+      "headword": "bamboo",
+      "kind": "word",
+      "ipa": "/bæmˈbuː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "竹",
+          "example": "We walked through a quiet bamboo forest near the old temple.",
+          "exampleJa": "古い寺の近くにある、静かな竹林を歩いた。"
+        }
+      ],
+      "note": "bamboo shoot（タケノコ）"
+    },
+    {
+      "id": "genre:willow",
+      "headword": "willow",
+      "kind": "word",
+      "ipa": "/ˈwɪloʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ヤナギ",
+          "example": "Willows were growing along the river, with branches hanging over the water.",
+          "exampleJa": "川沿いにヤナギが生えていて、枝が水面に垂れていた。"
+        }
+      ],
+      "note": "weeping willow（シダレヤナギ）"
+    },
+    {
+      "id": "genre:palm-tree",
+      "headword": "palm tree",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ヤシの木",
+          "example": "Our hotel had a pool surrounded by tall palm trees.",
+          "exampleJa": "私たちのホテルには、背の高いヤシの木に囲まれたプールがあった。"
+        }
+      ],
+      "note": "palm だけでもヤシの意味になる"
+    },
+    {
+      "id": "genre:cedar",
+      "headword": "cedar",
+      "kind": "word",
+      "ipa": "/ˈsiːdər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スギ、ヒマラヤスギ",
+          "example": "In spring, cedar pollen makes many people in Japan sneeze.",
+          "exampleJa": "春になると、日本では多くの人がスギ花粉でくしゃみをする。"
+        }
+      ],
+      "note": "日本のスギは Japanese cedar"
+    },
+    {
+      "id": "genre:birch",
+      "headword": "birch",
+      "kind": "word",
+      "ipa": "/bɜːrtʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カバノキ、シラカバ",
+          "example": "The trail goes through a forest of white birch trees.",
+          "exampleJa": "その山道は、シラカバの林の中を通っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:ginkgo",
+      "headword": "ginkgo",
+      "kind": "word",
+      "ipa": "/ˈɡɪŋkoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "イチョウ",
+          "example": "The ginkgo trees on this street turn golden yellow in autumn.",
+          "exampleJa": "この通りのイチョウは、秋になると黄金色に変わる。"
+        }
+      ],
+      "note": "ginkgo nut（ギンナン）"
+    },
+    {
+      "id": "genre:evergreen",
+      "headword": "evergreen",
+      "kind": "word",
+      "ipa": "/ˈevərɡriːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "常緑樹",
+          "example": "Pines and other evergreens stay green even in the middle of winter.",
+          "exampleJa": "マツなどの常緑樹は、真冬でも緑のままだ。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "常緑の",
+          "example": "We planted an evergreen hedge so we would have privacy all year.",
+          "exampleJa": "一年中目隠しになるように、常緑の生け垣を植えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:cactus",
+      "headword": "cactus",
+      "kind": "word",
+      "ipa": "/ˈkæktəs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サボテン",
+          "example": "A cactus is a good plant for people who often forget to water their plants.",
+          "exampleJa": "サボテンは、水やりを忘れがちな人に向いた植物だ。"
+        }
+      ],
+      "note": "複数形は cacti または cactuses"
+    },
+    {
+      "id": "genre:fern",
+      "headword": "fern",
+      "kind": "word",
+      "ipa": "/fɜːrn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "シダ",
+          "example": "Ferns grow well in shady, damp places like this corner of the garden.",
+          "exampleJa": "シダは、庭のこの隅のような日陰の湿った場所でよく育つ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:moss",
+      "headword": "moss",
+      "kind": "word",
+      "ipa": "/mɔːs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コケ",
+          "example": "The stones in the temple garden were covered with soft green moss.",
+          "exampleJa": "寺の庭の石は、柔らかい緑のコケで覆われていた。"
+        }
+      ],
+      "note": "数えられない名詞"
+    },
+    {
+      "id": "genre:ivy",
+      "headword": "ivy",
+      "kind": "word",
+      "ipa": "/ˈaɪvi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ツタ、アイビー",
+          "example": "The walls of the old house were covered in ivy.",
+          "exampleJa": "その古い家の壁は、ツタで覆われていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:weed",
+      "headword": "weed",
+      "kind": "word",
+      "ipa": "/wiːd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "雑草",
+          "example": "I spent all Sunday morning pulling weeds in the backyard.",
+          "exampleJa": "日曜の午前中はずっと、裏庭で草むしりをしていた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜の草取りをする",
+          "example": "Could you help me weed the vegetable garden this weekend?",
+          "exampleJa": "今週末、家庭菜園の草取りを手伝ってくれない？"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:clover",
+      "headword": "clover",
+      "kind": "word",
+      "ipa": "/ˈkloʊvər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "クローバー",
+          "example": "She found a four-leaf clover while sitting on the grass.",
+          "exampleJa": "彼女は芝生に座っていて、四つ葉のクローバーを見つけた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:seedling",
+      "headword": "seedling",
+      "kind": "word",
+      "ipa": "/ˈsiːdlɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "苗、芽生え",
+          "example": "Move the tomato seedlings outside once the nights get warmer.",
+          "exampleJa": "夜が暖かくなったら、トマトの苗を外に出してください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:bud",
+      "headword": "bud",
+      "kind": "word",
+      "ipa": "/bʌd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "つぼみ、芽",
+          "example": "The rose bush is full of buds, so it should bloom next week.",
+          "exampleJa": "バラの木はつぼみでいっぱいだから、来週には咲くはずだ。"
+        }
+      ],
+      "note": "in bud（つぼみをつけて）"
+    },
+    {
+      "id": "genre:petal",
+      "headword": "petal",
+      "kind": "word",
+      "ipa": "/ˈpetl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "花びら",
+          "example": "Cherry petals were falling like snow as we walked by the river.",
+          "exampleJa": "川沿いを歩いていると、桜の花びらが雪のように舞い落ちていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:thorn",
+      "headword": "thorn",
+      "kind": "word",
+      "ipa": "/θɔːrn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（植物の）とげ",
+          "example": "Be careful when you cut the roses because the thorns are sharp.",
+          "exampleJa": "とげが鋭いから、バラを切るときは気をつけてね。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:bulb",
+      "headword": "bulb",
+      "kind": "word",
+      "ipa": "/bʌlb/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "球根",
+          "example": "Plant the bulbs about ten centimeters deep before the ground freezes.",
+          "exampleJa": "地面が凍る前に、球根を10センチくらいの深さに植えてください。"
+        }
+      ],
+      "note": "電球（light bulb）の意味でも使う"
+    },
+    {
+      "id": "genre:bouquet",
+      "headword": "bouquet",
+      "kind": "word",
+      "ipa": "/boʊˈkeɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "花束、ブーケ",
+          "example": "He bought a small bouquet of flowers at the station for his wife.",
+          "exampleJa": "彼は駅で妻のために小さな花束を買った。"
+        }
+      ],
+      "note": "/buːˈkeɪ/ とも発音する"
+    },
+    {
+      "id": "genre:vase",
+      "headword": "vase",
+      "kind": "word",
+      "ipa": "/veɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "花瓶",
+          "example": "Put the flowers in a vase with some water before they wilt.",
+          "exampleJa": "しおれる前に、花を水を入れた花瓶に挿してね。"
+        }
+      ],
+      "note": "イギリス英語では /vɑːz/"
+    },
+    {
+      "id": "genre:houseplant",
+      "headword": "houseplant",
+      "kind": "word",
+      "ipa": "/ˈhaʊsplænt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "観葉植物、室内用の鉢植え",
+          "example": "A few houseplants can make a small apartment feel much more relaxing.",
+          "exampleJa": "観葉植物をいくつか置くと、狭いアパートもずっとくつろげる感じになる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:watering-can",
+      "headword": "watering can",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "じょうろ",
+          "example": "I filled the watering can and gave all the pots on the balcony a drink.",
+          "exampleJa": "じょうろに水を入れて、ベランダの鉢すべてに水をやった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:bonsai",
+      "headword": "bonsai",
+      "kind": "word",
+      "ipa": "/ˈbɑːnsaɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "盆栽",
+          "example": "My grandfather has taken care of this bonsai for over thirty years.",
+          "exampleJa": "祖父はこの盆栽を30年以上も手入れしている。"
+        }
+      ],
+      "note": "複数形も bonsai"
+    },
+    {
+      "id": "genre:bark",
+      "headword": "bark",
+      "kind": "word",
+      "ipa": "/bɑːrk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "樹皮",
+          "example": "The bark of the birch tree is white and peels off easily.",
+          "exampleJa": "シラカバの樹皮は白くて、簡単にはがれる。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（犬が）ほえる",
+          "example": "Our neighbor's dog barks every time someone walks past the gate.",
+          "exampleJa": "隣の家の犬は、誰かが門の前を通るたびにほえる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "genre:twig",
+      "headword": "twig",
+      "kind": "word",
+      "ipa": "/twɪɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "小枝",
+          "example": "We gathered dry twigs to help start the campfire.",
+          "exampleJa": "キャンプファイアーの火をおこすために、乾いた小枝を集めた。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}
