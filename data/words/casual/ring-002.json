@@ -1,0 +1,1627 @@
+{
+  "levelId": "casual",
+  "ring": 2,
+  "title": null,
+  "words": [
+    {
+      "id": "casual:yum",
+      "headword": "yum",
+      "kind": "word",
+      "ipa": "/jʌm/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "おいしい！、うまそう",
+          "example": "Yum, this pizza is amazing. Can I have another slice?",
+          "exampleJa": "うまっ、このピザ最高。もう1切れもらっていい？"
+        }
+      ],
+      "note": "形容詞 yummy（おいしい）もよく使う"
+    },
+    {
+      "id": "casual:what-the-heck",
+      "headword": "what the heck",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "いったい（何だ）（驚き・いら立ち）",
+          "example": "What the heck is that loud noise coming from the kitchen?",
+          "exampleJa": "台所から聞こえるあの大きな音はいったい何？"
+        },
+        {
+          "pos": "慣用句",
+          "meaning": "まあいいか、やっちゃえ",
+          "example": "I wasn't going to order dessert, but what the heck, let's share one.",
+          "exampleJa": "デザートは頼まないつもりだったけど、まあいいや、1つ分けよう。"
+        }
+      ],
+      "note": "what the hell を遠回しにした言い方。くだけた表現"
+    },
+    {
+      "id": "casual:smh",
+      "headword": "smh",
+      "kind": "word",
+      "ipa": "/ˌes em ˈeɪtʃ/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "あきれた、やれやれ",
+          "example": "My brother ate all the cookies and blamed the dog, smh.",
+          "exampleJa": "弟がクッキーを全部食べて、犬のせいにしてた。やれやれ。"
+        }
+      ],
+      "note": "shaking my head の略。あきれ・失望を表すSNS略語"
+    },
+    {
+      "id": "casual:who-cares",
+      "headword": "who cares",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "どうでもいいよ、知るもんか",
+          "example": "Who cares if it rains? We can still have fun inside.",
+          "exampleJa": "雨が降ったって構わないよ。家の中でも楽しめるし。"
+        }
+      ],
+      "note": "言い方によっては冷たく聞こえる"
+    },
+    {
+      "id": "casual:wow",
+      "headword": "wow",
+      "kind": "word",
+      "ipa": "/waʊ/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "わあ、すごい",
+          "example": "Wow, you finished the whole puzzle in just one hour?",
+          "exampleJa": "わあ、パズルを全部たった1時間で完成させたの？"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜をうならせる、感動させる",
+          "example": "Her singing totally wowed everyone at the party.",
+          "exampleJa": "彼女の歌はパーティーにいた全員をすっかりうならせた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:comfy",
+      "headword": "comfy",
+      "kind": "word",
+      "ipa": "/ˈkʌmfi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "心地よい、楽な",
+          "example": "These pants are so comfy that I wear them every weekend.",
+          "exampleJa": "このズボンはすごく楽だから、毎週末はいてるんだ。"
+        }
+      ],
+      "note": "comfortable のくだけた言い方"
+    },
+    {
+      "id": "casual:yeah-right",
+      "headword": "yeah right",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "まさか、そんなわけない（皮肉）",
+          "example": "You'll clean your room today? Yeah right, I'll believe it when I see it.",
+          "exampleJa": "今日部屋を片付けるって？まさか。この目で見るまで信じないよ。"
+        }
+      ],
+      "note": "皮肉で「信じられない」の意を表す。言葉どおりの「その通り」ではない"
+    },
+    {
+      "id": "casual:jk",
+      "headword": "jk",
+      "kind": "word",
+      "ipa": "/ˌdʒeɪ ˈkeɪ/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "冗談だよ",
+          "example": "I'm never talking to you again, jk, see you tomorrow!",
+          "exampleJa": "もう二度と口きかないから。なんてね、また明日！"
+        }
+      ],
+      "note": "just kidding の略"
+    },
+    {
+      "id": "casual:hey",
+      "headword": "hey",
+      "kind": "word",
+      "ipa": "/heɪ/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "やあ、ねえ（あいさつ・呼びかけ）",
+          "example": "Hey, how was your weekend? Did you do anything fun?",
+          "exampleJa": "やあ、週末どうだった？何か楽しいことした？"
+        },
+        {
+          "pos": "間投詞",
+          "meaning": "ちょっと（注意・抗議）",
+          "example": "Hey, that's my seat! I was sitting there first.",
+          "exampleJa": "ちょっと、そこ私の席だよ！先に座ってたんだから。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:drive-a-crazy",
+      "headword": "drive A crazy",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aをいらいらさせる、Aの頭をおかしくさせる",
+          "example": "That loud music next door is driving me crazy tonight.",
+          "exampleJa": "今夜は隣のうるさい音楽にいらいらさせられっぱなしだ。"
+        }
+      ],
+      "note": "drive A nuts も同じ意味"
+    },
+    {
+      "id": "casual:rn",
+      "headword": "rn",
+      "kind": "word",
+      "ipa": "/ˌɑːr ˈen/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "今、今すぐ",
+          "example": "Can't talk rn, I'm in the middle of a meeting.",
+          "exampleJa": "今は話せない、会議の真っ最中なんだ。"
+        }
+      ],
+      "note": "right now の略"
+    },
+    {
+      "id": "casual:same-here",
+      "headword": "same here",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "私も（同じだ）",
+          "example": "\"I'm so tired today.\" \"Same here, I barely slept last night.\"",
+          "exampleJa": "「今日すごく疲れてる」「私も。昨夜ほとんど寝てないんだ」"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:gonna",
+      "headword": "gonna",
+      "kind": "word",
+      "ipa": "/ˈɡɑːnə/",
+      "senses": [
+        {
+          "pos": "助動詞",
+          "meaning": "〜するつもりだ、〜しそうだ（going to）",
+          "example": "I'm gonna grab some coffee. Do you want anything?",
+          "exampleJa": "コーヒー買ってくるね。何かいる？"
+        }
+      ],
+      "note": "going to の口語的なつづり。改まった書き言葉では使わない"
+    },
+    {
+      "id": "casual:kinda",
+      "headword": "kinda",
+      "kind": "word",
+      "ipa": "/ˈkaɪndə/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "ちょっと、なんだか",
+          "example": "I'm kinda hungry. Want to grab a snack with me?",
+          "exampleJa": "ちょっとおなかすいたな。一緒に軽く何か食べない？"
+        }
+      ],
+      "note": "kind of の口語的なつづり"
+    },
+    {
+      "id": "casual:cut-it-out",
+      "headword": "cut it out",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "やめろ、いい加減にしろ",
+          "example": "Cut it out! Stop poking me while I'm trying to study.",
+          "exampleJa": "やめてよ！勉強してるんだからつつかないで。"
+        }
+      ],
+      "note": "命令文で使う。knock it off とほぼ同じ"
+    },
+    {
+      "id": "casual:imo",
+      "headword": "imo",
+      "kind": "word",
+      "ipa": "/ˌaɪ em ˈoʊ/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "私の意見では、個人的には",
+          "example": "IMO, the first movie was way better than the sequel.",
+          "exampleJa": "個人的には、1作目のほうが続編よりずっとよかった。"
+        }
+      ],
+      "note": "in my opinion の略。IMHO（in my humble opinion）も"
+    },
+    {
+      "id": "casual:omg",
+      "headword": "omg",
+      "kind": "word",
+      "ipa": "/ˌoʊ em ˈdʒiː/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "うそでしょ、すごい（驚き）",
+          "example": "OMG, I just saw my favorite singer at the station!",
+          "exampleJa": "うそでしょ、駅で大好きな歌手を見かけちゃった！"
+        }
+      ],
+      "note": "oh my god の略"
+    },
+    {
+      "id": "casual:for-real",
+      "headword": "for real",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "本気で、マジで",
+          "example": "I'm not joking this time. I'm quitting sugar for real.",
+          "exampleJa": "今回は冗談じゃない。本気で砂糖をやめるよ。"
+        },
+        {
+          "pos": "慣用句",
+          "meaning": "（For real? で）マジで？、本当？",
+          "example": "You actually won the contest? For real? That's so awesome!",
+          "exampleJa": "本当にコンテストで優勝したの？マジで？すごいじゃん！"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:info",
+      "headword": "info",
+      "kind": "word",
+      "ipa": "/ˈɪnfoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "情報",
+          "example": "Thanks for the info. I'll check the website later.",
+          "exampleJa": "情報ありがとう。あとでウェブサイトを見てみるね。"
+        }
+      ],
+      "note": "information の短縮形。意味は同じで、くだけた言い方"
+    },
+    {
+      "id": "casual:you-got-me",
+      "headword": "you got me",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "参った、分からないよ",
+          "example": "You got me. I have no idea where he went.",
+          "exampleJa": "参ったな。彼がどこに行ったか全然分からない。"
+        },
+        {
+          "pos": "慣用句",
+          "meaning": "やられた、だまされた",
+          "example": "Okay, you got me. I really believed that story!",
+          "exampleJa": "わかった、やられたよ。その話、本気で信じてた！"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:ouch",
+      "headword": "ouch",
+      "kind": "word",
+      "ipa": "/aʊtʃ/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "痛っ",
+          "example": "Ouch! I just hit my toe on the table leg.",
+          "exampleJa": "痛っ！テーブルの脚に足の指をぶつけた。"
+        },
+        {
+          "pos": "間投詞",
+          "meaning": "きついな、ひどいな（言葉に対して）",
+          "example": "Ouch, that comment about my haircut really hurt.",
+          "exampleJa": "うわ、髪型についてのその一言、本当に傷ついた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:babe",
+      "headword": "babe",
+      "kind": "word",
+      "ipa": "/beɪb/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（恋人への呼びかけ）ねえ、きみ",
+          "example": "Babe, can you pick up some milk on your way home?",
+          "exampleJa": "ねえ、帰りに牛乳を買ってきてくれる？"
+        }
+      ],
+      "note": "恋人・配偶者への呼びかけ。親しくない相手に使うと失礼になりうる"
+    },
+    {
+      "id": "casual:sleep-in",
+      "headword": "sleep in",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（わざと）朝遅くまで寝る",
+          "example": "It's Saturday, so I'm going to sleep in until ten.",
+          "exampleJa": "今日は土曜日だから、10時まで寝てるつもり。"
+        }
+      ],
+      "note": "うっかり寝過ごすのは oversleep"
+    },
+    {
+      "id": "casual:buddy",
+      "headword": "buddy",
+      "kind": "word",
+      "ipa": "/ˈbʌdi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "仲間、相棒",
+          "example": "My buddy and I go fishing at the lake every summer.",
+          "exampleJa": "相棒と僕は毎年夏に湖へ釣りに行く。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（男性への呼びかけ）おい、きみ",
+          "example": "Hey buddy, you just dropped your wallet over there.",
+          "exampleJa": "ねえきみ、今あそこで財布を落としたよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:oh-my-gosh",
+      "headword": "oh my gosh",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "うそ、なんてこと（驚き）",
+          "example": "Oh my gosh, this cake is way too cute to eat!",
+          "exampleJa": "うそ、このケーキかわいすぎて食べられない！"
+        }
+      ],
+      "note": "oh my god を遠回しにした言い方"
+    },
+    {
+      "id": "casual:nope",
+      "headword": "nope",
+      "kind": "word",
+      "ipa": "/noʊp/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "いや、ううん（no のくだけた形）",
+          "example": "\"Did you finish the homework?\" \"Nope, not even close.\"",
+          "exampleJa": "「宿題終わった？」「ううん、全然」"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:basically",
+      "headword": "basically",
+      "kind": "word",
+      "ipa": "/ˈbeɪsɪkli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "要するに、ほぼ",
+          "example": "Basically, we need to leave now or we'll miss the train.",
+          "exampleJa": "要するに、今出ないと電車に乗り遅れるってこと。"
+        }
+      ],
+      "note": "会話では口癖のように話のまとめに使うことも多い"
+    },
+    {
+      "id": "casual:have-a-good-one",
+      "headword": "have a good one",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "じゃあね、よい一日を",
+          "example": "Thanks for helping me with the bags. Have a good one!",
+          "exampleJa": "荷物を手伝ってくれてありがとう。じゃあ、よい一日を！"
+        }
+      ],
+      "note": "別れ際のあいさつ。店員と客の間でもよく使う"
+    },
+    {
+      "id": "casual:bday",
+      "headword": "bday",
+      "kind": "word",
+      "ipa": "/ˈbɜːrθdeɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "誕生日",
+          "example": "Happy bday! Hope you have an awesome day, my friend!",
+          "exampleJa": "誕生日おめでとう！最高の一日になりますように！"
+        }
+      ],
+      "note": "birthday の略。b-day とも書く"
+    },
+    {
+      "id": "casual:creep",
+      "headword": "creep",
+      "kind": "word",
+      "ipa": "/kriːp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "気味の悪いやつ、嫌なやつ",
+          "example": "Some creep kept staring at me on the bus today.",
+          "exampleJa": "今日バスで変なやつにずっとじろじろ見られた。"
+        }
+      ],
+      "note": "失礼な語。形容詞 creepy（気味が悪い）も口語でよく使う"
+    },
+    {
+      "id": "casual:i-guess",
+      "headword": "I guess",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "まあ〜かな、たぶん",
+          "example": "I guess I'll just stay home and watch a movie tonight.",
+          "exampleJa": "今夜はまあ、家で映画でも見ようかな。"
+        }
+      ],
+      "note": "断定を避ける言い方。I guess so.（まあ、そうだね）の形も多い"
+    },
+    {
+      "id": "casual:guy",
+      "headword": "guy",
+      "kind": "word",
+      "ipa": "/ɡaɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "男、やつ",
+          "example": "The guy at the counter gave me an extra cookie.",
+          "exampleJa": "カウンターの男の人がクッキーをおまけしてくれた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（you guys で）みんな、あなたたち",
+          "example": "Hey guys, what do you want for lunch today?",
+          "exampleJa": "ねえみんな、今日のお昼は何がいい？"
+        }
+      ],
+      "note": "you guys は男女混じった相手にも使う"
+    },
+    {
+      "id": "casual:i-can-t-even",
+      "headword": "I can't even",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "もう無理、言葉にならない",
+          "example": "This puppy video is so cute, I can't even.",
+          "exampleJa": "この子犬の動画かわいすぎて、もう無理。"
+        }
+      ],
+      "note": "SNS・若者言葉。驚き・笑い・あきれなどで感情があふれた状態を表す"
+    },
+    {
+      "id": "casual:yep",
+      "headword": "yep",
+      "kind": "word",
+      "ipa": "/jep/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "うん、そう（yes のくだけた形）",
+          "example": "\"Are you coming to the party tonight?\" \"Yep, I'll be there.\"",
+          "exampleJa": "「今夜のパーティー来る？」「うん、行くよ」"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:ain-t",
+      "headword": "ain't",
+      "kind": "word",
+      "ipa": "/eɪnt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜ではない（am not / is not / are not）",
+          "example": "That ain't fair. You got two pieces and I only got one.",
+          "exampleJa": "それはずるいよ。君は2切れで、僕は1切れだけなんて。"
+        },
+        {
+          "pos": "助動詞",
+          "meaning": "〜していない（have not / has not）",
+          "example": "I ain't seen him around here since last summer.",
+          "exampleJa": "去年の夏から、このあたりで彼を見かけてないな。"
+        }
+      ],
+      "note": "標準的でない言い方。歌や会話では聞くが、改まった場面や書き言葉では使わない"
+    },
+    {
+      "id": "casual:count-me-out",
+      "headword": "count me out",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "私は抜けるよ、私はやめておく",
+          "example": "A five a.m. hike? Count me out. I need my sleep.",
+          "exampleJa": "朝5時からハイキング？私はパス。睡眠が必要なの。"
+        }
+      ],
+      "note": "反対は count me in（私も入れて）"
+    },
+    {
+      "id": "casual:duh",
+      "headword": "duh",
+      "kind": "word",
+      "ipa": "/dʌ/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "当たり前でしょ、そんなの分かってる",
+          "example": "Of course I want pizza. Duh, it's my favorite food!",
+          "exampleJa": "もちろんピザがいいよ。当たり前じゃん、大好物なんだから！"
+        }
+      ],
+      "note": "相手の発言が当然すぎることを示す。失礼になりうる"
+    },
+    {
+      "id": "casual:idc",
+      "headword": "idc",
+      "kind": "word",
+      "ipa": "/ˌaɪ diː ˈsiː/",
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "どうでもいい、どっちでもいい",
+          "example": "Pizza or burgers? Honestly idc, you pick this time.",
+          "exampleJa": "ピザかバーガー？正直どっちでもいいよ、今回は選んで。"
+        }
+      ],
+      "note": "I don't care の略。冷たく聞こえることもある"
+    },
+    {
+      "id": "casual:i-mean",
+      "headword": "I mean",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "いや、つまり（言い直し）",
+          "example": "It's cheap. I mean, it's not cheap, but it's worth it.",
+          "exampleJa": "安いよ。いや、安くはないけど、その価値はある。"
+        },
+        {
+          "pos": "慣用句",
+          "meaning": "だって、まあ（補足・前置き）",
+          "example": "I mean, who doesn't love free food at a party?",
+          "exampleJa": "だって、パーティーのただの食べ物が嫌いな人なんている？"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:sweetie",
+      "headword": "sweetie",
+      "kind": "word",
+      "ipa": "/ˈswiːti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（子ども・恋人などへの呼びかけ）ねえ、あなた",
+          "example": "Sweetie, don't forget your lunch box on the table.",
+          "exampleJa": "ねえ、テーブルの上のお弁当箱を忘れないでね。"
+        }
+      ],
+      "note": "親しい相手への呼びかけ。知らない人に使うと見下した感じになりうる"
+    },
+    {
+      "id": "casual:fair-enough",
+      "headword": "fair enough",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "なるほど、それならしかたない",
+          "example": "You're busy this week? Fair enough, let's meet next week instead.",
+          "exampleJa": "今週は忙しいの？それならしかたないね、代わりに来週会おう。"
+        }
+      ],
+      "note": "相手の言い分に納得したことを表す"
+    },
+    {
+      "id": "casual:c-mon",
+      "headword": "c'mon",
+      "kind": "word",
+      "ipa": "/kəˈmɑːn/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "さあ、早く",
+          "example": "C'mon, we're going to be late for the movie!",
+          "exampleJa": "ほら早く、映画に遅れちゃうよ！"
+        },
+        {
+          "pos": "間投詞",
+          "meaning": "まさか、よしてよ",
+          "example": "Oh c'mon, you don't really believe that story, do you?",
+          "exampleJa": "ちょっと、まさかその話を本気で信じてないよね？"
+        }
+      ],
+      "note": "come on の口語的なつづり"
+    },
+    {
+      "id": "casual:y-all",
+      "headword": "y'all",
+      "kind": "word",
+      "ipa": "/jɔːl/",
+      "senses": [
+        {
+          "pos": "代名詞",
+          "meaning": "あなたたち、みんな",
+          "example": "Are y'all coming to the barbecue this Saturday?",
+          "exampleJa": "みんな、今度の土曜のバーベキューに来る？"
+        }
+      ],
+      "note": "you all の短縮形。主にアメリカ南部で使う"
+    },
+    {
+      "id": "casual:catch-up",
+      "headword": "catch up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（久しぶりに会って）近況を話す",
+          "example": "Let's grab lunch soon and catch up. It's been ages!",
+          "exampleJa": "近いうちにランチして近況を話そうよ。すごく久しぶりだね！"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（catch up on で）〜の遅れを取り戻す",
+          "example": "I need to catch up on my homework this weekend.",
+          "exampleJa": "この週末は、たまった宿題を片付けないと。"
+        }
+      ],
+      "note": "「〜に追いつく」は catch up with（hs1）"
+    },
+    {
+      "id": "casual:lemme",
+      "headword": "lemme",
+      "kind": "word",
+      "ipa": "/ˈlemi/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜させて（let me）",
+          "example": "Lemme see your new phone. Is that the latest one?",
+          "exampleJa": "新しいスマホ見せて。それって最新のやつ？"
+        }
+      ],
+      "note": "let me の口語的なつづり"
+    },
+    {
+      "id": "casual:darn",
+      "headword": "darn",
+      "kind": "word",
+      "ipa": "/dɑːrn/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "しまった、ちぇっ",
+          "example": "Darn, I left my umbrella at the coffee shop again.",
+          "exampleJa": "しまった、またカフェに傘を忘れてきた。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "すごく、ほんとに",
+          "example": "It was a darn good movie, much better than I expected.",
+          "exampleJa": "ほんとにいい映画だった、思ったよりずっとよかった。"
+        }
+      ],
+      "note": "damn を遠回しにした言い方"
+    },
+    {
+      "id": "casual:lose-it",
+      "headword": "lose it",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "キレる、取り乱す",
+          "example": "My dad totally lost it when he saw the broken window.",
+          "exampleJa": "割れた窓を見て、父は完全にキレた。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "笑いが止まらなくなる",
+          "example": "I lost it when the dog grabbed his sandwich and ran.",
+          "exampleJa": "犬が彼のサンドイッチをくわえて走り去ったとき、笑いが止まらなかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:geek",
+      "headword": "geek",
+      "kind": "word",
+      "ipa": "/ɡiːk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "オタク、マニア",
+          "example": "He's a total computer geek and builds his own PCs.",
+          "exampleJa": "彼は完全なパソコンオタクで、自分でパソコンを組み立てる。"
+        }
+      ],
+      "note": "nerd と近い。最近は肯定的に使うことも多い"
+    },
+    {
+      "id": "casual:you-know-what",
+      "headword": "you know what",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "あのさ、実はね（話を切り出す）",
+          "example": "You know what? Let's skip the gym and get ice cream instead.",
+          "exampleJa": "あのさ、ジムはやめてアイスを食べに行こうよ。"
+        }
+      ],
+      "note": "You know what? と疑問文の形で使うことが多い"
+    },
+    {
+      "id": "casual:bf",
+      "headword": "bf",
+      "kind": "word",
+      "ipa": "/ˌbiː ˈef/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "彼氏",
+          "example": "My bf surprised me with concert tickets for my birthday.",
+          "exampleJa": "彼氏が誕生日にコンサートのチケットでサプライズしてくれた。"
+        }
+      ],
+      "note": "boyfriend の略。girlfriend は gf"
+    },
+    {
+      "id": "casual:pic",
+      "headword": "pic",
+      "kind": "word",
+      "ipa": "/pɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "写真",
+          "example": "Send me a pic of your new haircut when you get home!",
+          "exampleJa": "家に着いたら新しい髪型の写真送ってね！"
+        }
+      ],
+      "note": "picture の略。複数形は pics"
+    },
+    {
+      "id": "casual:suit-yourself",
+      "headword": "suit yourself",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "好きにすれば、ご自由に",
+          "example": "You don't want any cake? Suit yourself, more for me.",
+          "exampleJa": "ケーキいらないの？好きにすれば。そのぶん私が食べるから。"
+        }
+      ],
+      "note": "相手の選択に少し突き放した感じで使うことが多い"
+    },
+    {
+      "id": "casual:uh-oh",
+      "headword": "uh-oh",
+      "kind": "word",
+      "ipa": "/ˈʌʔoʊ/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "あっ、まずい",
+          "example": "Uh-oh, I think I just locked my keys in the car.",
+          "exampleJa": "あっ、まずい。車の中に鍵を閉じ込めたみたい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:i-hear-you",
+      "headword": "I hear you",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "言いたいことは分かるよ、そうだよね",
+          "example": "I hear you. Working on Mondays is tough for everyone.",
+          "exampleJa": "分かるよ。月曜に働くのはみんなつらいよね。"
+        }
+      ],
+      "note": "相手への共感を表す。「聞こえる」の意味ではない"
+    },
+    {
+      "id": "casual:folks",
+      "headword": "folks",
+      "kind": "word",
+      "ipa": "/foʊks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "みなさん、みんな（呼びかけ）",
+          "example": "Okay folks, dinner is ready, so come to the table!",
+          "exampleJa": "さあみんな、夕飯ができたからテーブルについて！"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（one's folks で）両親、家族",
+          "example": "I'm visiting my folks back home over the holidays.",
+          "exampleJa": "休暇中は実家の両親のところに行くよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:super",
+      "headword": "super",
+      "kind": "word",
+      "ipa": "/ˈsuːpər/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "すごく、めちゃくちゃ",
+          "example": "That test was super hard. I barely finished in time.",
+          "exampleJa": "あのテスト、めちゃくちゃ難しかった。なんとか時間内に終わったよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:my-lips-are-sealed",
+      "headword": "my lips are sealed",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "誰にも言わないよ",
+          "example": "Don't worry about your secret. My lips are sealed.",
+          "exampleJa": "秘密のことは心配しないで。誰にも言わないから。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:yikes",
+      "headword": "yikes",
+      "kind": "word",
+      "ipa": "/jaɪks/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "うわっ、げっ",
+          "example": "Yikes, look at the long line for that ramen shop!",
+          "exampleJa": "うわっ、あのラーメン屋の行列見てよ！"
+        }
+      ],
+      "note": "驚き・不安・気まずさを表す"
+    },
+    {
+      "id": "casual:ugh",
+      "headword": "ugh",
+      "kind": "word",
+      "ipa": "/ʌɡ/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "うえっ、もう（うんざり・嫌悪）",
+          "example": "Ugh, I have to wake up at five tomorrow.",
+          "exampleJa": "うわあ、明日5時に起きなきゃいけない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:the-thing-is",
+      "headword": "the thing is",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "問題は、実は（〜なんだ）",
+          "example": "I want to come, but the thing is, I have work early.",
+          "exampleJa": "行きたいんだけど、実は朝早くから仕事があるんだ。"
+        }
+      ],
+      "note": "言いにくい事情・本題を切り出すときに使う"
+    },
+    {
+      "id": "casual:wanna",
+      "headword": "wanna",
+      "kind": "word",
+      "ipa": "/ˈwɑːnə/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜したい（want to）",
+          "example": "Do you wanna grab some lunch together after class today?",
+          "exampleJa": "今日授業のあと、一緒にお昼食べない？"
+        }
+      ],
+      "note": "want to / want a の口語的なつづり"
+    },
+    {
+      "id": "casual:here-you-go",
+      "headword": "here you go",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "はい、どうぞ（物を渡すとき）",
+          "example": "Here you go, one large coffee with extra milk.",
+          "exampleJa": "はい、どうぞ。ミルク多めのラージコーヒーです。"
+        }
+      ],
+      "note": "Here you are. よりくだけた言い方"
+    },
+    {
+      "id": "casual:weirdo",
+      "headword": "weirdo",
+      "kind": "word",
+      "ipa": "/ˈwɪrdoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "変わり者、変なやつ",
+          "example": "My brother is such a weirdo. He eats pizza with chopsticks.",
+          "exampleJa": "うちの弟は本当に変わってる。ピザを箸で食べるんだ。"
+        }
+      ],
+      "note": "親しい間では冗談で使うが、失礼になりうる"
+    },
+    {
+      "id": "casual:lmk",
+      "headword": "lmk",
+      "kind": "word",
+      "ipa": "/ˌel em ˈkeɪ/",
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "知らせてね、教えてね",
+          "example": "Lmk if you need a ride to the airport tomorrow.",
+          "exampleJa": "明日空港まで送りが必要なら教えてね。"
+        }
+      ],
+      "note": "let me know の略"
+    },
+    {
+      "id": "casual:you-wish",
+      "headword": "you wish",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "そううまくいくかな、残念でした",
+          "example": "You think I'll do your homework for you? You wish!",
+          "exampleJa": "私が宿題をやってあげると思ってるの？残念でした！"
+        }
+      ],
+      "note": "相手の期待をからかって否定する"
+    },
+    {
+      "id": "casual:lol",
+      "headword": "lol",
+      "kind": "word",
+      "ipa": "/ˌel oʊ ˈel/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "（笑）、ウケる",
+          "example": "I fell asleep on the train and missed my stop lol.",
+          "exampleJa": "電車で寝ちゃって、降りる駅を乗り過ごした（笑）"
+        }
+      ],
+      "note": "laughing out loud の略。/lɑːl/ と読むこともある"
+    },
+    {
+      "id": "casual:gal",
+      "headword": "gal",
+      "kind": "word",
+      "ipa": "/ɡæl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "女の子、女性",
+          "example": "She's a smart gal who always knows what to say.",
+          "exampleJa": "彼女は頭のいい子で、いつも言うべきことが分かっている。"
+        }
+      ],
+      "note": "girl のくだけた言い方。やや古風な響きがある"
+    },
+    {
+      "id": "casual:cross-my-heart",
+      "headword": "cross my heart",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "誓うよ、本当だってば",
+          "example": "I didn't eat your chocolate, cross my heart.",
+          "exampleJa": "君のチョコは食べてないよ、誓って本当だって。"
+        }
+      ],
+      "note": "cross my heart and hope to die の形でも使う"
+    },
+    {
+      "id": "casual:pls",
+      "headword": "pls",
+      "kind": "word",
+      "ipa": "/pliːz/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "お願い（please）",
+          "example": "Pls bring my charger when you come over tonight.",
+          "exampleJa": "お願い、今夜来るとき充電器持ってきて。"
+        }
+      ],
+      "note": "please の略。plz とも書く"
+    },
+    {
+      "id": "casual:hit-a-up",
+      "headword": "hit A up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aに連絡する",
+          "example": "Hit me up when you're free this weekend.",
+          "exampleJa": "今週末ひまなときに連絡してよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:phew",
+      "headword": "phew",
+      "kind": "word",
+      "ipa": "/fjuː/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "ふう、やれやれ（安心）",
+          "example": "Phew, I made it to the station just in time.",
+          "exampleJa": "ふう、なんとかぎりぎり駅に間に合った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:fyi",
+      "headword": "fyi",
+      "kind": "word",
+      "ipa": "/ˌef waɪ ˈaɪ/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "参考までに、念のため",
+          "example": "FYI, the café near school is closed today.",
+          "exampleJa": "念のため言っとくと、学校の近くのカフェ、今日休みだよ。"
+        }
+      ],
+      "note": "for your information の略"
+    },
+    {
+      "id": "casual:i-m-down",
+      "headword": "I'm down",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "乗った、やるよ",
+          "example": "Karaoke tonight? I'm down, what time should we meet?",
+          "exampleJa": "今夜カラオケ？乗った、何時に集まる？"
+        }
+      ],
+      "note": "I'm down for 〜 / I'm down to 〜 の形も"
+    },
+    {
+      "id": "casual:sis",
+      "headword": "sis",
+      "kind": "word",
+      "ipa": "/sɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "姉、妹",
+          "example": "My sis is visiting this weekend, so I'm cleaning my room.",
+          "exampleJa": "今週末は姉が来るから、部屋を掃除してるんだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（親しい女性への呼びかけ）ねえ",
+          "example": "Thanks for listening, sis. You're like a real sister to me.",
+          "exampleJa": "聞いてくれてありがとね。あなたって本当のお姉ちゃんみたい。"
+        }
+      ],
+      "note": "sister の略"
+    },
+    {
+      "id": "casual:fingers-crossed",
+      "headword": "fingers crossed",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "うまくいきますように",
+          "example": "I have my driving test tomorrow morning. Fingers crossed!",
+          "exampleJa": "明日の朝、運転免許の試験なんだ。うまくいきますように！"
+        }
+      ],
+      "note": "keep one's fingers crossed の形も"
+    },
+    {
+      "id": "casual:dude",
+      "headword": "dude",
+      "kind": "word",
+      "ipa": "/duːd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（呼びかけ）おい、なあ",
+          "example": "Dude, you have to try this new burger place!",
+          "exampleJa": "なあ、この新しいバーガー屋、絶対行ったほうがいいって！"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "男、やつ",
+          "example": "Some dude at the gym showed me how to use the machine.",
+          "exampleJa": "ジムにいた男の人がマシンの使い方を教えてくれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:jerk",
+      "headword": "jerk",
+      "kind": "word",
+      "ipa": "/dʒɜːrk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "嫌なやつ、最低なやつ",
+          "example": "Don't be a jerk. Say sorry to your sister.",
+          "exampleJa": "意地悪しないの。妹に謝りなさい。"
+        }
+      ],
+      "note": "人をけなす語。失礼になりうる"
+    },
+    {
+      "id": "casual:catch-you-later",
+      "headword": "catch you later",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "またね",
+          "example": "I've got to run to class now. Catch you later!",
+          "exampleJa": "もう授業に行かなきゃ。またね！"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:aw",
+      "headword": "aw",
+      "kind": "word",
+      "ipa": "/ɔː/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "わあ（かわいい）、ああ（同情）",
+          "example": "Aw, look at that little puppy in the window!",
+          "exampleJa": "わあ、窓のところのあの小さい子犬見て！"
+        }
+      ],
+      "note": "aww とも書く"
+    },
+    {
+      "id": "casual:yay",
+      "headword": "yay",
+      "kind": "word",
+      "ipa": "/jeɪ/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "やった！",
+          "example": "Yay, no school tomorrow because of the snow!",
+          "exampleJa": "やった、雪で明日は学校休みだ！"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:good-question",
+      "headword": "good question",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "いい質問だね（答えに困って）",
+          "example": "Where did I park the car? Good question, I have no idea.",
+          "exampleJa": "車どこに停めたっけ？いい質問だね、全然分からない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:loser",
+      "headword": "loser",
+      "kind": "word",
+      "ipa": "/ˈluːzər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "さえないやつ、負け犬",
+          "example": "Stop acting like a loser and just ask her out.",
+          "exampleJa": "うじうじしてないで、さっさと彼女をデートに誘いなよ。"
+        }
+      ],
+      "note": "人をけなす語。失礼になりうる"
+    },
+    {
+      "id": "casual:me-neither",
+      "headword": "me neither",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "私も（〜ない）",
+          "example": "\"I don't like horror movies.\" \"Me neither, they're too scary.\"",
+          "exampleJa": "「ホラー映画は好きじゃない」「私も。怖すぎるよね」"
+        }
+      ],
+      "note": "否定文への同意。肯定文には me too"
+    },
+    {
+      "id": "casual:meh",
+      "headword": "meh",
+      "kind": "word",
+      "ipa": "/me/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "うーん、まあまあ（気のない返事）",
+          "example": "\"How was the movie?\" \"Meh, it was okay but kind of boring.\"",
+          "exampleJa": "「映画どうだった？」「うーん、悪くはないけどちょっと退屈だった」"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "いまいちの",
+          "example": "The new café was pretty meh, so I won't go back.",
+          "exampleJa": "新しいカフェはいまいちだったから、もう行かない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:hmm",
+      "headword": "hmm",
+      "kind": "word",
+      "ipa": "/hm/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "うーん（迷い・考え中）",
+          "example": "Hmm, I'm not sure which shirt looks better on me.",
+          "exampleJa": "うーん、どっちのシャツが似合うか分からないな。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:knock-it-off",
+      "headword": "knock it off",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "やめろ、いい加減にしろ",
+          "example": "Knock it off, you two! I'm trying to sleep.",
+          "exampleJa": "二人ともいい加減にして！寝ようとしてるんだから。"
+        }
+      ],
+      "note": "命令文で使う。cut it out とほぼ同じ"
+    },
+    {
+      "id": "casual:gosh",
+      "headword": "gosh",
+      "kind": "word",
+      "ipa": "/ɡɑːʃ/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "わあ、うわあ（驚き）",
+          "example": "Gosh, it's freezing outside. I should have worn a scarf.",
+          "exampleJa": "うわあ、外めちゃくちゃ寒い。マフラーしてくればよかった。"
+        }
+      ],
+      "note": "god を遠回しにした言い方"
+    },
+    {
+      "id": "casual:mate",
+      "headword": "mate",
+      "kind": "word",
+      "ipa": "/meɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "友達、仲間（呼びかけにも使う）",
+          "example": "Cheers, mate. I owe you one for helping me move.",
+          "exampleJa": "ありがとな。引っ越しを手伝ってくれて、借りができたよ。"
+        }
+      ],
+      "note": "主にイギリス・オーストラリア英語"
+    },
+    {
+      "id": "casual:go-for-it",
+      "headword": "go for it",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "やってみなよ、頑張れ",
+          "example": "You want to try out for the team? Go for it!",
+          "exampleJa": "チームの入団テストを受けたいの？やってみなよ！"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:tummy",
+      "headword": "tummy",
+      "kind": "word",
+      "ipa": "/ˈtʌmi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "おなか",
+          "example": "My tummy hurts after eating all that ice cream.",
+          "exampleJa": "あのアイスを全部食べたらおなかが痛くなった。"
+        }
+      ],
+      "note": "stomach のくだけた言い方・幼児語"
+    },
+    {
+      "id": "casual:give-me-a-break",
+      "headword": "give me a break",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "勘弁してよ、いい加減にして",
+          "example": "Give me a break! I already cleaned the kitchen twice today.",
+          "exampleJa": "勘弁してよ！今日はもう2回も台所を掃除したんだから。"
+        },
+        {
+          "pos": "慣用句",
+          "meaning": "大目に見てよ",
+          "example": "Give me a break, it's only my first day on the job.",
+          "exampleJa": "大目に見てよ、まだ仕事初日なんだから。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:legit",
+      "headword": "legit",
+      "kind": "word",
+      "ipa": "/ləˈdʒɪt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "本物の、ちゃんとした",
+          "example": "Is this website legit, or is it some kind of scam?",
+          "exampleJa": "このサイトってちゃんとしてる？それとも何かの詐欺？"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "マジで、本当に",
+          "example": "That concert was legit the best night of my life.",
+          "exampleJa": "あのコンサートはマジで人生最高の夜だった。"
+        }
+      ],
+      "note": "legitimate の略"
+    },
+    {
+      "id": "casual:roomie",
+      "headword": "roomie",
+      "kind": "word",
+      "ipa": "/ˈruːmi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ルームメイト",
+          "example": "My roomie always finishes the milk and never buys more.",
+          "exampleJa": "ルームメイトはいつも牛乳を飲みきって、全然買い足さない。"
+        }
+      ],
+      "note": "roommate のくだけた言い方"
+    },
+    {
+      "id": "casual:good-call",
+      "headword": "good call",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "いい判断だね",
+          "example": "Bringing an umbrella was a good call. It's pouring now.",
+          "exampleJa": "傘を持ってきたのは正解だったね。今どしゃ降りだよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:sorta",
+      "headword": "sorta",
+      "kind": "word",
+      "ipa": "/ˈsɔːrtə/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "ちょっと、まあ",
+          "example": "I'm sorta busy right now. Can I call you back?",
+          "exampleJa": "今ちょっと忙しいんだ。かけ直してもいい？"
+        }
+      ],
+      "note": "sort of の口語的なつづり"
+    },
+    {
+      "id": "casual:icymi",
+      "headword": "icymi",
+      "kind": "word",
+      "ipa": "/ˌaɪ siː waɪ em ˈaɪ/",
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "見逃した人のために",
+          "example": "ICYMI, here are the best photos from last night's show.",
+          "exampleJa": "見逃した人へ、昨夜のショーのベスト写真をどうぞ。"
+        }
+      ],
+      "note": "in case you missed it の略。SNS投稿でよく使う"
+    },
+    {
+      "id": "casual:easy-peasy",
+      "headword": "easy peasy",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "楽勝の、ちょろい",
+          "example": "That quiz was easy peasy. I finished in five minutes.",
+          "exampleJa": "あの小テストは楽勝だった。5分で終わったよ。"
+        }
+      ],
+      "note": "子どもっぽい言い方。easy peasy lemon squeezy とも"
+    },
+    {
+      "id": "casual:binge-watch",
+      "headword": "binge-watch",
+      "kind": "word",
+      "ipa": "/ˈbɪndʒ wɑːtʃ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を一気見する",
+          "example": "We binge-watched the whole season in one weekend.",
+          "exampleJa": "私たちは週末だけでシーズン全部を一気見した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:my-bad",
+      "headword": "my bad",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "ごめん、私のせいだ",
+          "example": "Oops, my bad. I thought that was my drink.",
+          "exampleJa": "おっと、ごめん。自分の飲み物だと思ってた。"
+        }
+      ],
+      "note": "軽い謝罪。改まった場面では使わない"
+    },
+    {
+      "id": "casual:wbu",
+      "headword": "wbu",
+      "kind": "word",
+      "ipa": "/ˌdʌbljuː biː ˈjuː/",
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "あなたは？",
+          "example": "I'm just staying home and relaxing tonight, wbu?",
+          "exampleJa": "今夜は家でのんびりするだけ。そっちは？"
+        }
+      ],
+      "note": "what about you の略。hbu（how about you）も"
+    }
+  ]
+}
