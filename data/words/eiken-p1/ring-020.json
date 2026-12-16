@@ -1,0 +1,1621 @@
+{
+  "levelId": "eiken-p1",
+  "ring": 20,
+  "title": null,
+  "words": [
+    {
+      "id": "eiken-p1:erudite",
+      "headword": "erudite",
+      "kind": "word",
+      "ipa": "/ˈerjədaɪt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "博識な、学識のある",
+          "example": "The professor gave an erudite lecture on the history of global trade.",
+          "exampleJa": "その教授は世界貿易の歴史について学識豊かな講義をした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:lurid",
+      "headword": "lurid",
+      "kind": "word",
+      "ipa": "/ˈlʊrɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（話などが）どぎつい、扇情的な",
+          "example": "Some tabloids publish lurid stories about crimes simply to sell more copies.",
+          "exampleJa": "単に部数を伸ばすために、犯罪についての扇情的な記事を載せるタブロイド紙もある。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（色が）けばけばしい",
+          "example": "The old poster was printed in lurid shades of orange and green.",
+          "exampleJa": "その古いポスターは、けばけばしいオレンジと緑で印刷されていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:brusque",
+      "headword": "brusque",
+      "kind": "word",
+      "ipa": "/brʌsk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "無愛想な、ぶっきらぼうな",
+          "example": "The manager's brusque reply made the new employee feel unwelcome.",
+          "exampleJa": "部長のぶっきらぼうな返事に、新入社員は歓迎されていないと感じた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:rue",
+      "headword": "rue",
+      "kind": "word",
+      "ipa": "/ruː/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を後悔する、悔やむ",
+          "example": "He will rue the day he ignored the warnings about the company's debts.",
+          "exampleJa": "彼は会社の負債に関する警告を無視した日を悔やむことになるだろう。"
+        }
+      ],
+      "note": "rue the day (that) 〜（〜した日を悔やむ）の形が多い。文語的"
+    },
+    {
+      "id": "eiken-p1:bluster",
+      "headword": "bluster",
+      "kind": "word",
+      "ipa": "/ˈblʌstər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "威張り散らす、どなり立てる",
+          "example": "The politician blustered about his achievements but avoided answering the reporters' questions.",
+          "exampleJa": "その政治家は自分の業績を大声で誇ったが、記者の質問に答えるのは避けた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "虚勢、空威張り",
+          "example": "Behind all his bluster, the CEO was worried about falling profits.",
+          "exampleJa": "あれほど虚勢を張っていたが、そのCEOは利益の減少を心配していた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:cajole",
+      "headword": "cajole",
+      "kind": "word",
+      "ipa": "/kəˈdʒoʊl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をおだてて（…）させる、丸め込む",
+          "example": "She cajoled her reluctant colleagues into joining the recycling campaign.",
+          "exampleJa": "彼女は気乗りしない同僚たちをうまく説き伏せて、リサイクル運動に参加させた。"
+        }
+      ],
+      "note": "cajole A into doing（Aをおだてて〜させる）"
+    },
+    {
+      "id": "eiken-p1:take-the-edge-off",
+      "headword": "take the edge off",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜を和らげる",
+          "example": "A light snack can take the edge off your hunger before dinner.",
+          "exampleJa": "軽いおやつを食べれば、夕食前の空腹を和らげることができる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:rapturous",
+      "headword": "rapturous",
+      "kind": "word",
+      "ipa": "/ˈræptʃərəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "熱狂的な、大喜びの",
+          "example": "The orchestra received rapturous applause at the end of the concert.",
+          "exampleJa": "演奏会の終わりに、オーケストラは熱狂的な拍手を受けた。"
+        }
+      ],
+      "note": "rapturous applause / welcome の形が多い"
+    },
+    {
+      "id": "eiken-p1:replete",
+      "headword": "replete",
+      "kind": "word",
+      "ipa": "/rɪˈpliːt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（〜で）満ちた、いっぱいの",
+          "example": "The report is replete with examples of successful environmental projects.",
+          "exampleJa": "その報告書には、成功した環境プロジェクトの例が数多く盛り込まれている。"
+        }
+      ],
+      "note": "be replete with A（Aでいっぱいだ）"
+    },
+    {
+      "id": "eiken-p1:vilify",
+      "headword": "vilify",
+      "kind": "word",
+      "ipa": "/ˈvɪlɪfaɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を中傷する、けなす",
+          "example": "Immigrants are sometimes vilified by politicians seeking easy votes.",
+          "exampleJa": "移民は、手軽に票を得ようとする政治家に中傷されることがある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:dour",
+      "headword": "dour",
+      "kind": "word",
+      "ipa": "/dʊr/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "むっつりした、気難しい",
+          "example": "The dour expression on the coach's face showed his disappointment with the team.",
+          "exampleJa": "コーチのむっつりした表情は、チームへの失望を表していた。"
+        }
+      ],
+      "note": "/daʊr/ とも発音する"
+    },
+    {
+      "id": "eiken-p1:restitution",
+      "headword": "restitution",
+      "kind": "word",
+      "ipa": "/ˌrestɪˈtuːʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（損害の）賠償、（盗品などの）返還",
+          "example": "The court ordered the company to make restitution to the customers it had cheated.",
+          "exampleJa": "裁判所はその会社に、だました顧客に賠償するよう命じた。"
+        }
+      ],
+      "note": "make restitution to A（Aに賠償する）"
+    },
+    {
+      "id": "eiken-p1:prodigal",
+      "headword": "prodigal",
+      "kind": "word",
+      "ipa": "/ˈprɑːdɪɡl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "浪費する、金遣いの荒い",
+          "example": "The government was criticized for its prodigal spending on unnecessary projects.",
+          "exampleJa": "政府は不要な事業への浪費を批判された。"
+        }
+      ],
+      "note": "the prodigal son（放蕩息子、悔い改めて戻った者）"
+    },
+    {
+      "id": "eiken-p1:throw-caution-to-the-wind",
+      "headword": "throw caution to the wind",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "思い切って大胆に行動する",
+          "example": "She threw caution to the wind and invested all her savings in a startup.",
+          "exampleJa": "彼女は思い切って、貯金をすべて新興企業に投資した。"
+        }
+      ],
+      "note": "the winds とも言う"
+    },
+    {
+      "id": "eiken-p1:tawdry",
+      "headword": "tawdry",
+      "kind": "word",
+      "ipa": "/ˈtɔːdri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "安っぽい、けばけばしい",
+          "example": "The hotel lobby was decorated with tawdry plastic flowers and cheap gold paint.",
+          "exampleJa": "ホテルのロビーは、安っぽいプラスチックの花と安物の金色の塗装で飾られていた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "下劣な、恥ずべき",
+          "example": "The newspaper reported every tawdry detail of the politician's scandal.",
+          "exampleJa": "その新聞は、政治家のスキャンダルの下劣な詳細をすべて報じた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:mortify",
+      "headword": "mortify",
+      "kind": "word",
+      "ipa": "/ˈmɔːrtɪfaɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜にひどく恥ずかしい思いをさせる",
+          "example": "She was mortified when her phone rang loudly during the job interview.",
+          "exampleJa": "就職の面接中に携帯電話が大きな音で鳴り、彼女はひどく恥ずかしい思いをした。"
+        }
+      ],
+      "note": "be mortified（ひどく恥ずかしい思いをする）の受け身で使うことが多い"
+    },
+    {
+      "id": "eiken-p1:irascible",
+      "headword": "irascible",
+      "kind": "word",
+      "ipa": "/ɪˈræsəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "怒りっぽい、短気な",
+          "example": "The irascible old man often complained loudly about noise from the nearby school.",
+          "exampleJa": "その怒りっぽい老人は、近くの学校の騒音についてしばしば大声で苦情を言った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:effervescent",
+      "headword": "effervescent",
+      "kind": "word",
+      "ipa": "/ˌefərˈvesnt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（人が）快活な、生き生きした",
+          "example": "Her effervescent personality made her a popular host of the community radio show.",
+          "exampleJa": "快活な人柄のおかげで、彼女は地域ラジオ番組の人気司会者になった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "発泡性の",
+          "example": "Effervescent tablets dissolve quickly in water and release bubbles of gas.",
+          "exampleJa": "発泡錠は水にすぐ溶けて、ガスの泡を出す。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:raucous",
+      "headword": "raucous",
+      "kind": "word",
+      "ipa": "/ˈrɔːkəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "騒々しい、（声が）耳障りな",
+          "example": "Raucous fans celebrated in the streets after their team won the championship.",
+          "exampleJa": "チームが優勝した後、騒々しいファンたちが通りで祝った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:get-a-off-one-s-chest",
+      "headword": "get A off one's chest",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（悩みなど）を打ち明けて気を楽にする",
+          "example": "Talking to a counselor helped him get his worries off his chest.",
+          "exampleJa": "カウンセラーと話すことで、彼は悩みを打ち明けて気持ちが楽になった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:enormity",
+      "headword": "enormity",
+      "kind": "word",
+      "ipa": "/ɪˈnɔːrməti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（問題などの）重大さ、深刻さ",
+          "example": "Few people understood the enormity of the challenge posed by climate change.",
+          "exampleJa": "気候変動がもたらす課題の重大さを理解している人はほとんどいなかった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "極悪非道、大罪",
+          "example": "The enormity of the war crimes shocked the international community.",
+          "exampleJa": "その戦争犯罪の極悪さは国際社会に衝撃を与えた。"
+        }
+      ],
+      "note": "単なる「巨大さ」の意で使うのは誤用とする人もいる"
+    },
+    {
+      "id": "eiken-p1:bombastic",
+      "headword": "bombastic",
+      "kind": "word",
+      "ipa": "/bɑːmˈbæstɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（言葉が）大げさな、誇張した",
+          "example": "Voters grew tired of the candidate's bombastic speeches full of empty promises.",
+          "exampleJa": "有権者は、空約束ばかりの候補者の大げさな演説にうんざりした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:hackneyed",
+      "headword": "hackneyed",
+      "kind": "word",
+      "ipa": "/ˈhæknid/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "陳腐な、使い古された",
+          "example": "The film was criticized for its hackneyed plot and predictable ending.",
+          "exampleJa": "その映画は、陳腐な筋書きと予想どおりの結末を批判された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:credulous",
+      "headword": "credulous",
+      "kind": "word",
+      "ipa": "/ˈkredʒələs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "信じやすい、だまされやすい",
+          "example": "Fake news spreads quickly among credulous readers who rarely check sources.",
+          "exampleJa": "偽ニュースは、情報源をほとんど確かめない信じやすい読者の間で急速に広まる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:excise",
+      "headword": "excise",
+      "kind": "word",
+      "ipa": "/ɪkˈsaɪz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を削除する、切除する",
+          "example": "The editor excised several paragraphs that contained inaccurate data.",
+          "exampleJa": "編集者は不正確なデータを含むいくつかの段落を削除した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（酒・たばこなどの）物品税",
+          "example": "The government raised the excise on tobacco to discourage smoking.",
+          "exampleJa": "政府は喫煙を減らすため、たばこの物品税を引き上げた。"
+        }
+      ],
+      "note": "名詞は /ˈeksaɪz/。excise tax / excise duty とも言う"
+    },
+    {
+      "id": "eiken-p1:avarice",
+      "headword": "avarice",
+      "kind": "word",
+      "ipa": "/ˈævərɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "強欲、貪欲",
+          "example": "The financial crisis was partly caused by the avarice of some bankers.",
+          "exampleJa": "その金融危機の一因は、一部の銀行家の強欲にあった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:for-the-sake-of-argument",
+      "headword": "for the sake of argument",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "議論のために、仮に",
+          "example": "Let's assume, for the sake of argument, that the new tax will reduce pollution.",
+          "exampleJa": "議論のために、新税が汚染を減らすと仮定してみよう。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:implacable",
+      "headword": "implacable",
+      "kind": "word",
+      "ipa": "/ɪmˈplækəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（敵意などが）和らげられない、執念深い",
+          "example": "The proposal faced implacable opposition from residents worried about noise.",
+          "exampleJa": "その提案は、騒音を心配する住民からの頑として譲らない反対に直面した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:venal",
+      "headword": "venal",
+      "kind": "word",
+      "ipa": "/ˈviːnl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "金で動く、買収されやすい",
+          "example": "Reformers vowed to remove venal officials who accepted bribes from developers.",
+          "exampleJa": "改革派は、開発業者から賄賂を受け取った腐敗した役人を排除すると誓った。"
+        }
+      ],
+      "note": "venial（〈罪が〉軽い）と混同しない"
+    },
+    {
+      "id": "eiken-p1:propriety",
+      "headword": "propriety",
+      "kind": "word",
+      "ipa": "/prəˈpraɪəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（行為の）妥当性、適切さ",
+          "example": "Some board members questioned the propriety of the CEO's large bonus.",
+          "exampleJa": "取締役の中には、CEOの多額の賞与の妥当性を疑問視する者もいた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "礼儀正しさ、礼儀作法",
+          "example": "In the past, strict rules of propriety governed how young people behaved in public.",
+          "exampleJa": "かつては、厳しい礼儀作法が若者の人前でのふるまいを決めていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:boorish",
+      "headword": "boorish",
+      "kind": "word",
+      "ipa": "/ˈbʊrɪʃ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "無作法な、粗野な",
+          "example": "His boorish behavior at the dinner party embarrassed everyone at the table.",
+          "exampleJa": "夕食会での彼の無作法なふるまいに、同じテーブルの全員が気まずい思いをした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:sagacious",
+      "headword": "sagacious",
+      "kind": "word",
+      "ipa": "/səˈɡeɪʃəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "賢明な、聡明な",
+          "example": "The sagacious leader avoided war by negotiating patiently with her rivals.",
+          "exampleJa": "その賢明な指導者は、対立相手と粘り強く交渉して戦争を回避した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:disavow",
+      "headword": "disavow",
+      "kind": "word",
+      "ipa": "/ˌdɪsəˈvaʊ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜との関係を否認する、〜を否定する",
+          "example": "The party quickly disavowed the offensive comments made by one of its members.",
+          "exampleJa": "党は、所属議員の一人による不快な発言とは無関係だとすぐに表明した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:keep-one-s-head-above-water",
+      "headword": "keep one's head above water",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（借金せずに）なんとかやっていく",
+          "example": "Many small shops are struggling to keep their heads above water during the recession.",
+          "exampleJa": "不況の中、多くの小さな店がなんとか持ちこたえようと苦闘している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:cantankerous",
+      "headword": "cantankerous",
+      "kind": "word",
+      "ipa": "/kænˈtæŋkərəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "気難しい、けんか腰の",
+          "example": "The cantankerous neighbor complained to the city about every tree on our street.",
+          "exampleJa": "気難しい隣人は、うちの通りの木の一本一本について市に苦情を言った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:ignominious",
+      "headword": "ignominious",
+      "kind": "word",
+      "ipa": "/ˌɪɡnəˈmɪniəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "不名誉な、屈辱的な",
+          "example": "The minister made an ignominious exit after the scandal was revealed.",
+          "exampleJa": "スキャンダルが明るみに出て、その大臣は不名誉な退任をした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:whet",
+      "headword": "whet",
+      "kind": "word",
+      "ipa": "/wet/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（食欲・興味など）をそそる",
+          "example": "The documentary whetted my appetite for learning more about ocean conservation.",
+          "exampleJa": "そのドキュメンタリーを見て、海洋保護についてもっと学びたいという意欲がわいた。"
+        }
+      ],
+      "note": "whet one's appetite（食欲・意欲をそそる）の形が多い"
+    },
+    {
+      "id": "eiken-p1:forbear",
+      "headword": "forbear",
+      "kind": "word",
+      "ipa": "/fɔːrˈber/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（〜を）差し控える、慎む",
+          "example": "The judge forbore from commenting on the case until the trial ended.",
+          "exampleJa": "裁判官は裁判が終わるまでその事件についての論評を控えた。"
+        }
+      ],
+      "note": "forbear from doing / to do。活用は forbore - forborne。forebear（祖先、/ˈfɔːrber/）とは別語"
+    },
+    {
+      "id": "eiken-p1:circuitous",
+      "headword": "circuitous",
+      "kind": "word",
+      "ipa": "/sərˈkjuːɪtəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "回り道の",
+          "example": "We took a circuitous route to avoid the traffic jam downtown.",
+          "exampleJa": "私たちは中心街の渋滞を避けるため、回り道をした。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（話などが）遠回しの",
+          "example": "Her circuitous answer made it hard to know what she really thought.",
+          "exampleJa": "彼女の遠回しな答えでは、本当の考えが分かりにくかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:stand-in-the-way-of",
+      "headword": "stand in the way of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜の妨げになる、〜を邪魔する",
+          "example": "Lack of funding should not stand in the way of important medical research.",
+          "exampleJa": "資金不足が重要な医学研究の妨げになってはならない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:siphon",
+      "headword": "siphon",
+      "kind": "word",
+      "ipa": "/ˈsaɪfn/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（資金など）を不正に流用する",
+          "example": "The official was accused of siphoning public funds into his private account.",
+          "exampleJa": "その役人は公金を自分の口座に不正に流用したとして告発された。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（液体）を管で吸い上げる、移す",
+          "example": "Farmers siphon water from the river to irrigate their fields.",
+          "exampleJa": "農家は畑に水をやるため、川から水を吸い上げて引いている。"
+        }
+      ],
+      "note": "siphon off A（Aを吸い上げる、流用する）の形も多い。syphon ともつづる"
+    },
+    {
+      "id": "eiken-p1:sanctimonious",
+      "headword": "sanctimonious",
+      "kind": "word",
+      "ipa": "/ˌsæŋktɪˈmoʊniəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "聖人ぶった、独善的な",
+          "example": "Many readers found the author's sanctimonious tone about diet and health annoying.",
+          "exampleJa": "多くの読者は、食事と健康についての著者の説教くさい口調を不快に感じた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:careen",
+      "headword": "careen",
+      "kind": "word",
+      "ipa": "/kəˈriːn/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（車などが）猛スピードで揺れながら進む",
+          "example": "The truck careened down the hill after its brakes failed.",
+          "exampleJa": "ブレーキが故障し、トラックは激しく揺れながら坂を猛スピードで下った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:imperious",
+      "headword": "imperious",
+      "kind": "word",
+      "ipa": "/ɪmˈpɪriəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "横柄な、傲慢な",
+          "example": "The imperious director rarely listened to suggestions from her staff.",
+          "exampleJa": "その横柄な重役は、部下の提案にほとんど耳を貸さなかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:sordid",
+      "headword": "sordid",
+      "kind": "word",
+      "ipa": "/ˈsɔːrdɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "卑しい、浅ましい",
+          "example": "The investigation revealed sordid details of bribery within the city council.",
+          "exampleJa": "調査で、市議会内の贈収賄の浅ましい実態が明らかになった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "むさ苦しい、不潔な",
+          "example": "Many workers lived in sordid conditions near the factory.",
+          "exampleJa": "多くの労働者が工場の近くで不潔な環境で暮らしていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:rancor",
+      "headword": "rancor",
+      "kind": "word",
+      "ipa": "/ˈræŋkər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "恨み、深い敵意",
+          "example": "The debate ended without rancor, and both sides agreed to keep talking.",
+          "exampleJa": "討論は遺恨を残さずに終わり、双方は話し合いを続けることで合意した。"
+        }
+      ],
+      "note": "イギリス英語では rancour"
+    },
+    {
+      "id": "eiken-p1:in-the-heat-of-the-moment",
+      "headword": "in the heat of the moment",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "かっとなって、その場の勢いで",
+          "example": "He said things in the heat of the moment that he later regretted.",
+          "exampleJa": "彼はかっとなって、後で後悔するようなことを口にした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:wrest",
+      "headword": "wrest",
+      "kind": "word",
+      "ipa": "/rest/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をもぎ取る、（力ずくで）奪い取る",
+          "example": "The rebels tried to wrest control of the capital from the government.",
+          "exampleJa": "反乱軍は政府から首都の支配権を奪い取ろうとした。"
+        }
+      ],
+      "note": "wrest A from B（BからAを奪い取る）"
+    },
+    {
+      "id": "eiken-p1:sanguine",
+      "headword": "sanguine",
+      "kind": "word",
+      "ipa": "/ˈsæŋɡwɪn/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "楽観的な、自信に満ちた",
+          "example": "Economists are less sanguine about the country's growth prospects this year.",
+          "exampleJa": "経済学者たちは、今年のその国の成長見通しについてあまり楽観的ではない。"
+        }
+      ],
+      "note": "be sanguine about A（Aについて楽観的だ）"
+    },
+    {
+      "id": "eiken-p1:wily",
+      "headword": "wily",
+      "kind": "word",
+      "ipa": "/ˈwaɪli/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ずる賢い、策略に富んだ",
+          "example": "The wily negotiator managed to get better terms without making any real concessions.",
+          "exampleJa": "そのずる賢い交渉人は、実質的な譲歩を何もせずに、より良い条件を引き出した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:incorrigible",
+      "headword": "incorrigible",
+      "kind": "word",
+      "ipa": "/ɪnˈkɔːrɪdʒəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "どうしようもない、矯正できない",
+          "example": "My brother is an incorrigible optimist who believes everything will work out.",
+          "exampleJa": "兄は、何でもうまくいくと信じている筋金入りの楽天家だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:revile",
+      "headword": "revile",
+      "kind": "word",
+      "ipa": "/rɪˈvaɪl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をののしる、ひどく非難する",
+          "example": "The new policy was widely reviled by teachers and parents alike.",
+          "exampleJa": "その新方針は、教師からも保護者からも広く激しい非難を浴びた。"
+        }
+      ],
+      "note": "受け身で使うことが多い"
+    },
+    {
+      "id": "eiken-p1:surly",
+      "headword": "surly",
+      "kind": "word",
+      "ipa": "/ˈsɜːrli/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "不機嫌な、無愛想な",
+          "example": "The surly waiter barely spoke to us during the entire meal.",
+          "exampleJa": "その無愛想なウエイターは、食事の間ほとんど私たちに口をきかなかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:toe-the-line",
+      "headword": "toe the line",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（党や組織の）方針に従う",
+          "example": "Party members were expected to toe the line and vote for the bill.",
+          "exampleJa": "党員は方針に従って法案に賛成票を投じることを求められた。"
+        }
+      ],
+      "note": "toe the party line とも言う"
+    },
+    {
+      "id": "eiken-p1:clemency",
+      "headword": "clemency",
+      "kind": "word",
+      "ipa": "/ˈklemənsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（刑罰の）寛大な処置、恩赦",
+          "example": "The prisoner's family appealed to the governor for clemency.",
+          "exampleJa": "受刑者の家族は、州知事に寛大な処置を求めて訴えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:qualm",
+      "headword": "qualm",
+      "kind": "word",
+      "ipa": "/kwɑːm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（良心の）ためらい、不安",
+          "example": "She had no qualms about reporting her boss's illegal activities to the police.",
+          "exampleJa": "彼女は上司の違法行為を警察に通報することに何のためらいもなかった。"
+        }
+      ],
+      "note": "通例複数形。have no qualms about doing（〜するのに何のためらいもない）"
+    },
+    {
+      "id": "eiken-p1:exhume",
+      "headword": "exhume",
+      "kind": "word",
+      "ipa": "/ɪɡˈzuːm/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（死体など）を掘り出す、発掘する",
+          "example": "Scientists exhumed the ancient remains to study their DNA.",
+          "exampleJa": "科学者たちはDNAを調べるため、古代の遺骨を掘り出した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:tortuous",
+      "headword": "tortuous",
+      "kind": "word",
+      "ipa": "/ˈtɔːrtʃuəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（話・手続きが）複雑な、回りくどい",
+          "example": "After months of tortuous negotiations, the two countries finally signed a trade deal.",
+          "exampleJa": "何か月にも及ぶ難航した交渉の末、両国はついに貿易協定に署名した。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（道などが）曲がりくねった",
+          "example": "The tortuous mountain road made many of the passengers feel sick.",
+          "exampleJa": "曲がりくねった山道で、乗客の多くが気分が悪くなった。"
+        }
+      ],
+      "note": "torturous（拷問のような）と混同しない"
+    },
+    {
+      "id": "eiken-p1:connive",
+      "headword": "connive",
+      "kind": "word",
+      "ipa": "/kəˈnaɪv/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "共謀する、（不正を）黙認する",
+          "example": "Several officials connived with the company to hide the pollution data.",
+          "exampleJa": "数人の役人がその企業と共謀して汚染データを隠した。"
+        }
+      ],
+      "note": "connive with A（Aと共謀する）、connive at A（Aを黙認する）"
+    },
+    {
+      "id": "eiken-p1:on-the-ball",
+      "headword": "on the ball",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "抜け目がない、機敏な",
+          "example": "Our new assistant is really on the ball and never misses a deadline.",
+          "exampleJa": "新しいアシスタントは実に抜け目がなく、締め切りを一度も逃さない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:bellicose",
+      "headword": "bellicose",
+      "kind": "word",
+      "ipa": "/ˈbelɪkoʊs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "好戦的な、けんか腰の",
+          "example": "The leader's bellicose speeches raised fears of a conflict in the region.",
+          "exampleJa": "その指導者の好戦的な演説は、地域での紛争への懸念を高めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:decimate",
+      "headword": "decimate",
+      "kind": "word",
+      "ipa": "/ˈdesɪmeɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を激減させる、大量に死なせる",
+          "example": "Disease and habitat loss have decimated the frog population in the area.",
+          "exampleJa": "病気と生息地の喪失によって、その地域のカエルの数は激減した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:recant",
+      "headword": "recant",
+      "kind": "word",
+      "ipa": "/rɪˈkænt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（主張・証言など）を撤回する",
+          "example": "The witness later recanted her testimony, saying she had been pressured.",
+          "exampleJa": "その証人は後に、圧力をかけられていたと言って証言を撤回した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:vociferous",
+      "headword": "vociferous",
+      "kind": "word",
+      "ipa": "/voʊˈsɪfərəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "声高に主張する、やかましい",
+          "example": "The plan met vociferous opposition from environmental groups and local farmers.",
+          "exampleJa": "その計画は環境団体や地元の農家から声高な反対を受けた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:cleave",
+      "headword": "cleave",
+      "kind": "word",
+      "ipa": "/kliːv/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を切り裂く、割る",
+          "example": "The ship's bow cleaved the waves as it headed out to sea.",
+          "exampleJa": "船は沖へ向かいながら、へさきで波を切り裂いていった。"
+        }
+      ],
+      "note": "過去形は cleaved / cleft / clove など。古風な用法で「（〜に）固執する（to）」の意もある"
+    },
+    {
+      "id": "eiken-p1:satiate",
+      "headword": "satiate",
+      "kind": "word",
+      "ipa": "/ˈseɪʃieɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を十分に満足させる、満腹にさせる",
+          "example": "The large meal satiated even the hungriest members of the hiking group.",
+          "exampleJa": "そのたっぷりの食事は、ハイキング仲間の中で一番空腹な人さえ満腹にさせた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:in-hot-water",
+      "headword": "in hot water",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "困った立場で、苦境に陥って",
+          "example": "The company is in hot water over its misleading advertisements.",
+          "exampleJa": "その会社は誤解を招く広告のことで苦境に立たされている。"
+        }
+      ],
+      "note": "get into hot water（苦境に陥る）"
+    },
+    {
+      "id": "eiken-p1:effusive",
+      "headword": "effusive",
+      "kind": "word",
+      "ipa": "/ɪˈfjuːsɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（感情表現が）あふれんばかりの、大げさな",
+          "example": "The teacher was effusive in her praise of the students' science project.",
+          "exampleJa": "先生は生徒たちの科学研究をあふれんばかりに褒めたたえた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:harangue",
+      "headword": "harangue",
+      "kind": "word",
+      "ipa": "/həˈræŋ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜に長々と熱弁をふるう、説教する",
+          "example": "The coach harangued the players for an hour after their poor performance.",
+          "exampleJa": "不甲斐ない試合の後、コーチは選手たちに1時間も説教した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "長々とした熱弁、大演説",
+          "example": "The speaker delivered a long harangue against the city's new parking rules.",
+          "exampleJa": "その演説者は、市の新しい駐車規則に反対する長々とした熱弁をふるった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:divulge",
+      "headword": "divulge",
+      "kind": "word",
+      "ipa": "/daɪˈvʌldʒ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（秘密など）を漏らす、明かす",
+          "example": "The journalist refused to divulge the identity of her source.",
+          "exampleJa": "その記者は情報源の身元を明かすことを拒んだ。"
+        }
+      ],
+      "note": "/dɪˈvʌldʒ/ とも発音する"
+    },
+    {
+      "id": "eiken-p1:servile",
+      "headword": "servile",
+      "kind": "word",
+      "ipa": "/ˈsɜːrvl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "卑屈な、こびへつらう",
+          "example": "His servile attitude toward his boss annoyed his coworkers.",
+          "exampleJa": "上司に対する彼の卑屈な態度に、同僚たちはいらだった。"
+        }
+      ],
+      "note": "/ˈsɜːrvaɪl/ とも発音する"
+    },
+    {
+      "id": "eiken-p1:gratuitous",
+      "headword": "gratuitous",
+      "kind": "word",
+      "ipa": "/ɡrəˈtuːɪtəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "不必要な、いわれのない",
+          "example": "Critics complained about the gratuitous violence in the new action movie.",
+          "exampleJa": "批評家たちは、その新作アクション映画の不必要な暴力描写に不満を述べた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:adulterate",
+      "headword": "adulterate",
+      "kind": "word",
+      "ipa": "/əˈdʌltəreɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（混ぜ物をして）〜の質を落とす",
+          "example": "Some dishonest producers adulterate honey with cheap sugar syrup.",
+          "exampleJa": "不正な生産者の中には、安い糖液を混ぜてはちみつの質を落とす者もいる。"
+        }
+      ],
+      "note": "adulterate A with B（AにBを混ぜて質を落とす）"
+    },
+    {
+      "id": "eiken-p1:out-of-the-running",
+      "headword": "out of the running",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "勝ち目がなくて、（競争から）脱落して",
+          "example": "After losing three games in a row, the team is out of the running for the title.",
+          "exampleJa": "3連敗して、そのチームは優勝争いから脱落した。"
+        }
+      ],
+      "note": "反対は in the running（勝ち目があって）"
+    },
+    {
+      "id": "eiken-p1:convivial",
+      "headword": "convivial",
+      "kind": "word",
+      "ipa": "/kənˈvɪviəl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（雰囲気が）陽気な、打ち解けた",
+          "example": "The reunion was held in a convivial atmosphere with music and good food.",
+          "exampleJa": "同窓会は、音楽とおいしい料理のある和やかな雰囲気の中で開かれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:garrulous",
+      "headword": "garrulous",
+      "kind": "word",
+      "ipa": "/ˈɡærələs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "おしゃべりな、口数の多い",
+          "example": "The garrulous taxi driver talked about his family during the entire ride.",
+          "exampleJa": "おしゃべりなタクシー運転手は、乗車中ずっと家族の話をしていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:facetious",
+      "headword": "facetious",
+      "kind": "word",
+      "ipa": "/fəˈsiːʃəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（場違いに）ふざけた、不真面目な",
+          "example": "Don't be facetious; this is a serious discussion about the budget.",
+          "exampleJa": "ふざけないで。これは予算についての真剣な話し合いなんだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:fawn",
+      "headword": "fawn",
+      "kind": "word",
+      "ipa": "/fɔːn/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（〜に）へつらう、ご機嫌を取る",
+          "example": "Some reporters fawned over the celebrity instead of asking tough questions.",
+          "exampleJa": "厳しい質問をする代わりに、その有名人にへつらう記者もいた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "子鹿",
+          "example": "A young fawn stayed close to its mother at the edge of the forest.",
+          "exampleJa": "森のはずれで、一頭の子鹿が母鹿のそばを離れずにいた。"
+        }
+      ],
+      "note": "fawn over / on A（Aにへつらう）"
+    },
+    {
+      "id": "eiken-p1:florid",
+      "headword": "florid",
+      "kind": "word",
+      "ipa": "/ˈflɔːrɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（文体などが）華美な、飾り立てた",
+          "example": "The writer's florid style is full of long sentences and unusual adjectives.",
+          "exampleJa": "その作家の華美な文体は、長い文と珍しい形容詞にあふれている。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（顔が）赤らんだ、血色のよい",
+          "example": "The old farmer had a florid face from years of working in the sun.",
+          "exampleJa": "その年老いた農夫は、長年日なたで働いてきたせいで赤ら顔だった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:hold-water",
+      "headword": "hold water",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（理屈などが）筋が通る、通用する",
+          "example": "His argument doesn't hold water because it ignores the latest data.",
+          "exampleJa": "彼の主張は最新のデータを無視しているので、筋が通らない。"
+        }
+      ],
+      "note": "否定文で使うことが多い"
+    },
+    {
+      "id": "eiken-p1:devolve",
+      "headword": "devolve",
+      "kind": "word",
+      "ipa": "/dɪˈvɑːlv/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（権限など）を委譲する",
+          "example": "The central government devolved some powers to regional authorities.",
+          "exampleJa": "中央政府はいくつかの権限を地方自治体に委譲した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（悪い状態に）陥る、悪化する",
+          "example": "The peaceful protest devolved into chaos after the police arrived.",
+          "exampleJa": "警察が到着した後、平和的な抗議活動は混乱状態に陥った。"
+        }
+      ],
+      "note": "devolve A to B（AをBに委譲する）、devolve into A（Aに悪化する）"
+    },
+    {
+      "id": "eiken-p1:stilted",
+      "headword": "stilted",
+      "kind": "word",
+      "ipa": "/ˈstɪltɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（話し方などが）堅苦しい、ぎこちない",
+          "example": "The conversation felt stilted because neither of them knew what to say.",
+          "exampleJa": "二人とも何を言えばいいか分からなかったので、会話はぎこちなかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:acumen",
+      "headword": "acumen",
+      "kind": "word",
+      "ipa": "/ˈækjəmən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "鋭い判断力、洞察力",
+          "example": "Her business acumen helped the small bakery grow into a national chain.",
+          "exampleJa": "彼女の優れた商才により、小さなパン屋は全国チェーンにまで成長した。"
+        }
+      ],
+      "note": "business acumen（商才）の形が多い。/əˈkjuːmən/ とも発音する"
+    },
+    {
+      "id": "eiken-p1:ancillary",
+      "headword": "ancillary",
+      "kind": "word",
+      "ipa": "/ˈænsəleri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "補助的な、付随的な",
+          "example": "The hospital relies on ancillary staff such as cleaners and porters.",
+          "exampleJa": "その病院は清掃員や運搬係などの補助スタッフに頼っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:paragon",
+      "headword": "paragon",
+      "kind": "word",
+      "ipa": "/ˈpærəɡɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "模範、手本",
+          "example": "She was regarded as a paragon of honesty in local politics.",
+          "exampleJa": "彼女は地方政治における誠実さの鑑とみなされていた。"
+        }
+      ],
+      "note": "a paragon of A（Aの鑑）"
+    },
+    {
+      "id": "eiken-p1:fetter",
+      "headword": "fetter",
+      "kind": "word",
+      "ipa": "/ˈfetər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を束縛する、拘束する",
+          "example": "Excessive regulations can fetter innovation in small companies.",
+          "exampleJa": "過剰な規制は、小さな企業の技術革新を妨げることがある。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "束縛、（通例複数で）足かせ",
+          "example": "Many people want to escape the fetters of traditional gender roles.",
+          "exampleJa": "伝統的な性別役割の束縛から逃れたいと思う人は多い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:in-one-fell-swoop",
+      "headword": "in one fell swoop",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "一挙に、一度に",
+          "example": "The new law abolished dozens of outdated rules in one fell swoop.",
+          "exampleJa": "新法は何十もの時代遅れの規則を一挙に廃止した。"
+        }
+      ],
+      "note": "at one fell swoop とも言う"
+    },
+    {
+      "id": "eiken-p1:fulsome",
+      "headword": "fulsome",
+      "kind": "word",
+      "ipa": "/ˈfʊlsəm/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（称賛などが）惜しみない、過剰な",
+          "example": "The minister offered fulsome praise for the volunteers who helped after the flood.",
+          "exampleJa": "大臣は洪水の後に支援したボランティアたちを惜しみなく称賛した。"
+        }
+      ],
+      "note": "「過剰で不誠実な」という否定的な意味で使われることもある"
+    },
+    {
+      "id": "eiken-p1:sequester",
+      "headword": "sequester",
+      "kind": "word",
+      "ipa": "/sɪˈkwestər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（二酸化炭素など）を隔離・貯留する",
+          "example": "Forests sequester large amounts of carbon dioxide from the atmosphere.",
+          "exampleJa": "森林は大気中の大量の二酸化炭素を吸収・貯留する。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を隔離する、引き離す",
+          "example": "The jury was sequestered in a hotel until it reached a verdict.",
+          "exampleJa": "陪審員は評決に達するまでホテルに隔離された。"
+        }
+      ],
+      "note": "名詞 sequestration（carbon sequestration＝炭素隔離）"
+    },
+    {
+      "id": "eiken-p1:innuendo",
+      "headword": "innuendo",
+      "kind": "word",
+      "ipa": "/ˌɪnjuˈendoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "当てこすり、ほのめかし",
+          "example": "The campaign relied on innuendo rather than facts to attack its opponent.",
+          "exampleJa": "その陣営は、事実ではなく当てこすりで対立候補を攻撃した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:nefarious",
+      "headword": "nefarious",
+      "kind": "word",
+      "ipa": "/nɪˈferiəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "極悪な、不正な",
+          "example": "Hackers use stolen data for nefarious purposes such as fraud and blackmail.",
+          "exampleJa": "ハッカーは盗んだデータを詐欺や恐喝などの悪事に使う。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:inimitable",
+      "headword": "inimitable",
+      "kind": "word",
+      "ipa": "/ɪˈnɪmɪtəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "まねのできない、独特の",
+          "example": "The comedian told the story in his own inimitable style.",
+          "exampleJa": "そのコメディアンは、誰にもまねできない独特の語り口でその話をした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:immaculate",
+      "headword": "immaculate",
+      "kind": "word",
+      "ipa": "/ɪˈmækjələt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "汚れ一つない、清潔な",
+          "example": "The hotel rooms were immaculate, with fresh towels and spotless floors.",
+          "exampleJa": "ホテルの部屋は、新しいタオルと塵一つない床で、完璧に清潔だった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "完璧な、欠点のない",
+          "example": "The pianist gave an immaculate performance without a single mistake.",
+          "exampleJa": "そのピアニストはミス一つない完璧な演奏をした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:en-route",
+      "headword": "en route",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "途中で、（〜へ）向かう途中で",
+          "example": "The delivery truck broke down en route to the warehouse.",
+          "exampleJa": "配送トラックは倉庫へ向かう途中で故障した。"
+        }
+      ],
+      "note": "en route to A（Aへ向かう途中で）。フランス語由来で /ɑːn ˈruːt/ と発音する"
+    },
+    {
+      "id": "eiken-p1:adroit",
+      "headword": "adroit",
+      "kind": "word",
+      "ipa": "/əˈdrɔɪt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "巧みな、器用な",
+          "example": "The diplomat was adroit at handling difficult questions from the press.",
+          "exampleJa": "その外交官は報道陣からの難しい質問をさばくのが巧みだった。"
+        }
+      ],
+      "note": "be adroit at doing（〜するのが巧みだ）"
+    },
+    {
+      "id": "eiken-p1:awry",
+      "headword": "awry",
+      "kind": "word",
+      "ipa": "/əˈraɪ/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "（計画などが）うまくいかずに、狂って",
+          "example": "The experiment went awry when the temperature suddenly dropped.",
+          "exampleJa": "温度が急に下がって、実験はうまくいかなくなった。"
+        }
+      ],
+      "note": "go awry（うまくいかなくなる）の形が多い"
+    },
+    {
+      "id": "eiken-p1:exalt",
+      "headword": "exalt",
+      "kind": "word",
+      "ipa": "/ɪɡˈzɔːlt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を称賛する、ほめたたえる",
+          "example": "The poem exalts the beauty of nature and the simple life of farmers.",
+          "exampleJa": "その詩は自然の美しさと農民の素朴な暮らしをたたえている。"
+        }
+      ],
+      "note": "形容詞 exalted（地位の高い、高尚な）。exult（大喜びする）と混同しない"
+    },
+    {
+      "id": "eiken-p1:doleful",
+      "headword": "doleful",
+      "kind": "word",
+      "ipa": "/ˈdoʊlfl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "悲しげな、憂いに沈んだ",
+          "example": "The dog looked at us with doleful eyes when we left the house.",
+          "exampleJa": "私たちが家を出るとき、犬は悲しげな目でこちらを見た。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:ruminate",
+      "headword": "ruminate",
+      "kind": "word",
+      "ipa": "/ˈruːmɪneɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（〜について）じっくり考える",
+          "example": "She spent the weekend ruminating on whether to accept the job offer.",
+          "exampleJa": "彼女は仕事の申し出を受けるかどうか、週末じゅうじっくり考えた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（牛などが）反すうする",
+          "example": "Cows ruminate, chewing their food several times to digest it fully.",
+          "exampleJa": "牛は反すうし、食べ物を何度もかんで十分に消化する。"
+        }
+      ],
+      "note": "ruminate on / about / over A"
+    },
+    {
+      "id": "eiken-p1:pull-the-plug-on",
+      "headword": "pull the plug on",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（計画など）を打ち切る、中止する",
+          "example": "The company pulled the plug on the project after it went over budget.",
+          "exampleJa": "予算を超過したため、会社はその事業を打ち切った。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}
