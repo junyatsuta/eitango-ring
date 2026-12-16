@@ -1,0 +1,1651 @@
+{
+  "levelId": "toeic700",
+  "ring": 3,
+  "title": null,
+  "words": [
+    {
+      "id": "toeic700:supplier",
+      "headword": "supplier",
+      "kind": "word",
+      "ipa": "/səˈplaɪər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "供給業者、納入業者",
+          "example": "We switched to a new supplier because the old one kept missing deadlines.",
+          "exampleJa": "前の業者が納期を守らないことが続いたので、新しい納入業者に切り替えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:issue",
+      "headword": "issue",
+      "kind": "word",
+      "ipa": "/ˈɪʃuː/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（書類・カードなど）を発行する",
+          "example": "The company will issue new ID cards to all employees next week.",
+          "exampleJa": "会社は来週、全従業員に新しいIDカードを発行する。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（備品など）を支給する、配布する",
+          "example": "Safety helmets are issued to every visitor who enters the factory floor.",
+          "exampleJa": "工場の作業場に入る来訪者全員に安全ヘルメットが支給される。"
+        }
+      ],
+      "note": "基本の意味「問題、論点」「（雑誌などの）号」は高校2年生レベルで既出。issue a refund（返金する）、issue an invoice（請求書を発行する）の形も多い。"
+    },
+    {
+      "id": "toeic700:consultant",
+      "headword": "consultant",
+      "kind": "word",
+      "ipa": "/kənˈsʌltənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コンサルタント、相談役",
+          "example": "We hired an outside consultant to review our hiring process.",
+          "exampleJa": "採用手続きを見直すため、外部のコンサルタントを雇った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:printing",
+      "headword": "printing",
+      "kind": "word",
+      "ipa": "/ˈprɪntɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "印刷、印刷業",
+          "example": "The printing of the new brochures will take about three business days.",
+          "exampleJa": "新しいパンフレットの印刷には約3営業日かかる。"
+        }
+      ],
+      "note": "a printing company（印刷会社）。"
+    },
+    {
+      "id": "toeic700:semiannual",
+      "headword": "semiannual",
+      "kind": "word",
+      "ipa": "/ˌsemiˈænjuəl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "年2回の、半年ごとの",
+          "example": "The semiannual sales meeting is held every January and July.",
+          "exampleJa": "半年ごとの営業会議は毎年1月と7月に開かれる。"
+        }
+      ],
+      "note": "biannual とも言う。"
+    },
+    {
+      "id": "toeic700:nominee",
+      "headword": "nominee",
+      "kind": "word",
+      "ipa": "/ˌnɑːmɪˈniː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（賞・役職の）候補者、指名された人",
+          "example": "Each nominee for the award will be invited to the annual dinner.",
+          "exampleJa": "その賞の候補者は全員、年次夕食会に招待される。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:move-up",
+      "headword": "move up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（予定・日程）を早める",
+          "example": "Can we move up the meeting to Tuesday morning?",
+          "exampleJa": "会議を火曜の朝に早めることはできますか。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "昇進する、地位が上がる",
+          "example": "She moved up to a management position within two years.",
+          "exampleJa": "彼女は2年のうちに管理職に昇進した。"
+        }
+      ],
+      "note": "「日程を遅らせる」は push back。"
+    },
+    {
+      "id": "toeic700:occupancy",
+      "headword": "occupancy",
+      "kind": "word",
+      "ipa": "/ˈɑːkjəpənsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（ホテルの）客室稼働率、（建物の）入居率",
+          "example": "The hotel's occupancy rate rose sharply during the holiday season.",
+          "exampleJa": "休暇シーズン中、そのホテルの客室稼働率は急上昇した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（建物・部屋の）使用、入居",
+          "example": "The new office building will be ready for occupancy in early spring.",
+          "exampleJa": "新しいオフィスビルは早春には入居可能になる。"
+        }
+      ],
+      "note": "occupancy rate（稼働率、入居率）の形が多い。"
+    },
+    {
+      "id": "toeic700:biweekly",
+      "headword": "biweekly",
+      "kind": "word",
+      "ipa": "/baɪˈwiːkli/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "隔週の、2週間ごとの",
+          "example": "Employees at this company receive their pay on a biweekly basis.",
+          "exampleJa": "この会社の従業員は2週間ごとに給料を受け取る。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "隔週で、2週間ごとに",
+          "example": "The newsletter is sent out biweekly to all of our clients.",
+          "exampleJa": "そのニュースレターは2週間ごとに全顧客に送られる。"
+        }
+      ],
+      "note": "「週2回の」の意味で使われることもあるので、文脈に注意。"
+    },
+    {
+      "id": "toeic700:onboarding",
+      "headword": "onboarding",
+      "kind": "word",
+      "ipa": "/ˈɑːnbɔːrdɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（新入社員の）受け入れ研修、オンボーディング",
+          "example": "Our onboarding program helps new hires learn the company's systems quickly.",
+          "exampleJa": "当社の受け入れ研修は、新入社員が社内のシステムを早く覚える助けになる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:planning",
+      "headword": "planning",
+      "kind": "word",
+      "ipa": "/ˈplænɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "計画立案、企画",
+          "example": "Careful planning is needed before we launch the new product line.",
+          "exampleJa": "新しい製品ラインを発売する前に、入念な計画立案が必要だ。"
+        }
+      ],
+      "note": "名詞・動詞の plan（計画、〜を計画する）は高校1年生レベルで既出。event planning（イベント企画）。"
+    },
+    {
+      "id": "toeic700:carrier",
+      "headword": "carrier",
+      "kind": "word",
+      "ipa": "/ˈkæriər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "運送業者、輸送会社",
+          "example": "We use a reliable carrier to ship our products overseas.",
+          "exampleJa": "当社は信頼できる運送業者を使って製品を海外へ発送している。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "航空会社",
+          "example": "This flight is operated by a partner carrier, so please check in at another counter.",
+          "exampleJa": "この便は提携航空会社の運航のため、別のカウンターでチェックインしてください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "通信事業者、携帯電話会社",
+          "example": "Please contact your mobile carrier if you cannot receive text messages.",
+          "exampleJa": "テキストメッセージが受信できない場合は、携帯電話会社に連絡してください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:advertising",
+      "headword": "advertising",
+      "kind": "word",
+      "ipa": "/ˈædvərtaɪzɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "広告（活動）、広告業",
+          "example": "The company plans to increase its advertising budget next year.",
+          "exampleJa": "その会社は来年、広告予算を増やす予定だ。"
+        }
+      ],
+      "note": "数えられない名詞。個々の広告は advertisement / ad。advertise（〜を宣伝する）は高校2年生レベルで既出。"
+    },
+    {
+      "id": "toeic700:be-under-contract",
+      "headword": "be under contract",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "契約を結んでいる、契約中である",
+          "example": "The cleaning company is under contract with us until the end of March.",
+          "exampleJa": "その清掃会社は3月末まで当社と契約を結んでいる。"
+        }
+      ],
+      "note": "be under contract to do（〜する契約を結んでいる）の形もある。"
+    },
+    {
+      "id": "toeic700:supervisory",
+      "headword": "supervisory",
+      "kind": "word",
+      "ipa": "/ˌsuːpərˈvaɪzəri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "監督の、管理職の",
+          "example": "She has five years of supervisory experience in retail.",
+          "exampleJa": "彼女は小売業で5年間の管理職経験がある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:packer",
+      "headword": "packer",
+      "kind": "word",
+      "ipa": "/ˈpækər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "梱包係、荷造りをする人",
+          "example": "The warehouse is hiring extra packers for the busy holiday season.",
+          "exampleJa": "その倉庫は年末の繁忙期に向けて梱包係を追加で募集している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:upgrading",
+      "headword": "upgrading",
+      "kind": "word",
+      "ipa": "/ˌʌpˈɡreɪdɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（設備・システムの）更新作業、改修",
+          "example": "The upgrading of our computer system will be finished by Friday.",
+          "exampleJa": "当社のコンピューターシステムの更新は金曜日までに終わる。"
+        }
+      ],
+      "note": "upgrade（〜の性能を上げる、性能向上）は同レベルで既出。upgrading は更新・改修の作業そのものを指す。"
+    },
+    {
+      "id": "toeic700:improvement",
+      "headword": "improvement",
+      "kind": "word",
+      "ipa": "/ɪmˈpruːvmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "改善、向上",
+          "example": "There has been a clear improvement in customer satisfaction this year.",
+          "exampleJa": "今年は顧客満足度に明らかな向上が見られた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "改良点、（建物の）改修",
+          "example": "The landlord made several improvements to the office before we moved in.",
+          "exampleJa": "入居前に、家主がオフィスにいくつか改修を施した。"
+        }
+      ],
+      "note": "home improvement（住宅の改修、リフォーム）。"
+    },
+    {
+      "id": "toeic700:dismissal",
+      "headword": "dismissal",
+      "kind": "word",
+      "ipa": "/dɪsˈmɪsl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "解雇、免職",
+          "example": "The employee filed a complaint about his unfair dismissal.",
+          "exampleJa": "その従業員は不当解雇について苦情を申し立てた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:ahead-of-schedule",
+      "headword": "ahead of schedule",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "予定より早く",
+          "example": "The construction of the new warehouse was completed two weeks ahead of schedule.",
+          "exampleJa": "新しい倉庫の建設は予定より2週間早く完了した。"
+        }
+      ],
+      "note": "反対は behind schedule（予定より遅れて）。"
+    },
+    {
+      "id": "toeic700:installer",
+      "headword": "installer",
+      "kind": "word",
+      "ipa": "/ɪnˈstɔːlər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "設置業者、取り付け作業員",
+          "example": "An installer will come on Monday to set up the new air conditioner.",
+          "exampleJa": "月曜日に設置業者が新しいエアコンを取り付けに来る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:interest",
+      "headword": "interest",
+      "kind": "word",
+      "ipa": "/ˈɪntrəst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "利子、利息",
+          "example": "The bank charges five percent interest on the business loan.",
+          "exampleJa": "その銀行は事業融資に5パーセントの利子を課している。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "権益、（事業への）出資分",
+          "example": "The firm sold its interest in the hotel to a local investor.",
+          "exampleJa": "その会社はホテルの権益を地元の投資家に売却した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "興味、関心",
+          "example": "Several clients have shown interest in our new delivery service.",
+          "exampleJa": "数社の顧客が当社の新しい配送サービスに関心を示している。"
+        }
+      ],
+      "note": "interest rate（金利）。be interested in（〜に興味がある）は高校1年生レベルで既出。"
+    },
+    {
+      "id": "toeic700:photocopy",
+      "headword": "photocopy",
+      "kind": "word",
+      "ipa": "/ˈfoʊtoʊkɑːpi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（複写機による）コピー",
+          "example": "Please bring a photocopy of your passport to the interview.",
+          "exampleJa": "面接にはパスポートのコピーを持参してください。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜をコピーする",
+          "example": "Could you photocopy these documents before the meeting starts?",
+          "exampleJa": "会議が始まる前に、これらの書類をコピーしてもらえますか。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:assignment",
+      "headword": "assignment",
+      "kind": "word",
+      "ipa": "/əˈsaɪnmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（割り当てられた）仕事、任務",
+          "example": "My first assignment was to organize all of the client files.",
+          "exampleJa": "私の最初の仕事は、顧客ファイルをすべて整理することだった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "配属、（海外などへの）赴任",
+          "example": "He hopes to get an overseas assignment within the next few years.",
+          "exampleJa": "彼は数年以内に海外赴任をしたいと思っている。"
+        }
+      ],
+      "note": "学校の「宿題、課題」の意味もある。assign（〜を割り当てる）は高校3年生レベルで既出。"
+    },
+    {
+      "id": "toeic700:inspector",
+      "headword": "inspector",
+      "kind": "word",
+      "ipa": "/ɪnˈspektər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "検査官、調査官",
+          "example": "A safety inspector will visit the factory next Thursday.",
+          "exampleJa": "来週の木曜日に安全検査官が工場を訪れる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:administrator",
+      "headword": "administrator",
+      "kind": "word",
+      "ipa": "/ədˈmɪnɪstreɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "管理者、管理担当者",
+          "example": "Contact the system administrator if you forget your password.",
+          "exampleJa": "パスワードを忘れたら、システム管理者に連絡してください。"
+        }
+      ],
+      "note": "system administrator（システム管理者）。"
+    },
+    {
+      "id": "toeic700:take-early-retirement",
+      "headword": "take early retirement",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "早期退職する",
+          "example": "Several managers decided to take early retirement last year.",
+          "exampleJa": "昨年、何人かの管理職が早期退職することを決めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:handler",
+      "headword": "handler",
+      "kind": "word",
+      "ipa": "/ˈhændlər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（荷物・食品などの）取扱者、担当者",
+          "example": "Baggage handlers loaded the suitcases onto the plane before departure.",
+          "exampleJa": "出発前に手荷物係がスーツケースを飛行機に積み込んだ。"
+        }
+      ],
+      "note": "baggage handler（手荷物係）、food handler（食品取扱者）の形が多い。"
+    },
+    {
+      "id": "toeic700:paperwork",
+      "headword": "paperwork",
+      "kind": "word",
+      "ipa": "/ˈpeɪpərwɜːrk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "書類仕事、事務処理",
+          "example": "I still have a lot of paperwork to finish before the end of the day.",
+          "exampleJa": "今日中に片付けなければならない書類仕事がまだたくさんある。"
+        }
+      ],
+      "note": "数えられない名詞。"
+    },
+    {
+      "id": "toeic700:labeling",
+      "headword": "labeling",
+      "kind": "word",
+      "ipa": "/ˈleɪblɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（商品の）ラベル表示",
+          "example": "Clear labeling helps customers find allergy information quickly.",
+          "exampleJa": "分かりやすいラベル表示は、客がアレルギー情報をすぐに見つける助けになる。"
+        }
+      ],
+      "note": "イギリス英語では labelling。"
+    },
+    {
+      "id": "toeic700:ballroom",
+      "headword": "ballroom",
+      "kind": "word",
+      "ipa": "/ˈbɔːlruːm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（ホテルの）大宴会場、舞踏室",
+          "example": "The awards ceremony will be held in the hotel's main ballroom.",
+          "exampleJa": "授賞式はホテルのメイン宴会場で行われる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:processing",
+      "headword": "processing",
+      "kind": "word",
+      "ipa": "/ˈprɑːsesɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（書類・注文などの）処理、手続き",
+          "example": "The processing of your application may take up to two weeks.",
+          "exampleJa": "お申し込みの処理には最大2週間かかることがあります。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（食品などの）加工",
+          "example": "The company opened a new food processing plant near the port.",
+          "exampleJa": "その会社は港の近くに新しい食品加工工場を開いた。"
+        }
+      ],
+      "note": "動詞 process（〜を処理する、加工する）は高校1年生レベルで既出。"
+    },
+    {
+      "id": "toeic700:manufacturer",
+      "headword": "manufacturer",
+      "kind": "word",
+      "ipa": "/ˌmænjəˈfæktʃərər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "製造業者、メーカー",
+          "example": "Please contact the manufacturer if the product arrives damaged.",
+          "exampleJa": "製品が破損して届いた場合は、メーカーに連絡してください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:keep-a-informed",
+      "headword": "keep A informed",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aに（状況を）随時知らせる",
+          "example": "Please keep me informed about any changes to the schedule.",
+          "exampleJa": "予定に変更があれば、随時知らせてください。"
+        }
+      ],
+      "note": "keep A updated もほぼ同じ意味。"
+    },
+    {
+      "id": "toeic700:quarterly",
+      "headword": "quarterly",
+      "kind": "word",
+      "ipa": "/ˈkwɔːrtərli/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "四半期の、年4回の",
+          "example": "The quarterly report shows a steady increase in sales.",
+          "exampleJa": "四半期報告書は売上の着実な増加を示している。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "四半期ごとに、年4回",
+          "example": "The board of directors meets quarterly to review the budget.",
+          "exampleJa": "取締役会は予算を見直すために四半期ごとに開かれる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:retiree",
+      "headword": "retiree",
+      "kind": "word",
+      "ipa": "/rɪˌtaɪˈriː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "退職者、年金生活者",
+          "example": "Many retirees work part-time at the museum's information desk.",
+          "exampleJa": "多くの退職者がその博物館の案内所でパートタイムで働いている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:franchisee",
+      "headword": "franchisee",
+      "kind": "word",
+      "ipa": "/ˌfræntʃaɪˈziː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "フランチャイズ加盟店（加盟者）",
+          "example": "Each franchisee must follow the company's service standards.",
+          "exampleJa": "各フランチャイズ加盟店は会社のサービス基準に従わなければならない。"
+        }
+      ],
+      "note": "本部側（フランチャイズ権を与える側）は franchisor。"
+    },
+    {
+      "id": "toeic700:receivable",
+      "headword": "receivable",
+      "kind": "word",
+      "ipa": "/rɪˈsiːvəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "受け取るべき、未収の",
+          "example": "Accounts receivable increased because several clients paid their invoices late.",
+          "exampleJa": "数社の顧客の支払いが遅れたため、売掛金が増えた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（receivables で）売掛金、未収金",
+          "example": "The finance team is reviewing all overdue receivables this week.",
+          "exampleJa": "財務チームは今週、期限を過ぎた売掛金をすべて点検している。"
+        }
+      ],
+      "note": "accounts receivable（売掛金）の形が多い。反対は payable（accounts payable 買掛金）。"
+    },
+    {
+      "id": "toeic700:appointee",
+      "headword": "appointee",
+      "kind": "word",
+      "ipa": "/əˌpɔɪnˈtiː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "任命された人、被任命者",
+          "example": "The new appointee will start as head of marketing next month.",
+          "exampleJa": "新たに任命された人が、来月からマーケティング部長として就任する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:meet-a-quota",
+      "headword": "meet a quota",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "ノルマを達成する",
+          "example": "Every salesperson is expected to meet a quota of twenty new contracts.",
+          "exampleJa": "営業担当者は全員、新規契約20件のノルマを達成することが求められている。"
+        }
+      ],
+      "note": "meet one's sales quota（売上ノルマを達成する）のようにも言う。"
+    },
+    {
+      "id": "toeic700:scheduling",
+      "headword": "scheduling",
+      "kind": "word",
+      "ipa": "/ˈskedʒuːlɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "日程調整、スケジュール管理",
+          "example": "Online scheduling makes it easy for clients to book appointments.",
+          "exampleJa": "オンラインでの日程調整により、顧客は簡単に予約が取れる。"
+        }
+      ],
+      "note": "scheduling conflict（予定の重なり）。"
+    },
+    {
+      "id": "toeic700:dispatcher",
+      "headword": "dispatcher",
+      "kind": "word",
+      "ipa": "/dɪˈspætʃər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "配車係、運行管理者",
+          "example": "The dispatcher sent the nearest driver to pick up the package.",
+          "exampleJa": "配車係が一番近くにいる運転手を荷物の集荷に向かわせた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:share",
+      "headword": "share",
+      "kind": "word",
+      "ipa": "/ʃer/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "株、株式",
+          "example": "She bought five hundred shares in the company last year.",
+          "exampleJa": "彼女は昨年、その会社の株を500株買った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "市場占有率、シェア",
+          "example": "Our market share has grown to nearly twenty percent.",
+          "exampleJa": "当社の市場占有率は20パーセント近くまで伸びた。"
+        }
+      ],
+      "note": "基本の意味「〜を共有する」「〜を分け合う」は高校1年生レベルで既出。market share（市場占有率）、shareholder（株主）。"
+    },
+    {
+      "id": "toeic700:absenteeism",
+      "headword": "absenteeism",
+      "kind": "word",
+      "ipa": "/ˌæbsənˈtiːɪzəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（常習的な）欠勤",
+          "example": "The new flexible schedule has helped reduce absenteeism among staff.",
+          "exampleJa": "新しい柔軟な勤務体系は、職員の欠勤を減らすのに役立っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:recruiting",
+      "headword": "recruiting",
+      "kind": "word",
+      "ipa": "/rɪˈkruːtɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "採用活動、人材募集",
+          "example": "Our recruiting team attends several job fairs every spring.",
+          "exampleJa": "当社の採用チームは毎年春にいくつかの就職説明会に参加する。"
+        }
+      ],
+      "note": "recruitment もほぼ同じ意味。"
+    },
+    {
+      "id": "toeic700:realtor",
+      "headword": "realtor",
+      "kind": "word",
+      "ipa": "/ˈriːəltər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "不動産業者",
+          "example": "The realtor showed us three office spaces near the station.",
+          "exampleJa": "不動産業者は駅の近くのオフィス物件を3つ案内してくれた。"
+        }
+      ],
+      "note": "主にアメリカ英語。real estate agent とも言う。"
+    },
+    {
+      "id": "toeic700:meet-the-requirements",
+      "headword": "meet the requirements",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "必要条件を満たす",
+          "example": "Applicants who meet the requirements will be contacted for an interview.",
+          "exampleJa": "条件を満たす応募者には、面接の連絡をします。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:payable",
+      "headword": "payable",
+      "kind": "word",
+      "ipa": "/ˈpeɪəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "支払うべき、支払い期限の来た",
+          "example": "The invoice is payable within thirty days of receipt.",
+          "exampleJa": "その請求書は受領後30日以内に支払う必要がある。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（小切手などが）〜宛ての、〜に支払われる",
+          "example": "Please make all checks payable to the event organizer.",
+          "exampleJa": "小切手はすべてイベント主催者宛てにしてください。"
+        }
+      ],
+      "note": "accounts payable（買掛金）。反対は receivable。"
+    },
+    {
+      "id": "toeic700:merchandising",
+      "headword": "merchandising",
+      "kind": "word",
+      "ipa": "/ˈmɜːrtʃəndaɪzɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（陳列などの）販売促進、商品化計画",
+          "example": "Good merchandising can make even a small store look attractive.",
+          "exampleJa": "上手な販売促進の工夫は、小さな店でも魅力的に見せることができる。"
+        }
+      ],
+      "note": "merchandise（商品）と区別する。"
+    },
+    {
+      "id": "toeic700:roommate",
+      "headword": "roommate",
+      "kind": "word",
+      "ipa": "/ˈruːmmeɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "同居人、ルームメイト",
+          "example": "My roommate and I split the rent and utility bills.",
+          "exampleJa": "ルームメイトと私は家賃と光熱費を折半している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:pricing",
+      "headword": "pricing",
+      "kind": "word",
+      "ipa": "/ˈpraɪsɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "価格設定",
+          "example": "Competitive pricing helped the shop attract many new customers.",
+          "exampleJa": "競争力のある価格設定のおかげで、その店は多くの新規客を集めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:duty",
+      "headword": "duty",
+      "kind": "word",
+      "ipa": "/ˈduːti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "関税",
+          "example": "You may have to pay duty on items bought overseas.",
+          "exampleJa": "海外で買った品物には関税を払う必要があるかもしれない。"
+        }
+      ],
+      "note": "基本の意味「義務」「職務、任務」は高校1年生レベルで既出。duty-free（免税の）。"
+    },
+    {
+      "id": "toeic700:warehousing",
+      "headword": "warehousing",
+      "kind": "word",
+      "ipa": "/ˈwerhaʊzɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "倉庫保管、倉庫業",
+          "example": "The company offers warehousing and delivery services to online retailers.",
+          "exampleJa": "その会社はネット小売業者に倉庫保管と配送のサービスを提供している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:follow-through-on",
+      "headword": "follow through on",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（約束・計画など）を最後まで実行する",
+          "example": "Managers must follow through on the promises they make to their teams.",
+          "exampleJa": "管理職はチームにした約束を最後まで実行しなければならない。"
+        }
+      ],
+      "note": "目的語を取らない follow through（最後までやり遂げる）は難関大受験レベルで既出。"
+    },
+    {
+      "id": "toeic700:attendance",
+      "headword": "attendance",
+      "kind": "word",
+      "ipa": "/əˈtendəns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "出席、出勤",
+          "example": "Attendance at the weekly meeting is required for all staff.",
+          "exampleJa": "週例会議への出席は全職員に義務付けられている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "出席者数、入場者数",
+          "example": "Attendance at this year's trade show was higher than expected.",
+          "exampleJa": "今年の見本市の入場者数は予想を上回った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:planner",
+      "headword": "planner",
+      "kind": "word",
+      "ipa": "/ˈplænər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "企画者、プランナー",
+          "example": "We hired an event planner to organize the company party.",
+          "exampleJa": "会社のパーティーを準備するため、イベントプランナーを雇った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "予定表、スケジュール帳",
+          "example": "She writes all of her appointments in a paper planner.",
+          "exampleJa": "彼女は予定をすべて紙のスケジュール帳に書いている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:landscaping",
+      "headword": "landscaping",
+      "kind": "word",
+      "ipa": "/ˈlændskeɪpɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "造園、庭の手入れ",
+          "example": "The landscaping around the new office includes trees and flower beds.",
+          "exampleJa": "新しいオフィスの周りの造園には樹木と花壇が含まれている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:wiring",
+      "headword": "wiring",
+      "kind": "word",
+      "ipa": "/ˈwaɪərɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "配線",
+          "example": "An electrician checked the wiring before the new machines were installed.",
+          "exampleJa": "新しい機械が設置される前に、電気技師が配線を点検した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:severance",
+      "headword": "severance",
+      "kind": "word",
+      "ipa": "/ˈsevərəns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（解雇時の）退職手当",
+          "example": "Employees who lose their jobs will receive severance pay.",
+          "exampleJa": "職を失う従業員は退職手当を受け取る。"
+        }
+      ],
+      "note": "severance pay / severance package の形が多い。"
+    },
+    {
+      "id": "toeic700:as-per",
+      "headword": "as per",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "前置詞句",
+          "meaning": "〜に従って、〜のとおり",
+          "example": "As per your request, I have attached the updated price list.",
+          "exampleJa": "ご依頼のとおり、最新の価格表を添付しました。"
+        }
+      ],
+      "note": "やや硬い表現で、ビジネスメールでよく使う。"
+    },
+    {
+      "id": "toeic700:estimator",
+      "headword": "estimator",
+      "kind": "word",
+      "ipa": "/ˈestɪmeɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "見積もり担当者、積算士",
+          "example": "The estimator will visit the site to calculate the repair costs.",
+          "exampleJa": "見積もり担当者が修理費を算出するために現場を訪れる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:distributor",
+      "headword": "distributor",
+      "kind": "word",
+      "ipa": "/dɪˈstrɪbjətər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "販売代理店、卸売業者",
+          "example": "We are looking for a local distributor to sell our products abroad.",
+          "exampleJa": "当社は海外で製品を販売してくれる現地の代理店を探している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:service",
+      "headword": "service",
+      "kind": "word",
+      "ipa": "/ˈsɜːrvɪs/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（機械・車）を点検修理する、整備する",
+          "example": "The elevators are serviced once a month by a technician.",
+          "exampleJa": "エレベーターは月に1回、技術者によって点検整備されている。"
+        }
+      ],
+      "note": "基本の意味（名詞「サービス」「運行、便」「勤務」）は高校3年生レベルで既出。have one's car serviced（車を点検に出す）。"
+    },
+    {
+      "id": "toeic700:appraiser",
+      "headword": "appraiser",
+      "kind": "word",
+      "ipa": "/əˈpreɪzər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "鑑定士、査定人",
+          "example": "An appraiser will determine the value of the building before the sale.",
+          "exampleJa": "売却前に鑑定士が建物の価値を査定する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:forecasting",
+      "headword": "forecasting",
+      "kind": "word",
+      "ipa": "/ˈfɔːrkæstɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "予測（業務）",
+          "example": "Accurate sales forecasting helps us avoid ordering too much stock.",
+          "exampleJa": "正確な売上予測は、在庫の発注しすぎを防ぐのに役立つ。"
+        }
+      ],
+      "note": "forecast（予報、予測）は高校2年生レベルで既出。forecasting は予測する作業そのものを指す。"
+    },
+    {
+      "id": "toeic700:homebuyer",
+      "headword": "homebuyer",
+      "kind": "word",
+      "ipa": "/ˈhoʊmbaɪər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "住宅購入者",
+          "example": "Low interest rates are attracting many first-time homebuyers.",
+          "exampleJa": "低金利が多くの初めての住宅購入者を引きつけている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:get-back-to",
+      "headword": "get back to",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜に折り返し連絡する、後で返事をする",
+          "example": "I'll check the schedule and get back to you by tomorrow.",
+          "exampleJa": "予定を確認して、明日までに折り返しご連絡します。"
+        }
+      ],
+      "note": "get back（戻る）は高校2年生レベルで既出。"
+    },
+    {
+      "id": "toeic700:monthly",
+      "headword": "monthly",
+      "kind": "word",
+      "ipa": "/ˈmʌnθli/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "毎月の、月1回の",
+          "example": "The monthly rent for the office includes water and electricity.",
+          "exampleJa": "そのオフィスの月額賃料には水道代と電気代が含まれている。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "毎月、月1回",
+          "example": "Sales figures are reported monthly to the head office.",
+          "exampleJa": "売上の数字は毎月本社に報告される。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:consignment",
+      "headword": "consignment",
+      "kind": "word",
+      "ipa": "/kənˈsaɪnmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "委託販売",
+          "example": "The small shop sells used designer clothing on consignment.",
+          "exampleJa": "その小さな店は中古のブランド服を委託販売している。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "発送品、（一回分の）積み荷",
+          "example": "A large consignment of computer parts arrived at the warehouse this morning.",
+          "exampleJa": "今朝、大量のコンピューター部品の荷が倉庫に届いた。"
+        }
+      ],
+      "note": "on consignment（委託販売で）。"
+    },
+    {
+      "id": "toeic700:engineering",
+      "headword": "engineering",
+      "kind": "word",
+      "ipa": "/ˌendʒɪˈnɪrɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "工学",
+          "example": "He has a degree in mechanical engineering from a local university.",
+          "exampleJa": "彼は地元の大学で機械工学の学位を取得している。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "技術（部門）",
+          "example": "Please send the design changes to the engineering department.",
+          "exampleJa": "設計変更は技術部に送ってください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:catering",
+      "headword": "catering",
+      "kind": "word",
+      "ipa": "/ˈkeɪtərɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ケータリング、（宴会などの）料理の提供",
+          "example": "The catering for the reception will be provided by a local restaurant.",
+          "exampleJa": "歓迎会の料理は地元のレストランが提供する。"
+        }
+      ],
+      "note": "cater（料理を提供する）は大学受験レベルで既出。"
+    },
+    {
+      "id": "toeic700:outsourcing",
+      "headword": "outsourcing",
+      "kind": "word",
+      "ipa": "/ˈaʊtsɔːrsɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "外部委託、アウトソーシング",
+          "example": "Outsourcing customer support has helped the company cut costs.",
+          "exampleJa": "顧客サポートの外部委託は、その会社のコスト削減に役立っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:acquire",
+      "headword": "acquire",
+      "kind": "word",
+      "ipa": "/əˈkwaɪər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（企業）を買収する",
+          "example": "The software company was acquired by a larger competitor last year.",
+          "exampleJa": "そのソフトウェア会社は昨年、より大きな競合企業に買収された。"
+        }
+      ],
+      "note": "基本の意味「〜を身につける」「〜を手に入れる」は高校3年生レベルで既出。名詞は acquisition（買収）。"
+    },
+    {
+      "id": "toeic700:set-up-a-booth",
+      "headword": "set up a booth",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "ブースを設営する",
+          "example": "We need to set up a booth at the trade fair by eight.",
+          "exampleJa": "見本市で8時までにブースを設営しなければならない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:settle",
+      "headword": "settle",
+      "kind": "word",
+      "ipa": "/ˈsetl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（勘定・借金）を支払う、清算する",
+          "example": "Please settle your bill at the front desk before you check out.",
+          "exampleJa": "チェックアウトの前にフロントで料金をお支払いください。"
+        }
+      ],
+      "note": "基本の意味「〜を解決する」「定住する」は高校2年生レベルで既出。settle an account（勘定を清算する）。"
+    },
+    {
+      "id": "toeic700:associate",
+      "headword": "associate",
+      "kind": "word",
+      "ipa": "/əˈsoʊsiət/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "従業員、同僚、仕事仲間",
+          "example": "Our sales associates are trained to answer questions about every product.",
+          "exampleJa": "当店の販売員は、すべての商品について質問に答えられるよう研修を受けている。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "準〜、副〜",
+          "example": "He was recently promoted to associate director of the research team.",
+          "exampleJa": "彼は最近、研究チームの副責任者に昇進した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（associate A with B で）AをBと結びつけて考える",
+          "example": "Many customers associate our brand with high quality.",
+          "exampleJa": "多くの顧客が当社のブランドを高品質と結びつけて考えている。"
+        }
+      ],
+      "note": "動詞の発音は /əˈsoʊsieɪt/。sales associate（販売員）、associate professor（准教授）。"
+    },
+    {
+      "id": "toeic700:programmer",
+      "headword": "programmer",
+      "kind": "word",
+      "ipa": "/ˈproʊɡræmər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "プログラマー",
+          "example": "The company is hiring two programmers to develop its new app.",
+          "exampleJa": "その会社は新しいアプリを開発するため、プログラマーを2人採用している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:statement",
+      "headword": "statement",
+      "kind": "word",
+      "ipa": "/ˈsteɪtmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（銀行の）取引明細書、計算書",
+          "example": "Check your monthly bank statement carefully for any unusual charges.",
+          "exampleJa": "毎月の銀行の取引明細書に不審な請求がないか、よく確認してください。"
+        }
+      ],
+      "note": "基本の意味「声明、発言」「陳述」は高校2年生レベルで既出。financial statements（財務諸表）。"
+    },
+    {
+      "id": "toeic700:billing",
+      "headword": "billing",
+      "kind": "word",
+      "ipa": "/ˈbɪlɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "請求（書の発行）、請求業務",
+          "example": "Please contact our billing department if you have questions about your invoice.",
+          "exampleJa": "請求書についてご質問があれば、請求担当部署にご連絡ください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:take-questions",
+      "headword": "take questions",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "質問を受け付ける",
+          "example": "The speaker will take questions at the end of the presentation.",
+          "exampleJa": "講演者は発表の最後に質問を受け付ける。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:coaching",
+      "headword": "coaching",
+      "kind": "word",
+      "ipa": "/ˈkoʊtʃɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "指導、コーチング",
+          "example": "New managers receive coaching on how to give helpful feedback.",
+          "exampleJa": "新任の管理職は、役立つ意見の伝え方について指導を受ける。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:bimonthly",
+      "headword": "bimonthly",
+      "kind": "word",
+      "ipa": "/baɪˈmʌnθli/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "隔月の、2か月に1回の",
+          "example": "The company publishes a bimonthly newsletter for its customers.",
+          "exampleJa": "その会社は顧客向けに隔月でニュースレターを発行している。"
+        }
+      ],
+      "note": "「月2回の」の意味で使われることもあるので、文脈に注意。"
+    },
+    {
+      "id": "toeic700:purchaser",
+      "headword": "purchaser",
+      "kind": "word",
+      "ipa": "/ˈpɜːrtʃəsər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "購入者、買い手",
+          "example": "The purchaser must sign the contract before the goods are delivered.",
+          "exampleJa": "商品が届けられる前に、購入者は契約書に署名しなければならない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:refurbishment",
+      "headword": "refurbishment",
+      "kind": "word",
+      "ipa": "/ˌriːˈfɜːrbɪʃmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "改装、改修",
+          "example": "The restaurant will be closed for refurbishment until the end of May.",
+          "exampleJa": "そのレストランは改装のため5月末まで休業する。"
+        }
+      ],
+      "note": "refurbish（〜を改装する）は英検準1級レベルで既出。"
+    },
+    {
+      "id": "toeic700:publishing",
+      "headword": "publishing",
+      "kind": "word",
+      "ipa": "/ˈpʌblɪʃɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "出版（業）",
+          "example": "She has worked in publishing for more than ten years.",
+          "exampleJa": "彼女は10年以上、出版業界で働いている。"
+        }
+      ],
+      "note": "a publishing company（出版社）。"
+    },
+    {
+      "id": "toeic700:alteration",
+      "headword": "alteration",
+      "kind": "word",
+      "ipa": "/ˌɔːltəˈreɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（衣服の）寸法直し",
+          "example": "The store offers free alterations on all suits purchased this month.",
+          "exampleJa": "その店では今月購入したスーツすべての寸法直しを無料で行っている。"
+        }
+      ],
+      "note": "基本の意味「変更、改変」は大学レベルで既出。"
+    },
+    {
+      "id": "toeic700:on-probation",
+      "headword": "on probation",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "試用期間中で",
+          "example": "New employees are on probation for the first three months.",
+          "exampleJa": "新入社員は最初の3か月間、試用期間中である。"
+        }
+      ],
+      "note": "probation（試用期間）は英検準1級レベルで既出。be on probation の形で使う。probationary period（試用期間）とも言う。"
+    },
+    {
+      "id": "toeic700:relocation",
+      "headword": "relocation",
+      "kind": "word",
+      "ipa": "/ˌriːloʊˈkeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "移転、（社員の）転勤",
+          "example": "The relocation of our head office will take place in October.",
+          "exampleJa": "本社の移転は10月に行われる。"
+        }
+      ],
+      "note": "relocate（移転する）は英検準1級レベルで既出。relocation allowance（転勤手当）。"
+    },
+    {
+      "id": "toeic700:checklist",
+      "headword": "checklist",
+      "kind": "word",
+      "ipa": "/ˈtʃeklɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "チェックリスト、点検表",
+          "example": "Use this checklist to make sure the room is ready for the meeting.",
+          "exampleJa": "このチェックリストを使って、会議室の準備ができているか確認してください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:advance",
+      "headword": "advance",
+      "kind": "word",
+      "ipa": "/ədˈvæns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "前払い金、前借り",
+          "example": "She asked for an advance on her salary to pay for the move.",
+          "exampleJa": "彼女は引っ越し費用を払うため、給料の前借りを頼んだ。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "事前の",
+          "example": "Advance registration is required for all participants in the workshop.",
+          "exampleJa": "研修会の参加者は全員、事前登録が必要だ。"
+        }
+      ],
+      "note": "基本の意味「進歩、前進」「進む」は高校2年生レベルで既出。in advance（前もって）も高校2年生レベルで既出。advance notice（事前の通知）。"
+    },
+    {
+      "id": "toeic700:notice",
+      "headword": "notice",
+      "kind": "word",
+      "ipa": "/ˈnoʊtɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（退職・解約などの）予告、通知",
+          "example": "Employees must give two weeks' notice before leaving the company.",
+          "exampleJa": "従業員は退職の2週間前までに予告しなければならない。"
+        }
+      ],
+      "note": "基本の意味「〜に気づく」「掲示、お知らせ」は高校1年生レベルで既出。until further notice（追って通知があるまで）、on short notice（急な知らせで）。"
+    },
+    {
+      "id": "toeic700:procurement",
+      "headword": "procurement",
+      "kind": "word",
+      "ipa": "/prəˈkjʊrmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "調達、購買",
+          "example": "The procurement team is comparing offers from three different suppliers.",
+          "exampleJa": "調達チームは3社の供給業者からの提案を比較している。"
+        }
+      ],
+      "note": "procure（〜を調達する）は難関大受験レベルで既出。"
+    },
+    {
+      "id": "toeic700:sublet",
+      "headword": "sublet",
+      "kind": "word",
+      "ipa": "/ˌsʌbˈlet/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を又貸しする、転貸する",
+          "example": "Tenants are not allowed to sublet their apartments without permission.",
+          "exampleJa": "入居者は許可なく部屋を又貸しすることはできない。"
+        }
+      ],
+      "note": "活用は sublet - sublet - sublet。名詞「転貸物件」の発音は /ˈsʌblet/。"
+    },
+    {
+      "id": "toeic700:fill-in-for",
+      "headword": "fill in for",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜の代わりを務める",
+          "example": "Could you fill in for me at the meeting while I'm away?",
+          "exampleJa": "私の不在中、会議で代わりを務めてもらえますか。"
+        }
+      ],
+      "note": "fill in（〜に記入する）は高校1年生レベルで既出。"
+    },
+    {
+      "id": "toeic700:wholesaler",
+      "headword": "wholesaler",
+      "kind": "word",
+      "ipa": "/ˈhoʊlseɪlər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "卸売業者、問屋",
+          "example": "The wholesaler sells products to local stores at lower prices.",
+          "exampleJa": "その卸売業者は地元の店に安い価格で商品を売っている。"
+        }
+      ],
+      "note": "wholesale（卸売り）は大学受験レベルで既出。"
+    },
+    {
+      "id": "toeic700:accounting",
+      "headword": "accounting",
+      "kind": "word",
+      "ipa": "/əˈkaʊntɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "会計、経理",
+          "example": "She works in the accounting department of a large firm.",
+          "exampleJa": "彼女は大企業の経理部で働いている。"
+        }
+      ],
+      "note": "accountant（会計士）は大学受験レベルで既出。"
+    },
+    {
+      "id": "toeic700:hypermarket",
+      "headword": "hypermarket",
+      "kind": "word",
+      "ipa": "/ˈhaɪpərmɑːrkɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "大型スーパー、ハイパーマーケット",
+          "example": "The new hypermarket sells groceries, clothing, and electronics under one roof.",
+          "exampleJa": "新しい大型スーパーでは食料品、衣料品、電化製品が一か所でそろう。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:deckhand",
+      "headword": "deckhand",
+      "kind": "word",
+      "ipa": "/ˈdekhænd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（船の）甲板員",
+          "example": "The deckhand helped passengers off the ferry and tied the boat to the dock.",
+          "exampleJa": "甲板員は乗客がフェリーから降りるのを手伝い、船を桟橋につないだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic700:self-motivated",
+      "headword": "self-motivated",
+      "kind": "word",
+      "ipa": "/ˌselfˈmoʊtɪveɪtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "自発的に行動できる、意欲的な",
+          "example": "We are looking for a self-motivated person who can work independently.",
+          "exampleJa": "当社では、一人でも仕事を進められる意欲的な人を求めている。"
+        }
+      ],
+      "note": "求人広告でよく使われる。"
+    },
+    {
+      "id": "toeic700:keep-a-to-a-minimum",
+      "headword": "keep A to a minimum",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aを最小限に抑える",
+          "example": "Please keep costs to a minimum when planning the event.",
+          "exampleJa": "イベントを計画する際は、費用を最小限に抑えてください。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}
