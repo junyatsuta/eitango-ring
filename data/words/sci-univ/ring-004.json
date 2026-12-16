@@ -1,0 +1,1615 @@
+{
+  "levelId": "sci-univ",
+  "ring": 4,
+  "title": null,
+  "words": [
+    {
+      "id": "sci-univ:embryology",
+      "headword": "embryology",
+      "kind": "word",
+      "ipa": "/ˌembriˈɑːlədʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "発生学",
+          "example": "Embryology explains how a single fertilized egg develops into a complex organism.",
+          "exampleJa": "発生学は、1個の受精卵がどのように複雑な生物へと発生するかを説明する。"
+        }
+      ],
+      "note": "embryo（胚）の学問。形容詞は embryological"
+    },
+    {
+      "id": "sci-univ:lossy",
+      "headword": "lossy",
+      "kind": "word",
+      "ipa": "/ˈlɔːsi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（データ圧縮が）非可逆の",
+          "example": "Lossy compression reduces file size but permanently discards some of the original data.",
+          "exampleJa": "非可逆圧縮はファイルサイズを小さくするが、元のデータの一部を永久に捨ててしまう。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（媒質・回路が）損失の大きい",
+          "example": "Signals weaken quickly when they travel through a lossy transmission line.",
+          "exampleJa": "損失の大きい伝送線路を通ると、信号は急速に弱まる。"
+        }
+      ],
+      "note": "反対語は lossless（可逆の、無損失の）"
+    },
+    {
+      "id": "sci-univ:catalysis",
+      "headword": "catalysis",
+      "kind": "word",
+      "ipa": "/kəˈtæləsɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "触媒作用、触媒反応",
+          "example": "Enzyme catalysis can speed up a reaction by a factor of a million or more.",
+          "exampleJa": "酵素による触媒作用は、反応を100万倍以上速めることがある。"
+        }
+      ],
+      "note": "catalyst（触媒）、catalytic（触媒の）と合わせて覚える"
+    },
+    {
+      "id": "sci-univ:epigenetics",
+      "headword": "epigenetics",
+      "kind": "word",
+      "ipa": "/ˌepɪdʒəˈnetɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "エピジェネティクス（DNA配列によらない遺伝子発現調節）",
+          "example": "Epigenetics studies how chemical marks on DNA switch genes on and off.",
+          "exampleJa": "エピジェネティクスは、DNA上の化学的な目印が遺伝子をどうオン・オフするかを研究する。"
+        }
+      ],
+      "note": "形容詞は epigenetic（例: epigenetic modification）"
+    },
+    {
+      "id": "sci-univ:symbiont",
+      "headword": "symbiont",
+      "kind": "word",
+      "ipa": "/ˈsɪmbiɑːnt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "共生生物、共生体",
+          "example": "The bacterial symbiont supplies essential nutrients that the host insect cannot produce.",
+          "exampleJa": "その共生細菌は、宿主の昆虫が作れない必須栄養素を供給する。"
+        }
+      ],
+      "note": "symbiosis（共生）、symbiotic（共生の）"
+    },
+    {
+      "id": "sci-univ:capillarity",
+      "headword": "capillarity",
+      "kind": "word",
+      "ipa": "/ˌkæpəˈlærəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "毛細管現象",
+          "example": "Capillarity allows water to rise through narrow tubes against the force of gravity.",
+          "exampleJa": "毛細管現象によって、水は重力に逆らって細い管の中を上昇できる。"
+        }
+      ],
+      "note": "capillary action とも言う"
+    },
+    {
+      "id": "sci-univ:caching",
+      "headword": "caching",
+      "kind": "word",
+      "ipa": "/ˈkæʃɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "キャッシング（データを一時保存して処理を速めること）",
+          "example": "Caching frequently used results greatly reduced the response time of the server.",
+          "exampleJa": "よく使われる結果をキャッシングしたことで、サーバーの応答時間が大幅に短くなった。"
+        }
+      ],
+      "note": "cache（キャッシュ、〜をキャッシュする）の動名詞形"
+    },
+    {
+      "id": "sci-univ:effect-size",
+      "headword": "effect size",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "効果量（効果の大きさを表す統計指標）",
+          "example": "Although the result was statistically significant, the effect size was quite small.",
+          "exampleJa": "結果は統計的に有意だったが、効果量はかなり小さかった。"
+        }
+      ],
+      "note": "p値とは別に報告することが推奨される"
+    },
+    {
+      "id": "sci-univ:surjective",
+      "headword": "surjective",
+      "kind": "word",
+      "ipa": "/sɜːrˈdʒektɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "全射の",
+          "example": "A function is surjective if every element of the codomain is reached by some input.",
+          "exampleJa": "終域のすべての要素が何らかの入力から到達されるとき、関数は全射である。"
+        }
+      ],
+      "note": "injective（単射の）、bijective（全単射の）と対で覚える。名詞は surjection"
+    },
+    {
+      "id": "sci-univ:tunable",
+      "headword": "tunable",
+      "kind": "word",
+      "ipa": "/ˈtuːnəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "調整可能な、（波長などを）可変にできる",
+          "example": "The researchers built a tunable laser whose wavelength can be adjusted over a wide band.",
+          "exampleJa": "研究者たちは、広い帯域にわたって波長を調整できる波長可変レーザーを作った。"
+        }
+      ],
+      "note": "tunable parameter（調整可能なパラメータ）"
+    },
+    {
+      "id": "sci-univ:microelectronics",
+      "headword": "microelectronics",
+      "kind": "word",
+      "ipa": "/ˌmaɪkroʊɪlekˈtrɑːnɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "マイクロエレクトロニクス、微小電子工学",
+          "example": "Advances in microelectronics have made smartphones far more powerful than early computers.",
+          "exampleJa": "マイクロエレクトロニクスの進歩により、スマートフォンは初期のコンピューターよりはるかに高性能になった。"
+        }
+      ],
+      "note": "単数扱いが普通"
+    },
+    {
+      "id": "sci-univ:cardiology",
+      "headword": "cardiology",
+      "kind": "word",
+      "ipa": "/ˌkɑːrdiˈɑːlədʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "心臓病学、循環器科",
+          "example": "She completed her training in cardiology and now treats patients with heart failure.",
+          "exampleJa": "彼女は心臓病学の研修を終え、現在は心不全の患者を治療している。"
+        }
+      ],
+      "note": "cardiologist（循環器内科医）"
+    },
+    {
+      "id": "sci-univ:intestinal",
+      "headword": "intestinal",
+      "kind": "word",
+      "ipa": "/ɪnˈtestɪnl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "腸の",
+          "example": "Intestinal bacteria help digest fibers that human enzymes cannot break down.",
+          "exampleJa": "腸内細菌は、ヒトの酵素では分解できない繊維の消化を助ける。"
+        }
+      ],
+      "note": "intestinal flora（腸内細菌叢）"
+    },
+    {
+      "id": "sci-univ:discontinuity",
+      "headword": "discontinuity",
+      "kind": "word",
+      "ipa": "/ˌdɪskɑːntəˈnuːəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "不連続（点）",
+          "example": "The function has a discontinuity at x = 0, where its value suddenly jumps.",
+          "exampleJa": "その関数は x = 0 に不連続点をもち、そこで値が突然跳ね上がる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:it-is-assumed-that",
+      "headword": "it is assumed that",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "〜と仮定する、〜であるものとする",
+          "example": "In this model, it is assumed that the gas behaves as an ideal gas.",
+          "exampleJa": "このモデルでは、気体は理想気体としてふるまうものと仮定する。"
+        }
+      ],
+      "note": "論文で前提条件を述べる定型表現。we assume that とも言う"
+    },
+    {
+      "id": "sci-univ:dereference",
+      "headword": "dereference",
+      "kind": "word",
+      "ipa": "/diːˈrefərəns/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（ポインタ）を参照外しする、〜が指す値を取り出す",
+          "example": "The program crashed because it tried to dereference a null pointer.",
+          "exampleJa": "そのプログラムはヌルポインタを参照外ししようとしたため、クラッシュした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:stepwise",
+      "headword": "stepwise",
+      "kind": "word",
+      "ipa": "/ˈstepwaɪz/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "段階的な",
+          "example": "A stepwise regression adds variables one at a time to find the best model.",
+          "exampleJa": "ステップワイズ回帰は、最適なモデルを見つけるために変数を1つずつ加えていく。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "段階的に",
+          "example": "The temperature was increased stepwise from 20 to 80 degrees Celsius.",
+          "exampleJa": "温度は20℃から80℃まで段階的に上げられた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:morphogenesis",
+      "headword": "morphogenesis",
+      "kind": "word",
+      "ipa": "/ˌmɔːrfoʊˈdʒenəsɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "形態形成",
+          "example": "During morphogenesis, groups of cells move and fold to create the shape of organs.",
+          "exampleJa": "形態形成の間、細胞の集団が移動したり折れ曲がったりして器官の形を作る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:concentric",
+      "headword": "concentric",
+      "kind": "word",
+      "ipa": "/kənˈsentrɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "同心の、中心を共有する",
+          "example": "The ripples spread across the pond in concentric circles.",
+          "exampleJa": "波紋は同心円を描いて池に広がった。"
+        }
+      ],
+      "note": "concentric circles（同心円）"
+    },
+    {
+      "id": "sci-univ:surfactant",
+      "headword": "surfactant",
+      "kind": "word",
+      "ipa": "/sɜːrˈfæktnt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "界面活性剤、界面活性物質",
+          "example": "Adding a surfactant lowers the surface tension and helps oil mix with water.",
+          "exampleJa": "界面活性剤を加えると表面張力が下がり、油が水と混ざりやすくなる。"
+        }
+      ],
+      "note": "肺の表面活性物質（pulmonary surfactant）の意味でも使う"
+    },
+    {
+      "id": "sci-univ:hybridization",
+      "headword": "hybridization",
+      "kind": "word",
+      "ipa": "/ˌhaɪbrɪdəˈzeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（原子軌道の）混成",
+          "example": "The carbon atom in methane shows sp3 hybridization and forms four equal bonds.",
+          "exampleJa": "メタンの炭素原子は sp3 混成を示し、等価な結合を4本つくる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（核酸の）ハイブリダイゼーション",
+          "example": "The probe detects the target gene through hybridization with its complementary sequence.",
+          "exampleJa": "そのプローブは、相補的な配列とのハイブリダイゼーションによって標的遺伝子を検出する。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（生物の）交雑",
+          "example": "Hybridization between the two species produced offspring with intermediate traits.",
+          "exampleJa": "2種の間の交雑によって、中間的な形質をもつ子孫が生まれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:systematic-review",
+      "headword": "systematic review",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "系統的レビュー、システマティックレビュー",
+          "example": "A systematic review of forty trials found no clear benefit from the supplement.",
+          "exampleJa": "40件の試験を対象とした系統的レビューでは、そのサプリメントに明確な効果は見られなかった。"
+        }
+      ],
+      "note": "meta-analysis（メタ分析）と組み合わせて行われることが多い"
+    },
+    {
+      "id": "sci-univ:carboxylic",
+      "headword": "carboxylic",
+      "kind": "word",
+      "ipa": "/ˌkɑːrbɑːkˈsɪlɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "カルボキシ基の、カルボン酸の",
+          "example": "Acetic acid is a simple carboxylic acid found in vinegar.",
+          "exampleJa": "酢酸は酢に含まれる単純なカルボン酸である。"
+        }
+      ],
+      "note": "carboxylic acid（カルボン酸）の形でほぼ使う"
+    },
+    {
+      "id": "sci-univ:wavefunction",
+      "headword": "wavefunction",
+      "kind": "word",
+      "ipa": "/ˈweɪvfʌŋkʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "波動関数",
+          "example": "The square of the wavefunction gives the probability of finding the particle at a point.",
+          "exampleJa": "波動関数の2乗は、ある点で粒子を見いだす確率を与える。"
+        }
+      ],
+      "note": "wave function と2語で書くことも多い"
+    },
+    {
+      "id": "sci-univ:atomicity",
+      "headword": "atomicity",
+      "kind": "word",
+      "ipa": "/ˌætəˈmɪsəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（処理の）原子性（すべて実行されるか全く実行されないこと）",
+          "example": "Atomicity guarantees that a bank transfer is either fully completed or not done at all.",
+          "exampleJa": "原子性によって、銀行の振替は完全に完了するか、全く行われないかのどちらかが保証される。"
+        }
+      ],
+      "note": "データベースの ACID 特性の A。化学で「分子を構成する原子の数」の意味もあるが、日本の教科書ではあまり使わない"
+    },
+    {
+      "id": "sci-univ:subspace",
+      "headword": "subspace",
+      "kind": "word",
+      "ipa": "/ˈsʌbspeɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "部分空間",
+          "example": "The set of solutions to a homogeneous linear system forms a subspace.",
+          "exampleJa": "同次連立一次方程式の解の集合は部分空間をなす。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:extracellular",
+      "headword": "extracellular",
+      "kind": "word",
+      "ipa": "/ˌekstrəˈseljələr/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "細胞外の",
+          "example": "The extracellular matrix provides structural support to the surrounding cells.",
+          "exampleJa": "細胞外マトリックスは、周囲の細胞を構造的に支える。"
+        }
+      ],
+      "note": "反対語は intracellular（細胞内の）"
+    },
+    {
+      "id": "sci-univ:prion",
+      "headword": "prion",
+      "kind": "word",
+      "ipa": "/ˈpriːɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "プリオン（感染性をもつ異常なたんぱく質）",
+          "example": "A prion causes disease by forcing normal proteins to fold into an abnormal shape.",
+          "exampleJa": "プリオンは、正常なたんぱく質を異常な形に折りたたませることで病気を引き起こす。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:the-vast-majority-of",
+      "headword": "the vast majority of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "〜の大多数、〜の大部分",
+          "example": "The vast majority of known species have not yet been studied in detail.",
+          "exampleJa": "既知の種の大多数は、まだ詳しく研究されていない。"
+        }
+      ],
+      "note": "majority（大多数）は hs2 にある。vast で「圧倒的な」と強める論文頻出の言い方"
+    },
+    {
+      "id": "sci-univ:dynamical",
+      "headword": "dynamical",
+      "kind": "word",
+      "ipa": "/daɪˈnæmɪkl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "力学的な、（時間とともに変化する）動的な",
+          "example": "A pendulum is a simple example of a dynamical system that changes over time.",
+          "exampleJa": "振り子は、時間とともに変化する力学系の簡単な例である。"
+        }
+      ],
+      "note": "dynamical system（力学系）。dynamic と近い意味だが、数学・物理の術語では dynamical を使うことが多い"
+    },
+    {
+      "id": "sci-univ:eigenstate",
+      "headword": "eigenstate",
+      "kind": "word",
+      "ipa": "/ˈaɪɡənsteɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "固有状態",
+          "example": "After the measurement, the system is found in an eigenstate of the energy operator.",
+          "exampleJa": "測定の後、系はエネルギー演算子の固有状態にあることがわかる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:coalescence",
+      "headword": "coalescence",
+      "kind": "word",
+      "ipa": "/ˌkoʊəˈlesns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "合体、合一（液滴などが1つになること）",
+          "example": "The coalescence of small droplets into larger ones eventually produces raindrops.",
+          "exampleJa": "小さな液滴が合体して大きくなることで、やがて雨粒ができる。"
+        }
+      ],
+      "note": "動詞は coalesce（合体する）"
+    },
+    {
+      "id": "sci-univ:perturbative",
+      "headword": "perturbative",
+      "kind": "word",
+      "ipa": "/pərˈtɜːrbətɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "摂動の、摂動論的な",
+          "example": "A perturbative approach works well only when the interaction is weak.",
+          "exampleJa": "摂動論的な手法は、相互作用が弱いときにしかうまくいかない。"
+        }
+      ],
+      "note": "perturbation（摂動）の形容詞。反対は non-perturbative"
+    },
+    {
+      "id": "sci-univ:epistasis",
+      "headword": "epistasis",
+      "kind": "word",
+      "ipa": "/ɪˈpɪstəsɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "エピスタシス（遺伝子間の相互作用）",
+          "example": "Epistasis occurs when the effect of one gene depends on the presence of another gene.",
+          "exampleJa": "ある遺伝子の効果が別の遺伝子の有無に左右されるとき、エピスタシスが起こる。"
+        }
+      ],
+      "note": "形容詞は epistatic"
+    },
+    {
+      "id": "sci-univ:backtracking",
+      "headword": "backtracking",
+      "kind": "word",
+      "ipa": "/ˈbæktrækɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "バックトラック法（行き詰まったら戻って別の候補を試す探索）",
+          "example": "The sudoku solver uses backtracking to undo choices that lead to a contradiction.",
+          "exampleJa": "その数独ソルバーは、矛盾に至る選択を取り消すためにバックトラック法を使う。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:cohort-study",
+      "headword": "cohort study",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "コホート研究（集団を長期間追跡する研究）",
+          "example": "A large cohort study followed ten thousand adults for twenty years.",
+          "exampleJa": "大規模なコホート研究で、1万人の成人が20年間追跡された。"
+        }
+      ],
+      "note": "prospective / retrospective cohort study（前向き／後ろ向きコホート研究）"
+    },
+    {
+      "id": "sci-univ:parallelism",
+      "headword": "parallelism",
+      "kind": "word",
+      "ipa": "/ˈpærəlelɪzəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "並列性、並列処理",
+          "example": "Modern GPUs achieve high speed through massive parallelism.",
+          "exampleJa": "現代の GPU は大規模な並列処理によって高速を実現している。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "平行（であること）",
+          "example": "The parallelism of the two mirrors must be checked before the experiment.",
+          "exampleJa": "実験の前に、2枚の鏡が平行であることを確認しなければならない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:attenuation",
+      "headword": "attenuation",
+      "kind": "word",
+      "ipa": "/əˌtenjuˈeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "減衰",
+          "example": "The attenuation of the signal increases with the length of the cable.",
+          "exampleJa": "信号の減衰はケーブルが長くなるほど大きくなる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（病原体の）弱毒化",
+          "example": "Some vaccines are made by the attenuation of a live virus.",
+          "exampleJa": "ワクチンの中には、生きたウイルスを弱毒化して作られるものがある。"
+        }
+      ],
+      "note": "動詞は attenuate（〜を減衰させる、弱める）"
+    },
+    {
+      "id": "sci-univ:conformational",
+      "headword": "conformational",
+      "kind": "word",
+      "ipa": "/ˌkɑːnfərˈmeɪʃnl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（分子の）立体配座の、立体構造の",
+          "example": "Binding of the drug causes a conformational change in the receptor protein.",
+          "exampleJa": "薬が結合すると、受容体たんぱく質に立体構造の変化が起こる。"
+        }
+      ],
+      "note": "conformational change（構造変化）の形でよく使う"
+    },
+    {
+      "id": "sci-univ:metrology",
+      "headword": "metrology",
+      "kind": "word",
+      "ipa": "/meˈtrɑːlədʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "計測学、計量学",
+          "example": "Metrology ensures that measurements made in different laboratories can be compared.",
+          "exampleJa": "計測学は、異なる研究室で行われた測定どうしを比較できるようにする。"
+        }
+      ],
+      "note": "meteorology（気象学）と混同しない"
+    },
+    {
+      "id": "sci-univ:ferromagnetic",
+      "headword": "ferromagnetic",
+      "kind": "word",
+      "ipa": "/ˌferoʊmæɡˈnetɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "強磁性の",
+          "example": "Iron is ferromagnetic, so it can be permanently magnetized.",
+          "exampleJa": "鉄は強磁性体なので、永久磁石にすることができる。"
+        }
+      ],
+      "note": "名詞は ferromagnetism（強磁性）。paramagnetic（常磁性の）、diamagnetic（反磁性の）"
+    },
+    {
+      "id": "sci-univ:cytosol",
+      "headword": "cytosol",
+      "kind": "word",
+      "ipa": "/ˈsaɪtəsɔːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サイトゾル、細胞質基質",
+          "example": "Glycolysis takes place in the cytosol rather than in the mitochondria.",
+          "exampleJa": "解糖系はミトコンドリアではなくサイトゾルで行われる。"
+        }
+      ],
+      "note": "cytoplasm（細胞質）は細胞小器官を含むが、cytosol はその液体部分を指す"
+    },
+    {
+      "id": "sci-univ:a-wide-range-of",
+      "headword": "a wide range of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "幅広い〜、さまざまな〜",
+          "example": "The new sensor can detect a wide range of gases at low concentrations.",
+          "exampleJa": "その新しいセンサーは、さまざまな気体を低濃度で検出できる。"
+        }
+      ],
+      "note": "range（範囲）は hs2 にある。a broad range of とも言う"
+    },
+    {
+      "id": "sci-univ:quantile",
+      "headword": "quantile",
+      "kind": "word",
+      "ipa": "/ˈkwɑːntaɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "分位数、分位点",
+          "example": "The median is the 0.5 quantile of a distribution.",
+          "exampleJa": "中央値は分布の0.5分位点である。"
+        }
+      ],
+      "note": "quartile（四分位数）、percentile（百分位数）はその一種"
+    },
+    {
+      "id": "sci-univ:irradiation",
+      "headword": "irradiation",
+      "kind": "word",
+      "ipa": "/ɪˌreɪdiˈeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（放射線・光の）照射",
+          "example": "Irradiation with ultraviolet light killed most of the bacteria on the surface.",
+          "exampleJa": "紫外線の照射によって、表面の細菌のほとんどが死滅した。"
+        }
+      ],
+      "note": "動詞は irradiate（〜に照射する）"
+    },
+    {
+      "id": "sci-univ:organometallic",
+      "headword": "organometallic",
+      "kind": "word",
+      "ipa": "/ˌɔːrɡənoʊməˈtælɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "有機金属の",
+          "example": "Organometallic compounds contain at least one bond between carbon and a metal.",
+          "exampleJa": "有機金属化合物は、炭素と金属の間の結合を少なくとも1つもつ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:quasi-experimental",
+      "headword": "quasi-experimental",
+      "kind": "word",
+      "ipa": "/ˌkweɪzaɪɪkˌsperɪˈmentl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "準実験的な（無作為割り付けをしない）",
+          "example": "Because random assignment was impossible, the team used a quasi-experimental design.",
+          "exampleJa": "無作為割り付けができなかったため、チームは準実験デザインを用いた。"
+        }
+      ],
+      "note": "quasi- は /ˈkwɑːzi/ と発音されることもある"
+    },
+    {
+      "id": "sci-univ:metallurgy",
+      "headword": "metallurgy",
+      "kind": "word",
+      "ipa": "/ˈmetlɜːrdʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "冶金（学）、金属工学",
+          "example": "Advances in metallurgy produced steels that are both strong and lightweight.",
+          "exampleJa": "冶金学の進歩によって、強くて軽い鋼が生み出された。"
+        }
+      ],
+      "note": "形容詞は metallurgical"
+    },
+    {
+      "id": "sci-univ:polyploid",
+      "headword": "polyploid",
+      "kind": "word",
+      "ipa": "/ˈpɑːliplɔɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "倍数性の",
+          "example": "Many crop plants, such as wheat, are polyploid and carry several sets of chromosomes.",
+          "exampleJa": "小麦などの多くの作物は倍数性で、染色体を何組ももっている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "倍数体",
+          "example": "A polyploid often grows larger than its diploid relatives.",
+          "exampleJa": "倍数体は、近縁の二倍体よりも大きく育つことが多い。"
+        }
+      ],
+      "note": "polyploidy（倍数性）"
+    },
+    {
+      "id": "sci-univ:adverse-event",
+      "headword": "adverse event",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "有害事象（治療中に起きる好ましくない出来事）",
+          "example": "The most common adverse event in the trial was mild headache.",
+          "exampleJa": "その試験で最も多かった有害事象は軽い頭痛だった。"
+        }
+      ],
+      "note": "薬との因果関係が否定できないものは adverse drug reaction（副作用）"
+    },
+    {
+      "id": "sci-univ:spacetime",
+      "headword": "spacetime",
+      "kind": "word",
+      "ipa": "/ˈspeɪstaɪm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "時空",
+          "example": "According to general relativity, mass bends the fabric of spacetime.",
+          "exampleJa": "一般相対性理論によれば、質量は時空の構造をゆがめる。"
+        }
+      ],
+      "note": "space-time と書くこともある"
+    },
+    {
+      "id": "sci-univ:logistic",
+      "headword": "logistic",
+      "kind": "word",
+      "ipa": "/loʊˈdʒɪstɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ロジスティックの（S字型の成長曲線・回帰）",
+          "example": "We used logistic regression to predict whether each patient would develop the disease.",
+          "exampleJa": "各患者がその病気を発症するかどうかを予測するため、ロジスティック回帰を用いた。"
+        }
+      ],
+      "note": "logistic function / logistic growth / logistic regression の形で使う"
+    },
+    {
+      "id": "sci-univ:unitary",
+      "headword": "unitary",
+      "kind": "word",
+      "ipa": "/ˈjuːnəteri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（行列・変換が）ユニタリの",
+          "example": "In quantum mechanics, time evolution is described by a unitary operator.",
+          "exampleJa": "量子力学では、時間発展はユニタリ演算子で記述される。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "単一の、統一された",
+          "example": "The authors propose a unitary theory that explains both effects with one mechanism.",
+          "exampleJa": "著者らは、両方の効果を1つのしくみで説明する統一的な理論を提案している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:renal",
+      "headword": "renal",
+      "kind": "word",
+      "ipa": "/ˈriːnl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "腎臓の",
+          "example": "Patients with renal failure may need regular dialysis.",
+          "exampleJa": "腎不全の患者は、定期的な透析が必要になることがある。"
+        }
+      ],
+      "note": "renal failure（腎不全）、renal function（腎機能）"
+    },
+    {
+      "id": "sci-univ:bivariate",
+      "headword": "bivariate",
+      "kind": "word",
+      "ipa": "/baɪˈveriət/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "2変量の",
+          "example": "A scatter plot is a simple way to display bivariate data.",
+          "exampleJa": "散布図は2変量データを表示する簡単な方法である。"
+        }
+      ],
+      "note": "univariate（1変量の）、multivariate（多変量の）"
+    },
+    {
+      "id": "sci-univ:eigenfunction",
+      "headword": "eigenfunction",
+      "kind": "word",
+      "ipa": "/ˈaɪɡənfʌŋkʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "固有関数",
+          "example": "Each eigenfunction of the operator corresponds to a particular eigenvalue.",
+          "exampleJa": "その演算子の各固有関数は、特定の固有値に対応する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:extremum",
+      "headword": "extremum",
+      "kind": "word",
+      "ipa": "/ɪkˈstriːməm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "極値（極大値または極小値）",
+          "example": "At an extremum of a smooth function, the derivative is equal to zero.",
+          "exampleJa": "滑らかな関数の極値では、導関数は0になる。"
+        }
+      ],
+      "note": "複数形は extrema"
+    },
+    {
+      "id": "sci-univ:with-the-aid-of",
+      "headword": "with the aid of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "前置詞句",
+          "meaning": "〜の助けを借りて、〜を用いて",
+          "example": "The cells were counted with the aid of an automated image analyzer.",
+          "exampleJa": "細胞は自動画像解析装置を用いて計数された。"
+        }
+      ],
+      "note": "aid（援助）は hs3 にある。論文の方法の記述でよく使う。with the help of とほぼ同じ"
+    },
+    {
+      "id": "sci-univ:ligase",
+      "headword": "ligase",
+      "kind": "word",
+      "ipa": "/ˈlaɪɡeɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "リガーゼ（連結酵素）",
+          "example": "DNA ligase joins the fragments together to form a continuous strand.",
+          "exampleJa": "DNA リガーゼは断片どうしをつなぎ合わせて、連続した鎖を作る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:ethylene",
+      "headword": "ethylene",
+      "kind": "word",
+      "ipa": "/ˈeθəliːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "エチレン",
+          "example": "Ripe apples release ethylene, which speeds up the ripening of nearby fruit.",
+          "exampleJa": "熟したリンゴはエチレンを放出し、それが近くの果物の成熟を早める。"
+        }
+      ],
+      "note": "IUPAC 名は ethene"
+    },
+    {
+      "id": "sci-univ:bootstrap",
+      "headword": "bootstrap",
+      "kind": "word",
+      "ipa": "/ˈbuːtstræp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ブートストラップ法（データの再標本化による統計推定）",
+          "example": "We estimated the confidence interval using the bootstrap with 1,000 resamples.",
+          "exampleJa": "1,000回の再標本化によるブートストラップ法で信頼区間を推定した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（システム）を起動する、自力で立ち上げる",
+          "example": "A small loader program is used to bootstrap the operating system.",
+          "exampleJa": "小さなローダープログラムがオペレーティングシステムの起動に使われる。"
+        }
+      ],
+      "note": "コンピューターの boot（起動）はこの語に由来する"
+    },
+    {
+      "id": "sci-univ:biostatistics",
+      "headword": "biostatistics",
+      "kind": "word",
+      "ipa": "/ˌbaɪoʊstəˈtɪstɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "生物統計学",
+          "example": "Biostatistics plays a central role in designing and analyzing clinical trials.",
+          "exampleJa": "生物統計学は、臨床試験の計画と分析で中心的な役割を果たす。"
+        }
+      ],
+      "note": "単数扱い"
+    },
+    {
+      "id": "sci-univ:quadrature",
+      "headword": "quadrature",
+      "kind": "word",
+      "ipa": "/ˈkwɑːdrətʃər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（数値）求積、数値積分",
+          "example": "Gaussian quadrature approximates an integral using a weighted sum of function values.",
+          "exampleJa": "ガウス求積法は、関数値の重み付き和によって積分を近似する。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "直交（位相が90度ずれていること）",
+          "example": "The two signals are in quadrature, so their phases differ by ninety degrees.",
+          "exampleJa": "2つの信号は直交しているので、位相が90度ずれている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:traversal",
+      "headword": "traversal",
+      "kind": "word",
+      "ipa": "/trəˈvɜːrsl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（木・グラフの）走査、巡回",
+          "example": "An in-order traversal of a binary search tree visits the keys in sorted order.",
+          "exampleJa": "二分探索木を中間順で走査すると、キーが整列された順に訪問される。"
+        }
+      ],
+      "note": "動詞は traverse（〜を走査する、横断する）"
+    },
+    {
+      "id": "sci-univ:herd-immunity",
+      "headword": "herd immunity",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "集団免疫",
+          "example": "When enough people are vaccinated, herd immunity protects those who cannot be vaccinated.",
+          "exampleJa": "十分な人数が予防接種を受けると、集団免疫が接種できない人々を守る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:schema",
+      "headword": "schema",
+      "kind": "word",
+      "ipa": "/ˈskiːmə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スキーマ（データの構造定義）",
+          "example": "The database schema defines the tables and the relationships between them.",
+          "exampleJa": "データベーススキーマは、テーブルとその間の関係を定義する。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（認知の）スキーマ、図式",
+          "example": "Children form a schema for animals and then adjust it through new experiences.",
+          "exampleJa": "子どもは動物についてのスキーマを形成し、新しい経験を通じてそれを修正する。"
+        }
+      ],
+      "note": "複数形は schemas または schemata"
+    },
+    {
+      "id": "sci-univ:lexical",
+      "headword": "lexical",
+      "kind": "word",
+      "ipa": "/ˈleksɪkl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "語彙の、単語の",
+          "example": "The study compared the lexical knowledge of bilingual and monolingual children.",
+          "exampleJa": "その研究は、2言語話者と単一言語話者の子どもの語彙知識を比較した。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（プログラムの）字句の",
+          "example": "The compiler first performs lexical analysis to split the source code into tokens.",
+          "exampleJa": "コンパイラはまず字句解析を行い、ソースコードをトークンに分割する。"
+        }
+      ],
+      "note": "lexical scope（レキシカルスコープ、静的スコープ）"
+    },
+    {
+      "id": "sci-univ:coplanar",
+      "headword": "coplanar",
+      "kind": "word",
+      "ipa": "/koʊˈpleɪnər/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "同一平面上の",
+          "example": "Any three points are coplanar, but four points may not be.",
+          "exampleJa": "任意の3点は同一平面上にあるが、4点はそうとは限らない。"
+        }
+      ],
+      "note": "collinear（同一直線上の）"
+    },
+    {
+      "id": "sci-univ:sampling",
+      "headword": "sampling",
+      "kind": "word",
+      "ipa": "/ˈsæmplɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "標本抽出、サンプリング",
+          "example": "Random sampling helps make sure that the results represent the whole population.",
+          "exampleJa": "無作為抽出は、結果が母集団全体を代表するようにするのに役立つ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（信号の）標本化",
+          "example": "The sampling rate must be at least twice the highest frequency in the signal.",
+          "exampleJa": "標本化周波数は、信号に含まれる最高周波数の少なくとも2倍でなければならない。"
+        }
+      ],
+      "note": "sampling error（標本誤差）、sampling rate（サンプリング周波数）"
+    },
+    {
+      "id": "sci-univ:nucleophile",
+      "headword": "nucleophile",
+      "kind": "word",
+      "ipa": "/ˈnuːkliəfaɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "求核剤、求核種",
+          "example": "The hydroxide ion acts as a nucleophile and attacks the carbon atom.",
+          "exampleJa": "水酸化物イオンは求核剤としてはたらき、炭素原子を攻撃する。"
+        }
+      ],
+      "note": "反対は electrophile（求電子剤）。形容詞は nucleophilic"
+    },
+    {
+      "id": "sci-univ:electrophilic",
+      "headword": "electrophilic",
+      "kind": "word",
+      "ipa": "/ɪˌlektrəˈfɪlɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "求電子性の、求電子的な",
+          "example": "Benzene typically undergoes electrophilic substitution rather than addition reactions.",
+          "exampleJa": "ベンゼンは通常、付加反応ではなく求電子置換反応を起こす。"
+        }
+      ],
+      "note": "名詞は electrophile（求電子剤）"
+    },
+    {
+      "id": "sci-univ:it-can-be-shown-that",
+      "headword": "it can be shown that",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "〜であることが示せる",
+          "example": "It can be shown that the series converges for all positive values of x.",
+          "exampleJa": "その級数は、x のすべての正の値に対して収束することが示せる。"
+        }
+      ],
+      "note": "証明を省略して結果だけ述べるときの定型表現"
+    },
+    {
+      "id": "sci-univ:petrochemical",
+      "headword": "petrochemical",
+      "kind": "word",
+      "ipa": "/ˌpetroʊˈkemɪkl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "石油化学の",
+          "example": "The petrochemical industry converts crude oil into plastics and other materials.",
+          "exampleJa": "石油化学産業は、原油をプラスチックやその他の材料に変える。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "石油化学製品",
+          "example": "Many petrochemicals are used as raw materials for synthetic fibers.",
+          "exampleJa": "多くの石油化学製品が合成繊維の原料として使われる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:nonnegative",
+      "headword": "nonnegative",
+      "kind": "word",
+      "ipa": "/nɑːnˈneɡətɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "非負の（0以上の）",
+          "example": "The variance of a random variable is always nonnegative.",
+          "exampleJa": "確率変数の分散は常に非負である。"
+        }
+      ],
+      "note": "non-negative と書くこともある。positive（正の）は0を含まない"
+    },
+    {
+      "id": "sci-univ:accretion",
+      "headword": "accretion",
+      "kind": "word",
+      "ipa": "/əˈkriːʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（天体の）降着",
+          "example": "Material falling toward the black hole forms a hot accretion disk.",
+          "exampleJa": "ブラックホールに向かって落ちる物質は、高温の降着円盤を形成する。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "付着・堆積による成長",
+          "example": "The island grew slowly through the accretion of sand and coral fragments.",
+          "exampleJa": "その島は、砂やサンゴのかけらの堆積によってゆっくりと大きくなった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:infarction",
+      "headword": "infarction",
+      "kind": "word",
+      "ipa": "/ɪnˈfɑːrkʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "梗塞",
+          "example": "Myocardial infarction occurs when blood flow to part of the heart is blocked.",
+          "exampleJa": "心筋梗塞は、心臓の一部への血流が遮断されたときに起こる。"
+        }
+      ],
+      "note": "myocardial infarction（心筋梗塞）、cerebral infarction（脳梗塞）"
+    },
+    {
+      "id": "sci-univ:hydraulics",
+      "headword": "hydraulics",
+      "kind": "word",
+      "ipa": "/haɪˈdrɔːlɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "水力学",
+          "example": "Engineers apply the principles of hydraulics when designing dams and canals.",
+          "exampleJa": "技術者はダムや運河を設計するときに水力学の原理を応用する。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "油圧装置、水圧装置",
+          "example": "The aircraft's hydraulics move the landing gear and the flaps.",
+          "exampleJa": "その航空機の油圧装置が、着陸装置とフラップを動かす。"
+        }
+      ],
+      "note": "学問の意味では単数扱い。形容詞は hydraulic（油圧の、水力の）"
+    },
+    {
+      "id": "sci-univ:biocompatible",
+      "headword": "biocompatible",
+      "kind": "word",
+      "ipa": "/ˌbaɪoʊkəmˈpætəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "生体適合性のある",
+          "example": "Titanium is widely used for implants because it is highly biocompatible.",
+          "exampleJa": "チタンは生体適合性が高いため、インプラントに広く使われている。"
+        }
+      ],
+      "note": "名詞は biocompatibility"
+    },
+    {
+      "id": "sci-univ:incubation-period",
+      "headword": "incubation period",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "潜伏期間",
+          "example": "The incubation period of the virus ranges from two to fourteen days.",
+          "exampleJa": "そのウイルスの潜伏期間は2日から14日である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:geophysics",
+      "headword": "geophysics",
+      "kind": "word",
+      "ipa": "/ˌdʒiːoʊˈfɪzɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "地球物理学",
+          "example": "Geophysics uses seismic waves to study the structure of Earth's interior.",
+          "exampleJa": "地球物理学は、地震波を使って地球内部の構造を研究する。"
+        }
+      ],
+      "note": "単数扱い"
+    },
+    {
+      "id": "sci-univ:carbonyl",
+      "headword": "carbonyl",
+      "kind": "word",
+      "ipa": "/ˈkɑːrbənɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カルボニル（基）",
+          "example": "Aldehydes and ketones both contain a carbonyl group.",
+          "exampleJa": "アルデヒドとケトンはどちらもカルボニル基を含む。"
+        }
+      ],
+      "note": "carbonyl group（カルボニル基、C=O）の形でよく使う"
+    },
+    {
+      "id": "sci-univ:eon",
+      "headword": "eon",
+      "kind": "word",
+      "ipa": "/ˈiːɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（地質時代の）累代",
+          "example": "The Precambrian covers the first three eons of Earth's history.",
+          "exampleJa": "先カンブリア時代は、地球史の最初の3つの累代にあたる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "非常に長い期間",
+          "example": "Over eons, rivers can carve deep canyons through solid rock.",
+          "exampleJa": "非常に長い年月をかけて、川は硬い岩に深い峡谷を刻むことがある。"
+        }
+      ],
+      "note": "イギリス英語では aeon とも書く"
+    },
+    {
+      "id": "sci-univ:regeneration",
+      "headword": "regeneration",
+      "kind": "word",
+      "ipa": "/rɪˌdʒenəˈreɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（組織・器官の）再生",
+          "example": "Some salamanders are capable of limb regeneration after an injury.",
+          "exampleJa": "サンショウウオの中には、けがの後に手足を再生できるものがいる。"
+        }
+      ],
+      "note": "動詞 regenerate（再生する）は univ にある"
+    },
+    {
+      "id": "sci-univ:oscillatory",
+      "headword": "oscillatory",
+      "kind": "word",
+      "ipa": "/ˈɑːsələtɔːri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "振動の、振動する",
+          "example": "The circuit produced an oscillatory current with a frequency of one kilohertz.",
+          "exampleJa": "その回路は、周波数1キロヘルツの振動電流を生じた。"
+        }
+      ],
+      "note": "oscillate（振動する）、oscillation（振動）"
+    },
+    {
+      "id": "sci-univ:antimatter",
+      "headword": "antimatter",
+      "kind": "word",
+      "ipa": "/ˈæntimætər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "反物質",
+          "example": "When matter and antimatter meet, they annihilate each other and release energy.",
+          "exampleJa": "物質と反物質が出会うと、互いに消滅してエネルギーを放出する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:cell-cycle",
+      "headword": "cell cycle",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "細胞周期",
+          "example": "Cancer cells often lose the normal controls on the cell cycle.",
+          "exampleJa": "がん細胞は、細胞周期の正常な制御を失っていることが多い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:colligative",
+      "headword": "colligative",
+      "kind": "word",
+      "ipa": "/ˈkɑːlɪɡeɪtɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "束一的な（溶質粒子の数だけで決まる）",
+          "example": "Freezing point depression is a colligative property of solutions.",
+          "exampleJa": "凝固点降下は溶液の束一的性質の1つである。"
+        }
+      ],
+      "note": "colligative property（束一的性質）の形で使う"
+    },
+    {
+      "id": "sci-univ:buckling",
+      "headword": "buckling",
+      "kind": "word",
+      "ipa": "/ˈbʌklɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "座屈（圧縮力で部材が急に曲がること）",
+          "example": "A long thin column under heavy load may fail by buckling.",
+          "exampleJa": "重い荷重がかかった細長い柱は、座屈によって壊れることがある。"
+        }
+      ],
+      "note": "buckle（曲がる、座屈する）"
+    },
+    {
+      "id": "sci-univ:exon",
+      "headword": "exon",
+      "kind": "word",
+      "ipa": "/ˈeksɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "エキソン",
+          "example": "After splicing, only the exons remain in the mature messenger RNA.",
+          "exampleJa": "スプライシングの後、成熟した mRNA にはエキソンだけが残る。"
+        }
+      ],
+      "note": "intron（イントロン）と対で覚える"
+    },
+    {
+      "id": "sci-univ:hemorrhage",
+      "headword": "hemorrhage",
+      "kind": "word",
+      "ipa": "/ˈhemərɪdʒ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（大量の）出血",
+          "example": "The patient was rushed to surgery because of a severe internal hemorrhage.",
+          "exampleJa": "その患者は重い内出血のため、急いで手術室に運ばれた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（大量に）出血する",
+          "example": "The patient began to hemorrhage after the blood vessel was damaged during surgery.",
+          "exampleJa": "手術中に血管が傷ついた後、その患者は大量に出血し始めた。"
+        }
+      ],
+      "note": "イギリス英語では haemorrhage。cerebral hemorrhage（脳出血）"
+    },
+    {
+      "id": "sci-univ:pluripotent",
+      "headword": "pluripotent",
+      "kind": "word",
+      "ipa": "/ˌplʊrɪˈpoʊtnt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（細胞が）多能性の",
+          "example": "Pluripotent stem cells can develop into almost any type of cell in the body.",
+          "exampleJa": "多能性幹細胞は、体のほぼあらゆる種類の細胞になることができる。"
+        }
+      ],
+      "note": "iPS 細胞は induced pluripotent stem cells の略"
+    },
+    {
+      "id": "sci-univ:turbidity",
+      "headword": "turbidity",
+      "kind": "word",
+      "ipa": "/tɜːrˈbɪdəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "濁り、濁度",
+          "example": "The turbidity of the river water increased sharply after the heavy rain.",
+          "exampleJa": "大雨の後、川の水の濁度が急激に上がった。"
+        }
+      ],
+      "note": "形容詞は turbid（濁った）"
+    },
+    {
+      "id": "sci-univ:wild-type",
+      "headword": "wild type",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "野生型",
+          "example": "The mutant mice grew more slowly than the wild type.",
+          "exampleJa": "その変異マウスは野生型より成長が遅かった。"
+        }
+      ],
+      "note": "名詞の前では wild-type とハイフンで書く（wild-type mice）"
+    },
+    {
+      "id": "sci-univ:hydrogenation",
+      "headword": "hydrogenation",
+      "kind": "word",
+      "ipa": "/ˌhaɪdrədʒəˈneɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "水素化、水素付加",
+          "example": "Hydrogenation converts unsaturated vegetable oils into solid fats.",
+          "exampleJa": "水素化によって、不飽和の植物油は固形の脂肪に変わる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:refactor",
+      "headword": "refactor",
+      "kind": "word",
+      "ipa": "/riːˈfæktər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（コード）をリファクタリングする（動作を変えずに整理する）",
+          "example": "We refactored the module to make the code easier to read and test.",
+          "exampleJa": "コードを読みやすくテストしやすくするため、そのモジュールをリファクタリングした。"
+        }
+      ],
+      "note": "名詞は refactoring"
+    },
+    {
+      "id": "sci-univ:stoichiometric",
+      "headword": "stoichiometric",
+      "kind": "word",
+      "ipa": "/ˌstɔɪkiəˈmetrɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "化学量論的な",
+          "example": "The reactants were mixed in stoichiometric amounts so that nothing was left over.",
+          "exampleJa": "反応物は何も余らないよう、化学量論的な量で混合された。"
+        }
+      ],
+      "note": "stoichiometry（化学量論）"
+    },
+    {
+      "id": "sci-univ:erythrocyte",
+      "headword": "erythrocyte",
+      "kind": "word",
+      "ipa": "/ɪˈrɪθrəsaɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "赤血球",
+          "example": "Each erythrocyte carries oxygen bound to hundreds of millions of hemoglobin molecules.",
+          "exampleJa": "各赤血球は、何億ものヘモグロビン分子に結合した酸素を運ぶ。"
+        }
+      ],
+      "note": "red blood cell の専門語。白血球は leukocyte"
+    },
+    {
+      "id": "sci-univ:multimeter",
+      "headword": "multimeter",
+      "kind": "word",
+      "ipa": "/ˈmʌltimiːtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "マルチメーター、テスター",
+          "example": "Use a multimeter to measure the voltage across the resistor.",
+          "exampleJa": "抵抗の両端の電圧はマルチメーターで測定しなさい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:fibrosis",
+      "headword": "fibrosis",
+      "kind": "word",
+      "ipa": "/faɪˈbroʊsɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "線維症、線維化",
+          "example": "Long-term inflammation can lead to fibrosis of the liver.",
+          "exampleJa": "長期にわたる炎症は、肝臓の線維化につながることがある。"
+        }
+      ],
+      "note": "pulmonary fibrosis（肺線維症）"
+    },
+    {
+      "id": "sci-univ:point-mutation",
+      "headword": "point mutation",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "点突然変異",
+          "example": "A single point mutation in this gene can cause a serious disease.",
+          "exampleJa": "この遺伝子のたった1つの点突然変異が、重い病気を引き起こすことがある。"
+        }
+      ],
+      "note": "塩基1個の置換・挿入・欠失による変異"
+    }
+  ]
+}

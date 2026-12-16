@@ -1,0 +1,1561 @@
+{
+  "levelId": "sci-univ",
+  "ring": 8,
+  "title": null,
+  "words": [
+    {
+      "id": "sci-univ:zeolite",
+      "headword": "zeolite",
+      "kind": "word",
+      "ipa": "/ˈziːəlaɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ゼオライト、沸石",
+          "example": "Zeolites are widely used as catalysts because of their porous crystal structure.",
+          "exampleJa": "ゼオライトは多孔質の結晶構造をもつため、触媒として広く使われている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:confounding",
+      "headword": "confounding",
+      "kind": "word",
+      "ipa": "/kənˈfaʊndɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "交絡の（結果をゆがめる第三の要因の）",
+          "example": "Age may be a confounding factor in the relationship between diet and heart disease.",
+          "exampleJa": "年齢は食事と心臓病の関係における交絡因子かもしれない。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "交絡",
+          "example": "Random assignment helps reduce confounding in large clinical trials.",
+          "exampleJa": "無作為割り付けは大規模な臨床試験での交絡を減らすのに役立つ。"
+        }
+      ],
+      "note": "confounding variable / factor（交絡変数・交絡因子）の形でよく使う"
+    },
+    {
+      "id": "sci-univ:normed",
+      "headword": "normed",
+      "kind": "word",
+      "ipa": "/nɔːrmd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ノルムが定義された",
+          "example": "Every inner product space is also a normed space in a natural way.",
+          "exampleJa": "すべての内積空間は自然な形でノルム空間にもなる。"
+        }
+      ],
+      "note": "normed (vector) space で「ノルム空間」"
+    },
+    {
+      "id": "sci-univ:cladistics",
+      "headword": "cladistics",
+      "kind": "word",
+      "ipa": "/kləˈdɪstɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "分岐学",
+          "example": "Cladistics groups organisms according to features inherited from a common ancestor.",
+          "exampleJa": "分岐学は共通祖先から受け継いだ特徴に基づいて生物を分類する。"
+        }
+      ],
+      "note": "単数扱い"
+    },
+    {
+      "id": "sci-univ:myocardial",
+      "headword": "myocardial",
+      "kind": "word",
+      "ipa": "/ˌmaɪəˈkɑːrdiəl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "心筋の",
+          "example": "Myocardial infarction occurs when blood flow to part of the heart is blocked.",
+          "exampleJa": "心筋梗塞は心臓の一部への血流が遮断されたときに起こる。"
+        }
+      ],
+      "note": "myocardial infarction で「心筋梗塞」"
+    },
+    {
+      "id": "sci-univ:topological",
+      "headword": "topological",
+      "kind": "word",
+      "ipa": "/ˌtɑːpəˈlɑːdʒɪkl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "位相的な、トポロジーの",
+          "example": "A coffee cup and a donut are equivalent in a topological sense.",
+          "exampleJa": "コーヒーカップとドーナツは位相的な意味で同値である。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（ネットワークなどの）接続構造の",
+          "example": "The topological structure of the network affects how quickly information spreads.",
+          "exampleJa": "ネットワークの接続構造は情報が広がる速さに影響する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:gneiss",
+      "headword": "gneiss",
+      "kind": "word",
+      "ipa": "/naɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "片麻岩",
+          "example": "Gneiss can form when granite is exposed to high temperature and pressure.",
+          "exampleJa": "片麻岩は、花こう岩が高温高圧にさらされることで形成されうる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:gene-expression",
+      "headword": "gene expression",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "遺伝子発現",
+          "example": "Environmental stress can change gene expression in plant roots within hours.",
+          "exampleJa": "環境ストレスは数時間のうちに植物の根の遺伝子発現を変えうる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:thermodynamic",
+      "headword": "thermodynamic",
+      "kind": "word",
+      "ipa": "/ˌθɜːrmoʊdaɪˈnæmɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "熱力学の、熱力学的な",
+          "example": "We calculated the thermodynamic properties of the mixture at several temperatures.",
+          "exampleJa": "我々はいくつかの温度で混合物の熱力学的性質を計算した。"
+        }
+      ],
+      "note": "名詞は thermodynamics（熱力学）"
+    },
+    {
+      "id": "sci-univ:intergalactic",
+      "headword": "intergalactic",
+      "kind": "word",
+      "ipa": "/ˌɪntərɡəˈlæktɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "銀河間の",
+          "example": "Intergalactic space is not completely empty but contains thin, hot gas.",
+          "exampleJa": "銀河間空間は完全に空っぽではなく、希薄で高温のガスを含んでいる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:neurology",
+      "headword": "neurology",
+      "kind": "word",
+      "ipa": "/nʊˈrɑːlədʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "神経学、神経内科",
+          "example": "She chose to specialize in neurology after studying brain injuries in medical school.",
+          "exampleJa": "彼女は医学部で脳損傷を学んだ後、神経内科を専門に選んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:parametrization",
+      "headword": "parametrization",
+      "kind": "word",
+      "ipa": "/pəˌræmətrəˈzeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パラメータ表示、パラメータ化",
+          "example": "A different parametrization of the curve gives the same arc length.",
+          "exampleJa": "曲線のパラメータ表示を変えても、同じ弧長が得られる。"
+        }
+      ],
+      "note": "parameterization ともつづる"
+    },
+    {
+      "id": "sci-univ:microprocessor",
+      "headword": "microprocessor",
+      "kind": "word",
+      "ipa": "/ˈmaɪkroʊˌprɑːsesər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "マイクロプロセッサ",
+          "example": "The microprocessor executes billions of simple instructions every second.",
+          "exampleJa": "マイクロプロセッサは毎秒何十億もの単純な命令を実行する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:asthenosphere",
+      "headword": "asthenosphere",
+      "kind": "word",
+      "ipa": "/æsˈθenəsfɪr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "アセノスフェア（岩流圏）",
+          "example": "The rigid plates of the lithosphere slide over the softer asthenosphere below.",
+          "exampleJa": "リソスフェアの硬いプレートは、その下のより軟らかいアセノスフェアの上を滑る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:heat-exchanger",
+      "headword": "heat exchanger",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "熱交換器",
+          "example": "The heat exchanger transfers heat from the hot exhaust gas to the incoming water.",
+          "exampleJa": "熱交換器は高温の排ガスから流入する水へ熱を移す。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:isotherm",
+      "headword": "isotherm",
+      "kind": "word",
+      "ipa": "/ˈaɪsəθɜːrm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "等温線",
+          "example": "On the map, each isotherm connects places with the same average temperature.",
+          "exampleJa": "地図上で各等温線は平均気温が同じ地点を結んでいる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（吸着）等温線",
+          "example": "The adsorption isotherm shows how much gas the surface holds at each pressure.",
+          "exampleJa": "吸着等温線は各圧力で表面がどれだけの気体を保持するかを示す。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:anneal",
+      "headword": "anneal",
+      "kind": "word",
+      "ipa": "/əˈniːl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を焼きなます、アニールする",
+          "example": "The glass is annealed slowly to remove internal stress.",
+          "exampleJa": "内部応力を取り除くため、ガラスはゆっくり焼きなまされる。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（DNA鎖が）アニールする、再結合する",
+          "example": "During cooling, the primers anneal to complementary sequences on the DNA template.",
+          "exampleJa": "冷却中にプライマーは鋳型DNA上の相補的な配列にアニールする。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:overshoot",
+      "headword": "overshoot",
+      "kind": "word",
+      "ipa": "/ˈoʊvərʃuːt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "オーバーシュート、行き過ぎ量",
+          "example": "The new controller reduced the overshoot of the motor speed to less than five percent.",
+          "exampleJa": "新しい制御器はモーター速度のオーバーシュートを5%未満に抑えた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を行き過ぎる、（目標値）を超えてしまう",
+          "example": "The temperature overshot the set point before settling at the target value.",
+          "exampleJa": "温度は設定値を行き過ぎた後、目標値に落ち着いた。"
+        }
+      ],
+      "note": "動詞の発音は /ˌoʊvərˈʃuːt/"
+    },
+    {
+      "id": "sci-univ:metabolomics",
+      "headword": "metabolomics",
+      "kind": "word",
+      "ipa": "/məˌtæbəˈlɑːmɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "メタボロミクス（代謝物の網羅的解析）",
+          "example": "Metabolomics allows researchers to measure hundreds of small molecules in a single blood sample.",
+          "exampleJa": "メタボロミクスにより、研究者は1回の血液検体で数百の低分子を測定できる。"
+        }
+      ],
+      "note": "単数扱い"
+    },
+    {
+      "id": "sci-univ:solver",
+      "headword": "solver",
+      "kind": "word",
+      "ipa": "/ˈsɑːlvər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ソルバー（方程式などを解くプログラム）",
+          "example": "We used a numerical solver to integrate the differential equations over time.",
+          "exampleJa": "我々は数値ソルバーを使って微分方程式を時間積分した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:intravenous",
+      "headword": "intravenous",
+      "kind": "word",
+      "ipa": "/ˌɪntrəˈviːnəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "静脈内の、静脈注射の",
+          "example": "The patient received intravenous antibiotics for three days after surgery.",
+          "exampleJa": "患者は手術後3日間、抗生物質の静脈内投与を受けた。"
+        }
+      ],
+      "note": "IV と略す"
+    },
+    {
+      "id": "sci-univ:heat-transfer",
+      "headword": "heat transfer",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "伝熱、熱移動",
+          "example": "Heat transfer occurs by conduction, convection, and radiation in most real systems.",
+          "exampleJa": "ほとんどの実際の系では、熱移動は伝導・対流・放射によって起こる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:immunotherapy",
+      "headword": "immunotherapy",
+      "kind": "word",
+      "ipa": "/ˌɪmjənoʊˈθerəpi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "免疫療法",
+          "example": "Immunotherapy helps the patient's own immune system recognize and attack cancer cells.",
+          "exampleJa": "免疫療法は患者自身の免疫系ががん細胞を認識し攻撃するのを助ける。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:optoelectronic",
+      "headword": "optoelectronic",
+      "kind": "word",
+      "ipa": "/ˌɑːptoʊɪˌlekˈtrɑːnɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "光電子工学の、オプトエレクトロニクスの",
+          "example": "Light-emitting diodes and solar cells are common optoelectronic devices.",
+          "exampleJa": "発光ダイオードや太陽電池はよく見られる光電子デバイスである。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:overloading",
+      "headword": "overloading",
+      "kind": "word",
+      "ipa": "/ˌoʊvərˈloʊdɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（関数・演算子の）多重定義、オーバーロード",
+          "example": "Operator overloading lets the plus sign add two vectors just like numbers.",
+          "exampleJa": "演算子の多重定義により、プラス記号で数と同じように2つのベクトルを足せる。"
+        }
+      ],
+      "note": "プログラミング用語。「過負荷」の意味は overload を参照"
+    },
+    {
+      "id": "sci-univ:synaptic",
+      "headword": "synaptic",
+      "kind": "word",
+      "ipa": "/sɪˈnæptɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "シナプスの",
+          "example": "Learning is thought to involve long-term changes in synaptic strength.",
+          "exampleJa": "学習にはシナプス強度の長期的な変化が関わっていると考えられている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:sedimentology",
+      "headword": "sedimentology",
+      "kind": "word",
+      "ipa": "/ˌsedɪmenˈtɑːlədʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "堆積学",
+          "example": "Sedimentology helps geologists reconstruct ancient rivers, beaches, and seafloors from rock layers.",
+          "exampleJa": "堆積学は地質学者が地層から古代の川、浜辺、海底を復元するのに役立つ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:glaciology",
+      "headword": "glaciology",
+      "kind": "word",
+      "ipa": "/ˌɡleɪʃiˈɑːlədʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "氷河学、雪氷学",
+          "example": "Glaciology combines physics and geology to understand how ice sheets move and melt.",
+          "exampleJa": "氷河学は物理学と地質学を組み合わせて、氷床がどう動き融けるかを理解する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:fluid-mechanics",
+      "headword": "fluid mechanics",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "流体力学",
+          "example": "Fluid mechanics explains how air flows around an airplane wing.",
+          "exampleJa": "流体力学は飛行機の翼の周りを空気がどう流れるかを説明する。"
+        }
+      ],
+      "note": "単数扱い"
+    },
+    {
+      "id": "sci-univ:iterator",
+      "headword": "iterator",
+      "kind": "word",
+      "ipa": "/ˈɪtəreɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "イテレータ、反復子",
+          "example": "The iterator returns the elements of the list one at a time.",
+          "exampleJa": "イテレータはリストの要素を1つずつ返す。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:torsional",
+      "headword": "torsional",
+      "kind": "word",
+      "ipa": "/ˈtɔːrʃənl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ねじりの",
+          "example": "The shaft must withstand large torsional stress when the engine starts.",
+          "exampleJa": "エンジン始動時、軸は大きなねじり応力に耐えなければならない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:pipelining",
+      "headword": "pipelining",
+      "kind": "word",
+      "ipa": "/ˈpaɪplaɪnɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パイプライン処理",
+          "example": "Pipelining allows the processor to work on several instructions at the same time.",
+          "exampleJa": "パイプライン処理により、プロセッサは複数の命令を同時に処理できる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:radiometric",
+      "headword": "radiometric",
+      "kind": "word",
+      "ipa": "/ˌreɪdioʊˈmetrɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "放射年代測定の、放射性同位体による",
+          "example": "Radiometric dating showed that the volcanic rock was about two million years old.",
+          "exampleJa": "放射年代測定により、その火山岩は約200万年前のものだと分かった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "放射測定の、放射量の",
+          "example": "The satellite images were corrected for radiometric errors before analysis.",
+          "exampleJa": "衛星画像は解析前に放射量の誤差が補正された。"
+        }
+      ],
+      "note": "radiometric dating で「放射年代測定」"
+    },
+    {
+      "id": "sci-univ:ionosphere",
+      "headword": "ionosphere",
+      "kind": "word",
+      "ipa": "/aɪˈɑːnəsfɪr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "電離層、電離圏",
+          "example": "Radio waves can bounce off the ionosphere and travel beyond the horizon.",
+          "exampleJa": "電波は電離層で反射して地平線の先まで届くことがある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:stomatal",
+      "headword": "stomatal",
+      "kind": "word",
+      "ipa": "/ˈstoʊmətl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "気孔の",
+          "example": "Stomatal closure reduces water loss but also limits carbon dioxide uptake.",
+          "exampleJa": "気孔の閉鎖は水分の損失を減らすが、二酸化炭素の取り込みも制限する。"
+        }
+      ],
+      "note": "名詞は stoma（複数形 stomata）"
+    },
+    {
+      "id": "sci-univ:immune-response",
+      "headword": "immune response",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "免疫応答",
+          "example": "The vaccine triggers an immune response without causing the actual disease.",
+          "exampleJa": "ワクチンは実際の病気を引き起こさずに免疫応答を誘導する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:volcanology",
+      "headword": "volcanology",
+      "kind": "word",
+      "ipa": "/ˌvɑːlkəˈnɑːlədʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "火山学",
+          "example": "Advances in volcanology have greatly improved the forecasting of eruptions.",
+          "exampleJa": "火山学の進歩により、噴火の予測は大きく向上した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:hyperglycemia",
+      "headword": "hyperglycemia",
+      "kind": "word",
+      "ipa": "/ˌhaɪpərɡlaɪˈsiːmiə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "高血糖",
+          "example": "Untreated diabetes leads to chronic hyperglycemia and damage to blood vessels.",
+          "exampleJa": "治療されない糖尿病は慢性的な高血糖と血管の損傷につながる。"
+        }
+      ],
+      "note": "反対は hypoglycemia（低血糖）"
+    },
+    {
+      "id": "sci-univ:immutability",
+      "headword": "immutability",
+      "kind": "word",
+      "ipa": "/ɪˌmjuːtəˈbɪləti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "不変性、イミュータビリティ",
+          "example": "Immutability makes data safer to share between threads in a program.",
+          "exampleJa": "不変性により、プログラム内のスレッド間でデータを安全に共有しやすくなる。"
+        }
+      ],
+      "note": "プログラミングでは、作成後に値を変更できない性質を指す"
+    },
+    {
+      "id": "sci-univ:mineralogy",
+      "headword": "mineralogy",
+      "kind": "word",
+      "ipa": "/ˌmɪnəˈrɑːlədʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "鉱物学",
+          "example": "Mineralogy studies the chemical composition and crystal structure of minerals.",
+          "exampleJa": "鉱物学は鉱物の化学組成と結晶構造を研究する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:fibrillation",
+      "headword": "fibrillation",
+      "kind": "word",
+      "ipa": "/ˌfɪbrəˈleɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "細動",
+          "example": "Atrial fibrillation causes an irregular and often rapid heartbeat.",
+          "exampleJa": "心房細動は不規則で、しばしば速い心拍を引き起こす。"
+        }
+      ],
+      "note": "atrial fibrillation（心房細動）、ventricular fibrillation（心室細動）"
+    },
+    {
+      "id": "sci-univ:subnet",
+      "headword": "subnet",
+      "kind": "word",
+      "ipa": "/ˈsʌbnet/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サブネット",
+          "example": "Each department was assigned its own subnet to reduce network traffic.",
+          "exampleJa": "ネットワークの通信量を減らすため、各部署に専用のサブネットが割り当てられた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:boundary-layer",
+      "headword": "boundary layer",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "境界層",
+          "example": "Friction slows the fluid inside a thin boundary layer near the wall.",
+          "exampleJa": "摩擦により、壁の近くの薄い境界層内では流体が遅くなる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:phylogenetics",
+      "headword": "phylogenetics",
+      "kind": "word",
+      "ipa": "/ˌfaɪloʊdʒəˈnetɪks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "系統学、系統発生学",
+          "example": "Phylogenetics uses DNA sequences to infer evolutionary relationships among species.",
+          "exampleJa": "系統学はDNA配列を用いて種間の進化的関係を推定する。"
+        }
+      ],
+      "note": "単数扱い"
+    },
+    {
+      "id": "sci-univ:lepton",
+      "headword": "lepton",
+      "kind": "word",
+      "ipa": "/ˈleptɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "レプトン",
+          "example": "The electron is the most familiar example of a lepton.",
+          "exampleJa": "電子はレプトンの最もなじみ深い例である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:genotyping",
+      "headword": "genotyping",
+      "kind": "word",
+      "ipa": "/ˈdʒenoʊtaɪpɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "遺伝子型判定、ジェノタイピング",
+          "example": "Genotyping of all participants was performed using saliva samples.",
+          "exampleJa": "全参加者の遺伝子型判定は唾液検体を用いて行われた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:monophyletic",
+      "headword": "monophyletic",
+      "kind": "word",
+      "ipa": "/ˌmɑːnoʊfaɪˈletɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "単系統の",
+          "example": "A monophyletic group includes an ancestor and all of its descendants.",
+          "exampleJa": "単系統群は1つの祖先とそのすべての子孫を含む。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:photoperiodism",
+      "headword": "photoperiodism",
+      "kind": "word",
+      "ipa": "/ˌfoʊtoʊˈpɪriədɪzəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "光周性",
+          "example": "Photoperiodism explains why some plants flower only when days become shorter.",
+          "exampleJa": "光周性は、なぜ一部の植物が日が短くなったときだけ花を咲かせるのかを説明する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:viscoelastic",
+      "headword": "viscoelastic",
+      "kind": "word",
+      "ipa": "/ˌvɪskoʊɪˈlæstɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "粘弾性の",
+          "example": "Rubber and many biological tissues show viscoelastic behavior under stress.",
+          "exampleJa": "ゴムや多くの生体組織は応力下で粘弾性的な挙動を示す。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:greenhouse-gas",
+      "headword": "greenhouse gas",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "温室効果ガス",
+          "example": "Methane is a greenhouse gas that traps much more heat per molecule than carbon dioxide.",
+          "exampleJa": "メタンは分子あたりで二酸化炭素よりはるかに多くの熱を閉じ込める温室効果ガスである。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:encoder",
+      "headword": "encoder",
+      "kind": "word",
+      "ipa": "/ɪnˈkoʊdər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "エンコーダ、符号器",
+          "example": "The encoder converts the audio signal into a compressed digital format.",
+          "exampleJa": "エンコーダは音声信号を圧縮されたデジタル形式に変換する。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "エンコーダ（回転角・位置の検出器）",
+          "example": "A rotary encoder measures the angle of the motor shaft precisely.",
+          "exampleJa": "ロータリーエンコーダはモーター軸の角度を正確に測定する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:decoding",
+      "headword": "decoding",
+      "kind": "word",
+      "ipa": "/diːˈkoʊdɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "復号、デコード",
+          "example": "Decoding the compressed video requires a lot of processing power.",
+          "exampleJa": "圧縮された動画の復号には多くの処理能力が必要だ。"
+        }
+      ],
+      "note": "動詞 decode（〜を解読する）の名詞的用法"
+    },
+    {
+      "id": "sci-univ:organogenesis",
+      "headword": "organogenesis",
+      "kind": "word",
+      "ipa": "/ˌɔːrɡənoʊˈdʒenəsɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "器官形成",
+          "example": "During organogenesis, the three germ layers develop into specific organs.",
+          "exampleJa": "器官形成の間に、3つの胚葉がそれぞれ特定の器官へと発生する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:refractive",
+      "headword": "refractive",
+      "kind": "word",
+      "ipa": "/rɪˈfræktɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "屈折の",
+          "example": "Diamond has a high refractive index, which makes it sparkle.",
+          "exampleJa": "ダイヤモンドは屈折率が高く、そのためにきらめく。"
+        }
+      ],
+      "note": "refractive index で「屈折率」"
+    },
+    {
+      "id": "sci-univ:sulfide",
+      "headword": "sulfide",
+      "kind": "word",
+      "ipa": "/ˈsʌlfaɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "硫化物",
+          "example": "Many metal ores occur naturally as sulfides, such as lead sulfide.",
+          "exampleJa": "多くの金属鉱石は硫化鉛のような硫化物として天然に存在する。"
+        }
+      ],
+      "note": "英国つづりは sulphide"
+    },
+    {
+      "id": "sci-univ:reflectance",
+      "headword": "reflectance",
+      "kind": "word",
+      "ipa": "/rɪˈflektəns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "反射率",
+          "example": "Fresh snow has a much higher reflectance than dark soil.",
+          "exampleJa": "新雪は暗い色の土よりはるかに反射率が高い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:neuroplasticity",
+      "headword": "neuroplasticity",
+      "kind": "word",
+      "ipa": "/ˌnʊroʊplæˈstɪsəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "神経可塑性",
+          "example": "Neuroplasticity allows the brain to reorganize itself after an injury.",
+          "exampleJa": "神経可塑性により、脳は損傷後に自らを再編成できる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:plate-tectonics",
+      "headword": "plate tectonics",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "プレートテクトニクス",
+          "example": "Plate tectonics explains the global distribution of earthquakes and volcanoes.",
+          "exampleJa": "プレートテクトニクスは地震や火山の世界的な分布を説明する。"
+        }
+      ],
+      "note": "単数扱い"
+    },
+    {
+      "id": "sci-univ:phenotypic",
+      "headword": "phenotypic",
+      "kind": "word",
+      "ipa": "/ˌfiːnəˈtɪpɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "表現型の",
+          "example": "Phenotypic differences between the two populations may reflect their environments.",
+          "exampleJa": "2つの集団の表現型の違いは、それぞれの環境を反映しているのかもしれない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:gluconeogenesis",
+      "headword": "gluconeogenesis",
+      "kind": "word",
+      "ipa": "/ˌɡluːkoʊˌniːoʊˈdʒenəsɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "糖新生",
+          "example": "During fasting, the liver produces glucose mainly through gluconeogenesis.",
+          "exampleJa": "絶食中、肝臓は主に糖新生によってグルコースを作る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:aprotic",
+      "headword": "aprotic",
+      "kind": "word",
+      "ipa": "/eɪˈproʊtɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "非プロトン性の",
+          "example": "The reaction proceeds faster in a polar aprotic solvent such as acetone.",
+          "exampleJa": "その反応はアセトンのような極性非プロトン性溶媒中でより速く進む。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:boson",
+      "headword": "boson",
+      "kind": "word",
+      "ipa": "/ˈboʊsɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ボース粒子、ボソン",
+          "example": "Photons are bosons, so many of them can occupy the same quantum state.",
+          "exampleJa": "光子はボース粒子なので、多数が同じ量子状態を占めることができる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:haplotype",
+      "headword": "haplotype",
+      "kind": "word",
+      "ipa": "/ˈhæploʊtaɪp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ハプロタイプ",
+          "example": "A haplotype is a set of genetic variants inherited together on one chromosome.",
+          "exampleJa": "ハプロタイプとは、1本の染色体上でまとめて受け継がれる遺伝的変異の組である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:chelation",
+      "headword": "chelation",
+      "kind": "word",
+      "ipa": "/kiːˈleɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "キレート化、キレート形成",
+          "example": "Chelation of metal ions by EDTA prevents them from reacting further.",
+          "exampleJa": "EDTAによる金属イオンのキレート化は、それ以上の反応を防ぐ。"
+        }
+      ],
+      "note": "chelation therapy で「キレート療法」"
+    },
+    {
+      "id": "sci-univ:ground-state",
+      "headword": "ground state",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "基底状態",
+          "example": "At low temperatures, most atoms remain in their ground state.",
+          "exampleJa": "低温では、ほとんどの原子が基底状態にとどまる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:amortized",
+      "headword": "amortized",
+      "kind": "word",
+      "ipa": "/ˈæmərtaɪzd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（計算量が）ならしの、償却の",
+          "example": "Appending to a dynamic array takes constant amortized time.",
+          "exampleJa": "動的配列への追加は、ならし計算量で定数時間である。"
+        }
+      ],
+      "note": "amortized analysis で「ならし解析」"
+    },
+    {
+      "id": "sci-univ:radiotherapy",
+      "headword": "radiotherapy",
+      "kind": "word",
+      "ipa": "/ˌreɪdioʊˈθerəpi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "放射線療法",
+          "example": "The tumor was treated with a combination of surgery and radiotherapy.",
+          "exampleJa": "その腫瘍は手術と放射線療法の組み合わせで治療された。"
+        }
+      ],
+      "note": "radiation therapy とも言う"
+    },
+    {
+      "id": "sci-univ:polarizer",
+      "headword": "polarizer",
+      "kind": "word",
+      "ipa": "/ˈpoʊləraɪzər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "偏光子、偏光板",
+          "example": "Only light vibrating in one direction can pass through the polarizer.",
+          "exampleJa": "一方向に振動する光だけが偏光子を通過できる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:multicore",
+      "headword": "multicore",
+      "kind": "word",
+      "ipa": "/ˈmʌltikɔːr/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "マルチコアの",
+          "example": "Multicore processors can run several threads in parallel.",
+          "exampleJa": "マルチコアプロセッサは複数のスレッドを並列に実行できる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:substitutional",
+      "headword": "substitutional",
+      "kind": "word",
+      "ipa": "/ˌsʌbstɪˈtuːʃənl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "置換型の",
+          "example": "In a substitutional alloy, atoms of one metal replace atoms of another.",
+          "exampleJa": "置換型合金では、ある金属の原子が別の金属の原子と置き換わる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:photometry",
+      "headword": "photometry",
+      "kind": "word",
+      "ipa": "/foʊˈtɑːmətri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "測光（法）",
+          "example": "Astronomers use photometry to measure how the brightness of a star changes.",
+          "exampleJa": "天文学者は測光を用いて恒星の明るさの変化を測定する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:phase-transition",
+      "headword": "phase transition",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "相転移",
+          "example": "Melting ice is a familiar example of a phase transition.",
+          "exampleJa": "氷が融けることは相転移の身近な例である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:petrology",
+      "headword": "petrology",
+      "kind": "word",
+      "ipa": "/pəˈtrɑːlədʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "岩石学",
+          "example": "Petrology deals with the origin, composition, and structure of rocks.",
+          "exampleJa": "岩石学は岩石の成因、組成、構造を扱う。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:seismicity",
+      "headword": "seismicity",
+      "kind": "word",
+      "ipa": "/saɪzˈmɪsəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "地震活動（度）",
+          "example": "Seismicity in the region increased sharply before the eruption.",
+          "exampleJa": "噴火の前に、その地域の地震活動は急激に高まった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:mitochondrial",
+      "headword": "mitochondrial",
+      "kind": "word",
+      "ipa": "/ˌmaɪtəˈkɑːndriəl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ミトコンドリアの",
+          "example": "Mitochondrial DNA is inherited almost entirely from the mother.",
+          "exampleJa": "ミトコンドリアDNAはほぼ完全に母親から受け継がれる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:perceptron",
+      "headword": "perceptron",
+      "kind": "word",
+      "ipa": "/pərˈseptrɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "パーセプトロン",
+          "example": "A single perceptron can only separate data that are linearly separable.",
+          "exampleJa": "単一のパーセプトロンは線形分離可能なデータしか分離できない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:karst",
+      "headword": "karst",
+      "kind": "word",
+      "ipa": "/kɑːrst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カルスト（地形）",
+          "example": "Karst landscapes form where rainwater slowly dissolves limestone bedrock.",
+          "exampleJa": "カルスト地形は雨水が石灰岩の基盤をゆっくり溶かす場所で形成される。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:thylakoid",
+      "headword": "thylakoid",
+      "kind": "word",
+      "ipa": "/ˈθaɪləkɔɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "チラコイド",
+          "example": "The light reactions of photosynthesis take place in the thylakoid membranes.",
+          "exampleJa": "光合成の明反応はチラコイド膜で起こる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:excited-state",
+      "headword": "excited state",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "励起状態",
+          "example": "When an electron absorbs a photon, the atom moves to an excited state.",
+          "exampleJa": "電子が光子を吸収すると、原子は励起状態に移る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:endemism",
+      "headword": "endemism",
+      "kind": "word",
+      "ipa": "/ˈendəmɪzəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "固有性（特定地域だけに分布すること）",
+          "example": "Islands often show high levels of endemism among plants and animals.",
+          "exampleJa": "島ではしばしば動植物の固有性が高い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:flexural",
+      "headword": "flexural",
+      "kind": "word",
+      "ipa": "/ˈflekʃərəl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "曲げの",
+          "example": "The flexural strength of the beam was measured in a three-point bending test.",
+          "exampleJa": "梁の曲げ強度は3点曲げ試験で測定された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:preconditioner",
+      "headword": "preconditioner",
+      "kind": "word",
+      "ipa": "/ˌpriːkənˈdɪʃənər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "前処理行列、前処理子",
+          "example": "A good preconditioner can greatly reduce the number of iterations needed.",
+          "exampleJa": "よい前処理行列は必要な反復回数を大幅に減らせる。"
+        }
+      ],
+      "note": "反復法で連立一次方程式を解く際に使う"
+    },
+    {
+      "id": "sci-univ:subcutaneous",
+      "headword": "subcutaneous",
+      "kind": "word",
+      "ipa": "/ˌsʌbkjuˈteɪniəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "皮下の",
+          "example": "Insulin is usually given as a subcutaneous injection into the abdomen.",
+          "exampleJa": "インスリンは通常、腹部への皮下注射として投与される。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:injective",
+      "headword": "injective",
+      "kind": "word",
+      "ipa": "/ɪnˈdʒektɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "単射の",
+          "example": "An injective function never maps two different inputs to the same output.",
+          "exampleJa": "単射の関数は、異なる2つの入力を同じ出力に写すことがない。"
+        }
+      ],
+      "note": "surjective（全射の）、bijective（全単射の）と並べて覚える"
+    },
+    {
+      "id": "sci-univ:mitotic",
+      "headword": "mitotic",
+      "kind": "word",
+      "ipa": "/maɪˈtɑːtɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "有糸分裂の",
+          "example": "Cancer cells often show an unusually high mitotic rate under the microscope.",
+          "exampleJa": "がん細胞は顕微鏡下で異常に高い有糸分裂の頻度を示すことが多い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:critical-point",
+      "headword": "critical point",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "臨界点（物質の気液の区別がなくなる点）",
+          "example": "Above the critical point, the liquid and gas phases can no longer be distinguished.",
+          "exampleJa": "臨界点を超えると、液相と気相はもはや区別できない。"
+        },
+        {
+          "pos": "名詞句",
+          "meaning": "（関数の）臨界点（導関数が0になる点など）",
+          "example": "At a critical point, the derivative of the function is zero or undefined.",
+          "exampleJa": "臨界点では関数の導関数が0になるか、定義されない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:endocrinology",
+      "headword": "endocrinology",
+      "kind": "word",
+      "ipa": "/ˌendəkrɪˈnɑːlədʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "内分泌学",
+          "example": "Endocrinology focuses on hormones and the glands that produce them.",
+          "exampleJa": "内分泌学はホルモンとそれを作る腺を中心に扱う。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:geochronology",
+      "headword": "geochronology",
+      "kind": "word",
+      "ipa": "/ˌdʒiːoʊkrəˈnɑːlədʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "地質年代学",
+          "example": "Geochronology provides absolute ages for rocks and geological events.",
+          "exampleJa": "地質年代学は岩石や地質学的な出来事の絶対年代を明らかにする。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:autoencoder",
+      "headword": "autoencoder",
+      "kind": "word",
+      "ipa": "/ˌɔːtoʊɪnˈkoʊdər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "オートエンコーダ",
+          "example": "An autoencoder learns to compress its input and then reconstruct it.",
+          "exampleJa": "オートエンコーダは入力を圧縮し、それを再構成することを学習する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:anaphylaxis",
+      "headword": "anaphylaxis",
+      "kind": "word",
+      "ipa": "/ˌænəfəˈlæksɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "アナフィラキシー",
+          "example": "Anaphylaxis is a severe allergic reaction that requires immediate treatment.",
+          "exampleJa": "アナフィラキシーは直ちに治療が必要な重いアレルギー反応である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:preclinical",
+      "headword": "preclinical",
+      "kind": "word",
+      "ipa": "/priːˈklɪnɪkl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "前臨床の（ヒトでの試験前の）",
+          "example": "The drug showed promising results in preclinical studies using mice.",
+          "exampleJa": "その薬はマウスを用いた前臨床研究で有望な結果を示した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:phosphate",
+      "headword": "phosphate",
+      "kind": "word",
+      "ipa": "/ˈfɑːsfeɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "リン酸塩",
+          "example": "Excess phosphate from fertilizers can cause algae to grow rapidly in lakes.",
+          "exampleJa": "肥料由来の過剰なリン酸塩は湖で藻類を急増させることがある。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "リン酸基",
+          "example": "ATP releases energy when one of its phosphate groups is removed.",
+          "exampleJa": "ATPはリン酸基の1つが外れるときにエネルギーを放出する。"
+        }
+      ],
+      "note": "「リン酸基」の意味では phosphate group の形でよく使う"
+    },
+    {
+      "id": "sci-univ:expectation-value",
+      "headword": "expectation value",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "期待値（量子力学で測定値の平均）",
+          "example": "The expectation value of the energy equals the average of many repeated measurements.",
+          "exampleJa": "エネルギーの期待値は、多数回繰り返した測定の平均に等しい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:micelle",
+      "headword": "micelle",
+      "kind": "word",
+      "ipa": "/maɪˈsel/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ミセル",
+          "example": "Soap molecules form micelles that trap oil inside their water-repelling cores.",
+          "exampleJa": "石けん分子はミセルを作り、水をはじく中心部に油を閉じ込める。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:immunohistochemistry",
+      "headword": "immunohistochemistry",
+      "kind": "word",
+      "ipa": "/ˌɪmjənoʊˌhɪstoʊˈkeməstri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "免疫組織化学（染色）",
+          "example": "Immunohistochemistry was used to detect the protein in tumor tissue sections.",
+          "exampleJa": "腫瘍組織切片中のそのタンパク質の検出には免疫組織化学染色が用いられた。"
+        }
+      ],
+      "note": "IHC と略す"
+    },
+    {
+      "id": "sci-univ:lithification",
+      "headword": "lithification",
+      "kind": "word",
+      "ipa": "/ˌlɪθəfɪˈkeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "固結作用、石化作用（堆積物が固まって岩石になること）",
+          "example": "Lithification turns loose sediment into solid rock through compaction and cementation.",
+          "exampleJa": "固結作用は圧密と膠結によって、ばらばらの堆積物を固い岩石に変える。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:chordate",
+      "headword": "chordate",
+      "kind": "word",
+      "ipa": "/ˈkɔːrdeɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "脊索動物",
+          "example": "Every chordate has a notochord at some stage of its development.",
+          "exampleJa": "すべての脊索動物は発生のある段階で脊索をもつ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:censored",
+      "headword": "censored",
+      "kind": "word",
+      "ipa": "/ˈsensərd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（データが）打ち切りの",
+          "example": "Patients who left the study early were treated as censored observations.",
+          "exampleJa": "研究から早期に離脱した患者は打ち切り例として扱われた。"
+        }
+      ],
+      "note": "生存時間解析の用語。censored data（打ち切りデータ）"
+    },
+    {
+      "id": "sci-univ:nucleosome",
+      "headword": "nucleosome",
+      "kind": "word",
+      "ipa": "/ˈnuːkliəsoʊm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ヌクレオソーム",
+          "example": "Each nucleosome consists of DNA wrapped around a core of histone proteins.",
+          "exampleJa": "各ヌクレオソームは、ヒストンタンパク質の芯に巻き付いたDNAからなる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "sci-univ:degrees-of-freedom",
+      "headword": "degrees of freedom",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "自由度",
+          "example": "A t-test with ten samples has nine degrees of freedom.",
+          "exampleJa": "標本数10のt検定の自由度は9である。"
+        }
+      ],
+      "note": "統計のほか、力学でも「運動の自由度」の意味で使う。単数は degree of freedom"
+    }
+  ]
+}
