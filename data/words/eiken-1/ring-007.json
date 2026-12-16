@@ -1,0 +1,1663 @@
+{
+  "levelId": "eiken-1",
+  "ring": 7,
+  "title": null,
+  "words": [
+    {
+      "id": "eiken-1:brigand",
+      "headword": "brigand",
+      "kind": "word",
+      "ipa": "/ˈbrɪɡənd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "山賊、盗賊",
+          "example": "In the old story, brigands attacked travelers crossing the lonely mountain pass.",
+          "exampleJa": "その昔話では、山賊が寂しい峠を越える旅人を襲った。"
+        }
+      ],
+      "note": "文語的な語。bandit とほぼ同義"
+    },
+    {
+      "id": "eiken-1:brouhaha",
+      "headword": "brouhaha",
+      "kind": "word",
+      "ipa": "/ˈbruːhɑːhɑː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "大騒ぎ、騒動",
+          "example": "The minister's careless remark caused a brouhaha that lasted for weeks.",
+          "exampleJa": "大臣の不用意な発言は、何週間も続く騒動を引き起こした。"
+        }
+      ],
+      "note": "小さなことをめぐる騒ぎにも使う"
+    },
+    {
+      "id": "eiken-1:blacklist",
+      "headword": "blacklist",
+      "kind": "word",
+      "ipa": "/ˈblæklɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ブラックリスト、要注意人物の一覧",
+          "example": "Several companies were placed on a government blacklist for violating trade rules.",
+          "exampleJa": "数社が貿易規則違反で政府のブラックリストに載せられた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜をブラックリストに載せる",
+          "example": "Writers who criticized the regime were blacklisted and could not publish their work.",
+          "exampleJa": "政権を批判した作家たちはブラックリストに載せられ、作品を出版できなかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:townsfolk",
+      "headword": "townsfolk",
+      "kind": "word",
+      "ipa": "/ˈtaʊnzfoʊk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "町の人々",
+          "example": "The townsfolk gathered in the square to hear the mayor's announcement.",
+          "exampleJa": "町の人々は市長の発表を聞くために広場に集まった。"
+        }
+      ],
+      "note": "複数扱い。townspeople とも言う"
+    },
+    {
+      "id": "eiken-1:ambiance",
+      "headword": "ambiance",
+      "kind": "word",
+      "ipa": "/ˈæmbiəns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "雰囲気、ムード",
+          "example": "Soft lighting and quiet music give the restaurant a relaxed ambiance.",
+          "exampleJa": "柔らかな照明と静かな音楽が、そのレストランにくつろいだ雰囲気を与えている。"
+        }
+      ],
+      "note": "ambience ともつづる"
+    },
+    {
+      "id": "eiken-1:requiem",
+      "headword": "requiem",
+      "kind": "word",
+      "ipa": "/ˈrekwiəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "レクイエム、鎮魂曲",
+          "example": "The choir performed a requiem in memory of the victims of the disaster.",
+          "exampleJa": "合唱団は災害の犠牲者を追悼してレクイエムを演奏した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（失われたものへの）哀悼、挽歌",
+          "example": "The documentary serves as a requiem for a way of life that has vanished.",
+          "exampleJa": "そのドキュメンタリーは、消え去った暮らし方への挽歌となっている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:zealotry",
+      "headword": "zealotry",
+      "kind": "word",
+      "ipa": "/ˈzelətri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "狂信、熱狂的な行き過ぎ",
+          "example": "Political zealotry often makes reasonable compromise between parties impossible.",
+          "exampleJa": "政治的な狂信は、しばしば政党間の妥当な歩み寄りを不可能にする。"
+        }
+      ],
+      "note": "zealot（狂信者）の名詞形"
+    },
+    {
+      "id": "eiken-1:to-and-fro",
+      "headword": "to and fro",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "あちこちに、行ったり来たり",
+          "example": "Refugees moved to and fro across the border in search of safety.",
+          "exampleJa": "難民たちは安全を求めて国境を行ったり来たりした。"
+        }
+      ],
+      "note": "back and forth とほぼ同義"
+    },
+    {
+      "id": "eiken-1:indemnity",
+      "headword": "indemnity",
+      "kind": "word",
+      "ipa": "/ɪnˈdemnəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "損害賠償金、補償金",
+          "example": "The defeated nation was forced to pay a huge indemnity to the victors.",
+          "exampleJa": "敗戦国は戦勝国に莫大な賠償金を支払わされた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（損害に対する）保障、免責",
+          "example": "The contract provides indemnity against any losses caused by the supplier's errors.",
+          "exampleJa": "その契約は、供給業者の誤りによるあらゆる損失に対する保障を定めている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:sentinel",
+      "headword": "sentinel",
+      "kind": "word",
+      "ipa": "/ˈsentɪnl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "見張り、歩哨",
+          "example": "A lone sentinel stood guard at the gate throughout the cold night.",
+          "exampleJa": "一人の見張りが寒い夜通し門の警備に立っていた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（危険などを知らせる）監視役、番人",
+          "example": "Some scientists see coral reefs as sentinels of ocean health.",
+          "exampleJa": "サンゴ礁を海の健康状態を知らせる監視役と見る科学者もいる。"
+        }
+      ],
+      "note": "stand sentinel（見張りに立つ）"
+    },
+    {
+      "id": "eiken-1:reverie",
+      "headword": "reverie",
+      "kind": "word",
+      "ipa": "/ˈrevəri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "空想、夢想",
+          "example": "The sound of the doorbell suddenly broke her pleasant reverie.",
+          "exampleJa": "玄関のベルの音が、彼女の心地よい空想を突然破った。"
+        }
+      ],
+      "note": "be lost in reverie（物思いにふける）"
+    },
+    {
+      "id": "eiken-1:hearten",
+      "headword": "hearten",
+      "kind": "word",
+      "ipa": "/ˈhɑːrtn/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を元気づける、勇気づける",
+          "example": "Doctors were heartened by the early results of the new treatment.",
+          "exampleJa": "医師たちは新しい治療法の初期の結果に勇気づけられた。"
+        }
+      ],
+      "note": "heartening（心強い）の形でもよく使う"
+    },
+    {
+      "id": "eiken-1:impersonate",
+      "headword": "impersonate",
+      "kind": "word",
+      "ipa": "/ɪmˈpɜːrsəneɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜になりすます",
+          "example": "The man was arrested for impersonating a police officer to gain entry.",
+          "exampleJa": "その男は中に入るため警察官になりすましたとして逮捕された。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜の物まねをする",
+          "example": "The comedian is famous for impersonating well-known politicians on television.",
+          "exampleJa": "そのコメディアンはテレビで有名な政治家の物まねをすることで知られている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:schismatic",
+      "headword": "schismatic",
+      "kind": "word",
+      "ipa": "/skɪzˈmætɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "分裂を招く、分派的な",
+          "example": "The schismatic group eventually broke away and formed its own church.",
+          "exampleJa": "その分派的な集団は最終的に離脱し、独自の教会を作った。"
+        }
+      ],
+      "note": "schism（分裂）の形容詞形。/sɪzˈmætɪk/ とも発音する"
+    },
+    {
+      "id": "eiken-1:to-say-nothing-of",
+      "headword": "to say nothing of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "前置詞句",
+          "meaning": "〜は言うまでもなく",
+          "example": "The project would cost billions, to say nothing of the environmental damage.",
+          "exampleJa": "その計画は、環境への被害は言うまでもなく、数十億の費用がかかるだろう。"
+        }
+      ],
+      "note": "not to mention とほぼ同義"
+    },
+    {
+      "id": "eiken-1:bauble",
+      "headword": "bauble",
+      "kind": "word",
+      "ipa": "/ˈbɔːbl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "安物の装飾品、つまらない物",
+          "example": "The stalls near the temple were full of cheap baubles for tourists.",
+          "exampleJa": "寺の近くの露店は、観光客向けの安物の装飾品であふれていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:citadel",
+      "headword": "citadel",
+      "kind": "word",
+      "ipa": "/ˈsɪtədl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（都市を守る）城塞、とりで",
+          "example": "The ancient citadel stands on a hill overlooking the old city.",
+          "exampleJa": "その古代の城塞は、旧市街を見下ろす丘の上に立っている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（主義・権力などの）牙城、拠点",
+          "example": "The university was once regarded as a citadel of conservative thought.",
+          "exampleJa": "その大学はかつて保守思想の牙城とみなされていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:buoyancy",
+      "headword": "buoyancy",
+      "kind": "word",
+      "ipa": "/ˈbɔɪənsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "浮力",
+          "example": "Salt water provides more buoyancy than fresh water, so swimmers float easily.",
+          "exampleJa": "海水は真水より浮力が大きいので、泳ぐ人は楽に浮く。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（経済・市場の）好調、活気",
+          "example": "The buoyancy of the housing market surprised many economists last year.",
+          "exampleJa": "昨年の住宅市場の好調ぶりは多くの経済学者を驚かせた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（気分の）明るさ、快活さ",
+          "example": "Despite his illness, he never lost his natural buoyancy and humor.",
+          "exampleJa": "病気にもかかわらず、彼は生来の明るさとユーモアを失わなかった。"
+        }
+      ],
+      "note": "buoyant（浮力のある、好調な）の名詞形"
+    },
+    {
+      "id": "eiken-1:luster",
+      "headword": "luster",
+      "kind": "word",
+      "ipa": "/ˈlʌstər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "光沢、つや",
+          "example": "Regular polishing helps the silver keep its original luster.",
+          "exampleJa": "定期的に磨くと、銀は元の光沢を保ちやすい。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "輝かしさ、栄光",
+          "example": "The scandal took some of the luster off the team's championship.",
+          "exampleJa": "そのスキャンダルで、チームの優勝の輝きはいくらか失われた。"
+        }
+      ],
+      "note": "イギリス英語では lustre"
+    },
+    {
+      "id": "eiken-1:enraged",
+      "headword": "enraged",
+      "kind": "word",
+      "ipa": "/ɪnˈreɪdʒd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "激怒した",
+          "example": "Enraged residents demanded that the factory stop polluting the river.",
+          "exampleJa": "激怒した住民たちは、工場に川の汚染をやめるよう要求した。"
+        }
+      ],
+      "note": "動詞 enrage（〜を激怒させる）の過去分詞から。be enraged by/at 〜（〜に激怒する）"
+    },
+    {
+      "id": "eiken-1:abomination",
+      "headword": "abomination",
+      "kind": "word",
+      "ipa": "/əˌbɑːmɪˈneɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "忌まわしいもの、ひどいもの",
+          "example": "Critics called the new concrete tower an abomination that ruined the skyline.",
+          "exampleJa": "批評家たちは、新しいコンクリートの塔を街の景観を台無しにするひどい代物と呼んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:an-axe-to-grind",
+      "headword": "an axe to grind",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "私的な思惑、（人への）恨み・不満",
+          "example": "The critic clearly has an axe to grind against the director.",
+          "exampleJa": "その批評家には明らかにその監督に対する個人的な恨みがある。"
+        }
+      ],
+      "note": "have an axe to grind (with/against 〜) の形で使う。アメリカ英語では ax ともつづる"
+    },
+    {
+      "id": "eiken-1:amorous",
+      "headword": "amorous",
+      "kind": "word",
+      "ipa": "/ˈæmərəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "恋愛の、色恋の",
+          "example": "The novel follows the amorous adventures of a young poet in the capital.",
+          "exampleJa": "その小説は、首都に住む若い詩人の恋の冒険を描いている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:scavenger",
+      "headword": "scavenger",
+      "kind": "word",
+      "ipa": "/ˈskævɪndʒər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "腐肉を食べる動物",
+          "example": "Vultures and hyenas are scavengers that feed on the remains of dead animals.",
+          "exampleJa": "ハゲワシやハイエナは、死んだ動物の残骸を食べる動物だ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "廃品をあさる人",
+          "example": "Scavengers search the city dump for metal and plastic they can sell.",
+          "exampleJa": "廃品をあさる人々は、売れる金属やプラスチックを求めて市のごみ捨て場を探し回る。"
+        }
+      ],
+      "note": "scavenger hunt（宝探しゲーム）"
+    },
+    {
+      "id": "eiken-1:elope",
+      "headword": "elope",
+      "kind": "word",
+      "ipa": "/ɪˈloʊp/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "駆け落ちする",
+          "example": "Her parents disapproved of the marriage, so the couple decided to elope.",
+          "exampleJa": "彼女の両親が結婚に反対したので、二人は駆け落ちすることにした。"
+        }
+      ],
+      "note": "elope with 〜（〜と駆け落ちする）"
+    },
+    {
+      "id": "eiken-1:facsimile",
+      "headword": "facsimile",
+      "kind": "word",
+      "ipa": "/fækˈsɪməli/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "複製、模写",
+          "example": "The museum displays a facsimile because the original manuscript is too fragile.",
+          "exampleJa": "原本の写本は傷みやすいため、博物館は複製を展示している。"
+        }
+      ],
+      "note": "ファクス（fax）の元の語でもある"
+    },
+    {
+      "id": "eiken-1:peeved",
+      "headword": "peeved",
+      "kind": "word",
+      "ipa": "/piːvd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "いらだった、むっとした",
+          "example": "He seemed peeved that nobody had asked for his opinion.",
+          "exampleJa": "彼は誰にも意見を求められなかったことにむっとしているようだった。"
+        }
+      ],
+      "note": "くだけた語。pet peeve（特に嫌いなこと）"
+    },
+    {
+      "id": "eiken-1:gadfly",
+      "headword": "gadfly",
+      "kind": "word",
+      "ipa": "/ˈɡædflaɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（体制などを）うるさく批判する人",
+          "example": "The journalist was a gadfly who constantly challenged those in power.",
+          "exampleJa": "そのジャーナリストは、権力者に絶えず異を唱えるうるさい批判者だった。"
+        }
+      ],
+      "note": "元は家畜にたかるアブ"
+    },
+    {
+      "id": "eiken-1:on-the-take",
+      "headword": "on the take",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "賄賂を受け取って",
+          "example": "Investigators discovered that several customs officials had been on the take.",
+          "exampleJa": "捜査官たちは、数人の税関職員が賄賂を受け取っていたことを突き止めた。"
+        }
+      ],
+      "note": "くだけた表現。be on the take の形で使う"
+    },
+    {
+      "id": "eiken-1:pastiche",
+      "headword": "pastiche",
+      "kind": "word",
+      "ipa": "/pæˈstiːʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（他の作品の）模倣作品、パスティーシュ",
+          "example": "The film is a playful pastiche of classic detective stories.",
+          "exampleJa": "その映画は古典的な探偵小説を遊び心たっぷりに模倣した作品だ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "寄せ集め",
+          "example": "The building's design is a strange pastiche of different architectural styles.",
+          "exampleJa": "その建物のデザインは、さまざまな建築様式の奇妙な寄せ集めだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:revelry",
+      "headword": "revelry",
+      "kind": "word",
+      "ipa": "/ˈrevlri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "お祭り騒ぎ、どんちゃん騒ぎ",
+          "example": "The sounds of revelry continued in the streets long after midnight.",
+          "exampleJa": "お祭り騒ぎの音は、真夜中を過ぎても長く通りに響いていた。"
+        }
+      ],
+      "note": "revel（大いに楽しむ）の名詞形"
+    },
+    {
+      "id": "eiken-1:permafrost",
+      "headword": "permafrost",
+      "kind": "word",
+      "ipa": "/ˈpɜːrməfrɔːst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "永久凍土",
+          "example": "As the climate warms, thawing permafrost releases large amounts of methane.",
+          "exampleJa": "気候が温暖化するにつれ、解けた永久凍土が大量のメタンを放出する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:digitize",
+      "headword": "digitize",
+      "kind": "word",
+      "ipa": "/ˈdɪdʒɪtaɪz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をデジタル化する",
+          "example": "The library is digitizing its old newspapers so that anyone can read them online.",
+          "exampleJa": "その図書館は、誰でもオンラインで読めるよう古い新聞をデジタル化している。"
+        }
+      ],
+      "note": "名詞は digitization"
+    },
+    {
+      "id": "eiken-1:sacrilege",
+      "headword": "sacrilege",
+      "kind": "word",
+      "ipa": "/ˈsækrəlɪdʒ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "神聖冒涜",
+          "example": "Damaging the temple was considered an act of sacrilege by the local people.",
+          "exampleJa": "寺院を傷つけることは、地元の人々にとって神聖を汚す行為とみなされた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（大切なものへの）冒涜、とんでもないこと",
+          "example": "To many fans, changing the ending of the classic novel was sacrilege.",
+          "exampleJa": "多くのファンにとって、その名作小説の結末を変えるのはとんでもないことだった。"
+        }
+      ],
+      "note": "形容詞は sacrilegious"
+    },
+    {
+      "id": "eiken-1:abduct",
+      "headword": "abduct",
+      "kind": "word",
+      "ipa": "/æbˈdʌkt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を誘拐する、拉致する",
+          "example": "The journalist was abducted by armed men while reporting from the region.",
+          "exampleJa": "そのジャーナリストは、その地域で取材中に武装した男たちに拉致された。"
+        }
+      ],
+      "note": "名詞は abduction"
+    },
+    {
+      "id": "eiken-1:in-the-guise-of",
+      "headword": "in the guise of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "前置詞句",
+          "meaning": "〜を装って、〜の姿で",
+          "example": "The scam arrived in the guise of an official message from the bank.",
+          "exampleJa": "その詐欺は銀行からの公式な通知を装って届いた。"
+        }
+      ],
+      "note": "under the guise of 〜（〜を口実に）も使う"
+    },
+    {
+      "id": "eiken-1:chauvinism",
+      "headword": "chauvinism",
+      "kind": "word",
+      "ipa": "/ˈʃoʊvɪnɪzəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "排他的愛国主義、盲目的愛国心",
+          "example": "The leader's speeches appealed to national chauvinism and fear of foreigners.",
+          "exampleJa": "その指導者の演説は、偏狭な愛国主義と外国人への恐れに訴えた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（男性の）女性蔑視、優越意識",
+          "example": "She faced open chauvinism from colleagues when she joined the engineering team.",
+          "exampleJa": "技術チームに加わったとき、彼女は同僚からあからさまな女性蔑視を受けた。"
+        }
+      ],
+      "note": "male chauvinism（男性優越主義）"
+    },
+    {
+      "id": "eiken-1:antechamber",
+      "headword": "antechamber",
+      "kind": "word",
+      "ipa": "/ˈæntiˌtʃeɪmbər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "控えの間、次の間",
+          "example": "Visitors waited in the antechamber before being admitted to see the king.",
+          "exampleJa": "訪問者たちは王に謁見を許されるまで控えの間で待った。"
+        }
+      ],
+      "note": "anteroom とほぼ同義"
+    },
+    {
+      "id": "eiken-1:moonlighting",
+      "headword": "moonlighting",
+      "kind": "word",
+      "ipa": "/ˈmuːnlaɪtɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（本業以外の）副業、掛け持ち",
+          "example": "Many teachers turn to moonlighting because their salaries are too low.",
+          "exampleJa": "給料が低すぎるため、多くの教師が副業に手を出している。"
+        }
+      ],
+      "note": "動詞 moonlight（副業をする）の名詞形"
+    },
+    {
+      "id": "eiken-1:rectitude",
+      "headword": "rectitude",
+      "kind": "word",
+      "ipa": "/ˈrektɪtuːd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "正直さ、清廉さ",
+          "example": "The judge was respected for her moral rectitude and fairness.",
+          "exampleJa": "その裁判官は道徳的な清廉さと公平さで尊敬されていた。"
+        }
+      ],
+      "note": "格式ばった語"
+    },
+    {
+      "id": "eiken-1:overseer",
+      "headword": "overseer",
+      "kind": "word",
+      "ipa": "/ˈoʊvərsiːər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "監督者、監視役",
+          "example": "An independent overseer was appointed to monitor the company's finances.",
+          "exampleJa": "その会社の財務を監視するため、独立した監督者が任命された。"
+        }
+      ],
+      "note": "動詞は oversee"
+    },
+    {
+      "id": "eiken-1:regurgitate",
+      "headword": "regurgitate",
+      "kind": "word",
+      "ipa": "/rɪˈɡɜːrdʒɪteɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（他人の考えなど）を受け売りする",
+          "example": "Students should not simply regurgitate facts but learn to think for themselves.",
+          "exampleJa": "学生は事実をただ受け売りするのではなく、自分で考えることを学ぶべきだ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（食べた物）を吐き戻す",
+          "example": "Some birds regurgitate food to feed their young.",
+          "exampleJa": "一部の鳥はひなに餌をやるために食べた物を吐き戻す。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:the-status-quo",
+      "headword": "the status quo",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "現状",
+          "example": "Many voters are unhappy with the status quo and want real change.",
+          "exampleJa": "多くの有権者は現状に不満を持ち、本当の変化を望んでいる。"
+        }
+      ],
+      "note": "maintain/challenge the status quo（現状を維持する／に異を唱える）"
+    },
+    {
+      "id": "eiken-1:expediency",
+      "headword": "expediency",
+      "kind": "word",
+      "ipa": "/ɪkˈspiːdiənsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "便宜、ご都合主義",
+          "example": "The decision was based on political expediency rather than principle.",
+          "exampleJa": "その決定は、原則よりも政治的なご都合主義に基づいていた。"
+        }
+      ],
+      "note": "expedient（好都合な）の名詞形"
+    },
+    {
+      "id": "eiken-1:aver",
+      "headword": "aver",
+      "kind": "word",
+      "ipa": "/əˈvɜːr/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜と断言する",
+          "example": "The suspect averred that he had never met the victim.",
+          "exampleJa": "容疑者は被害者に一度も会ったことがないと断言した。"
+        }
+      ],
+      "note": "格式ばった語。aver that 〜 の形が多い"
+    },
+    {
+      "id": "eiken-1:landfall",
+      "headword": "landfall",
+      "kind": "word",
+      "ipa": "/ˈlændfɔːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（台風などの）上陸",
+          "example": "The hurricane is expected to make landfall early tomorrow morning.",
+          "exampleJa": "そのハリケーンは明日の早朝に上陸する見込みだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（航海後の）陸地到着",
+          "example": "After three weeks at sea, the sailors finally made landfall.",
+          "exampleJa": "3週間の航海の後、船員たちはついに陸地に着いた。"
+        }
+      ],
+      "note": "make landfall の形が多い"
+    },
+    {
+      "id": "eiken-1:extortion",
+      "headword": "extortion",
+      "kind": "word",
+      "ipa": "/ɪkˈstɔːrʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ゆすり、強要",
+          "example": "The gang leader was convicted of extortion and money laundering.",
+          "exampleJa": "その組織のリーダーは恐喝とマネーロンダリングで有罪となった。"
+        }
+      ],
+      "note": "動詞は extort"
+    },
+    {
+      "id": "eiken-1:dolorous",
+      "headword": "dolorous",
+      "kind": "word",
+      "ipa": "/ˈdoʊlərəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "悲しげな、悲痛な",
+          "example": "The violin played a slow, dolorous melody at the funeral.",
+          "exampleJa": "葬儀ではバイオリンがゆっくりとした悲しげな旋律を奏でた。"
+        }
+      ],
+      "note": "文語的な語"
+    },
+    {
+      "id": "eiken-1:understudy",
+      "headword": "understudy",
+      "kind": "word",
+      "ipa": "/ˈʌndərstʌdi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "代役（俳優）",
+          "example": "When the lead actor fell ill, his understudy took over the role.",
+          "exampleJa": "主演俳優が病気になったとき、代役がその役を引き継いだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:on-balance",
+      "headword": "on balance",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "すべてを考慮すると、結局のところ",
+          "example": "On balance, the benefits of the new policy outweigh its costs.",
+          "exampleJa": "すべてを考慮すると、新しい政策の利点はその費用を上回る。"
+        }
+      ],
+      "note": "文頭で使うことが多い"
+    },
+    {
+      "id": "eiken-1:melancholic",
+      "headword": "melancholic",
+      "kind": "word",
+      "ipa": "/ˌmelənˈkɑːlɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "憂うつな、もの悲しい",
+          "example": "His later paintings have a darker, more melancholic tone.",
+          "exampleJa": "彼の後期の絵画は、より暗く、もの悲しい調子を帯びている。"
+        }
+      ],
+      "note": "形容詞 melancholy とほぼ同義"
+    },
+    {
+      "id": "eiken-1:rearguard",
+      "headword": "rearguard",
+      "kind": "word",
+      "ipa": "/ˈrɪrɡɑːrd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "後衛、しんがり",
+          "example": "The rearguard protected the army as it retreated through the valley.",
+          "exampleJa": "後衛は、谷を通って退却する軍を守った。"
+        }
+      ],
+      "note": "rearguard action（最後の抵抗、悪あがき）の形でよく使う"
+    },
+    {
+      "id": "eiken-1:brethren",
+      "headword": "brethren",
+      "kind": "word",
+      "ipa": "/ˈbreðrən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（同じ宗教・団体の）同胞、仲間たち",
+          "example": "The senator urged his brethren in the party to support the bill.",
+          "exampleJa": "その上院議員は党の仲間たちにその法案を支持するよう促した。"
+        }
+      ],
+      "note": "brother の古い複数形。宗教的・文語的"
+    },
+    {
+      "id": "eiken-1:overlord",
+      "headword": "overlord",
+      "kind": "word",
+      "ipa": "/ˈoʊvərlɔːrd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "君主、支配者",
+          "example": "The local chiefs paid tribute to their foreign overlords for centuries.",
+          "exampleJa": "地元の首長たちは何世紀にもわたり外国の支配者に貢ぎ物を納めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:moniker",
+      "headword": "moniker",
+      "kind": "word",
+      "ipa": "/ˈmɑːnɪkər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "あだ名、呼び名",
+          "example": "The striker earned the moniker \"the Cannon\" for his powerful shots.",
+          "exampleJa": "そのストライカーは強烈なシュートから「大砲」という呼び名を得た。"
+        }
+      ],
+      "note": "くだけた語"
+    },
+    {
+      "id": "eiken-1:ignoramus",
+      "headword": "ignoramus",
+      "kind": "word",
+      "ipa": "/ˌɪɡnəˈreɪməs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "無知な人",
+          "example": "He was treated like an ignoramus simply because he had no degree.",
+          "exampleJa": "彼は学位がないというだけで無知な人のように扱われた。"
+        }
+      ],
+      "note": "軽蔑的な語"
+    },
+    {
+      "id": "eiken-1:naysayer",
+      "headword": "naysayer",
+      "kind": "word",
+      "ipa": "/ˈneɪseɪər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "反対ばかりする人、悲観論者",
+          "example": "Despite the naysayers, the small startup grew into a successful company.",
+          "exampleJa": "否定的なことを言う人々をよそに、その小さな新興企業は成功した会社に成長した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:high-and-dry",
+      "headword": "high and dry",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "見捨てられて、困り果てて",
+          "example": "When the company went bankrupt, its workers were left high and dry.",
+          "exampleJa": "会社が倒産したとき、従業員たちは見捨てられて途方に暮れた。"
+        }
+      ],
+      "note": "leave A high and dry の形が多い"
+    },
+    {
+      "id": "eiken-1:fixture",
+      "headword": "fixture",
+      "kind": "word",
+      "ipa": "/ˈfɪkstʃər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（ある場所に）付き物の人・物、常連",
+          "example": "The elderly musician has been a fixture of the city's jazz scene for decades.",
+          "exampleJa": "その年配の音楽家は、何十年もその街のジャズ界に欠かせない存在だ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（建物に固定された）設備、備品",
+          "example": "The price of the house includes all the light fixtures and kitchen cabinets.",
+          "exampleJa": "その家の価格には、照明器具と台所の戸棚すべてが含まれている。"
+        }
+      ],
+      "note": "イギリス英語では「（スポーツの）試合の予定」の意味もある"
+    },
+    {
+      "id": "eiken-1:irritability",
+      "headword": "irritability",
+      "kind": "word",
+      "ipa": "/ˌɪrɪtəˈbɪləti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "いらだちやすさ、短気",
+          "example": "Lack of sleep can lead to irritability and poor concentration.",
+          "exampleJa": "睡眠不足はいらだちやすさや集中力の低下につながることがある。"
+        }
+      ],
+      "note": "irritable（怒りっぽい）の名詞形"
+    },
+    {
+      "id": "eiken-1:reprobate",
+      "headword": "reprobate",
+      "kind": "word",
+      "ipa": "/ˈreprəbeɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ならず者、道楽者",
+          "example": "In the novel, a charming old reprobate wastes the family fortune.",
+          "exampleJa": "その小説では、愛嬌のある年老いた道楽者が一家の財産を食いつぶす。"
+        }
+      ],
+      "note": "しばしばおどけて使う"
+    },
+    {
+      "id": "eiken-1:emissary",
+      "headword": "emissary",
+      "kind": "word",
+      "ipa": "/ˈemɪseri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "使者、密使",
+          "example": "The president sent a special emissary to negotiate a ceasefire.",
+          "exampleJa": "大統領は停戦交渉のために特使を派遣した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:disinherit",
+      "headword": "disinherit",
+      "kind": "word",
+      "ipa": "/ˌdɪsɪnˈherɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を相続人から外す、勘当する",
+          "example": "The wealthy man threatened to disinherit his son for marrying against his wishes.",
+          "exampleJa": "その資産家は、意に反して結婚した息子を勘当すると脅した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:claptrap",
+      "headword": "claptrap",
+      "kind": "word",
+      "ipa": "/ˈklæptræp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "たわごと、くだらない話",
+          "example": "Most experts dismissed the politician's claims as nonsense and claptrap.",
+          "exampleJa": "ほとんどの専門家は、その政治家の主張をばかげたたわごとだと退けた。"
+        }
+      ],
+      "note": "くだけた語"
+    },
+    {
+      "id": "eiken-1:part-and-parcel",
+      "headword": "part and parcel",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（〜の）不可欠な部分、付き物",
+          "example": "Criticism is part and parcel of being a public figure.",
+          "exampleJa": "批判は、公人であることに付き物だ。"
+        }
+      ],
+      "note": "part and parcel of 〜 の形で使う"
+    },
+    {
+      "id": "eiken-1:stratagem",
+      "headword": "stratagem",
+      "kind": "word",
+      "ipa": "/ˈstrætədʒəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "策略、計略",
+          "example": "The general used a clever stratagem to lure the enemy into a trap.",
+          "exampleJa": "将軍は巧みな計略を用いて敵をわなにおびき寄せた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:spoilsport",
+      "headword": "spoilsport",
+      "kind": "word",
+      "ipa": "/ˈspɔɪlspɔːrt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（他人の楽しみに）水を差す人",
+          "example": "Don't be a spoilsport; come and join the party with us.",
+          "exampleJa": "しらけさせるようなことを言わないで、一緒にパーティーに参加しようよ。"
+        }
+      ],
+      "note": "くだけた語"
+    },
+    {
+      "id": "eiken-1:lifeblood",
+      "headword": "lifeblood",
+      "kind": "word",
+      "ipa": "/ˈlaɪfblʌd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "活力の源、生命線",
+          "example": "Tourism is the lifeblood of the island's economy.",
+          "exampleJa": "観光業はその島の経済の生命線だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:mouthpiece",
+      "headword": "mouthpiece",
+      "kind": "word",
+      "ipa": "/ˈmaʊθpiːs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "代弁者、（政府などの）御用機関",
+          "example": "Critics say the newspaper has become a mouthpiece for the ruling party.",
+          "exampleJa": "批判者たちは、その新聞が与党の代弁機関になったと言う。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（楽器の）吹き口、（電話の）送話口",
+          "example": "He cleaned the mouthpiece of his trumpet after every rehearsal.",
+          "exampleJa": "彼はリハーサルのたびにトランペットのマウスピースを掃除した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:persona",
+      "headword": "persona",
+      "kind": "word",
+      "ipa": "/pərˈsoʊnə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（人前での）外向きの人格、イメージ",
+          "example": "The singer's cheerful public persona hid a deeply private personality.",
+          "exampleJa": "その歌手の明るい外向きのイメージは、人前に出たがらない素顔を隠していた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（作品中の）登場人物、語り手",
+          "example": "The poet speaks through the persona of an old soldier.",
+          "exampleJa": "その詩人は年老いた兵士という語り手を通して語っている。"
+        }
+      ],
+      "note": "複数形は personas または personae"
+    },
+    {
+      "id": "eiken-1:affix",
+      "headword": "affix",
+      "kind": "word",
+      "ipa": "/əˈfɪks/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を貼り付ける、添付する",
+          "example": "Please affix a stamp to the envelope before mailing it.",
+          "exampleJa": "郵送する前に封筒に切手を貼ってください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "接辞（接頭辞・接尾辞）",
+          "example": "In English, the affix \"un-\" often gives a word the opposite meaning.",
+          "exampleJa": "英語では、接辞「un-」はしばしば語に反対の意味を与える。"
+        }
+      ],
+      "note": "affix A to B（A を B に貼る）。名詞は /ˈæfɪks/"
+    },
+    {
+      "id": "eiken-1:cheek-by-jowl",
+      "headword": "cheek by jowl",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "（〜と）ぴったり並んで、密集して",
+          "example": "In the old city, rich and poor families lived cheek by jowl.",
+          "exampleJa": "旧市街では、裕福な家庭と貧しい家庭がひしめき合って暮らしていた。"
+        }
+      ],
+      "note": "cheek by jowl with 〜 の形も使う"
+    },
+    {
+      "id": "eiken-1:subculture",
+      "headword": "subculture",
+      "kind": "word",
+      "ipa": "/ˈsʌbkʌltʃər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サブカルチャー、下位文化",
+          "example": "The punk subculture had a strong influence on fashion and music.",
+          "exampleJa": "パンクのサブカルチャーは、ファッションと音楽に強い影響を与えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:incumbency",
+      "headword": "incumbency",
+      "kind": "word",
+      "ipa": "/ɪnˈkʌmbənsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "在職期間、現職であること",
+          "example": "During his incumbency, the governor focused on education reform.",
+          "exampleJa": "在職中、その知事は教育改革に力を注いだ。"
+        }
+      ],
+      "note": "incumbent（現職の、現職者）の名詞形"
+    },
+    {
+      "id": "eiken-1:sedition",
+      "headword": "sedition",
+      "kind": "word",
+      "ipa": "/sɪˈdɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "反政府扇動",
+          "example": "The activists were charged with sedition for urging people to resist the government.",
+          "exampleJa": "活動家たちは人々に政府への抵抗を呼びかけたとして扇動罪で起訴された。"
+        }
+      ],
+      "note": "形容詞は seditious"
+    },
+    {
+      "id": "eiken-1:crowdfunding",
+      "headword": "crowdfunding",
+      "kind": "word",
+      "ipa": "/ˈkraʊdfʌndɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "クラウドファンディング",
+          "example": "The museum raised money for the restoration through crowdfunding.",
+          "exampleJa": "その博物館はクラウドファンディングで修復のための資金を集めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:scoundrel",
+      "headword": "scoundrel",
+      "kind": "word",
+      "ipa": "/ˈskaʊndrəl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "悪党、ならず者",
+          "example": "The scoundrel cheated elderly people out of their savings.",
+          "exampleJa": "その悪党はお年寄りをだまして貯金を巻き上げた。"
+        }
+      ],
+      "note": "やや古風な語"
+    },
+    {
+      "id": "eiken-1:gibberish",
+      "headword": "gibberish",
+      "kind": "word",
+      "ipa": "/ˈdʒɪbərɪʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "訳の分からない言葉、ちんぷんかんぷん",
+          "example": "The legal document sounded like complete gibberish to most readers.",
+          "exampleJa": "その法律文書は、ほとんどの読者にはまったく訳の分からない言葉に聞こえた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:rank-and-file",
+      "headword": "rank and file",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（組織の）一般構成員、平社員",
+          "example": "The union leaders lost the support of the rank and file.",
+          "exampleJa": "組合の幹部たちは一般組合員の支持を失った。"
+        }
+      ],
+      "note": "rank-and-file members のように形容詞的にも使う"
+    },
+    {
+      "id": "eiken-1:prophet",
+      "headword": "prophet",
+      "kind": "word",
+      "ipa": "/ˈprɑːfɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "預言者",
+          "example": "The prophet warned the people that disaster would follow their wrongdoing.",
+          "exampleJa": "その預言者は、悪行の後には災いが来ると人々に警告した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（主義などの）提唱者、予言者",
+          "example": "He was an early prophet of the digital revolution.",
+          "exampleJa": "彼はデジタル革命をいち早く唱えた人物だった。"
+        }
+      ],
+      "note": "prophet of doom（悲観論者）"
+    },
+    {
+      "id": "eiken-1:quack",
+      "headword": "quack",
+      "kind": "word",
+      "ipa": "/kwæk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "やぶ医者、いかさま師",
+          "example": "The quack sold worthless pills that claimed to cure every disease.",
+          "exampleJa": "そのいかさま医者は、あらゆる病気を治すとうたう無価値な錠剤を売った。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "いんちきの",
+          "example": "Desperate patients sometimes turn to quack remedies when modern medicine fails them.",
+          "exampleJa": "追い詰められた患者は、現代医学で効果がないと、時にいんちきな治療法に頼る。"
+        }
+      ],
+      "note": "アヒルの「ガーガー（鳴く）」の意味もある"
+    },
+    {
+      "id": "eiken-1:countenance",
+      "headword": "countenance",
+      "kind": "word",
+      "ipa": "/ˈkaʊntənəns/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を容認する、認める",
+          "example": "The committee would not countenance any further delays to the project.",
+          "exampleJa": "委員会は、その計画のこれ以上の遅れを容認しようとしなかった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "顔つき、表情",
+          "example": "The old man's stern countenance softened when he saw his grandchildren.",
+          "exampleJa": "老人の厳しい顔つきは、孫たちを見ると和らいだ。"
+        }
+      ],
+      "note": "動詞は否定文で使うことが多い"
+    },
+    {
+      "id": "eiken-1:mirthful",
+      "headword": "mirthful",
+      "kind": "word",
+      "ipa": "/ˈmɜːrθfl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "陽気な、楽しげな",
+          "example": "The children's mirthful laughter filled the room during the holiday party.",
+          "exampleJa": "休日のパーティーの間、子どもたちの楽しげな笑い声が部屋を満たした。"
+        }
+      ],
+      "note": "名詞は mirth（陽気な笑い）"
+    },
+    {
+      "id": "eiken-1:rapprochement",
+      "headword": "rapprochement",
+      "kind": "word",
+      "ipa": "/ˌræproʊʃˈmɑːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（国家間の）関係改善、和解",
+          "example": "The meeting marked a rapprochement between the two former rivals.",
+          "exampleJa": "その会談は、かつての対立国どうしの関係改善を示すものだった。"
+        }
+      ],
+      "note": "フランス語由来"
+    },
+    {
+      "id": "eiken-1:reenact",
+      "headword": "reenact",
+      "kind": "word",
+      "ipa": "/ˌriːɪˈnækt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を再現する",
+          "example": "Volunteers reenact the famous battle every year for tourists.",
+          "exampleJa": "ボランティアたちは毎年観光客のためにその有名な戦いを再現する。"
+        }
+      ],
+      "note": "名詞は reenactment。re-enact ともつづる"
+    },
+    {
+      "id": "eiken-1:the-acid-test",
+      "headword": "the acid test",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "厳しい試練、真価を問う試金石",
+          "example": "The acid test of the new policy will be whether it reduces poverty.",
+          "exampleJa": "新しい政策の真価が問われるのは、それが貧困を減らすかどうかだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:glamorize",
+      "headword": "glamorize",
+      "kind": "word",
+      "ipa": "/ˈɡlæməraɪz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を美化する、魅力的に見せる",
+          "example": "Critics argue that some films glamorize violence and crime.",
+          "exampleJa": "一部の映画は暴力や犯罪を美化していると批評家たちは主張する。"
+        }
+      ],
+      "note": "イギリス英語では glamorise"
+    },
+    {
+      "id": "eiken-1:obligate",
+      "headword": "obligate",
+      "kind": "word",
+      "ipa": "/ˈɑːblɪɡeɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜に義務を負わせる",
+          "example": "The new law obligates employers to provide safety training.",
+          "exampleJa": "新しい法律は雇用主に安全研修を行うことを義務づけている。"
+        }
+      ],
+      "note": "be obligated to do の形が多い。oblige とほぼ同義だが、法的・道義的義務に使いやすい"
+    },
+    {
+      "id": "eiken-1:guerrilla",
+      "headword": "guerrilla",
+      "kind": "word",
+      "ipa": "/ɡəˈrɪlə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ゲリラ兵",
+          "example": "Guerrillas hid in the jungle and attacked government troops at night.",
+          "exampleJa": "ゲリラ兵はジャングルに潜み、夜間に政府軍を攻撃した。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "ゲリラの、奇襲的な",
+          "example": "The company used guerrilla marketing to attract young customers cheaply.",
+          "exampleJa": "その会社は若い客を安く引きつけるためにゲリラ的なマーケティングを用いた。"
+        }
+      ],
+      "note": "guerilla ともつづる"
+    },
+    {
+      "id": "eiken-1:maelstrom",
+      "headword": "maelstrom",
+      "kind": "word",
+      "ipa": "/ˈmeɪlstrəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "大混乱、動乱",
+          "example": "The country was drawn into the maelstrom of civil war.",
+          "exampleJa": "その国は内戦の大混乱に巻き込まれた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "大渦巻き",
+          "example": "The small boat was nearly swallowed by a maelstrom in the strait.",
+          "exampleJa": "小さな船は海峡の大渦巻きにのまれかけた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:foreclosure",
+      "headword": "foreclosure",
+      "kind": "word",
+      "ipa": "/fɔːrˈkloʊʒər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（抵当物の）差し押さえ",
+          "example": "Thousands of families lost their homes to foreclosure during the financial crisis.",
+          "exampleJa": "金融危機の間、何千もの家族が差し押さえで家を失った。"
+        }
+      ],
+      "note": "動詞は foreclose (on 〜)"
+    },
+    {
+      "id": "eiken-1:extradition",
+      "headword": "extradition",
+      "kind": "word",
+      "ipa": "/ˌekstrəˈdɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（犯罪人の）本国引き渡し",
+          "example": "The two countries have no extradition treaty, so the suspect remains free.",
+          "exampleJa": "両国には犯罪人引き渡し条約がないので、容疑者は自由の身のままだ。"
+        }
+      ],
+      "note": "動詞は extradite"
+    },
+    {
+      "id": "eiken-1:a-tall-order",
+      "headword": "a tall order",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "無理な注文、難しい要求",
+          "example": "Finishing the bridge in six months is a tall order.",
+          "exampleJa": "その橋を6か月で完成させるのは無理な注文だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:bombshell",
+      "headword": "bombshell",
+      "kind": "word",
+      "ipa": "/ˈbɑːmʃel/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "衝撃的な出来事・知らせ",
+          "example": "The minister dropped a bombshell by announcing his sudden resignation.",
+          "exampleJa": "大臣は突然の辞任を発表して衝撃を与えた。"
+        }
+      ],
+      "note": "drop a bombshell（爆弾発言をする）"
+    },
+    {
+      "id": "eiken-1:debrief",
+      "headword": "debrief",
+      "kind": "word",
+      "ipa": "/ˌdiːˈbriːf/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜から任務の報告を聞く",
+          "example": "The astronauts were debriefed by mission scientists after their return.",
+          "exampleJa": "宇宙飛行士たちは帰還後、ミッションの科学者たちに任務の報告をした。"
+        }
+      ],
+      "note": "名詞は debriefing"
+    },
+    {
+      "id": "eiken-1:functionary",
+      "headword": "functionary",
+      "kind": "word",
+      "ipa": "/ˈfʌŋkʃəneri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（下級の）役人、職員",
+          "example": "A minor party functionary was blamed for the error.",
+          "exampleJa": "その誤りの責任は、党の下っ端の職員に負わされた。"
+        }
+      ],
+      "note": "しばしば軽蔑的"
+    },
+    {
+      "id": "eiken-1:regent",
+      "headword": "regent",
+      "kind": "word",
+      "ipa": "/ˈriːdʒənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "摂政",
+          "example": "Because the king was only a child, his uncle ruled as regent.",
+          "exampleJa": "王はまだ子どもだったので、叔父が摂政として統治した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（米国の大学などの）理事",
+          "example": "The university's board of regents approved the tuition increase.",
+          "exampleJa": "その大学の理事会は授業料の値上げを承認した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:powerhouse",
+      "headword": "powerhouse",
+      "kind": "word",
+      "ipa": "/ˈpaʊərhaʊs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "大国、有力な組織・人",
+          "example": "The country has become an economic powerhouse in just a few decades.",
+          "exampleJa": "その国はわずか数十年で経済大国になった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "精力的な人",
+          "example": "She is an intellectual powerhouse who has written dozens of books.",
+          "exampleJa": "彼女は何十冊もの本を書いた精力的な知識人だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:lethargy",
+      "headword": "lethargy",
+      "kind": "word",
+      "ipa": "/ˈleθərdʒi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "無気力、倦怠感",
+          "example": "A poor diet can cause lethargy and a lack of concentration.",
+          "exampleJa": "偏った食事は倦怠感や集中力の欠如を引き起こすことがある。"
+        }
+      ],
+      "note": "形容詞は lethargic"
+    },
+    {
+      "id": "eiken-1:split-hairs",
+      "headword": "split hairs",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "細かいことにこだわる、重箱の隅をつつく",
+          "example": "Let's not split hairs over the exact wording of the agreement.",
+          "exampleJa": "合意書の細かい言い回しにこだわるのはやめよう。"
+        }
+      ],
+      "note": "hair-splitting（へりくつ）"
+    }
+  ]
+}

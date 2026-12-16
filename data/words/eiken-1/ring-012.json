@@ -1,0 +1,1753 @@
+{
+  "levelId": "eiken-1",
+  "ring": 12,
+  "title": null,
+  "words": [
+    {
+      "id": "eiken-1:ungodly",
+      "headword": "ungodly",
+      "kind": "word",
+      "ipa": "/ʌnˈɡɑːdli/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（時間が）とんでもない、非常識な",
+          "example": "The negotiators were still arguing over the treaty at an ungodly hour.",
+          "exampleJa": "交渉担当者たちは、とんでもない時間になってもまだ条約をめぐって議論していた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "神を恐れない、不信心な",
+          "example": "Some preachers once condemned the theater as an ungodly form of entertainment.",
+          "exampleJa": "かつて一部の説教師は、演劇を神を恐れぬ娯楽だと非難した。"
+        }
+      ],
+      "note": "at an ungodly hour（とんでもない時間に）の形でよく使う"
+    },
+    {
+      "id": "eiken-1:interloper",
+      "headword": "interloper",
+      "kind": "word",
+      "ipa": "/ˈɪntərloʊpər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "侵入者、よそ者、でしゃばり",
+          "example": "Long-time residents treated the new developers as interlopers in their quiet village.",
+          "exampleJa": "古くからの住民は、新しい開発業者を静かな村への侵入者として扱った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:inter",
+      "headword": "inter",
+      "kind": "word",
+      "ipa": "/ɪnˈtɜːr/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を埋葬する",
+          "example": "The remains of the unknown soldiers were interred in a national cemetery.",
+          "exampleJa": "身元不明の兵士たちの遺骨は国立墓地に埋葬された。"
+        }
+      ],
+      "note": "硬い語。名詞は interment（埋葬）。過去形は interred"
+    },
+    {
+      "id": "eiken-1:knead",
+      "headword": "knead",
+      "kind": "word",
+      "ipa": "/niːd/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（パン生地など）をこねる",
+          "example": "Knead the dough for about ten minutes until it becomes smooth and elastic.",
+          "exampleJa": "生地がなめらかで弾力が出るまで、10分ほどこねてください。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（筋肉など）をもみほぐす",
+          "example": "The therapist kneaded the stiff muscles in his shoulders and neck.",
+          "exampleJa": "セラピストは彼の肩と首のこった筋肉をもみほぐした。"
+        }
+      ],
+      "note": "need と同じ発音"
+    },
+    {
+      "id": "eiken-1:forthwith",
+      "headword": "forthwith",
+      "kind": "word",
+      "ipa": "/ˌfɔːrθˈwɪθ/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "直ちに、即刻",
+          "example": "The court ordered that the illegal construction be halted forthwith.",
+          "exampleJa": "裁判所はその違法建築を直ちに中止するよう命じた。"
+        }
+      ],
+      "note": "法律文書などで使う硬い語"
+    },
+    {
+      "id": "eiken-1:perspicacious",
+      "headword": "perspicacious",
+      "kind": "word",
+      "ipa": "/ˌpɜːrspɪˈkeɪʃəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "洞察力の鋭い、明敏な",
+          "example": "A perspicacious analyst had predicted the market collapse years in advance.",
+          "exampleJa": "ある鋭い分析家は、何年も前に市場の崩壊を予測していた。"
+        }
+      ],
+      "note": "名詞は perspicacity（洞察力）"
+    },
+    {
+      "id": "eiken-1:carp",
+      "headword": "carp",
+      "kind": "word",
+      "ipa": "/kɑːrp/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（つまらないことに）文句を言う、あら探しをする",
+          "example": "Critics continued to carp about minor flaws in an otherwise excellent policy.",
+          "exampleJa": "批評家たちは、ほかの点では優れた政策の小さな欠点に文句を言い続けた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "コイ（鯉）",
+          "example": "Colorful carp swam slowly in the pond of the old temple garden.",
+          "exampleJa": "古い寺の庭の池では、色とりどりのコイがゆっくり泳いでいた。"
+        }
+      ],
+      "note": "carp about [at] 〜（〜に文句を言う）。名詞の複数形も carp"
+    },
+    {
+      "id": "eiken-1:buoy-up",
+      "headword": "buoy up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜を元気づける、〜の気持ちを高める",
+          "example": "The good news from the hospital buoyed up the whole family.",
+          "exampleJa": "病院からの良い知らせに、家族全員が元気づけられた。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（景気・価格など）を下支えする",
+          "example": "Strong consumer spending helped buoy up the economy during the downturn.",
+          "exampleJa": "堅調な個人消費が、不況の間の経済を下支えした。"
+        }
+      ],
+      "note": "buoy 単独でも同じ意味で使う。buoy の発音は /ˈbuːi/"
+    },
+    {
+      "id": "eiken-1:obstinacy",
+      "headword": "obstinacy",
+      "kind": "word",
+      "ipa": "/ˈɑːbstɪnəsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "頑固さ、強情",
+          "example": "His obstinacy made it almost impossible for the committee to reach an agreement.",
+          "exampleJa": "彼の頑固さのせいで、委員会が合意に達するのはほぼ不可能になった。"
+        }
+      ],
+      "note": "形容詞は obstinate"
+    },
+    {
+      "id": "eiken-1:halting",
+      "headword": "halting",
+      "kind": "word",
+      "ipa": "/ˈhɔːltɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "たどたどしい、ためらいがちな",
+          "example": "She explained the situation in halting English, searching carefully for each word.",
+          "exampleJa": "彼女は一語一語慎重に探しながら、たどたどしい英語で状況を説明した。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（進歩などが）途切れがちの、もたつく",
+          "example": "The country has made halting progress toward democratic reform.",
+          "exampleJa": "その国の民主改革は、足踏みしながら進んできた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:forebode",
+      "headword": "forebode",
+      "kind": "word",
+      "ipa": "/fɔːrˈboʊd/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（悪いこと）の前兆となる",
+          "example": "The dark clouds on the horizon seemed to forebode a violent storm.",
+          "exampleJa": "地平線上の暗い雲は、激しい嵐の前兆のように思えた。"
+        }
+      ],
+      "note": "名詞 foreboding（不吉な予感）の方がよく使われる"
+    },
+    {
+      "id": "eiken-1:malevolence",
+      "headword": "malevolence",
+      "kind": "word",
+      "ipa": "/məˈlevələns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "悪意、敵意",
+          "example": "There was no malevolence in his remarks, only a lack of tact.",
+          "exampleJa": "彼の発言に悪意はなく、ただ気配りが足りなかっただけだ。"
+        }
+      ],
+      "note": "形容詞は malevolent。反意語は benevolence"
+    },
+    {
+      "id": "eiken-1:crabby",
+      "headword": "crabby",
+      "kind": "word",
+      "ipa": "/ˈkræbi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "不機嫌な、気難しい",
+          "example": "My grandfather gets crabby when he hasn't had enough sleep.",
+          "exampleJa": "祖父は睡眠が足りないと機嫌が悪くなる。"
+        }
+      ],
+      "note": "くだけた語"
+    },
+    {
+      "id": "eiken-1:snicker",
+      "headword": "snicker",
+      "kind": "word",
+      "ipa": "/ˈsnɪkər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（ばかにして）くすくす笑う",
+          "example": "Several students snickered when the speaker mispronounced the scientist's name.",
+          "exampleJa": "講演者が科学者の名前を言い間違えると、何人かの学生がくすくす笑った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "忍び笑い、ばかにした笑い",
+          "example": "His proposal was met with snickers from the back of the room.",
+          "exampleJa": "彼の提案は、部屋の後ろからの忍び笑いで迎えられた。"
+        }
+      ],
+      "note": "snicker at 〜（〜をあざ笑う）。イギリス英語では snigger"
+    },
+    {
+      "id": "eiken-1:soak-up",
+      "headword": "soak up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜を吸収する、吸い取る",
+          "example": "Wetlands soak up excess rainwater and help prevent floods downstream.",
+          "exampleJa": "湿地は余分な雨水を吸収し、下流の洪水を防ぐのに役立つ。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（知識など）を吸収する",
+          "example": "Young children soak up new languages far more quickly than adults do.",
+          "exampleJa": "幼い子どもは大人よりはるかに速く新しい言語を吸収する。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（雰囲気・日光など）を満喫する",
+          "example": "Tourists sat in the square, soaking up the atmosphere of the old city.",
+          "exampleJa": "観光客は広場に座り、古都の雰囲気を満喫した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:bumptious",
+      "headword": "bumptious",
+      "kind": "word",
+      "ipa": "/ˈbʌmpʃəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "うぬぼれた、でしゃばりな",
+          "example": "The bumptious young executive interrupted his colleagues at every meeting.",
+          "exampleJa": "そのうぬぼれた若手幹部は、会議のたびに同僚の話をさえぎった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:dauntless",
+      "headword": "dauntless",
+      "kind": "word",
+      "ipa": "/ˈdɔːntləs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "不屈の、恐れを知らない",
+          "example": "The dauntless journalist continued reporting despite repeated threats.",
+          "exampleJa": "その不屈のジャーナリストは、度重なる脅迫にもかかわらず報道を続けた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:grouch",
+      "headword": "grouch",
+      "kind": "word",
+      "ipa": "/ɡraʊtʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "不平家、気難しい人",
+          "example": "Our neighbor is a bit of a grouch, but he always helps in emergencies.",
+          "exampleJa": "隣人は少し気難しい人だが、緊急時にはいつも助けてくれる。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "ぶつぶつ不平を言う",
+          "example": "Commuters grouched about the delays but had no choice but to wait.",
+          "exampleJa": "通勤客は遅延に不平を言ったが、待つしかなかった。"
+        }
+      ],
+      "note": "くだけた語。形容詞は grouchy"
+    },
+    {
+      "id": "eiken-1:herculean",
+      "headword": "herculean",
+      "kind": "word",
+      "ipa": "/ˌhɜːrkjəˈliːən/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（仕事などが）非常に困難な、超人的な",
+          "example": "Rebuilding the city after the earthquake was a herculean task.",
+          "exampleJa": "地震後の都市の再建は、非常に困難な仕事だった。"
+        }
+      ],
+      "note": "Herculean と大文字で書くことも多い。a herculean task [effort] の形でよく使う"
+    },
+    {
+      "id": "eiken-1:cant",
+      "headword": "cant",
+      "kind": "word",
+      "ipa": "/kænt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "偽善的な言葉、うわべだけの決まり文句",
+          "example": "Voters have grown tired of political cant about family values.",
+          "exampleJa": "有権者は、家族の価値をめぐる政治家のうわべだけの言葉にうんざりしている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（特定集団の）隠語、仲間言葉",
+          "example": "Thieves in the old city used a cant that outsiders could not understand.",
+          "exampleJa": "古い町の盗賊たちは、よそ者には理解できない隠語を使っていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:blurb",
+      "headword": "blurb",
+      "kind": "word",
+      "ipa": "/blɜːrb/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（本のカバーなどの）宣伝文、推薦文",
+          "example": "The blurb on the back cover makes the novel sound more exciting than it is.",
+          "exampleJa": "裏表紙の宣伝文は、その小説を実際より面白そうに見せている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:work-off",
+      "headword": "work off",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（運動などで）〜を発散する、消費する",
+          "example": "She went for a long run to work off her frustration.",
+          "exampleJa": "彼女はいら立ちを発散するために長距離を走りに出かけた。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（借金）を働いて返す",
+          "example": "He worked off his debt by helping in the restaurant kitchen.",
+          "exampleJa": "彼はレストランの厨房を手伝って借金を返した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:glibly",
+      "headword": "glibly",
+      "kind": "word",
+      "ipa": "/ˈɡlɪbli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "口先だけで、軽々しく",
+          "example": "Politicians often speak glibly about solutions without explaining the costs.",
+          "exampleJa": "政治家はしばしば、費用の説明もなく解決策を軽々しく語る。"
+        }
+      ],
+      "note": "形容詞は glib（口のうまい、上っ面だけの）"
+    },
+    {
+      "id": "eiken-1:snarl",
+      "headword": "snarl",
+      "kind": "word",
+      "ipa": "/snɑːrl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（犬などが）歯をむいてうなる",
+          "example": "The dog snarled at the stranger standing by the gate.",
+          "exampleJa": "犬は門のそばに立っている見知らぬ人に向かって歯をむいてうなった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "がみがみ言う、怒鳴る",
+          "example": "The exhausted manager snarled at anyone who asked him a question.",
+          "exampleJa": "疲れ切った部長は、質問してくる人に誰かれなく怒鳴った。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（交通など）を混乱させる、まひさせる",
+          "example": "An accident on the bridge snarled traffic for most of the morning.",
+          "exampleJa": "橋での事故で、午前中ほぼずっと交通がまひした。"
+        }
+      ],
+      "note": "snarl at 〜（〜にうなる、がみがみ言う）。交通の意味では snarl up とも"
+    },
+    {
+      "id": "eiken-1:husky",
+      "headword": "husky",
+      "kind": "word",
+      "ipa": "/ˈhʌski/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（声が）かすれた、ハスキーな",
+          "example": "Her voice was husky after hours of speaking at the conference.",
+          "exampleJa": "会議で何時間も話した後、彼女の声はかすれていた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（体が）がっしりした、たくましい",
+          "example": "A husky young man helped us carry the piano up the stairs.",
+          "exampleJa": "がっしりした若い男性が、ピアノを階段の上まで運ぶのを手伝ってくれた。"
+        }
+      ],
+      "note": "名詞では「ハスキー犬」"
+    },
+    {
+      "id": "eiken-1:berserk",
+      "headword": "berserk",
+      "kind": "word",
+      "ipa": "/bərˈzɜːrk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "怒り狂った、逆上した",
+          "example": "The crowd went berserk when the referee canceled the winning goal.",
+          "exampleJa": "審判が決勝点を取り消すと、観衆は怒り狂った。"
+        }
+      ],
+      "note": "go berserk（逆上する、大騒ぎになる）の形でよく使う"
+    },
+    {
+      "id": "eiken-1:cloying",
+      "headword": "cloying",
+      "kind": "word",
+      "ipa": "/ˈklɔɪɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（感傷などが）鼻につく、しつこい",
+          "example": "The film's cloying sentimentality spoiled an otherwise interesting story.",
+          "exampleJa": "その映画の鼻につく感傷が、それ以外は面白い物語を台無しにした。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（甘さが）くどい、甘ったるい",
+          "example": "The cloying sweetness of the dessert made it hard to finish.",
+          "exampleJa": "デザートがくどいほど甘く、食べきるのが大変だった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:sagacity",
+      "headword": "sagacity",
+      "kind": "word",
+      "ipa": "/səˈɡæsəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "賢明さ、聡明さ",
+          "example": "The elder's sagacity earned her the respect of the entire community.",
+          "exampleJa": "その長老の賢明さは、地域全体の尊敬を集めた。"
+        }
+      ],
+      "note": "形容詞は sagacious"
+    },
+    {
+      "id": "eiken-1:feel-out",
+      "headword": "feel out",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜の意向を探る、〜に打診する",
+          "example": "The diplomat was sent to feel out the neighboring government on a possible treaty.",
+          "exampleJa": "その外交官は、条約の可能性について隣国政府の意向を探るために派遣された。"
+        }
+      ],
+      "note": "feel A out の語順でも使う"
+    },
+    {
+      "id": "eiken-1:creak",
+      "headword": "creak",
+      "kind": "word",
+      "ipa": "/kriːk/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "きしむ、キーキー鳴る",
+          "example": "The old wooden floor creaked under every step we took.",
+          "exampleJa": "古い木の床は、私たちが一歩進むたびにきしんだ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（組織・制度などが）ガタがきている",
+          "example": "The country's aging health system is creaking under growing demand.",
+          "exampleJa": "その国の老朽化した医療制度は、増え続ける需要で悲鳴を上げている。"
+        }
+      ],
+      "note": "名詞で「きしむ音」。形容詞は creaky"
+    },
+    {
+      "id": "eiken-1:inlet",
+      "headword": "inlet",
+      "kind": "word",
+      "ipa": "/ˈɪnlet/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "入り江",
+          "example": "Fishing boats sheltered in a narrow inlet during the storm.",
+          "exampleJa": "嵐の間、漁船は狭い入り江に避難した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（空気・液体の）取り入れ口、注入口",
+          "example": "Check that the air inlet of the engine is not blocked.",
+          "exampleJa": "エンジンの吸気口がふさがっていないか確認してください。"
+        }
+      ],
+      "note": "反意語は outlet（排出口）"
+    },
+    {
+      "id": "eiken-1:extemporaneous",
+      "headword": "extemporaneous",
+      "kind": "word",
+      "ipa": "/ɪkˌstempəˈreɪniəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "即興の、準備なしの",
+          "example": "The minister gave an extemporaneous speech after her notes were lost.",
+          "exampleJa": "原稿をなくした大臣は、即興でスピーチをした。"
+        }
+      ],
+      "note": "impromptu, off-the-cuff とほぼ同じ意味"
+    },
+    {
+      "id": "eiken-1:temerity",
+      "headword": "temerity",
+      "kind": "word",
+      "ipa": "/təˈmerəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "図々しさ、無謀さ",
+          "example": "The junior researcher had the temerity to challenge the professor's theory in public.",
+          "exampleJa": "その若手研究者は、図々しくも公の場で教授の理論に異を唱えた。"
+        }
+      ],
+      "note": "have the temerity to do（図々しくも〜する）"
+    },
+    {
+      "id": "eiken-1:unflattering",
+      "headword": "unflattering",
+      "kind": "word",
+      "ipa": "/ʌnˈflætərɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（実際より）悪く見せる、芳しくない",
+          "example": "The report painted an unflattering picture of the company's safety record.",
+          "exampleJa": "その報告書は、会社の安全面での実績について芳しくない実態を描き出した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:inexorably",
+      "headword": "inexorably",
+      "kind": "word",
+      "ipa": "/ɪnˈeksərəbli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "容赦なく、止めようもなく",
+          "example": "Rising sea levels are inexorably swallowing parts of the coastline.",
+          "exampleJa": "上昇する海面は、海岸線の一部を容赦なく飲み込んでいる。"
+        }
+      ],
+      "note": "形容詞は inexorable"
+    },
+    {
+      "id": "eiken-1:string-a-along",
+      "headword": "string A along",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aに気を持たせてだまし続ける",
+          "example": "The company strung investors along with promises of profits that never came.",
+          "exampleJa": "その会社は、結局実現しない利益の約束で投資家に気を持たせ続けた。"
+        }
+      ],
+      "note": "くだけた表現"
+    },
+    {
+      "id": "eiken-1:perforce",
+      "headword": "perforce",
+      "kind": "word",
+      "ipa": "/pərˈfɔːrs/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "やむなく、必然的に",
+          "example": "With the bridge closed, travelers perforce took the longer mountain route.",
+          "exampleJa": "橋が閉鎖されたので、旅行者はやむなく遠回りの山道を通った。"
+        }
+      ],
+      "note": "文語的な語"
+    },
+    {
+      "id": "eiken-1:mien",
+      "headword": "mien",
+      "kind": "word",
+      "ipa": "/miːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "態度、物腰、様子",
+          "example": "Despite his gentle mien, the judge was known for his strict rulings.",
+          "exampleJa": "穏やかな物腰とは裏腹に、その裁判官は厳しい判決で知られていた。"
+        }
+      ],
+      "note": "文語的な語。mean と同じ発音"
+    },
+    {
+      "id": "eiken-1:stomp",
+      "headword": "stomp",
+      "kind": "word",
+      "ipa": "/stɑːmp/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "足を踏み鳴らして歩く、どしどし歩く",
+          "example": "The angry child stomped up the stairs and slammed the door.",
+          "exampleJa": "怒った子どもは足を踏み鳴らして階段を上り、ドアをバタンと閉めた。"
+        }
+      ],
+      "note": "stomp off（怒って立ち去る）"
+    },
+    {
+      "id": "eiken-1:apropos",
+      "headword": "apropos",
+      "kind": "word",
+      "ipa": "/ˌæprəˈpoʊ/",
+      "senses": [
+        {
+          "pos": "前置詞",
+          "meaning": "〜に関して、〜と言えば",
+          "example": "Apropos of the new policy, several staff members have raised serious concerns.",
+          "exampleJa": "新しい方針に関して、何人かの職員が深刻な懸念を示している。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "適切な、時宜を得た",
+          "example": "Her comment about patience was especially apropos given the long delays.",
+          "exampleJa": "長い遅れを考えると、忍耐についての彼女の発言は特に的を射ていた。"
+        }
+      ],
+      "note": "apropos of 〜 の形でも使う。apropos of nothing（唐突に）"
+    },
+    {
+      "id": "eiken-1:whilst",
+      "headword": "whilst",
+      "kind": "word",
+      "ipa": "/waɪlst/",
+      "senses": [
+        {
+          "pos": "接続詞",
+          "meaning": "〜する間に",
+          "example": "Please do not use your phone whilst the presentation is in progress.",
+          "exampleJa": "発表が行われている間は、電話を使わないでください。"
+        },
+        {
+          "pos": "接続詞",
+          "meaning": "〜である一方で",
+          "example": "Some countries cut emissions, whilst others continued to increase them.",
+          "exampleJa": "排出量を削減した国がある一方で、増やし続けた国もあった。"
+        }
+      ],
+      "note": "主にイギリス英語で、while より硬い"
+    },
+    {
+      "id": "eiken-1:intransigence",
+      "headword": "intransigence",
+      "kind": "word",
+      "ipa": "/ɪnˈtrænsɪdʒəns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（妥協しない）頑固な態度",
+          "example": "Union leaders blamed management's intransigence for the prolonged strike.",
+          "exampleJa": "組合の指導者たちは、ストライキの長期化を経営側の強硬な態度のせいにした。"
+        }
+      ],
+      "note": "形容詞は intransigent"
+    },
+    {
+      "id": "eiken-1:smarten-up",
+      "headword": "smarten up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（〜の）身なり・外観を整える",
+          "example": "The town smartened up its main street before the annual festival.",
+          "exampleJa": "町は毎年の祭りの前に、大通りの見た目をきれいに整えた。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（行動などが）しっかりする、賢くなる",
+          "example": "You'd better smarten up if you want to keep this job.",
+          "exampleJa": "この仕事を続けたいなら、しっかりしたほうがいい。"
+        }
+      ],
+      "note": "「しっかりする」は主にアメリカ英語のくだけた用法"
+    },
+    {
+      "id": "eiken-1:artful",
+      "headword": "artful",
+      "kind": "word",
+      "ipa": "/ˈɑːrtfl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ずる賢い、巧妙な",
+          "example": "The artful lawyer avoided answering any question directly.",
+          "exampleJa": "そのずる賢い弁護士は、どの質問にもまともに答えなかった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（技術的に）巧みな、見事な",
+          "example": "The museum's artful lighting draws attention to each painting.",
+          "exampleJa": "美術館の巧みな照明が、一枚一枚の絵に目を向けさせる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:jab",
+      "headword": "jab",
+      "kind": "word",
+      "ipa": "/dʒæb/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を（鋭く）突く、突き出す",
+          "example": "He jabbed a finger at the map to show where the bridge had collapsed.",
+          "exampleJa": "彼は橋が崩れた場所を示すため、地図を指で突いた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "当てこすり、皮肉",
+          "example": "The comedian took a jab at politicians who never keep their promises.",
+          "exampleJa": "そのコメディアンは、約束を守らない政治家を皮肉った。"
+        }
+      ],
+      "note": "take a jab at 〜（〜を皮肉る）。イギリス英語のくだけた語で「注射」の意味も"
+    },
+    {
+      "id": "eiken-1:furrow",
+      "headword": "furrow",
+      "kind": "word",
+      "ipa": "/ˈfɜːroʊ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（眉）をひそめる、（額）にしわを寄せる",
+          "example": "She furrowed her brow as she read the confusing contract.",
+          "exampleJa": "彼女はわかりにくい契約書を読みながら眉をひそめた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（畑の）うね溝、（顔の）深いしわ",
+          "example": "The farmer plowed straight furrows across the wide field.",
+          "exampleJa": "農夫は広い畑にまっすぐなうね溝を耕した。"
+        }
+      ],
+      "note": "furrow one's brow（眉をひそめる）"
+    },
+    {
+      "id": "eiken-1:cheeky",
+      "headword": "cheeky",
+      "kind": "word",
+      "ipa": "/ˈtʃiːki/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "生意気な、ずうずうしい",
+          "example": "The cheeky boy asked the mayor how much money she earned.",
+          "exampleJa": "その生意気な少年は、市長にいくら稼いでいるのかと尋ねた。"
+        }
+      ],
+      "note": "主にイギリス英語。愛嬌のある生意気さを表すことも多い"
+    },
+    {
+      "id": "eiken-1:draconian",
+      "headword": "draconian",
+      "kind": "word",
+      "ipa": "/drəˈkoʊniən/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（法律・処罰などが）極めて厳しい、過酷な",
+          "example": "Critics called the new immigration rules draconian and unfair.",
+          "exampleJa": "批判者たちは新しい移民規則を過酷で不公平だと評した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:murmur",
+      "headword": "murmur",
+      "kind": "word",
+      "ipa": "/ˈmɜːrmər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をささやく、つぶやく",
+          "example": "She murmured a few words of thanks and left the room.",
+          "exampleJa": "彼女は小声でお礼を少し言って部屋を出た。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ざわめき、ささやき",
+          "example": "A murmur of disapproval spread through the audience after the announcement.",
+          "exampleJa": "発表の後、不満のざわめきが聴衆の間に広がった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "不平、ぶつぶつ言う声",
+          "example": "The unpopular tax was approved without a murmur of protest.",
+          "exampleJa": "その不人気な税は、反対の声ひとつなく承認された。"
+        }
+      ],
+      "note": "without a murmur（文句ひとつ言わずに）"
+    },
+    {
+      "id": "eiken-1:bristle-with",
+      "headword": "bristle with",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜でいっぱいである、〜が林立している",
+          "example": "The harbor bristled with warships ready for the naval exercise.",
+          "exampleJa": "港は海軍演習に備える軍艦でいっぱいだった。"
+        }
+      ],
+      "note": "bristle 単独の「いら立つ」「剛毛」は準1級レベルに収録済み"
+    },
+    {
+      "id": "eiken-1:grudgingly",
+      "headword": "grudgingly",
+      "kind": "word",
+      "ipa": "/ˈɡrʌdʒɪŋli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "しぶしぶ、いやいやながら",
+          "example": "The minister grudgingly admitted that the policy had failed.",
+          "exampleJa": "大臣は、その政策が失敗したことをしぶしぶ認めた。"
+        }
+      ],
+      "note": "形容詞は grudging"
+    },
+    {
+      "id": "eiken-1:unbounded",
+      "headword": "unbounded",
+      "kind": "word",
+      "ipa": "/ʌnˈbaʊndɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "限りない、無限の",
+          "example": "The young scientist approached every problem with unbounded enthusiasm.",
+          "exampleJa": "その若い科学者は、あらゆる問題に限りない熱意で取り組んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:palpitate",
+      "headword": "palpitate",
+      "kind": "word",
+      "ipa": "/ˈpælpɪteɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（心臓が）動悸がする、どきどきする",
+          "example": "Her heart palpitated wildly as she waited for the exam results.",
+          "exampleJa": "試験の結果を待つ間、彼女の心臓は激しくどきどきした。"
+        }
+      ],
+      "note": "名詞 palpitations（動悸）の方がよく使われる"
+    },
+    {
+      "id": "eiken-1:dumbfounded",
+      "headword": "dumbfounded",
+      "kind": "word",
+      "ipa": "/dʌmˈfaʊndɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "あぜんとした、あきれて物も言えない",
+          "example": "Researchers were dumbfounded by the unexpected results of the experiment.",
+          "exampleJa": "研究者たちは、実験の予想外の結果にあぜんとした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:unanimity",
+      "headword": "unanimity",
+      "kind": "word",
+      "ipa": "/ˌjuːnəˈnɪməti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "全員一致、満場一致",
+          "example": "Changes to the treaty require unanimity among all member states.",
+          "exampleJa": "条約の変更には、全加盟国の全会一致が必要である。"
+        }
+      ],
+      "note": "形容詞は unanimous"
+    },
+    {
+      "id": "eiken-1:blithering",
+      "headword": "blithering",
+      "kind": "word",
+      "ipa": "/ˈblɪðərɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "全くの、どうしようもない（ばか）",
+          "example": "Only a blithering idiot would leave the keys in an unlocked car.",
+          "exampleJa": "鍵をかけていない車に鍵を置いていくのは、どうしようもないばかだけだ。"
+        }
+      ],
+      "note": "a blithering idiot の形でほぼ決まって使う。くだけた語で、失礼になりうる"
+    },
+    {
+      "id": "eiken-1:hack",
+      "headword": "hack",
+      "kind": "word",
+      "ipa": "/hæk/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（コンピュータに）不正侵入する",
+          "example": "Criminals hacked into the hospital's database and stole patient records.",
+          "exampleJa": "犯罪者が病院のデータベースに不正侵入し、患者の記録を盗んだ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜をたたき切る、切り開く",
+          "example": "Explorers hacked their way through the dense jungle.",
+          "exampleJa": "探検家たちは、密林を切り開きながら進んだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（金のために書く）三流文筆家、（政党の）手先",
+          "example": "The novel was dismissed as the work of a political hack.",
+          "exampleJa": "その小説は、政党お抱えの三流文筆家の作品として片づけられた。"
+        }
+      ],
+      "note": "hack into 〜（〜に不正侵入する）"
+    },
+    {
+      "id": "eiken-1:lose-out-on",
+      "headword": "lose out on",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（機会・利益など）を逃す、得損なう",
+          "example": "Rural students often lose out on opportunities available in big cities.",
+          "exampleJa": "地方の学生は、大都市にある機会を得られないことが多い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:acuity",
+      "headword": "acuity",
+      "kind": "word",
+      "ipa": "/əˈkjuːəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（感覚・知性の）鋭さ",
+          "example": "Visual acuity tends to decline gradually as people grow older.",
+          "exampleJa": "視力の鋭さは、年をとるにつれて徐々に低下する傾向がある。"
+        }
+      ],
+      "note": "visual acuity（視力）"
+    },
+    {
+      "id": "eiken-1:comatose",
+      "headword": "comatose",
+      "kind": "word",
+      "ipa": "/ˈkoʊmətoʊs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "昏睡状態の",
+          "example": "The comatose patient was kept on a ventilator for several weeks.",
+          "exampleJa": "昏睡状態の患者は、数週間人工呼吸器につながれていた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "活気のない、停滞した",
+          "example": "Investors fear the comatose housing market will not recover soon.",
+          "exampleJa": "投資家は、停滞した住宅市場がすぐには回復しないと懸念している。"
+        }
+      ],
+      "note": "名詞は coma（昏睡）"
+    },
+    {
+      "id": "eiken-1:sag",
+      "headword": "sag",
+      "kind": "word",
+      "ipa": "/sæɡ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "たわむ、垂れ下がる",
+          "example": "The old roof began to sag under the weight of the snow.",
+          "exampleJa": "古い屋根は雪の重みでたわみ始めた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（価格・気力などが）落ち込む、低下する",
+          "example": "Consumer confidence sagged after the latest unemployment figures were released.",
+          "exampleJa": "最新の失業率が発表されると、消費者の信頼感は落ち込んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:defame",
+      "headword": "defame",
+      "kind": "word",
+      "ipa": "/dɪˈfeɪm/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜の名誉を傷つける、〜を中傷する",
+          "example": "The politician sued the newspaper for defaming him in an article.",
+          "exampleJa": "その政治家は、記事で名誉を傷つけられたとして新聞社を訴えた。"
+        }
+      ],
+      "note": "名詞は defamation（名誉毀損）"
+    },
+    {
+      "id": "eiken-1:biased",
+      "headword": "biased",
+      "kind": "word",
+      "ipa": "/ˈbaɪəst/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "偏った、偏見のある",
+          "example": "The study was criticized for relying on a biased sample of volunteers.",
+          "exampleJa": "その研究は、偏ったボランティアのサンプルに頼っていると批判された。"
+        }
+      ],
+      "note": "be biased against [toward] 〜（〜に対して偏見がある［〜をひいきする］）"
+    },
+    {
+      "id": "eiken-1:pliant",
+      "headword": "pliant",
+      "kind": "word",
+      "ipa": "/ˈplaɪənt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "言いなりになる、従順な",
+          "example": "The dictator replaced independent judges with pliant loyalists.",
+          "exampleJa": "独裁者は独立した裁判官を、言いなりになる忠実な支持者に入れ替えた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "曲げやすい、しなやかな",
+          "example": "Willow branches are pliant enough to be woven into baskets.",
+          "exampleJa": "ヤナギの枝は、かごに編めるほどしなやかだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:psych-up",
+      "headword": "psych up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（試合などに向けて）〜の気持ちを高める",
+          "example": "The athletes psyched themselves up before the final race.",
+          "exampleJa": "選手たちは決勝レースの前に気持ちを奮い立たせた。"
+        }
+      ],
+      "note": "psych oneself up / be psyched up の形で使う。くだけた表現。psych は /saɪk/"
+    },
+    {
+      "id": "eiken-1:disrepute",
+      "headword": "disrepute",
+      "kind": "word",
+      "ipa": "/ˌdɪsrɪˈpjuːt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "不評、悪評、不名誉",
+          "example": "The doping scandal brought the entire sport into disrepute.",
+          "exampleJa": "ドーピング・スキャンダルは、その競技全体の評判を落とした。"
+        }
+      ],
+      "note": "bring A into disrepute（Aの評判を落とす）、fall into disrepute（評判が落ちる）"
+    },
+    {
+      "id": "eiken-1:scrabble",
+      "headword": "scrabble",
+      "kind": "word",
+      "ipa": "/ˈskræbl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（手探りで）ひっかき回して探す",
+          "example": "She scrabbled in her bag for her keys in the dark.",
+          "exampleJa": "彼女は暗がりの中、鍵を探してバッグの中をひっかき回した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（〜を求めて）必死に争う",
+          "example": "Rival firms are scrabbling for a share of the shrinking market.",
+          "exampleJa": "競合企業は、縮小する市場での分け前を求めて必死に争っている。"
+        }
+      ],
+      "note": "scrabble for 〜（〜を求めて手探りする、争う）"
+    },
+    {
+      "id": "eiken-1:lisp",
+      "headword": "lisp",
+      "kind": "word",
+      "ipa": "/lɪsp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "舌足らずな発音",
+          "example": "The boy had a slight lisp, which speech therapy gradually corrected.",
+          "exampleJa": "少年には軽い舌足らずの発音があったが、言語療法で徐々に直った。"
+        }
+      ],
+      "note": "動詞で「舌足らずに話す」。s を th のように発音すること"
+    },
+    {
+      "id": "eiken-1:swig",
+      "headword": "swig",
+      "kind": "word",
+      "ipa": "/swɪɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（酒などの）ぐいっと一飲み",
+          "example": "She took a swig of coffee and returned to her report.",
+          "exampleJa": "彼女はコーヒーをぐいっと飲んで報告書に戻った。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜をぐいっと飲む、がぶ飲みする",
+          "example": "He swigged water from a bottle after finishing the marathon.",
+          "exampleJa": "彼はマラソンを走り終えると、ボトルの水をがぶ飲みした。"
+        }
+      ],
+      "note": "くだけた語。take a swig of 〜（〜をぐいっと飲む）"
+    },
+    {
+      "id": "eiken-1:bulbous",
+      "headword": "bulbous",
+      "kind": "word",
+      "ipa": "/ˈbʌlbəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "球根状の、丸くふくらんだ",
+          "example": "The cartoonist gave the character a bulbous red nose.",
+          "exampleJa": "漫画家はそのキャラクターに丸くふくらんだ赤い鼻を描いた。"
+        }
+      ],
+      "note": "名詞 bulb（球根）から"
+    },
+    {
+      "id": "eiken-1:dainty",
+      "headword": "dainty",
+      "kind": "word",
+      "ipa": "/ˈdeɪnti/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "優美な、小さくて上品な",
+          "example": "She served tea in dainty porcelain cups decorated with flowers.",
+          "exampleJa": "彼女は花の模様の上品な磁器のカップで紅茶を出した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:play-second-fiddle",
+      "headword": "play second fiddle",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "脇役を務める、二番手に甘んじる",
+          "example": "For years, the smaller company had to play second fiddle to its powerful rival.",
+          "exampleJa": "何年もの間、その小さな会社は強力なライバルの二番手に甘んじなければならなかった。"
+        }
+      ],
+      "note": "play second fiddle to 〜（〜の下に甘んじる）"
+    },
+    {
+      "id": "eiken-1:hobnob",
+      "headword": "hobnob",
+      "kind": "word",
+      "ipa": "/ˈhɑːbnɑːb/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（有力者と）親しく付き合う",
+          "example": "Wealthy donors hobnobbed with politicians at the charity dinner.",
+          "exampleJa": "裕福な寄付者たちは、慈善夕食会で政治家と親しく交流した。"
+        }
+      ],
+      "note": "hobnob with 〜。くだけた語で、やや批判的な響きがある"
+    },
+    {
+      "id": "eiken-1:sough",
+      "headword": "sough",
+      "kind": "word",
+      "ipa": "/saʊ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（風が）ざわざわと鳴る、ひゅうと鳴る",
+          "example": "The wind soughed through the pines above the quiet valley.",
+          "exampleJa": "静かな谷の上の松林を、風がざわざわと吹き抜けた。"
+        }
+      ],
+      "note": "文語的な語。発音は /sʌf/ とも。名詞で「（風の）ざわめき」"
+    },
+    {
+      "id": "eiken-1:disarray",
+      "headword": "disarray",
+      "kind": "word",
+      "ipa": "/ˌdɪsəˈreɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "混乱、乱雑",
+          "example": "The opposition party was in disarray after its leader suddenly resigned.",
+          "exampleJa": "党首が突然辞任した後、野党は混乱状態に陥った。"
+        }
+      ],
+      "note": "in disarray（混乱して）、throw A into disarray（Aを混乱に陥れる）"
+    },
+    {
+      "id": "eiken-1:don",
+      "headword": "don",
+      "kind": "word",
+      "ipa": "/dɑːn/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を身につける、着る",
+          "example": "Medical staff donned protective suits before entering the ward.",
+          "exampleJa": "医療スタッフは病棟に入る前に防護服を身につけた。"
+        }
+      ],
+      "note": "硬い語。反意語は doff（脱ぐ）。イギリス英語の名詞で「（大学の）教員」の意味も"
+    },
+    {
+      "id": "eiken-1:frothy",
+      "headword": "frothy",
+      "kind": "word",
+      "ipa": "/ˈfrɔːθi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "泡立った、泡の多い",
+          "example": "The barista topped each cup with a layer of frothy milk.",
+          "exampleJa": "バリスタはどのカップにも泡立てたミルクの層をのせた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（内容が）軽い、中身のない",
+          "example": "Critics dismissed the musical as frothy entertainment with little substance.",
+          "exampleJa": "批評家たちは、そのミュージカルを中身の乏しい軽い娯楽だと切り捨てた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（市場が）過熱した、バブル気味の",
+          "example": "Some analysts warned that the frothy housing market could soon collapse.",
+          "exampleJa": "一部のアナリストは、過熱した住宅市場がまもなく崩壊しうると警告した。"
+        }
+      ],
+      "note": "名詞は froth（泡）"
+    },
+    {
+      "id": "eiken-1:egregious",
+      "headword": "egregious",
+      "kind": "word",
+      "ipa": "/ɪˈɡriːdʒəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（悪さが）甚だしい、目に余る",
+          "example": "The court described the official's misuse of public funds as an egregious abuse of power.",
+          "exampleJa": "裁判所は、その役人の公金流用を甚だしい職権乱用だと述べた。"
+        }
+      ],
+      "note": "an egregious error [abuse]（とんでもない誤り［乱用］）"
+    },
+    {
+      "id": "eiken-1:set-great-store-by",
+      "headword": "set great store by",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜を大いに重んじる、重視する",
+          "example": "Many traditional societies set great store by respect for elders.",
+          "exampleJa": "多くの伝統的な社会は、年長者への敬意を大いに重んじる。"
+        }
+      ],
+      "note": "set little store by 〜（〜をほとんど重視しない）。by の代わりに on も使う"
+    },
+    {
+      "id": "eiken-1:grandiosity",
+      "headword": "grandiosity",
+      "kind": "word",
+      "ipa": "/ˌɡrændiˈɑːsəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "誇大さ、尊大さ",
+          "example": "The architect's grandiosity led to plans that the city could never afford.",
+          "exampleJa": "その建築家の誇大さが、市には到底まかなえない計画を生んだ。"
+        }
+      ],
+      "note": "形容詞は grandiose"
+    },
+    {
+      "id": "eiken-1:heterodox",
+      "headword": "heterodox",
+      "kind": "word",
+      "ipa": "/ˈhetərədɑːks/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "異端の、正統でない",
+          "example": "Her heterodox views on economics were dismissed by mainstream scholars.",
+          "exampleJa": "経済学に関する彼女の異端的な見解は、主流の学者たちに退けられた。"
+        }
+      ],
+      "note": "反意語は orthodox。名詞は heterodoxy"
+    },
+    {
+      "id": "eiken-1:pent",
+      "headword": "pent",
+      "kind": "word",
+      "ipa": "/pent/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（感情などが）抑えつけられた、うっ積した",
+          "example": "After weeks of lockdown, there was enormous pent-up demand for travel.",
+          "exampleJa": "何週間ものロックダウンの後、抑えられていた旅行需要が大量にあった。"
+        }
+      ],
+      "note": "通常 pent-up（抑えられた、うっ積した）の形で使う。pent-up anger（うっ積した怒り）"
+    },
+    {
+      "id": "eiken-1:travail",
+      "headword": "travail",
+      "kind": "word",
+      "ipa": "/trəˈveɪl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（通例 travails）苦労、苦難",
+          "example": "The book describes the travails of immigrants building new lives abroad.",
+          "exampleJa": "その本は、海外で新たな生活を築く移民たちの苦労を描いている。"
+        }
+      ],
+      "note": "文語的な語"
+    },
+    {
+      "id": "eiken-1:armory",
+      "headword": "armory",
+      "kind": "word",
+      "ipa": "/ˈɑːrməri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "武器庫、兵器庫",
+          "example": "The rebels seized the armory and distributed weapons to their supporters.",
+          "exampleJa": "反乱軍は武器庫を奪い、支持者に武器を配った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（手段・資源の）蓄え、持ち駒",
+          "example": "Humor is a powerful weapon in a politician's armory.",
+          "exampleJa": "ユーモアは政治家の持ち駒の中でも強力な武器だ。"
+        }
+      ],
+      "note": "イギリス英語では armoury"
+    },
+    {
+      "id": "eiken-1:twinge",
+      "headword": "twinge",
+      "kind": "word",
+      "ipa": "/twɪndʒ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（心の）痛み、うずき",
+          "example": "She felt a twinge of guilt about leaving her colleagues to finish the work.",
+          "exampleJa": "彼女は同僚に仕事を任せて帰ることに、少し罪悪感を覚えた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（体の）ずきっとする痛み",
+          "example": "He felt a sharp twinge in his knee while climbing the stairs.",
+          "exampleJa": "階段を上っていると、彼はひざにずきっと鋭い痛みを感じた。"
+        }
+      ],
+      "note": "a twinge of guilt [regret]（罪悪感［後悔］のうずき）"
+    },
+    {
+      "id": "eiken-1:roll-back",
+      "headword": "roll back",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（政策・規制など）を撤回する、元に戻す",
+          "example": "The new government promised to roll back several environmental regulations.",
+          "exampleJa": "新政府はいくつかの環境規制を撤回すると約束した。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（価格など）を引き下げる",
+          "example": "The utility company agreed to roll back electricity prices next year.",
+          "exampleJa": "電力会社は来年、電気料金を引き下げることに同意した。"
+        }
+      ],
+      "note": "名詞は rollback（撤回、引き下げ）"
+    },
+    {
+      "id": "eiken-1:insularity",
+      "headword": "insularity",
+      "kind": "word",
+      "ipa": "/ˌɪnsəˈlærəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "偏狭さ、島国根性",
+          "example": "Critics blamed the town's insularity for its suspicion of newcomers.",
+          "exampleJa": "批判者たちは、町がよそ者を疑うのはその偏狭さのせいだとした。"
+        }
+      ],
+      "note": "形容詞は insular"
+    },
+    {
+      "id": "eiken-1:girth",
+      "headword": "girth",
+      "kind": "word",
+      "ipa": "/ɡɜːrθ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（木・胴などの）周囲の長さ、胴回り",
+          "example": "The ancient oak has a girth of nearly ten meters.",
+          "exampleJa": "その古いオークの木は、幹回りが10メートル近くある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:beguiling",
+      "headword": "beguiling",
+      "kind": "word",
+      "ipa": "/bɪˈɡaɪlɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（だまされそうなほど）魅力的な、心を惑わす",
+          "example": "The theory is beguiling in its simplicity, but the evidence is weak.",
+          "exampleJa": "その理論は単純さゆえに魅力的だが、証拠は乏しい。"
+        }
+      ],
+      "note": "動詞は beguile（〜を魅了する、欺く）"
+    },
+    {
+      "id": "eiken-1:tattered",
+      "headword": "tattered",
+      "kind": "word",
+      "ipa": "/ˈtætərd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ぼろぼろの、ずたずたの",
+          "example": "The refugees arrived in tattered clothes after weeks on the road.",
+          "exampleJa": "難民たちは、何週間も歩き続けた末にぼろぼろの服で到着した。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（評判などが）傷ついた、地に落ちた",
+          "example": "The party tried to repair its tattered reputation before the election.",
+          "exampleJa": "その党は選挙前に、地に落ちた評判を回復しようとした。"
+        }
+      ],
+      "note": "in tatters（ぼろぼろで、台無しで）"
+    },
+    {
+      "id": "eiken-1:roost",
+      "headword": "roost",
+      "kind": "word",
+      "ipa": "/ruːst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（鳥・コウモリの）ねぐら、止まり木",
+          "example": "Thousands of bats leave their roost in the cave at dusk.",
+          "exampleJa": "夕暮れになると、何千匹ものコウモリが洞窟のねぐらから飛び立つ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（鳥が）ねぐらにつく、止まる",
+          "example": "Crows roost in the tall trees near the station every evening.",
+          "exampleJa": "毎晩、カラスが駅近くの高い木でねぐらにつく。"
+        }
+      ],
+      "note": "rule the roost（牛耳る）、come home to roost（報いが自分に返ってくる）"
+    },
+    {
+      "id": "eiken-1:fluke",
+      "headword": "fluke",
+      "kind": "word",
+      "ipa": "/fluːk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "まぐれ、偶然の幸運",
+          "example": "Some critics dismissed the team's victory as a fluke.",
+          "exampleJa": "一部の評論家は、そのチームの勝利をまぐれだと片づけた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:cough-up",
+      "headword": "cough up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（しぶしぶ）〜を支払う、出す",
+          "example": "Taxpayers will have to cough up billions to rescue the failing banks.",
+          "exampleJa": "納税者は、破綻しかけた銀行を救うために何十億も払わされることになる。"
+        }
+      ],
+      "note": "くだけた表現"
+    },
+    {
+      "id": "eiken-1:portend",
+      "headword": "portend",
+      "kind": "word",
+      "ipa": "/pɔːrˈtend/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（悪いこと）の前兆となる、〜を予示する",
+          "example": "Economists fear the falling exports portend a deeper recession.",
+          "exampleJa": "経済学者たちは、輸出の減少がより深刻な不況の前兆ではないかと恐れている。"
+        }
+      ],
+      "note": "名詞は portent（前兆）。forebode とほぼ同じ意味"
+    },
+    {
+      "id": "eiken-1:elitist",
+      "headword": "elitist",
+      "kind": "word",
+      "ipa": "/ɪˈliːtɪst/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "エリート主義の",
+          "example": "The university was accused of having an elitist admissions policy.",
+          "exampleJa": "その大学はエリート主義的な入学方針だと非難された。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "エリート主義者",
+          "example": "He insisted he was not an elitist, despite his expensive education.",
+          "exampleJa": "彼は高額な教育を受けてはいたが、自分はエリート主義者ではないと主張した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:frivolity",
+      "headword": "frivolity",
+      "kind": "word",
+      "ipa": "/frɪˈvɑːləti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "軽薄さ、浮ついた振る舞い",
+          "example": "The solemn ceremony was no place for frivolity or jokes.",
+          "exampleJa": "厳粛な式典は、軽薄な振る舞いや冗談の場ではなかった。"
+        }
+      ],
+      "note": "形容詞は frivolous"
+    },
+    {
+      "id": "eiken-1:warp",
+      "headword": "warp",
+      "kind": "word",
+      "ipa": "/wɔːrp/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をゆがめる、反らせる",
+          "example": "Heat and moisture can warp wooden furniture over time.",
+          "exampleJa": "熱と湿気は、時がたつにつれて木製家具をゆがめることがある。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（判断・性格など）をゆがめる",
+          "example": "Years of propaganda had warped the public's understanding of history.",
+          "exampleJa": "長年のプロパガンダが、国民の歴史理解をゆがめていた。"
+        }
+      ],
+      "note": "名詞で「ゆがみ、反り」。形容詞 warped（ゆがんだ）"
+    },
+    {
+      "id": "eiken-1:bucolic",
+      "headword": "bucolic",
+      "kind": "word",
+      "ipa": "/bjuːˈkɑːlɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "田園の、牧歌的な",
+          "example": "The painting depicts a bucolic scene of cows grazing by a stream.",
+          "exampleJa": "その絵は、小川のそばで牛が草をはむ牧歌的な風景を描いている。"
+        }
+      ],
+      "note": "文語的な語"
+    },
+    {
+      "id": "eiken-1:cleft",
+      "headword": "cleft",
+      "kind": "word",
+      "ipa": "/kleft/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（岩などの）裂け目、割れ目",
+          "example": "Rare plants grow in the clefts of the steep limestone cliffs.",
+          "exampleJa": "珍しい植物が、険しい石灰岩の崖の割れ目に生えている。"
+        }
+      ],
+      "note": "形容詞で「割れた、裂けた」。cleave（裂く）の過去分詞の一つ"
+    },
+    {
+      "id": "eiken-1:bow-out",
+      "headword": "bow out",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（〜から）身を引く、辞退する",
+          "example": "The senator decided to bow out of the race for health reasons.",
+          "exampleJa": "その上院議員は、健康上の理由で選挙戦から身を引くことにした。"
+        }
+      ],
+      "note": "bow out of 〜。bow は /baʊ/"
+    }
+  ]
+}
