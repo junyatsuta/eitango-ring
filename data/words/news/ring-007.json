@@ -1,0 +1,1567 @@
+{
+  "levelId": "news",
+  "ring": 7,
+  "title": null,
+  "words": [
+    {
+      "id": "news:neuroscientist",
+      "headword": "neuroscientist",
+      "kind": "word",
+      "ipa": "/ˈnʊroʊˌsaɪəntɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "神経科学者",
+          "example": "A neuroscientist at the university said the findings could change how memory loss is treated.",
+          "exampleJa": "大学の神経科学者は、この研究結果が記憶障害の治療法を変える可能性があると述べた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:technocratic",
+      "headword": "technocratic",
+      "kind": "word",
+      "ipa": "/ˌteknəˈkrætɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "専門家（テクノクラート）主導の",
+          "example": "The president appointed a technocratic cabinet to steer the economy through the crisis.",
+          "exampleJa": "大統領は、危機の中で経済のかじ取りをするため、専門家中心の内閣を任命した。"
+        }
+      ],
+      "note": "technocrat（専門技術官僚）の形容詞形。"
+    },
+    {
+      "id": "news:speechwriter",
+      "headword": "speechwriter",
+      "kind": "word",
+      "ipa": "/ˈspiːtʃˌraɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スピーチライター、演説原稿の作成者",
+          "example": "The minister's speechwriter worked through the night to revise the address to parliament.",
+          "exampleJa": "大臣のスピーチライターは、議会での演説原稿を直すため徹夜で作業した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:first-time-buyer",
+      "headword": "first-time buyer",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "初めて住宅を購入する人",
+          "example": "Rising mortgage rates have made it harder for first-time buyers to purchase a home.",
+          "exampleJa": "住宅ローン金利の上昇で、初めて家を買う人にとって住宅の購入が難しくなっている。"
+        }
+      ],
+      "note": "主に住宅購入について使う。"
+    },
+    {
+      "id": "news:metaverse",
+      "headword": "metaverse",
+      "kind": "word",
+      "ipa": "/ˈmetəvɜːrs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "メタバース（ネット上の仮想空間）",
+          "example": "Several tech firms are investing billions in the metaverse despite doubts about demand.",
+          "exampleJa": "需要への疑問があるにもかかわらず、複数のIT企業がメタバースに数十億ドルを投じている。"
+        }
+      ],
+      "note": "通常 the metaverse の形で使う。"
+    },
+    {
+      "id": "news:livestreaming",
+      "headword": "livestreaming",
+      "kind": "word",
+      "ipa": "/ˈlaɪvˌstriːmɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ライブ配信",
+          "example": "Livestreaming has become a major source of income for many young creators.",
+          "exampleJa": "ライブ配信は多くの若いクリエイターにとって主要な収入源になっている。"
+        }
+      ],
+      "note": "livestream（ライブ配信する／ライブ配信）も使う。"
+    },
+    {
+      "id": "news:despotic",
+      "headword": "despotic",
+      "kind": "word",
+      "ipa": "/dɪˈspɑːtɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "専制的な、独裁的な",
+          "example": "The despotic regime jailed journalists who criticized its policies.",
+          "exampleJa": "その専制的な政権は、政策を批判した記者たちを投獄した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:thrift",
+      "headword": "thrift",
+      "kind": "word",
+      "ipa": "/θrɪft/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "倹約、節約",
+          "example": "Higher prices have pushed many households toward thrift and careful budgeting.",
+          "exampleJa": "物価の上昇で、多くの家庭が倹約と慎重な家計管理に向かっている。"
+        }
+      ],
+      "note": "thrift store（米）は「中古品店、リサイクルショップ」。"
+    },
+    {
+      "id": "news:penny-pinching",
+      "headword": "penny-pinching",
+      "kind": "word",
+      "ipa": "/ˈpeni ˌpɪntʃɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（過度な）出費の切り詰め、けち",
+          "example": "Critics accused the council of penny-pinching on repairs to local schools.",
+          "exampleJa": "批判派は、地元の学校の修繕費をけちっていると議会を非難した。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "けちな、出費を惜しむ",
+          "example": "Unions blamed penny-pinching managers for the poor state of the hospital.",
+          "exampleJa": "労働組合は、病院の劣悪な状態を出費を惜しむ経営陣のせいだと非難した。"
+        }
+      ],
+      "note": "批判的な響きがある。"
+    },
+    {
+      "id": "news:overvalued",
+      "headword": "overvalued",
+      "kind": "word",
+      "ipa": "/ˌoʊvərˈvæljuːd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（株価・通貨などが）割高な、過大評価された",
+          "example": "Some analysts warn that technology stocks are overvalued and could fall sharply.",
+          "exampleJa": "一部のアナリストは、ハイテク株は割高で急落する可能性があると警告している。"
+        }
+      ],
+      "note": "動詞 overvalue（〜を過大評価する）の過去分詞から。反対は undervalued。"
+    },
+    {
+      "id": "news:power-cut",
+      "headword": "power cut",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "停電",
+          "example": "A powerful storm caused power cuts across the region, leaving thousands without heating.",
+          "exampleJa": "強い嵐でその地域一帯が停電し、数千人が暖房を使えなくなった。"
+        }
+      ],
+      "note": "主に英国英語。米国では power outage が一般的。blackout とほぼ同じ。"
+    },
+    {
+      "id": "news:agitator",
+      "headword": "agitator",
+      "kind": "word",
+      "ipa": "/ˈædʒɪteɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "扇動者、（政治的な）活動家",
+          "example": "Officials blamed outside agitators for turning the peaceful protest violent.",
+          "exampleJa": "当局者は、平和的な抗議活動が暴力化したのは外部の扇動者のせいだとした。"
+        }
+      ],
+      "note": "否定的な響きで使われることが多い。"
+    },
+    {
+      "id": "news:tailback",
+      "headword": "tailback",
+      "kind": "word",
+      "ipa": "/ˈteɪlbæk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（車の）長い渋滞の列",
+          "example": "An accident on the motorway caused a ten-mile tailback during the morning rush hour.",
+          "exampleJa": "高速道路での事故により、朝のラッシュ時に10マイルの渋滞が発生した。"
+        }
+      ],
+      "note": "主に英国英語。"
+    },
+    {
+      "id": "news:realpolitik",
+      "headword": "realpolitik",
+      "kind": "word",
+      "ipa": "/reɪˈɑːlpoʊlɪˌtiːk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "現実政治、（理念より利益優先の）現実主義外交",
+          "example": "In a display of realpolitik, the government restored ties with its former rival.",
+          "exampleJa": "現実主義外交の表れとして、政府はかつての敵対国との関係を修復した。"
+        }
+      ],
+      "note": "ドイツ語由来。"
+    },
+    {
+      "id": "news:mandarin",
+      "headword": "mandarin",
+      "kind": "word",
+      "ipa": "/ˈmændərɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（影響力のある）高級官僚",
+          "example": "Senior finance ministry mandarins opposed the plan to cut taxes before the election.",
+          "exampleJa": "財務省の高級官僚たちは、選挙前の減税計画に反対した。"
+        }
+      ],
+      "note": "主に英国で使う。Mandarin（大文字）は「標準中国語」。"
+    },
+    {
+      "id": "news:blitz",
+      "headword": "blitz",
+      "kind": "word",
+      "ipa": "/blɪts/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "集中的なキャンペーン、短期間の集中攻勢",
+          "example": "The party launched a media blitz in the final week of the campaign.",
+          "exampleJa": "その党は選挙戦の最終週にメディアでの集中宣伝を展開した。"
+        }
+      ],
+      "note": "media blitz, advertising blitz の形が多い。原義は「電撃攻撃」。"
+    },
+    {
+      "id": "news:glass-ceiling",
+      "headword": "glass ceiling",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（女性・少数派の昇進を阻む）見えない壁",
+          "example": "She broke through the glass ceiling to become the bank's first female chief executive.",
+          "exampleJa": "彼女は見えない壁を打ち破り、その銀行初の女性最高経営責任者になった。"
+        }
+      ],
+      "note": "break (through) the glass ceiling の形でよく使う。"
+    },
+    {
+      "id": "news:one-party",
+      "headword": "one-party",
+      "kind": "word",
+      "ipa": "/ˌwʌn ˈpɑːrti/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "一党支配の、一党独裁の",
+          "example": "The country has been a one-party state for more than half a century.",
+          "exampleJa": "その国は半世紀以上にわたり一党独裁国家である。"
+        }
+      ],
+      "note": "名詞の前で使う。"
+    },
+    {
+      "id": "news:spacewalk",
+      "headword": "spacewalk",
+      "kind": "word",
+      "ipa": "/ˈspeɪswɔːk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "宇宙遊泳、船外活動",
+          "example": "Two astronauts completed a six-hour spacewalk to repair the station's solar panels.",
+          "exampleJa": "2人の宇宙飛行士が、宇宙ステーションの太陽電池パネルを修理する6時間の船外活動を終えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:scraping",
+      "headword": "scraping",
+      "kind": "word",
+      "ipa": "/ˈskreɪpɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（ウェブ上のデータの）自動収集、スクレイピング",
+          "example": "The company sued a start-up over the scraping of user profiles from its website.",
+          "exampleJa": "その会社は、自社サイトから利用者のプロフィールを自動収集したとして新興企業を提訴した。"
+        }
+      ],
+      "note": "web scraping, data scraping の形が多い。動詞は scrape。"
+    },
+    {
+      "id": "news:flyby",
+      "headword": "flyby",
+      "kind": "word",
+      "ipa": "/ˈflaɪbaɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（探査機の天体への）接近通過、フライバイ",
+          "example": "The probe sent back sharp images during its flyby of the icy moon.",
+          "exampleJa": "探査機は氷に覆われた衛星への接近通過の際に鮮明な画像を送ってきた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:uncrewed",
+      "headword": "uncrewed",
+      "kind": "word",
+      "ipa": "/ʌnˈkruːd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（宇宙船などが）無人の",
+          "example": "The agency will launch an uncrewed test flight before sending astronauts.",
+          "exampleJa": "その機関は、宇宙飛行士を送る前に無人の試験飛行を行う。"
+        }
+      ],
+      "note": "unmanned に代わる性別中立的な語。反対は crewed。"
+    },
+    {
+      "id": "news:spaceflight",
+      "headword": "spaceflight",
+      "kind": "word",
+      "ipa": "/ˈspeɪsflaɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "宇宙飛行",
+          "example": "Private companies are making commercial spaceflight more affordable for wealthy customers.",
+          "exampleJa": "民間企業が、裕福な顧客にとって商業宇宙飛行をより手の届くものにしつつある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:on-the-campaign-trail",
+      "headword": "on the campaign trail",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "選挙運動中に、遊説中で",
+          "example": "On the campaign trail, the candidate promised to lower fuel prices.",
+          "exampleJa": "遊説中、その候補者は燃料価格を引き下げると約束した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:looter",
+      "headword": "looter",
+      "kind": "word",
+      "ipa": "/ˈluːtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "略奪者",
+          "example": "Police arrested dozens of looters after shops were broken into overnight.",
+          "exampleJa": "夜間に店が押し入られた後、警察は数十人の略奪者を逮捕した。"
+        }
+      ],
+      "note": "動詞 loot（略奪する）から。"
+    },
+    {
+      "id": "news:rioter",
+      "headword": "rioter",
+      "kind": "word",
+      "ipa": "/ˈraɪətər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "暴徒、暴動の参加者",
+          "example": "Rioters set cars on fire and threw stones at police officers.",
+          "exampleJa": "暴徒たちは車に火をつけ、警察官に石を投げた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:super-rich",
+      "headword": "super-rich",
+      "kind": "word",
+      "ipa": "/ˌsuːpər ˈrɪtʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（the super-rich で）超富裕層",
+          "example": "The proposal would raise taxes on the super-rich to fund public services.",
+          "exampleJa": "その提案は、公共サービスの財源として超富裕層への課税を強化するものだ。"
+        }
+      ],
+      "note": "形容詞として「超富裕な」の意味でも使う。"
+    },
+    {
+      "id": "news:counter-protester",
+      "headword": "counter-protester",
+      "kind": "word",
+      "ipa": "/ˈkaʊntər ˌproʊtestər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "対抗デモの参加者",
+          "example": "Police kept protesters and counter-protesters apart with metal barriers.",
+          "exampleJa": "警察は金属製の柵で、デモ参加者と対抗デモの参加者を引き離した。"
+        }
+      ],
+      "note": "counterprotester ともつづる。"
+    },
+    {
+      "id": "news:doomscrolling",
+      "headword": "doomscrolling",
+      "kind": "word",
+      "ipa": "/ˈduːmˌskroʊlɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（悪いニュースを）延々と見続けること",
+          "example": "Experts say late-night doomscrolling can increase anxiety and disturb sleep.",
+          "exampleJa": "専門家によると、夜遅くまで暗いニュースを見続けることは不安を強め、睡眠を妨げうる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:tracker",
+      "headword": "tracker",
+      "kind": "word",
+      "ipa": "/ˈtrækər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "追跡装置、追跡用ソフト",
+          "example": "The app uses a hidden tracker to record users' locations, raising privacy concerns.",
+          "exampleJa": "そのアプリは隠れた追跡機能で利用者の位置を記録しており、プライバシーへの懸念が生じている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:a-rallying-cry",
+      "headword": "a rallying cry",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（運動の）スローガン、合言葉",
+          "example": "\"Fair pay for all\" became a rallying cry for striking workers across the country.",
+          "exampleJa": "「すべての人に公正な賃金を」は、全国のスト参加者の合言葉になった。"
+        }
+      ],
+      "note": "rally（結集する）から。"
+    },
+    {
+      "id": "news:bulletproof",
+      "headword": "bulletproof",
+      "kind": "word",
+      "ipa": "/ˈbʊlɪtpruːf/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "防弾の",
+          "example": "The leader arrived in a bulletproof car surrounded by security guards.",
+          "exampleJa": "その指導者は警備員に囲まれ、防弾仕様の車で到着した。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（計画・主張などが）揺るぎない、完璧な",
+          "example": "The minister insisted that the legal case for the policy was bulletproof.",
+          "exampleJa": "大臣は、その政策の法的根拠は揺るぎないと主張した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:strikebreaker",
+      "headword": "strikebreaker",
+      "kind": "word",
+      "ipa": "/ˈstraɪkˌbreɪkər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スト破り（をする人）",
+          "example": "The company hired strikebreakers to keep its factories running during the walkout.",
+          "exampleJa": "会社はストライキ中も工場を動かすため、スト破り要員を雇った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:woke",
+      "headword": "woke",
+      "kind": "word",
+      "ipa": "/woʊk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "社会的不公正に敏感な、（批判的に）意識高い系の",
+          "example": "Critics dismissed the advertising campaign as woke, while supporters praised its message.",
+          "exampleJa": "批判派はその広告キャンペーンを意識高い系だと切り捨てたが、支持派はそのメッセージを称賛した。"
+        }
+      ],
+      "note": "現在は批判・揶揄的に使われることが多い。wake の過去形と同じつづり。"
+    },
+    {
+      "id": "news:shrinkflation",
+      "headword": "shrinkflation",
+      "kind": "word",
+      "ipa": "/ʃrɪŋkˈfleɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "シュリンクフレーション（価格を据え置いた内容量の削減）",
+          "example": "Shoppers are noticing shrinkflation as snack bags get smaller while prices stay the same.",
+          "exampleJa": "値段は変わらないのに菓子の袋が小さくなり、買い物客はシュリンクフレーションに気づき始めている。"
+        }
+      ],
+      "note": "shrink と inflation を合わせた語。"
+    },
+    {
+      "id": "news:re-entry",
+      "headword": "re-entry",
+      "kind": "word",
+      "ipa": "/riːˈentri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（宇宙船の大気圏への）再突入",
+          "example": "The capsule's heat shield protected the crew during re-entry into the atmosphere.",
+          "exampleJa": "カプセルの耐熱シールドは、大気圏再突入の際に乗組員を守った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（社会・職場などへの）復帰、再入国",
+          "example": "Programs that support prisoners' re-entry into society can help reduce crime.",
+          "exampleJa": "受刑者の社会復帰を支援するプログラムは、犯罪の減少に役立ちうる。"
+        }
+      ],
+      "note": "reentry ともつづる。"
+    },
+    {
+      "id": "news:racial-profiling",
+      "headword": "racial profiling",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "人種に基づいて捜査対象を選ぶこと",
+          "example": "Civil rights groups accused the police of racial profiling during traffic stops.",
+          "exampleJa": "人権団体は、交通取り締まりで人種に基づく選別を行っているとして警察を非難した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:blue-chip",
+      "headword": "blue-chip",
+      "kind": "word",
+      "ipa": "/ˈbluː ˌtʃɪp/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（企業・株が）優良な、一流の",
+          "example": "Investors moved their money into blue-chip stocks during the market turmoil.",
+          "exampleJa": "市場の混乱の間、投資家は資金を優良株に移した。"
+        }
+      ],
+      "note": "blue-chip company, blue-chip stocks の形が多い。"
+    },
+    {
+      "id": "news:striker",
+      "headword": "striker",
+      "kind": "word",
+      "ipa": "/ˈstraɪkər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ストライキ参加者",
+          "example": "Strikers gathered outside the factory gates to demand better pay.",
+          "exampleJa": "スト参加者たちは賃上げを求めて工場の門の外に集まった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（サッカーの）ストライカー、フォワード",
+          "example": "The club signed a young striker for a record transfer fee.",
+          "exampleJa": "そのクラブは記録的な移籍金で若手ストライカーを獲得した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:world-first",
+      "headword": "world-first",
+      "kind": "word",
+      "ipa": "/ˌwɜːrld ˈfɜːrst/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "世界初の",
+          "example": "Surgeons carried out a world-first operation using a robot controlled from another city.",
+          "exampleJa": "外科医たちは、別の都市から操作するロボットを使った世界初の手術を行った。"
+        }
+      ],
+      "note": "名詞として a world first（世界初の出来事）とも使う。"
+    },
+    {
+      "id": "news:dual-use",
+      "headword": "dual-use",
+      "kind": "word",
+      "ipa": "/ˌduːəl ˈjuːs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "軍民両用の",
+          "example": "New export controls target dual-use technologies such as advanced chips and drones.",
+          "exampleJa": "新たな輸出規制は、先端半導体やドローンなどの軍民両用技術を対象としている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:watchlist",
+      "headword": "watchlist",
+      "kind": "word",
+      "ipa": "/ˈwɑːtʃlɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "監視リスト、要注意リスト",
+          "example": "Authorities added the suspect to a terrorism watchlist after his trip abroad.",
+          "exampleJa": "当局は容疑者の海外渡航後、彼をテロ監視リストに加えた。"
+        }
+      ],
+      "note": "watch list と2語でもつづる。"
+    },
+    {
+      "id": "news:apartheid",
+      "headword": "apartheid",
+      "kind": "word",
+      "ipa": "/əˈpɑːrtaɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "アパルトヘイト（人種隔離政策）",
+          "example": "The museum tells the story of daily life under apartheid and the struggle to end it.",
+          "exampleJa": "その博物館は、アパルトヘイト下の日常生活とその撤廃を目指した闘いを伝えている。"
+        }
+      ],
+      "note": "/əˈpɑːrteɪt/ とも発音する。"
+    },
+    {
+      "id": "news:on-condition-of-anonymity",
+      "headword": "on condition of anonymity",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "匿名を条件に",
+          "example": "A senior official spoke on condition of anonymity because the talks were confidential.",
+          "exampleJa": "協議が非公開であるため、政府高官は匿名を条件に語った。"
+        }
+      ],
+      "note": "on the condition of anonymity とも言う。"
+    },
+    {
+      "id": "news:supremacist",
+      "headword": "supremacist",
+      "kind": "word",
+      "ipa": "/suːˈpreməsɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（特定の人種などの）優越主義者",
+          "example": "Investigators said the attacker had been in contact with supremacists online.",
+          "exampleJa": "捜査当局によると、襲撃犯はネット上で優越主義者たちと接触していた。"
+        }
+      ],
+      "note": "white supremacist（白人至上主義者）の形が多い。"
+    },
+    {
+      "id": "news:splashdown",
+      "headword": "splashdown",
+      "kind": "word",
+      "ipa": "/ˈsplæʃdaʊn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（宇宙船の）着水",
+          "example": "Recovery ships waited near the splashdown site off the coast.",
+          "exampleJa": "回収船は沖合の着水地点の近くで待機した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:marcher",
+      "headword": "marcher",
+      "kind": "word",
+      "ipa": "/ˈmɑːrtʃər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "デモ行進の参加者",
+          "example": "Thousands of marchers filled the streets, carrying banners and chanting slogans.",
+          "exampleJa": "数千人のデモ参加者が横断幕を掲げ、スローガンを唱えながら通りを埋め尽くした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:e-cigarette",
+      "headword": "e-cigarette",
+      "kind": "word",
+      "ipa": "/ˈiː ˌsɪɡəret/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "電子たばこ",
+          "example": "The government plans to ban the sale of flavored e-cigarettes to protect teenagers.",
+          "exampleJa": "政府は10代を守るため、香り付き電子たばこの販売を禁止する計画だ。"
+        }
+      ],
+      "note": "vape とも言う。"
+    },
+    {
+      "id": "news:desegregation",
+      "headword": "desegregation",
+      "kind": "word",
+      "ipa": "/diːˌseɡrɪˈɡeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "人種隔離の撤廃",
+          "example": "The court ruling led to the desegregation of public schools in the region.",
+          "exampleJa": "その判決により、地域の公立学校での人種隔離が撤廃された。"
+        }
+      ],
+      "note": "segregation（隔離）の反対。"
+    },
+    {
+      "id": "news:go-slow",
+      "headword": "go-slow",
+      "kind": "word",
+      "ipa": "/ˌɡoʊ ˈsloʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "怠業（わざと作業を遅らせる争議行為）",
+          "example": "Dock workers began a go-slow, delaying the unloading of hundreds of ships.",
+          "exampleJa": "港湾労働者が怠業を始め、数百隻の荷降ろしが遅れた。"
+        }
+      ],
+      "note": "主に英国英語。米国では slowdown。"
+    },
+    {
+      "id": "news:tear-gas",
+      "headword": "tear gas",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "催涙ガス",
+          "example": "Police fired tear gas to break up the crowd outside parliament.",
+          "exampleJa": "警察は議会の外に集まった群衆を解散させるため催涙ガスを発射した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:power-sharing",
+      "headword": "power-sharing",
+      "kind": "word",
+      "ipa": "/ˈpaʊər ˌʃerɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "権力分担（による政権運営）",
+          "example": "The rival parties finally agreed on a power-sharing deal to form a government.",
+          "exampleJa": "対立する政党は、政権を樹立するための権力分担の合意にようやく達した。"
+        }
+      ],
+      "note": "power-sharing agreement / deal の形が多い。"
+    },
+    {
+      "id": "news:moonshot",
+      "headword": "moonshot",
+      "kind": "word",
+      "ipa": "/ˈmuːnʃɑːt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "野心的な大目標（計画）",
+          "example": "The government announced a moonshot to find a cure for the disease within a decade.",
+          "exampleJa": "政府は、10年以内にその病気の治療法を見つけるという野心的な計画を発表した。"
+        }
+      ],
+      "note": "原義は「月ロケットの打ち上げ」。"
+    },
+    {
+      "id": "news:seismologist",
+      "headword": "seismologist",
+      "kind": "word",
+      "ipa": "/saɪzˈmɑːlədʒɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "地震学者",
+          "example": "A seismologist warned that strong aftershocks could continue in the coming days.",
+          "exampleJa": "地震学者は、今後数日間は強い余震が続く可能性があると警告した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:astrophysicist",
+      "headword": "astrophysicist",
+      "kind": "word",
+      "ipa": "/ˌæstroʊˈfɪzɪsɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "天体物理学者",
+          "example": "An astrophysicist explained how the two black holes merged billions of years ago.",
+          "exampleJa": "天体物理学者が、2つのブラックホールが数十億年前にどのように合体したかを説明した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:clampdown",
+      "headword": "clampdown",
+      "kind": "word",
+      "ipa": "/ˈklæmpdaʊn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "取り締まり、締め付け",
+          "example": "The government announced a clampdown on illegal street vendors in the capital.",
+          "exampleJa": "政府は首都での違法な露店商の取り締まりを発表した。"
+        }
+      ],
+      "note": "clampdown on 〜 の形で使う。crackdown とほぼ同じ意味。"
+    },
+    {
+      "id": "news:round-on",
+      "headword": "round on",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜に食ってかかる、〜を激しく非難する",
+          "example": "Opposition leaders rounded on the minister after the project's failure was revealed.",
+          "exampleJa": "計画の失敗が明らかになると、野党党首たちは大臣を激しく非難した。"
+        }
+      ],
+      "note": "主に英国英語。"
+    },
+    {
+      "id": "news:electioneering",
+      "headword": "electioneering",
+      "kind": "word",
+      "ipa": "/ɪˌlekʃəˈnɪrɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "選挙運動、（批判的に）選挙目当ての言動",
+          "example": "Critics dismissed the sudden tax cut as cynical electioneering.",
+          "exampleJa": "批判派は、突然の減税を露骨な選挙目当ての策だと切り捨てた。"
+        }
+      ],
+      "note": "批判的な意味で使われることが多い。"
+    },
+    {
+      "id": "news:crossbencher",
+      "headword": "crossbencher",
+      "kind": "word",
+      "ipa": "/ˈkrɔːsˌbentʃər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "無所属議員",
+          "example": "The bill passed with the support of several crossbenchers in the upper house.",
+          "exampleJa": "その法案は、上院の無所属議員数人の支持を得て可決された。"
+        }
+      ],
+      "note": "主に英国・オーストラリアなどの議会で使う。"
+    },
+    {
+      "id": "news:robocall",
+      "headword": "robocall",
+      "kind": "word",
+      "ipa": "/ˈroʊboʊkɔːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（録音音声による）自動電話",
+          "example": "Voters complained about a flood of robocalls urging them to support the candidate.",
+          "exampleJa": "有権者は、その候補者への支持を求める大量の自動音声電話に苦情を言った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:autopilot",
+      "headword": "autopilot",
+      "kind": "word",
+      "ipa": "/ˈɔːtoʊˌpaɪlət/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "自動操縦（装置）",
+          "example": "Investigators will examine whether the car's autopilot was switched on before the crash.",
+          "exampleJa": "調査官は、衝突前に車の自動操縦機能がオンになっていたかを調べる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（on autopilot で）惰性で、何も考えずに",
+          "example": "Critics say the government has been running on autopilot with no new ideas.",
+          "exampleJa": "批判派は、政府が新しい考えもなく惰性で動いていると言う。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:future-proof",
+      "headword": "future-proof",
+      "kind": "word",
+      "ipa": "/ˈfjuːtʃər ˌpruːf/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を将来の変化に耐えられるようにする",
+          "example": "The city is investing in new pipes to future-proof its water supply.",
+          "exampleJa": "市は水道供給を将来にわたって守れるよう、新しい水道管に投資している。"
+        }
+      ],
+      "note": "形容詞「将来の変化に対応できる」としても使う。"
+    },
+    {
+      "id": "news:homophobia",
+      "headword": "homophobia",
+      "kind": "word",
+      "ipa": "/ˌhoʊməˈfoʊbiə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "同性愛者への嫌悪・偏見",
+          "example": "The campaign aims to tackle homophobia in schools and sports clubs.",
+          "exampleJa": "そのキャンペーンは、学校やスポーツクラブでの同性愛者への偏見に取り組むことを目指している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:a-band-aid-solution",
+      "headword": "a band-aid solution",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "その場しのぎの解決策",
+          "example": "Experts called the subsidy a band-aid solution that ignores deeper problems.",
+          "exampleJa": "専門家は、その補助金をより根深い問題を無視したその場しのぎの策だと評した。"
+        }
+      ],
+      "note": "Band-Aid は米国の絆創膏の商標。"
+    },
+    {
+      "id": "news:ridership",
+      "headword": "ridership",
+      "kind": "word",
+      "ipa": "/ˈraɪdərʃɪp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（公共交通機関の）利用者数",
+          "example": "Subway ridership rose sharply after the city cut fares for students.",
+          "exampleJa": "市が学生の運賃を下げた後、地下鉄の利用者数は大きく増えた。"
+        }
+      ],
+      "note": "主に米国英語。"
+    },
+    {
+      "id": "news:zero-day",
+      "headword": "zero-day",
+      "kind": "word",
+      "ipa": "/ˈzɪroʊ ˌdeɪ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ゼロデイの（修正前の脆弱性を突く）",
+          "example": "Hackers exploited a zero-day flaw before the software maker could release a fix.",
+          "exampleJa": "ハッカーは、ソフトウェア会社が修正を出す前にゼロデイの欠陥を悪用した。"
+        }
+      ],
+      "note": "zero-day attack, zero-day vulnerability の形が多い。"
+    },
+    {
+      "id": "news:e-bike",
+      "headword": "e-bike",
+      "kind": "word",
+      "ipa": "/ˈiː ˌbaɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "電動アシスト自転車",
+          "example": "Sales of e-bikes have soared as commuters look for cheaper ways to travel.",
+          "exampleJa": "通勤者がより安い移動手段を探す中、電動自転車の販売が急増している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:transgender",
+      "headword": "transgender",
+      "kind": "word",
+      "ipa": "/trænzˈdʒendər/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "トランスジェンダーの",
+          "example": "The new law protects transgender people from discrimination at work.",
+          "exampleJa": "新しい法律は、トランスジェンダーの人々を職場での差別から守る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:epidemiologist",
+      "headword": "epidemiologist",
+      "kind": "word",
+      "ipa": "/ˌepɪˌdiːmiˈɑːlədʒɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "疫学者",
+          "example": "Epidemiologists are tracking the spread of the virus using hospital data.",
+          "exampleJa": "疫学者たちは、病院のデータを使ってウイルスの広がりを追跡している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:messaging",
+      "headword": "messaging",
+      "kind": "word",
+      "ipa": "/ˈmesɪdʒɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "メッセージのやり取り（機能）",
+          "example": "Encrypted messaging apps are popular among journalists and activists.",
+          "exampleJa": "暗号化されたメッセージアプリは、記者や活動家の間で人気がある。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（政党・企業などの）発信内容、訴え方",
+          "example": "The party's messaging on the economy failed to connect with young voters.",
+          "exampleJa": "経済に関するその党の発信は、若い有権者の心に響かなかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:polling-station",
+      "headword": "polling station",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "投票所",
+          "example": "Polling stations opened at seven in the morning, and long lines formed quickly.",
+          "exampleJa": "投票所は午前7時に開き、すぐに長い列ができた。"
+        }
+      ],
+      "note": "主に英国英語。米国では polling place が多い。"
+    },
+    {
+      "id": "news:geolocation",
+      "headword": "geolocation",
+      "kind": "word",
+      "ipa": "/ˌdʒiːoʊloʊˈkeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "位置の特定、位置情報",
+          "example": "Investigators used geolocation to confirm where the video had been filmed.",
+          "exampleJa": "調査担当者は位置特定の技術を使い、その動画が撮影された場所を確認した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:crewed",
+      "headword": "crewed",
+      "kind": "word",
+      "ipa": "/kruːd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（宇宙船などが）有人の",
+          "example": "The agency is preparing its first crewed mission to the moon in decades.",
+          "exampleJa": "その機関は、数十年ぶりとなる有人月探査ミッションを準備している。"
+        }
+      ],
+      "note": "manned に代わる性別中立的な語。反対は uncrewed。"
+    },
+    {
+      "id": "news:headscarf",
+      "headword": "headscarf",
+      "kind": "word",
+      "ipa": "/ˈhedskɑːrf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ヘッドスカーフ（頭を覆う布）",
+          "example": "The school changed its uniform rules to allow students to wear a headscarf.",
+          "exampleJa": "その学校は、生徒がヘッドスカーフを着用できるよう制服規定を変更した。"
+        }
+      ],
+      "note": "複数形は headscarves。"
+    },
+    {
+      "id": "news:antisemitism",
+      "headword": "antisemitism",
+      "kind": "word",
+      "ipa": "/ˌæntiˈsemətɪzəm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "反ユダヤ主義",
+          "example": "The university pledged to fight antisemitism and all forms of hate on campus.",
+          "exampleJa": "大学は、構内での反ユダヤ主義とあらゆる形の憎悪と闘うと誓った。"
+        }
+      ],
+      "note": "anti-Semitism ともつづる。"
+    },
+    {
+      "id": "news:recession-proof",
+      "headword": "recession-proof",
+      "kind": "word",
+      "ipa": "/rɪˈseʃn ˌpruːf/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "不況に強い",
+          "example": "Healthcare is often seen as a relatively recession-proof industry for job seekers.",
+          "exampleJa": "医療は、求職者にとって比較的不況に強い業界と見なされることが多い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:circuit-breaker",
+      "headword": "circuit breaker",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（株式市場の）サーキットブレーカー（取引の一時停止措置）",
+          "example": "Trading was halted for fifteen minutes after the circuit breaker was triggered.",
+          "exampleJa": "サーキットブレーカーが発動し、取引が15分間停止された。"
+        }
+      ],
+      "note": "電気の「遮断器」の意味もある。"
+    },
+    {
+      "id": "news:payload",
+      "headword": "payload",
+      "kind": "word",
+      "ipa": "/ˈpeɪloʊd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（ロケットなどの）搭載物、ペイロード",
+          "example": "The rocket carried a payload of three weather satellites into orbit.",
+          "exampleJa": "ロケットは3基の気象衛星を搭載物として軌道に運んだ。"
+        }
+      ],
+      "note": "ミサイルの「弾頭」の意味でも使う。"
+    },
+    {
+      "id": "news:fixer",
+      "headword": "fixer",
+      "kind": "word",
+      "ipa": "/ˈfɪksər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（海外取材の）現地コーディネーター",
+          "example": "Foreign reporters rely on local fixers to arrange interviews and translate.",
+          "exampleJa": "外国人記者は、取材の手配や通訳を現地コーディネーターに頼っている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（裏で問題を処理する）仲介役、もみ消し役",
+          "example": "The politician's former fixer testified about secret payments in court.",
+          "exampleJa": "その政治家の元仲介役が、裁判で秘密の支払いについて証言した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:crowdsource",
+      "headword": "crowdsource",
+      "kind": "word",
+      "ipa": "/ˈkraʊdsɔːrs/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を（ネット上の）多数の人から集める",
+          "example": "The newspaper crowdsourced information from readers to map the flood damage.",
+          "exampleJa": "その新聞は洪水被害の地図を作るため、読者から情報を募った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:nation-state",
+      "headword": "nation-state",
+      "kind": "word",
+      "ipa": "/ˌneɪʃn ˈsteɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "国家（特にサイバー攻撃などの主体として）",
+          "example": "Security experts believe the cyberattack was carried out by a nation-state.",
+          "exampleJa": "セキュリティ専門家は、そのサイバー攻撃は国家によるものだと見ている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "国民国家",
+          "example": "The modern nation-state emerged in Europe several centuries ago.",
+          "exampleJa": "近代的な国民国家は数世紀前にヨーロッパで生まれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:hacktivist",
+      "headword": "hacktivist",
+      "kind": "word",
+      "ipa": "/ˈhæktɪvɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ハクティビスト（政治目的で活動するハッカー）",
+          "example": "A group of hacktivists took down government websites to protest the new law.",
+          "exampleJa": "ハクティビストの集団が、新しい法律に抗議して政府のウェブサイトを停止させた。"
+        }
+      ],
+      "note": "hacker と activist を合わせた語。"
+    },
+    {
+      "id": "news:apparatchik",
+      "headword": "apparatchik",
+      "kind": "word",
+      "ipa": "/ˌɑːpəˈrɑːtʃɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（党・組織に忠実な）官僚、手先",
+          "example": "Critics described the new minister as a loyal party apparatchik with little experience.",
+          "exampleJa": "批判派は、新大臣を経験の乏しい党の忠実な官僚だと評した。"
+        }
+      ],
+      "note": "否定的な響きがある。ロシア語由来。"
+    },
+    {
+      "id": "news:hung-parliament",
+      "headword": "hung parliament",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ハング・パーラメント（過半数政党のない議会）",
+          "example": "The election produced a hung parliament, forcing the largest party to seek partners.",
+          "exampleJa": "選挙の結果、過半数を持つ政党のない議会となり、第一党は連立相手を探さざるをえなくなった。"
+        }
+      ],
+      "note": "主に英国などの議院内閣制の国で使う。"
+    },
+    {
+      "id": "news:multiparty",
+      "headword": "multiparty",
+      "kind": "word",
+      "ipa": "/ˌmʌltiˈpɑːrti/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "複数政党（制）の",
+          "example": "The country held its first multiparty elections after decades of military rule.",
+          "exampleJa": "その国は、数十年に及ぶ軍事政権の後、初の複数政党制による選挙を実施した。"
+        }
+      ],
+      "note": "multi-party ともつづる。"
+    },
+    {
+      "id": "news:virologist",
+      "headword": "virologist",
+      "kind": "word",
+      "ipa": "/vaɪˈrɑːlədʒɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ウイルス学者",
+          "example": "A leading virologist said the new strain does not appear to be more dangerous.",
+          "exampleJa": "著名なウイルス学者は、新しい変異株がより危険だとは見られないと述べた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:underweight",
+      "headword": "underweight",
+      "kind": "word",
+      "ipa": "/ˌʌndərˈweɪt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "標準体重を下回る、低体重の",
+          "example": "The report found that many children in poor areas are underweight.",
+          "exampleJa": "報告書によると、貧しい地域の多くの子どもが低体重である。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（投資判断で）アンダーウェイトの、弱気の",
+          "example": "Analysts rated the stock underweight, advising investors to reduce their holdings.",
+          "exampleJa": "アナリストはその株をアンダーウェイトと評価し、投資家に保有を減らすよう勧めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:canvassing",
+      "headword": "canvassing",
+      "kind": "word",
+      "ipa": "/ˈkænvəsɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "戸別訪問による選挙運動・支持集め",
+          "example": "Door-to-door canvassing remains an important part of local election campaigns.",
+          "exampleJa": "戸別訪問による支持集めは、今でも地方選挙運動の重要な要素だ。"
+        }
+      ],
+      "note": "動詞 canvass（戸別訪問する）の名詞形。"
+    },
+    {
+      "id": "news:leveraged",
+      "headword": "leveraged",
+      "kind": "word",
+      "ipa": "/ˈlevərɪdʒd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "借入金を利用した、レバレッジをかけた",
+          "example": "The leveraged buyout left the company with huge debts.",
+          "exampleJa": "借入金による買収で、その会社は巨額の負債を抱えた。"
+        }
+      ],
+      "note": "leveraged buyout（LBO、借入金による企業買収）の形が多い。"
+    },
+    {
+      "id": "news:slaughterhouse",
+      "headword": "slaughterhouse",
+      "kind": "word",
+      "ipa": "/ˈslɔːtərhaʊs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "食肉処理場",
+          "example": "Inspectors closed the slaughterhouse after finding serious hygiene problems.",
+          "exampleJa": "検査官は深刻な衛生上の問題を見つけ、その食肉処理場を閉鎖した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:budget-deficit",
+      "headword": "budget deficit",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "財政赤字",
+          "example": "The government aims to cut the budget deficit by raising taxes on large companies.",
+          "exampleJa": "政府は大企業への増税によって財政赤字を減らすことを目指している。"
+        }
+      ],
+      "note": "反対は budget surplus（財政黒字）。"
+    },
+    {
+      "id": "news:roadworks",
+      "headword": "roadworks",
+      "kind": "word",
+      "ipa": "/ˈroʊdwɜːrks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "道路工事",
+          "example": "Drivers face long delays because of roadworks on the main bridge this week.",
+          "exampleJa": "今週は主要な橋での道路工事のため、ドライバーは長い遅れに直面している。"
+        }
+      ],
+      "note": "主に英国英語で複数扱い。米国では roadwork や construction。"
+    },
+    {
+      "id": "news:work-to-rule",
+      "headword": "work-to-rule",
+      "kind": "word",
+      "ipa": "/ˌwɜːrk tə ˈruːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "順法闘争（規則を厳守して業務を遅らせる争議行為）",
+          "example": "Train drivers began a work-to-rule, causing cancellations across the network.",
+          "exampleJa": "運転士が順法闘争を始め、路線全体で運休が発生した。"
+        }
+      ],
+      "note": "主に英国英語。"
+    },
+    {
+      "id": "news:undervalued",
+      "headword": "undervalued",
+      "kind": "word",
+      "ipa": "/ˌʌndərˈvæljuːd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（株価・通貨などが）割安な、過小評価された",
+          "example": "Some investors believe the currency is undervalued against the dollar.",
+          "exampleJa": "一部の投資家は、その通貨はドルに対して割安だと考えている。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（人・仕事が）正当に評価されていない",
+          "example": "Many nurses say they feel undervalued and underpaid.",
+          "exampleJa": "多くの看護師が、正当に評価されず給料も低いと感じていると言う。"
+        }
+      ],
+      "note": "反対は overvalued。"
+    },
+    {
+      "id": "news:froth",
+      "headword": "froth",
+      "kind": "word",
+      "ipa": "/frɔːθ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（市場の）過熱、バブル気味の状態",
+          "example": "Regulators are worried about froth in the housing market as prices keep rising.",
+          "exampleJa": "価格の上昇が続く中、規制当局は住宅市場の過熱を懸念している。"
+        }
+      ],
+      "note": "原義は「泡」。形容詞は frothy。"
+    },
+    {
+      "id": "news:archaeologist",
+      "headword": "archaeologist",
+      "kind": "word",
+      "ipa": "/ˌɑːrkiˈɑːlədʒɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "考古学者",
+          "example": "Archaeologists uncovered the remains of an ancient village near the river.",
+          "exampleJa": "考古学者たちは、川の近くで古代の村の遺跡を発掘した。"
+        }
+      ],
+      "note": "archeologist ともつづる（米）。"
+    },
+    {
+      "id": "news:press-charges",
+      "headword": "press charges",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "告訴する、刑事責任を追及する",
+          "example": "The victim decided not to press charges against the driver.",
+          "exampleJa": "被害者はその運転手を告訴しないことに決めた。"
+        }
+      ],
+      "note": "press charges against 〜 の形で使う。"
+    },
+    {
+      "id": "news:rabble-rouser",
+      "headword": "rabble-rouser",
+      "kind": "word",
+      "ipa": "/ˈræbl ˌraʊzər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "民衆扇動家",
+          "example": "Critics called him a rabble-rouser who stirred up anger for political gain.",
+          "exampleJa": "批判派は彼を、政治的利益のために怒りをあおる扇動家だと呼んだ。"
+        }
+      ],
+      "note": "否定的な響きがある。"
+    },
+    {
+      "id": "news:campaigner",
+      "headword": "campaigner",
+      "kind": "word",
+      "ipa": "/kæmˈpeɪnər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（社会運動の）活動家、運動家",
+          "example": "Environmental campaigners welcomed the decision to protect the ancient forest.",
+          "exampleJa": "環境活動家たちは、その古い森を保護する決定を歓迎した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:nation-building",
+      "headword": "nation-building",
+      "kind": "word",
+      "ipa": "/ˈneɪʃn ˌbɪldɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "国家建設",
+          "example": "Foreign powers spent years on nation-building after the war, with mixed results.",
+          "exampleJa": "外国勢力は戦後、何年もかけて国家建設に取り組んだが、成果はまちまちだった。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}

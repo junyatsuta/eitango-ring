@@ -1,0 +1,1645 @@
+{
+  "levelId": "news",
+  "ring": 8,
+  "title": null,
+  "words": [
+    {
+      "id": "news:sortie",
+      "headword": "sortie",
+      "kind": "word",
+      "ipa": "/ˈsɔːrti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（軍用機・部隊の）出撃",
+          "example": "Fighter jets flew more than forty sorties over the area on Tuesday.",
+          "exampleJa": "戦闘機は火曜日、その地域の上空で40回以上出撃した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（新分野への）進出、挑戦",
+          "example": "The company's first sortie into the electric car market ended in failure.",
+          "exampleJa": "その会社の電気自動車市場への最初の進出は失敗に終わった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:box-office",
+      "headword": "box-office",
+      "kind": "word",
+      "ipa": "/ˈbɑːks ˌɔːfɪs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "興行（成績）の",
+          "example": "The sequel was a box-office flop despite its huge budget.",
+          "exampleJa": "その続編は巨額の予算にもかかわらず興行的に失敗した。"
+        }
+      ],
+      "note": "名詞 box office（チケット売り場、興行成績）は空白を入れて書く。box-office hit（大ヒット作）"
+    },
+    {
+      "id": "news:bursary",
+      "headword": "bursary",
+      "kind": "word",
+      "ipa": "/ˈbɜːrsəri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（給付型の）奨学金",
+          "example": "The university offers bursaries to students from low-income families.",
+          "exampleJa": "その大学は低所得世帯の学生に奨学金を支給している。"
+        }
+      ],
+      "note": "主に英国で使う。米国では scholarship や grant が一般的"
+    },
+    {
+      "id": "news:too-close-to-call",
+      "headword": "too close to call",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "（選挙などが）接戦で勝敗が予測できない",
+          "example": "With most votes counted, the race for mayor is still too close to call.",
+          "exampleJa": "大半の票が開票されたが、市長選はまだ接戦で勝敗が読めない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:chokehold",
+      "headword": "chokehold",
+      "kind": "word",
+      "ipa": "/ˈtʃoʊkhoʊld/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "首を絞める拘束技",
+          "example": "Several cities have banned police officers from using chokeholds during arrests.",
+          "exampleJa": "いくつかの市は、警察官が逮捕時に首を絞める拘束技を使うことを禁止した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "完全な支配、締めつけ",
+          "example": "Two large firms have a chokehold on the local cement market.",
+          "exampleJa": "2つの大企業が地元のセメント市場を完全に支配している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:bodycam",
+      "headword": "bodycam",
+      "kind": "word",
+      "ipa": "/ˈbɑːdikæm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（警察官などの）ボディカメラ",
+          "example": "Footage from the officer's bodycam was released to the public on Friday.",
+          "exampleJa": "その警察官のボディカメラの映像が金曜日に公開された。"
+        }
+      ],
+      "note": "body camera, body-worn camera とも言う"
+    },
+    {
+      "id": "news:racketeering",
+      "headword": "racketeering",
+      "kind": "word",
+      "ipa": "/ˌrækəˈtɪrɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（組織的な）不正営利行為、ゆすり",
+          "example": "The gang's leaders were charged with racketeering and money laundering.",
+          "exampleJa": "その犯罪組織の幹部らは不正営利行為と資金洗浄の罪で起訴された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:profit-taking",
+      "headword": "profit-taking",
+      "kind": "word",
+      "ipa": "/ˈprɑːfɪt ˌteɪkɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "利益確定の売り",
+          "example": "Stocks fell slightly as investors engaged in profit-taking after a strong rally.",
+          "exampleJa": "大幅な上昇の後、投資家が利益確定の売りを出したため株価はやや下落した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:live-fire",
+      "headword": "live-fire",
+      "kind": "word",
+      "ipa": "/ˈlaɪv ˌfaɪər/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "実弾を使った",
+          "example": "The navy held live-fire drills near the disputed islands this week.",
+          "exampleJa": "海軍は今週、係争中の島々の近くで実弾演習を行った。"
+        }
+      ],
+      "note": "live-fire exercise / drill（実弾演習）の形でよく使う。live は /laɪv/"
+    },
+    {
+      "id": "news:centerpiece",
+      "headword": "centerpiece",
+      "kind": "word",
+      "ipa": "/ˈsentərpiːs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "目玉、中心となるもの",
+          "example": "Tax cuts are the centerpiece of the government's new economic plan.",
+          "exampleJa": "減税が政府の新たな経済計画の目玉だ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（食卓中央の）飾り",
+          "example": "Fresh flowers served as the centerpiece on each table at the state dinner.",
+          "exampleJa": "晩餐会では、各テーブルの中央に生花が飾られた。"
+        }
+      ],
+      "note": "英国つづりは centrepiece"
+    },
+    {
+      "id": "news:trade-war",
+      "headword": "trade war",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "貿易戦争",
+          "example": "Farmers have been hit hard by the trade war between the two economies.",
+          "exampleJa": "農家は2つの経済大国の間の貿易戦争で大きな打撃を受けている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:nonaligned",
+      "headword": "nonaligned",
+      "kind": "word",
+      "ipa": "/ˌnɑːnəˈlaɪnd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "非同盟の",
+          "example": "Several nonaligned countries refused to take sides in the conflict.",
+          "exampleJa": "いくつかの非同盟諸国はその紛争でどちらの側にも付かなかった。"
+        }
+      ],
+      "note": "non-aligned とも書く。the Non-Aligned Movement（非同盟運動）"
+    },
+    {
+      "id": "news:airbase",
+      "headword": "airbase",
+      "kind": "word",
+      "ipa": "/ˈerbeɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "空軍基地",
+          "example": "The airbase was placed on high alert after the missile launch.",
+          "exampleJa": "ミサイル発射の後、その空軍基地は厳戒態勢に置かれた。"
+        }
+      ],
+      "note": "air base と2語でも書く"
+    },
+    {
+      "id": "news:airdrop",
+      "headword": "airdrop",
+      "kind": "word",
+      "ipa": "/ˈerdrɑːp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（物資の）空中投下",
+          "example": "Aid agencies began airdrops of food and water to the cut-off villages.",
+          "exampleJa": "援助団体は孤立した村々への食料と水の空中投下を始めた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を空中投下する",
+          "example": "Medical supplies were airdropped into the flooded region overnight.",
+          "exampleJa": "医療物資が夜間に浸水した地域へ空中投下された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:borough",
+      "headword": "borough",
+      "kind": "word",
+      "ipa": "/ˈbɜːroʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（大都市の）区、自治区",
+          "example": "Voters in each of the city's boroughs will elect new council members next month.",
+          "exampleJa": "その市の各区の有権者が来月、新しい議員を選ぶ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:consul",
+      "headword": "consul",
+      "kind": "word",
+      "ipa": "/ˈkɑːnsl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "領事",
+          "example": "The consul visited the detained citizens to check on their condition.",
+          "exampleJa": "領事は拘束された自国民を訪ね、その様子を確認した。"
+        }
+      ],
+      "note": "consul general（総領事）"
+    },
+    {
+      "id": "news:run-into-trouble",
+      "headword": "run into trouble",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "困難に陥る、問題が生じる",
+          "example": "The project ran into trouble when its main investor pulled out.",
+          "exampleJa": "主な出資者が撤退し、その事業は行き詰まった。"
+        }
+      ],
+      "note": "run into difficulties / problems とも言う"
+    },
+    {
+      "id": "news:homeownership",
+      "headword": "homeownership",
+      "kind": "word",
+      "ipa": "/ˈhoʊmˌoʊnərʃɪp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "持ち家（を持つこと）",
+          "example": "Rising prices have pushed homeownership among young adults to a record low.",
+          "exampleJa": "価格の高騰で、若者の持ち家率は過去最低に落ち込んだ。"
+        }
+      ],
+      "note": "home ownership と2語でも書く。homeownership rate（持ち家率）"
+    },
+    {
+      "id": "news:nationalization",
+      "headword": "nationalization",
+      "kind": "word",
+      "ipa": "/ˌnæʃnələˈzeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "国有化",
+          "example": "The unions are calling for the nationalization of the railways.",
+          "exampleJa": "労働組合は鉄道の国有化を求めている。"
+        }
+      ],
+      "note": "動詞は nationalize。対義語は privatization（民営化）"
+    },
+    {
+      "id": "news:sinkhole",
+      "headword": "sinkhole",
+      "kind": "word",
+      "ipa": "/ˈsɪŋkhoʊl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "陥没穴",
+          "example": "A huge sinkhole opened up in the middle of a busy road overnight.",
+          "exampleJa": "夜のうちに、交通量の多い道路の真ん中に巨大な陥没穴が開いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:rockfall",
+      "headword": "rockfall",
+      "kind": "word",
+      "ipa": "/ˈrɑːkfɔːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "落石",
+          "example": "The mountain road was closed after a rockfall blocked both lanes.",
+          "exampleJa": "落石で両車線がふさがれ、その山道は通行止めになった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:airlift",
+      "headword": "airlift",
+      "kind": "word",
+      "ipa": "/ˈerlɪft/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "空輸",
+          "example": "An emergency airlift brought tents and blankets to the earthquake zone.",
+          "exampleJa": "緊急空輸によって、テントと毛布が被災地に届けられた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を空輸する",
+          "example": "Injured climbers were airlifted to a hospital in the capital.",
+          "exampleJa": "負傷した登山者たちは首都の病院へ空輸された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:stranglehold",
+      "headword": "stranglehold",
+      "kind": "word",
+      "ipa": "/ˈstræŋɡlhoʊld/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "完全な支配、締めつけ",
+          "example": "The ruling party has kept a stranglehold on power for three decades.",
+          "exampleJa": "与党は30年にわたり権力を完全に握り続けてきた。"
+        }
+      ],
+      "note": "have / keep a stranglehold on 〜 の形が多い"
+    },
+    {
+      "id": "news:peace-process",
+      "headword": "peace process",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "和平プロセス",
+          "example": "Both sides say they remain committed to the peace process despite the attack.",
+          "exampleJa": "双方は、攻撃があったものの和平プロセスに引き続き取り組むと述べている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:red-carpet",
+      "headword": "red-carpet",
+      "kind": "word",
+      "ipa": "/ˌred ˈkɑːrpɪt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "丁重な、盛大な（歓迎の）",
+          "example": "The visiting leader was given a red-carpet welcome at the airport.",
+          "exampleJa": "訪問した首脳は空港で盛大な歓迎を受けた。"
+        }
+      ],
+      "note": "名詞 red carpet（赤じゅうたん）は空白を入れて書く"
+    },
+    {
+      "id": "news:centenarian",
+      "headword": "centenarian",
+      "kind": "word",
+      "ipa": "/ˌsentəˈneriən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "100歳以上の人",
+          "example": "The number of centenarians in the country has reached a new high.",
+          "exampleJa": "その国の100歳以上の人の数は過去最多に達した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:sandbag",
+      "headword": "sandbag",
+      "kind": "word",
+      "ipa": "/ˈsændbæɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "土のう",
+          "example": "Residents piled sandbags in front of their doors as the river rose.",
+          "exampleJa": "川の水位が上がるにつれ、住民は戸口の前に土のうを積み上げた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を土のうで守る",
+          "example": "Volunteers spent the night sandbagging homes along the riverbank.",
+          "exampleJa": "ボランティアは夜通し、川岸の家々に土のうを積んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:encampment",
+      "headword": "encampment",
+      "kind": "word",
+      "ipa": "/ɪnˈkæmpmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（抗議者・避難民の）野営地、テント村",
+          "example": "Police cleared a protest encampment outside the parliament building.",
+          "exampleJa": "警察は議会の建物の外にあった抗議者のテント村を撤去した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:quango",
+      "headword": "quango",
+      "kind": "word",
+      "ipa": "/ˈkwæŋɡoʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "特殊法人、準政府機関",
+          "example": "The minister promised to abolish dozens of costly quangos.",
+          "exampleJa": "大臣は費用のかかる数十の特殊法人を廃止すると約束した。"
+        }
+      ],
+      "note": "主に英国で使う。quasi-autonomous non-governmental organization の略"
+    },
+    {
+      "id": "news:pretrial",
+      "headword": "pretrial",
+      "kind": "word",
+      "ipa": "/ˌpriːˈtraɪəl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "公判前の",
+          "example": "The judge will hold a pretrial hearing next week to discuss the evidence.",
+          "exampleJa": "裁判官は来週、証拠について話し合う公判前審理を開く。"
+        }
+      ],
+      "note": "pretrial detention（未決勾留）"
+    },
+    {
+      "id": "news:a-vote-of-no-confidence",
+      "headword": "a vote of no confidence",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "不信任投票、不信任決議",
+          "example": "The prime minister narrowly survived a vote of no confidence in parliament.",
+          "exampleJa": "首相は議会での不信任投票をかろうじて乗り切った。"
+        }
+      ],
+      "note": "no-confidence vote とも言う。pass / lose / survive a vote of no confidence"
+    },
+    {
+      "id": "news:armored",
+      "headword": "armored",
+      "kind": "word",
+      "ipa": "/ˈɑːrmərd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "装甲の",
+          "example": "Armored vehicles were seen moving through the streets of the capital.",
+          "exampleJa": "首都の通りを装甲車両が移動しているのが目撃された。"
+        }
+      ],
+      "note": "英国つづりは armoured"
+    },
+    {
+      "id": "news:posturing",
+      "headword": "posturing",
+      "kind": "word",
+      "ipa": "/ˈpɑːstʃərɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "見せかけだけの言動、ポーズ",
+          "example": "Analysts dismissed the threats as political posturing ahead of the election.",
+          "exampleJa": "専門家は、その脅しを選挙前の政治的なポーズにすぎないと切り捨てた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:cooling-off",
+      "headword": "cooling-off",
+      "kind": "word",
+      "ipa": "/ˌkuːlɪŋ ˈɔːf/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "冷却期間の、クーリングオフの",
+          "example": "Both sides agreed to a thirty-day cooling-off period before any strike.",
+          "exampleJa": "双方は、ストライキの前に30日間の冷却期間を置くことで合意した。"
+        }
+      ],
+      "note": "cooling-off period（冷却期間、クーリングオフ期間）の形で使う"
+    },
+    {
+      "id": "news:embankment",
+      "headword": "embankment",
+      "kind": "word",
+      "ipa": "/ɪmˈbæŋkmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "堤防、土手、（鉄道などの）盛り土",
+          "example": "Floodwater broke through the embankment and poured into the town.",
+          "exampleJa": "洪水が堤防を突き破り、町に流れ込んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:holidaymaker",
+      "headword": "holidaymaker",
+      "kind": "word",
+      "ipa": "/ˈhɑːlədeɪˌmeɪkər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "行楽客、休暇旅行者",
+          "example": "Thousands of holidaymakers were stranded at the airport by the strike.",
+          "exampleJa": "ストライキのため、数千人の行楽客が空港で足止めされた。"
+        }
+      ],
+      "note": "主に英国で使う。米国では vacationer"
+    },
+    {
+      "id": "news:police-state",
+      "headword": "police state",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "警察国家",
+          "example": "Critics warn that the new surveillance law could turn the country into a police state.",
+          "exampleJa": "批判派は、新しい監視法によって国が警察国家になりかねないと警告している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:bust",
+      "headword": "bust",
+      "kind": "word",
+      "ipa": "/bʌst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（警察の）手入れ、摘発",
+          "example": "Police seized large amounts of cash in a drug bust on Monday.",
+          "exampleJa": "警察は月曜日の麻薬の摘発で多額の現金を押収した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を摘発する、〜を逮捕する",
+          "example": "Officers busted an illegal gambling ring operating from a warehouse.",
+          "exampleJa": "警察官は倉庫を拠点とする違法賭博組織を摘発した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（景気の）不況、破綻",
+          "example": "The region has gone through several cycles of boom and bust.",
+          "exampleJa": "その地域は好況と不況の循環を何度も経験してきた。"
+        }
+      ],
+      "note": "動詞はくだけた表現。go bust（破産する）、boom and bust（好不況の波）"
+    },
+    {
+      "id": "news:shambles",
+      "headword": "shambles",
+      "kind": "word",
+      "ipa": "/ˈʃæmblz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "大混乱、めちゃくちゃな状態",
+          "example": "Opposition leaders called the rollout of the new system a complete shambles.",
+          "exampleJa": "野党指導者らは、新制度の導入をまったくの大混乱だと批判した。"
+        }
+      ],
+      "note": "a shambles / in a shambles の形で単数扱い"
+    },
+    {
+      "id": "news:dean",
+      "headword": "dean",
+      "kind": "word",
+      "ipa": "/diːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "学部長",
+          "example": "The dean of the law school resigned after the admissions scandal.",
+          "exampleJa": "法科大学院の学部長は入試不正問題を受けて辞任した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（ある分野の）長老、第一人者",
+          "example": "He is regarded as the dean of the city's political reporters.",
+          "exampleJa": "彼はその市の政治記者の長老と見なされている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:fact-finding",
+      "headword": "fact-finding",
+      "kind": "word",
+      "ipa": "/ˈfækt ˌfaɪndɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "実情調査の",
+          "example": "An international fact-finding mission arrived to investigate reports of abuse.",
+          "exampleJa": "虐待の報告を調べるため、国際的な実情調査団が到着した。"
+        }
+      ],
+      "note": "fact-finding mission / team（実情調査団）"
+    },
+    {
+      "id": "news:cutbacks",
+      "headword": "cutbacks",
+      "kind": "word",
+      "ipa": "/ˈkʌtbæks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（予算・人員などの）削減策",
+          "example": "Hospitals warn that further cutbacks will lead to longer waiting times.",
+          "exampleJa": "病院は、さらなる削減で待ち時間が長くなると警告している。"
+        }
+      ],
+      "note": "単数形 cutback（削減）は既出。ニュースでは複数形 cutbacks で使うことが多い"
+    },
+    {
+      "id": "news:barracks",
+      "headword": "barracks",
+      "kind": "word",
+      "ipa": "/ˈbærəks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "兵舎",
+          "example": "Soldiers were ordered to return to their barracks after the ceasefire.",
+          "exampleJa": "停戦後、兵士たちは兵舎に戻るよう命じられた。"
+        }
+      ],
+      "note": "単複同形。単数・複数どちらの扱いもある"
+    },
+    {
+      "id": "news:a-domino-effect",
+      "headword": "a domino effect",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ドミノ効果、連鎖反応",
+          "example": "The bank's collapse could have a domino effect across the financial system.",
+          "exampleJa": "その銀行の破綻は金融システム全体に連鎖反応を起こしかねない。"
+        }
+      ],
+      "note": "have / trigger a domino effect"
+    },
+    {
+      "id": "news:councilor",
+      "headword": "councilor",
+      "kind": "word",
+      "ipa": "/ˈkaʊnsələr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（地方議会の）議員",
+          "example": "Local councilors voted against the plan to close the library.",
+          "exampleJa": "地元の議員たちは図書館を閉鎖する計画に反対票を投じた。"
+        }
+      ],
+      "note": "英国つづりは councillor。counselor（相談員）と混同しない"
+    },
+    {
+      "id": "news:tit-for-tat",
+      "headword": "tit-for-tat",
+      "kind": "word",
+      "ipa": "/ˌtɪt fər ˈtæt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "報復の、しっぺ返しの",
+          "example": "The two countries expelled each other's diplomats in a tit-for-tat move.",
+          "exampleJa": "両国は報復措置として互いの外交官を国外追放した。"
+        }
+      ],
+      "note": "名詞 tit for tat（しっぺ返し）は空白を入れて書く"
+    },
+    {
+      "id": "news:dogfight",
+      "headword": "dogfight",
+      "kind": "word",
+      "ipa": "/ˈdɔːɡfaɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "激しい争い、激戦",
+          "example": "The two parties are locked in a dogfight for the final seat.",
+          "exampleJa": "両党は最後の1議席をめぐって激しく争っている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（戦闘機の）空中戦",
+          "example": "Old footage shows a dogfight between two fighter planes over the sea.",
+          "exampleJa": "古い映像には、海上での2機の戦闘機の空中戦が映っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:alumni",
+      "headword": "alumni",
+      "kind": "word",
+      "ipa": "/əˈlʌmnaɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "卒業生、同窓生",
+          "example": "Several famous alumni have donated money to rebuild the school library.",
+          "exampleJa": "何人かの著名な卒業生が学校の図書館の再建に寄付した。"
+        }
+      ],
+      "note": "alumnus（単数）の複数形。女性の単数は alumna（複数 alumnae）"
+    },
+    {
+      "id": "news:overstayer",
+      "headword": "overstayer",
+      "kind": "word",
+      "ipa": "/ˌoʊvərˈsteɪər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（ビザの）期限超過滞在者、不法残留者",
+          "example": "Officials estimate that thousands of visa overstayers live in the city.",
+          "exampleJa": "当局は、その市に数千人のビザ期限超過滞在者がいると推定している。"
+        }
+      ],
+      "note": "動詞 overstay（期限を超えて滞在する）は既出"
+    },
+    {
+      "id": "news:showpiece",
+      "headword": "showpiece",
+      "kind": "word",
+      "ipa": "/ˈʃoʊpiːs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "目玉、模範となるもの",
+          "example": "The new hospital is meant to be a showpiece of the government's health policy.",
+          "exampleJa": "新しい病院は政府の医療政策の目玉となるはずのものだ。"
+        }
+      ],
+      "note": "showpiece project / event のように名詞の前でも使う"
+    },
+    {
+      "id": "news:death-penalty",
+      "headword": "death penalty",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "死刑",
+          "example": "Prosecutors said they would seek the death penalty in the murder case.",
+          "exampleJa": "検察はその殺人事件で死刑を求刑すると述べた。"
+        }
+      ],
+      "note": "capital punishment とほぼ同じ意味"
+    },
+    {
+      "id": "news:saber-rattling",
+      "headword": "saber-rattling",
+      "kind": "word",
+      "ipa": "/ˈseɪbər ˌrætlɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "武力による威嚇",
+          "example": "Neighboring countries condemned the military's saber-rattling along the border.",
+          "exampleJa": "近隣諸国は国境沿いでの軍の武力による威嚇を非難した。"
+        }
+      ],
+      "note": "英国つづりは sabre-rattling"
+    },
+    {
+      "id": "news:high-flier",
+      "headword": "high-flier",
+      "kind": "word",
+      "ipa": "/ˌhaɪ ˈflaɪər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "急成長企業、出世頭",
+          "example": "Once a stock market high-flier, the tech firm is now struggling to survive.",
+          "exampleJa": "かつて株式市場の花形だったそのIT企業は、今や生き残りに苦しんでいる。"
+        }
+      ],
+      "note": "high-flyer とも書く"
+    },
+    {
+      "id": "news:hailstorm",
+      "headword": "hailstorm",
+      "kind": "word",
+      "ipa": "/ˈheɪlstɔːrm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ひょうを伴う嵐",
+          "example": "A sudden hailstorm damaged crops and smashed car windows across the region.",
+          "exampleJa": "突然のひょうの嵐で、地域一帯の作物が被害を受け、車の窓が割れた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:no-go",
+      "headword": "no-go",
+      "kind": "word",
+      "ipa": "/ˌnoʊ ˈɡoʊ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "立ち入り禁止の、危険で近寄れない",
+          "example": "Parts of the city became no-go areas after the riots.",
+          "exampleJa": "暴動の後、市内の一部は立ち入れない地域になった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "不可能なこと、認められないこと",
+          "example": "The bridge plan is a no-go until funding is secured.",
+          "exampleJa": "資金が確保されるまで、橋の計画は実現できない。"
+        }
+      ],
+      "note": "no-go area / zone の形が多い。名詞はくだけた表現"
+    },
+    {
+      "id": "news:rulebook",
+      "headword": "rulebook",
+      "kind": "word",
+      "ipa": "/ˈruːlbʊk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "規則集、（従来の）ルール",
+          "example": "Critics accused the government of tearing up the rulebook to win the vote.",
+          "exampleJa": "批判派は、政府が採決に勝つためにルールを無視したと非難した。"
+        }
+      ],
+      "note": "tear up / throw away the rulebook（ルールを無視する）"
+    },
+    {
+      "id": "news:a-quick-fix",
+      "headword": "a quick fix",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "応急処置、その場しのぎの解決策",
+          "example": "Experts warn that cutting taxes is only a quick fix for the housing crisis.",
+          "exampleJa": "専門家は、減税は住宅危機へのその場しのぎにすぎないと警告している。"
+        }
+      ],
+      "note": "there is no quick fix（簡単な解決策はない）の形も多い"
+    },
+    {
+      "id": "news:consular",
+      "headword": "consular",
+      "kind": "word",
+      "ipa": "/ˈkɑːnsələr/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "領事の",
+          "example": "The embassy is providing consular assistance to the families of the victims.",
+          "exampleJa": "大使館は犠牲者の家族に領事支援を行っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:match-fixing",
+      "headword": "match-fixing",
+      "kind": "word",
+      "ipa": "/ˈmætʃ ˌfɪksɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "八百長",
+          "example": "Three players were banned for life over their role in match-fixing.",
+          "exampleJa": "3人の選手が八百長に関与したとして永久追放された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:motorcade",
+      "headword": "motorcade",
+      "kind": "word",
+      "ipa": "/ˈmoʊtərkeɪd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（要人の）車列",
+          "example": "Crowds lined the streets as the president's motorcade passed by.",
+          "exampleJa": "大統領の車列が通り過ぎる際、群衆が沿道に並んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:sacking",
+      "headword": "sacking",
+      "kind": "word",
+      "ipa": "/ˈsækɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "解雇、更迭",
+          "example": "The sacking of the health minister surprised many in the party.",
+          "exampleJa": "保健相の更迭は党内の多くの人を驚かせた。"
+        }
+      ],
+      "note": "主に英国で使う。動詞 sack（〜を解雇する）"
+    },
+    {
+      "id": "news:flatly",
+      "headword": "flatly",
+      "kind": "word",
+      "ipa": "/ˈflætli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "きっぱりと",
+          "example": "The spokesperson flatly denied reports that the minister would resign.",
+          "exampleJa": "報道官は、大臣が辞任するとの報道をきっぱりと否定した。"
+        }
+      ],
+      "note": "flatly deny / refuse / reject の形が多い"
+    },
+    {
+      "id": "news:self-rule",
+      "headword": "self-rule",
+      "kind": "word",
+      "ipa": "/ˌself ˈruːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "自治",
+          "example": "The region has enjoyed limited self-rule since the peace deal.",
+          "exampleJa": "その地域は和平合意以来、限定的な自治を認められている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:martial-law",
+      "headword": "martial law",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "戒厳令",
+          "example": "The government declared martial law after days of violent protests.",
+          "exampleJa": "数日にわたる激しい抗議活動の後、政府は戒厳令を布告した。"
+        }
+      ],
+      "note": "declare / impose / lift martial law"
+    },
+    {
+      "id": "news:turf",
+      "headword": "turf",
+      "kind": "word",
+      "ipa": "/tɜːrf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "縄張り、勢力範囲",
+          "example": "The two agencies are fighting over turf instead of working together.",
+          "exampleJa": "2つの機関は協力するどころか縄張り争いをしている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "芝、芝生",
+          "example": "Workers laid new turf on the stadium pitch before the final.",
+          "exampleJa": "決勝戦の前に、作業員がスタジアムのピッチに新しい芝を敷いた。"
+        }
+      ],
+      "note": "turf war（縄張り争い）"
+    },
+    {
+      "id": "news:no-bid",
+      "headword": "no-bid",
+      "kind": "word",
+      "ipa": "/ˌnoʊ ˈbɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "入札なしの、随意契約の",
+          "example": "The company was awarded a no-bid contract to rebuild the damaged roads.",
+          "exampleJa": "その会社は、被害を受けた道路を再建する随意契約を獲得した。"
+        }
+      ],
+      "note": "no-bid contract の形で使う"
+    },
+    {
+      "id": "news:rationing",
+      "headword": "rationing",
+      "kind": "word",
+      "ipa": "/ˈræʃənɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "配給制、（使用量の）制限",
+          "example": "Water rationing was introduced after months without rain.",
+          "exampleJa": "何か月も雨が降らなかったため、給水制限が導入された。"
+        }
+      ],
+      "note": "名詞・動詞の ration は既出"
+    },
+    {
+      "id": "news:amphibious",
+      "headword": "amphibious",
+      "kind": "word",
+      "ipa": "/æmˈfɪbiəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（軍事）水陸両用の",
+          "example": "The navy carried out amphibious landing exercises on the southern coast.",
+          "exampleJa": "海軍は南部の海岸で水陸両用の上陸演習を行った。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（生物が）水陸両生の",
+          "example": "Frogs are amphibious animals that can live on land and in water.",
+          "exampleJa": "カエルは陸上でも水中でも生きられる両生動物だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:deplatform",
+      "headword": "deplatform",
+      "kind": "word",
+      "ipa": "/diːˈplætfɔːrm/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をSNSなどから締め出す",
+          "example": "The company deplatformed several accounts for spreading false information.",
+          "exampleJa": "その会社は偽情報を広めたとして複数のアカウントを締め出した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:deliberations",
+      "headword": "deliberations",
+      "kind": "word",
+      "ipa": "/dɪˌlɪbəˈreɪʃnz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（陪審の）評議、（委員会などの）審議",
+          "example": "The jury will begin its deliberations on Monday morning.",
+          "exampleJa": "陪審は月曜日の朝に評議を始める。"
+        }
+      ],
+      "note": "単数形 deliberation（審議）は既出。一連の審議過程は複数形で言うことが多い"
+    },
+    {
+      "id": "news:pending-an-investigation",
+      "headword": "pending an investigation",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "前置詞句",
+          "meaning": "調査が終わるまで",
+          "example": "The officer has been suspended pending an investigation into the shooting.",
+          "exampleJa": "その警察官は、発砲事件の調査が終わるまで停職処分となった。"
+        }
+      ],
+      "note": "前置詞 pending は既出。pending a review / an inquiry なども使う"
+    },
+    {
+      "id": "news:darling",
+      "headword": "darling",
+      "kind": "word",
+      "ipa": "/ˈdɑːrlɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "人気者、寵児",
+          "example": "The startup was once the darling of investors, but its shares have collapsed.",
+          "exampleJa": "その新興企業はかつて投資家の人気者だったが、株価は暴落した。"
+        }
+      ],
+      "note": "the darling of 〜 の形が多い。親しい人への呼びかけ（あなた）にも使う"
+    },
+    {
+      "id": "news:entente",
+      "headword": "entente",
+      "kind": "word",
+      "ipa": "/ɑːnˈtɑːnt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（国家間の）協調関係、協商",
+          "example": "The two old rivals have reached a new entente on border security.",
+          "exampleJa": "長年の対立国同士が、国境の安全保障をめぐり新たな協調関係を結んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:explainer",
+      "headword": "explainer",
+      "kind": "word",
+      "ipa": "/ɪkˈspleɪnər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（ニュースの）解説記事、解説",
+          "example": "Our explainer looks at what the new tax rules mean for families.",
+          "exampleJa": "この解説記事では、新しい税制が家庭にとって何を意味するのかを見ていく。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:onshore",
+      "headword": "onshore",
+      "kind": "word",
+      "ipa": "/ˌɑːnˈʃɔːr/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "陸上の",
+          "example": "The company plans to build more onshore wind farms in the north.",
+          "exampleJa": "その会社は北部に陸上風力発電所をさらに建設する計画だ。"
+        }
+      ],
+      "note": "対義語は offshore（沖合の）"
+    },
+    {
+      "id": "news:public-private",
+      "headword": "public-private",
+      "kind": "word",
+      "ipa": "/ˌpʌblɪk ˈpraɪvət/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "官民の",
+          "example": "The new airport will be built through a public-private partnership.",
+          "exampleJa": "新空港は官民連携によって建設される。"
+        }
+      ],
+      "note": "public-private partnership（官民連携、PPP）"
+    },
+    {
+      "id": "news:cash-cow",
+      "headword": "cash cow",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "ドル箱、稼ぎ頭",
+          "example": "The mobile games division has become the company's biggest cash cow.",
+          "exampleJa": "モバイルゲーム部門はその会社の最大の稼ぎ頭になった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:cheerleader",
+      "headword": "cheerleader",
+      "kind": "word",
+      "ipa": "/ˈtʃɪrliːdər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "熱心な支持者、旗振り役",
+          "example": "The senator has been a loud cheerleader for the new trade deal.",
+          "exampleJa": "その上院議員は新しい貿易協定を声高に支持してきた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "チアリーダー",
+          "example": "The cheerleaders performed during halftime of the championship game.",
+          "exampleJa": "チアリーダーたちは決勝戦のハーフタイムに演技を披露した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:cross-examination",
+      "headword": "cross-examination",
+      "kind": "word",
+      "ipa": "/ˌkrɔːs ɪɡˌzæmɪˈneɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "反対尋問",
+          "example": "Under cross-examination, the witness admitted she had not seen the accident.",
+          "exampleJa": "反対尋問で、証人は事故を見ていなかったことを認めた。"
+        }
+      ],
+      "note": "動詞は cross-examine"
+    },
+    {
+      "id": "news:narrowly",
+      "headword": "narrowly",
+      "kind": "word",
+      "ipa": "/ˈnæroʊli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "かろうじて、僅差で",
+          "example": "The bill narrowly passed the lower house by just three votes.",
+          "exampleJa": "その法案はわずか3票差で下院をかろうじて通過した。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "狭く、厳密に",
+          "example": "The law was narrowly written to cover only large companies.",
+          "exampleJa": "その法律は大企業だけを対象とするよう狭く書かれていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:washout",
+      "headword": "washout",
+      "kind": "word",
+      "ipa": "/ˈwɑːʃaʊt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "大失敗",
+          "example": "The much-hyped product launch turned out to be a washout.",
+          "exampleJa": "鳴り物入りの新製品発売は大失敗に終わった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "雨で台無しになること",
+          "example": "Heavy rain turned the opening day of the festival into a washout.",
+          "exampleJa": "大雨で祭りの初日は台無しになった。"
+        }
+      ],
+      "note": "くだけた表現"
+    },
+    {
+      "id": "news:multipolar",
+      "headword": "multipolar",
+      "kind": "word",
+      "ipa": "/ˌmʌltiˈpoʊlər/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "多極的な",
+          "example": "Some experts believe the world is moving toward a multipolar order.",
+          "exampleJa": "世界は多極的な秩序に向かっていると考える専門家もいる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:platoon",
+      "headword": "platoon",
+      "kind": "word",
+      "ipa": "/pləˈtuːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "小隊",
+          "example": "A platoon of soldiers was sent to guard the power station.",
+          "exampleJa": "発電所を守るため兵士の小隊が派遣された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:in-the-dock",
+      "headword": "in the dock",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "被告席に立って、裁判にかけられて",
+          "example": "The former mayor is in the dock on charges of bribery.",
+          "exampleJa": "元市長は収賄の罪で裁判にかけられている。"
+        },
+        {
+          "pos": "形容詞句",
+          "meaning": "非難の的になって",
+          "example": "After the data leak, the company found itself in the dock.",
+          "exampleJa": "情報漏えいの後、その会社は非難の的になった。"
+        }
+      ],
+      "note": "主に英国で使う。dock は「被告席」"
+    },
+    {
+      "id": "news:bridgehead",
+      "headword": "bridgehead",
+      "kind": "word",
+      "ipa": "/ˈbrɪdʒhed/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "橋頭堡（敵地内の拠点）",
+          "example": "Troops established a bridgehead on the far side of the river.",
+          "exampleJa": "部隊は川の対岸に橋頭堡を築いた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（進出の）足がかり",
+          "example": "The firm sees the new factory as a bridgehead into Asian markets.",
+          "exampleJa": "その会社は新工場をアジア市場進出の足がかりと見ている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:cordon",
+      "headword": "cordon",
+      "kind": "word",
+      "ipa": "/ˈkɔːrdn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "非常線、警戒線",
+          "example": "Police set up a cordon around the building after the bomb threat.",
+          "exampleJa": "爆破予告を受けて、警察は建物の周囲に非常線を張った。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜に非常線を張る、〜を封鎖する",
+          "example": "Officers cordoned off the street while they searched for evidence.",
+          "exampleJa": "警察官は証拠を捜す間、その通りを封鎖した。"
+        }
+      ],
+      "note": "動詞は cordon off 〜 の形で使うことが多い"
+    },
+    {
+      "id": "news:levee",
+      "headword": "levee",
+      "kind": "word",
+      "ipa": "/ˈlevi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "堤防",
+          "example": "The levee failed after days of heavy rain, flooding nearby farms.",
+          "exampleJa": "数日間の大雨で堤防が決壊し、近くの農地が浸水した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:shortcomings",
+      "headword": "shortcomings",
+      "kind": "word",
+      "ipa": "/ˈʃɔːrtkʌmɪŋz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（制度・対応の）不備、欠陥",
+          "example": "The report highlighted serious shortcomings in the government's disaster response.",
+          "exampleJa": "報告書は、政府の災害対応の重大な不備を指摘した。"
+        }
+      ],
+      "note": "単数形 shortcoming（欠点）は既出。ニュースでは複数形で使うことが多い"
+    },
+    {
+      "id": "news:coastguard",
+      "headword": "coastguard",
+      "kind": "word",
+      "ipa": "/ˈkoʊstɡɑːrd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "沿岸警備隊",
+          "example": "The coastguard rescued twelve fishermen from a sinking boat.",
+          "exampleJa": "沿岸警備隊は沈みかけた船から12人の漁師を救助した。"
+        }
+      ],
+      "note": "coast guard と2語でも書く"
+    },
+    {
+      "id": "news:wrongful",
+      "headword": "wrongful",
+      "kind": "word",
+      "ipa": "/ˈrɔːŋfl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "不当な、不法な",
+          "example": "He received compensation after spending ten years in prison for a wrongful conviction.",
+          "exampleJa": "彼は不当な有罪判決で10年間服役した後、補償を受けた。"
+        }
+      ],
+      "note": "wrongful dismissal（不当解雇）、wrongful death（不法行為による死亡）"
+    },
+    {
+      "id": "news:fault-line",
+      "headword": "fault line",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（社会・組織の）亀裂、対立点",
+          "example": "The debate exposed deep fault lines within the ruling party.",
+          "exampleJa": "その論争は与党内の深い亀裂を浮き彫りにした。"
+        },
+        {
+          "pos": "名詞句",
+          "meaning": "断層線",
+          "example": "The city sits directly on a major fault line.",
+          "exampleJa": "その都市は大きな断層線の真上にある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:admissions",
+      "headword": "admissions",
+      "kind": "word",
+      "ipa": "/ədˈmɪʃnz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（大学などの）入学者選抜、入試",
+          "example": "The university was criticized for its unfair admissions policy.",
+          "exampleJa": "その大学は不公平な入学者選抜の方針を批判された。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "入院（件数）",
+          "example": "Hospital admissions for flu have doubled since last month.",
+          "exampleJa": "インフルエンザによる入院件数は先月から倍増した。"
+        }
+      ],
+      "note": "単数形 admission（入場、入学許可）は既出"
+    },
+    {
+      "id": "news:dashcam",
+      "headword": "dashcam",
+      "kind": "word",
+      "ipa": "/ˈdæʃkæm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ドライブレコーダー",
+          "example": "Dashcam footage shows the truck running a red light before the crash.",
+          "exampleJa": "ドライブレコーダーの映像には、衝突前にトラックが赤信号を無視する様子が映っている。"
+        }
+      ],
+      "note": "dashboard camera の略。「ドライブレコーダー」は和製英語"
+    },
+    {
+      "id": "news:householder",
+      "headword": "householder",
+      "kind": "word",
+      "ipa": "/ˈhaʊshoʊldər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "世帯主、住宅の居住者",
+          "example": "Householders will receive a one-off payment to help with energy bills.",
+          "exampleJa": "世帯主には光熱費の支援として一時金が支給される。"
+        }
+      ],
+      "note": "主に英国で使う"
+    },
+    {
+      "id": "news:tell-all",
+      "headword": "tell-all",
+      "kind": "word",
+      "ipa": "/ˈtel ɔːl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "暴露的な",
+          "example": "The former aide is writing a tell-all book about life inside the government.",
+          "exampleJa": "元側近は政府内部の実態を描いた暴露本を執筆中だ。"
+        }
+      ],
+      "note": "名詞で「暴露本」の意味にも使う"
+    },
+    {
+      "id": "news:cooldown",
+      "headword": "cooldown",
+      "kind": "word",
+      "ipa": "/ˈkuːldaʊn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（景気・市場の）冷え込み、沈静化",
+          "example": "Economists expect a cooldown in the housing market next year.",
+          "exampleJa": "経済学者は来年、住宅市場が冷え込むと予想している。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（運動後の）整理運動",
+          "example": "Always finish your workout with a short cooldown and some stretching.",
+          "exampleJa": "運動は必ず短い整理運動とストレッチで締めくくろう。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:bull-market",
+      "headword": "bull market",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "強気相場、上げ相場",
+          "example": "The bull market has lasted for more than five years.",
+          "exampleJa": "強気相場は5年以上続いている。"
+        }
+      ],
+      "note": "対義語は bear market（弱気相場）"
+    },
+    {
+      "id": "news:whirlwind",
+      "headword": "whirlwind",
+      "kind": "word",
+      "ipa": "/ˈwɜːrlwɪnd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "目まぐるしい連続、慌ただしさ",
+          "example": "The past week has been a whirlwind of meetings and press conferences.",
+          "exampleJa": "この1週間は会議と記者会見が目まぐるしく続いた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "つむじ風、旋風",
+          "example": "A whirlwind tore the roofs off several houses in the village.",
+          "exampleJa": "つむじ風で村の数軒の家の屋根が吹き飛ばされた。"
+        }
+      ],
+      "note": "whirlwind tour（駆け足の訪問）のように名詞の前で「慌ただしい」の意味で使う"
+    },
+    {
+      "id": "news:remortgage",
+      "headword": "remortgage",
+      "kind": "word",
+      "ipa": "/ˌriːˈmɔːrɡɪdʒ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "住宅ローンを借り換える",
+          "example": "Many homeowners are rushing to remortgage before interest rates rise again.",
+          "exampleJa": "多くの住宅所有者が、金利が再び上がる前に急いでローンを借り換えている。"
+        }
+      ],
+      "note": "主に英国で使う。米国では refinance が一般的"
+    },
+    {
+      "id": "news:airtime",
+      "headword": "airtime",
+      "kind": "word",
+      "ipa": "/ˈertaɪm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（テレビ・ラジオの）放送時間",
+          "example": "Smaller parties complain that they get too little airtime on television.",
+          "exampleJa": "小政党は、テレビでの放送時間が少なすぎると不満を述べている。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}

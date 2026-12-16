@@ -1,0 +1,1555 @@
+{
+  "levelId": "news",
+  "ring": 6,
+  "title": null,
+  "words": [
+    {
+      "id": "news:burial",
+      "headword": "burial",
+      "kind": "word",
+      "ipa": "/ˈberiəl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "埋葬、葬儀",
+          "example": "The victims' families asked for a quick burial in line with local custom.",
+          "exampleJa": "犠牲者の遺族は、地元の慣習に従って速やかな埋葬を求めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:smokestack",
+      "headword": "smokestack",
+      "kind": "word",
+      "ipa": "/ˈsmoʊkstæk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（工場などの）煙突",
+          "example": "Thick smoke poured from the factory's smokestacks for most of the day.",
+          "exampleJa": "その日はほぼ一日中、工場の煙突から濃い煙が出ていた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（製造業などの）重工業の",
+          "example": "The region is trying to move away from its old smokestack industries.",
+          "exampleJa": "その地域は、昔ながらの重工業からの脱却を図っている。"
+        }
+      ],
+      "note": "形容詞では smokestack industries（重工業）の形で使う。"
+    },
+    {
+      "id": "news:hard-pressed",
+      "headword": "hard-pressed",
+      "kind": "word",
+      "ipa": "/ˌhɑːrd ˈprest/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "〜するのに苦労する、〜するのが難しい",
+          "example": "Many families are hard-pressed to pay their rising energy bills.",
+          "exampleJa": "多くの家庭が、上昇する光熱費の支払いに苦労している。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "苦境にある、困窮した",
+          "example": "Hard-pressed farmers are calling for more support from the government.",
+          "exampleJa": "苦境にある農家は、政府にさらなる支援を求めている。"
+        }
+      ],
+      "note": "第1語義は be hard-pressed to do の形で使う。"
+    },
+    {
+      "id": "news:margin-call",
+      "headword": "margin call",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "追加証拠金の請求、追い証",
+          "example": "The sharp drop in prices triggered margin calls for many investors.",
+          "exampleJa": "価格の急落で、多くの投資家に追い証が発生した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:incinerator",
+      "headword": "incinerator",
+      "kind": "word",
+      "ipa": "/ɪnˈsɪnəreɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "焼却炉、ごみ焼却施設",
+          "example": "Residents oppose plans to build a new waste incinerator near the school.",
+          "exampleJa": "住民は、学校の近くにごみ焼却施設を新設する計画に反対している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:discounter",
+      "headword": "discounter",
+      "kind": "word",
+      "ipa": "/ˈdɪskaʊntər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ディスカウント店、安売り業者",
+          "example": "Shoppers are turning to discounters as food prices continue to climb.",
+          "exampleJa": "食料品の値上がりが続く中、買い物客はディスカウント店に流れている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:polio",
+      "headword": "polio",
+      "kind": "word",
+      "ipa": "/ˈpoʊlioʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ポリオ、小児まひ",
+          "example": "Health workers launched a campaign to vaccinate millions of children against polio.",
+          "exampleJa": "医療従事者は、数百万人の子どもにポリオのワクチンを接種する運動を始めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:rabbi",
+      "headword": "rabbi",
+      "kind": "word",
+      "ipa": "/ˈræbaɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ラビ（ユダヤ教の指導者）",
+          "example": "The rabbi joined other religious leaders in calling for calm after the attack.",
+          "exampleJa": "そのラビは他の宗教指導者とともに、襲撃後の冷静な対応を呼びかけた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:dengue",
+      "headword": "dengue",
+      "kind": "word",
+      "ipa": "/ˈdeŋɡi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "デング熱",
+          "example": "Cases of dengue have risen sharply after weeks of heavy rain.",
+          "exampleJa": "何週間も続いた大雨の後、デング熱の症例が急増している。"
+        }
+      ],
+      "note": "dengue fever とも言う。"
+    },
+    {
+      "id": "news:coal-fired",
+      "headword": "coal-fired",
+      "kind": "word",
+      "ipa": "/ˈkoʊl faɪərd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "石炭火力の、石炭を燃料とする",
+          "example": "The government plans to close all coal-fired power plants by the end of the decade.",
+          "exampleJa": "政府は、今後10年以内にすべての石炭火力発電所を閉鎖する計画だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:a-litmus-test",
+      "headword": "a litmus test",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "試金石、真価を問うもの",
+          "example": "The election is seen as a litmus test for the new prime minister's policies.",
+          "exampleJa": "その選挙は、新首相の政策の試金石と見られている。"
+        }
+      ],
+      "note": "a litmus test for 〜（〜にとっての試金石）の形が多い。"
+    },
+    {
+      "id": "news:crime-ridden",
+      "headword": "crime-ridden",
+      "kind": "word",
+      "ipa": "/ˈkraɪm rɪdn/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "犯罪のはびこる、犯罪の多い",
+          "example": "The mayor promised to send more police officers to crime-ridden neighborhoods.",
+          "exampleJa": "市長は、犯罪の多い地区に警官を増員すると約束した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:rezoning",
+      "headword": "rezoning",
+      "kind": "word",
+      "ipa": "/ˌriːˈzoʊnɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "用途地域の変更、区画の再指定",
+          "example": "The city council approved the rezoning of the old factory site for housing.",
+          "exampleJa": "市議会は、旧工場用地を住宅用に用途変更することを承認した。"
+        }
+      ],
+      "note": "動詞は rezone（〜の用途地域を変更する）。"
+    },
+    {
+      "id": "news:carbon-neutral",
+      "headword": "carbon-neutral",
+      "kind": "word",
+      "ipa": "/ˌkɑːrbən ˈnuːtrəl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "カーボンニュートラルの、炭素排出が実質ゼロの",
+          "example": "The company has pledged to become carbon-neutral within the next twenty years.",
+          "exampleJa": "その会社は、今後20年以内にカーボンニュートラルを達成すると約束した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:ai-generated",
+      "headword": "AI-generated",
+      "kind": "word",
+      "ipa": "/ˌeɪ aɪ ˈdʒenəreɪtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "AIが生成した、AI製の",
+          "example": "Experts warn that AI-generated images could be used to mislead voters.",
+          "exampleJa": "専門家は、AIが生成した画像が有権者を欺くのに使われかねないと警告している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:megafire",
+      "headword": "megafire",
+      "kind": "word",
+      "ipa": "/ˈmeɡəfaɪər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "巨大山火事",
+          "example": "Scientists say megafires are becoming more common as summers grow hotter and drier.",
+          "exampleJa": "科学者によると、夏の高温・乾燥化に伴い巨大山火事が増えている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:excessive-force",
+      "headword": "excessive force",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "過剰な実力行使、行き過ぎた武力",
+          "example": "The officers were accused of using excessive force during the arrest.",
+          "exampleJa": "その警官たちは、逮捕の際に過剰な力を用いたとして非難された。"
+        }
+      ],
+      "note": "use excessive force（過剰な力を用いる）の形が多い。"
+    },
+    {
+      "id": "news:tailpipe",
+      "headword": "tailpipe",
+      "kind": "word",
+      "ipa": "/ˈteɪlpaɪp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（自動車の）排気管",
+          "example": "New rules will further limit tailpipe emissions from cars and trucks.",
+          "exampleJa": "新たな規則で、乗用車やトラックの排ガスがさらに制限される。"
+        }
+      ],
+      "note": "tailpipe emissions（自動車の排ガス）の形でよく使う。"
+    },
+    {
+      "id": "news:overfishing",
+      "headword": "overfishing",
+      "kind": "word",
+      "ipa": "/ˌoʊvərˈfɪʃɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "乱獲、魚の獲りすぎ",
+          "example": "Overfishing has caused a sharp decline in the number of tuna in the region.",
+          "exampleJa": "乱獲により、その海域のマグロの数が急激に減っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:do-or-die",
+      "headword": "do-or-die",
+      "kind": "word",
+      "ipa": "/ˌduː ər ˈdaɪ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "のるかそるかの、背水の陣の",
+          "example": "The party leader called the vote a do-or-die moment for the reform plan.",
+          "exampleJa": "党首は、その採決を改革案にとってのるかそるかの局面だと述べた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:high-level",
+      "headword": "high-level",
+      "kind": "word",
+      "ipa": "/ˌhaɪ ˈlevl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "高官レベルの、上層部による",
+          "example": "High-level talks between the two governments will resume next week.",
+          "exampleJa": "両政府間の高官協議が来週再開される。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（放射性廃棄物が）高レベルの",
+          "example": "The country still has no permanent site to store high-level nuclear waste.",
+          "exampleJa": "その国にはいまだに、高レベル放射性廃棄物の恒久的な保管場所がない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:smallpox",
+      "headword": "smallpox",
+      "kind": "word",
+      "ipa": "/ˈsmɔːlpɑːks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "天然痘",
+          "example": "Smallpox is the only human disease that has been completely wiped out.",
+          "exampleJa": "天然痘は、完全に根絶された唯一の人間の病気だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:biotech",
+      "headword": "biotech",
+      "kind": "word",
+      "ipa": "/ˈbaɪoʊtek/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "バイオテクノロジー（企業）",
+          "example": "Shares of several biotech firms jumped after the drug trial results were released.",
+          "exampleJa": "治験結果の発表後、複数のバイオ企業の株価が急騰した。"
+        }
+      ],
+      "note": "biotechnology の短縮形。biotech firm のように名詞の前に置くことが多い。"
+    },
+    {
+      "id": "news:think-tank",
+      "headword": "think tank",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "シンクタンク、政策研究機関",
+          "example": "A leading think tank warned that the plan would increase public debt.",
+          "exampleJa": "ある有力シンクタンクは、その計画が政府債務を増やすと警告した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:deep-seated",
+      "headword": "deep-seated",
+      "kind": "word",
+      "ipa": "/ˌdiːp ˈsiːtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "根深い、根強い",
+          "example": "The report highlights deep-seated inequality in access to health care.",
+          "exampleJa": "その報告書は、医療を受ける機会における根深い不平等を浮き彫りにしている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:first-ever",
+      "headword": "first-ever",
+      "kind": "word",
+      "ipa": "/ˌfɜːrst ˈevər/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "史上初の、初めての",
+          "example": "The country held its first-ever presidential debate on national television.",
+          "exampleJa": "その国は、全国放送のテレビで史上初の大統領候補討論会を開いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:upcycling",
+      "headword": "upcycling",
+      "kind": "word",
+      "ipa": "/ˈʌpsaɪklɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "アップサイクル（廃品をより価値ある物に再生すること）",
+          "example": "The brand promotes upcycling by turning old jeans into new bags.",
+          "exampleJa": "そのブランドは、古いジーンズを新しいバッグに作り変えてアップサイクルを広めている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:winner-take-all",
+      "headword": "winner-take-all",
+      "kind": "word",
+      "ipa": "/ˌwɪnər teɪk ˈɔːl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "勝者総取りの",
+          "example": "Critics say the winner-take-all system leaves many voters without a voice.",
+          "exampleJa": "批判派は、勝者総取りの制度では多くの有権者の声が反映されないと言う。"
+        }
+      ],
+      "note": "winner-takes-all とも書く。"
+    },
+    {
+      "id": "news:win-win",
+      "headword": "win-win",
+      "kind": "word",
+      "ipa": "/ˌwɪn ˈwɪn/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "双方に利益のある",
+          "example": "Officials called the agreement a win-win solution for workers and employers.",
+          "exampleJa": "当局者は、その合意を労働者と雇用主の双方に利益のある解決策だと評した。"
+        }
+      ],
+      "note": "名詞として a win-win（双方に得な状況）とも言う。"
+    },
+    {
+      "id": "news:shoo-in",
+      "headword": "shoo-in",
+      "kind": "word",
+      "ipa": "/ˈʃuː ɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "当選確実の人、確実な勝者",
+          "example": "The popular governor is considered a shoo-in for re-election next year.",
+          "exampleJa": "その人気知事は、来年の再選が確実視されている。"
+        }
+      ],
+      "note": "a shoo-in for 〜（〜が確実な人）の形が多い。"
+    },
+    {
+      "id": "news:a-witch-hunt",
+      "headword": "a witch hunt",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "魔女狩り（不当な追及・弾圧）",
+          "example": "The minister called the investigation a witch hunt driven by his political rivals.",
+          "exampleJa": "その大臣は、捜査を政敵による魔女狩りだと非難した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:flyover",
+      "headword": "flyover",
+      "kind": "word",
+      "ipa": "/ˈflaɪoʊvər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（式典での）展示飛行、上空通過",
+          "example": "Military jets performed a flyover during the opening ceremony.",
+          "exampleJa": "開会式では軍用機が上空で展示飛行を行った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（英）高架道路、立体交差",
+          "example": "Traffic was stopped for hours after a truck overturned on the flyover.",
+          "exampleJa": "高架道路でトラックが横転し、何時間も通行止めになった。"
+        }
+      ],
+      "note": "高架道路の意味は主に英国。米国では overpass と言う。"
+    },
+    {
+      "id": "news:superbug",
+      "headword": "superbug",
+      "kind": "word",
+      "ipa": "/ˈsuːpərbʌɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "スーパー耐性菌（多剤耐性菌）",
+          "example": "Overuse of antibiotics is helping superbugs spread in hospitals around the world.",
+          "exampleJa": "抗生物質の使いすぎが、世界中の病院でスーパー耐性菌の拡大を招いている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:locust",
+      "headword": "locust",
+      "kind": "word",
+      "ipa": "/ˈloʊkəst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（大群で移動する）バッタ、イナゴ",
+          "example": "Huge swarms of locusts have destroyed crops across the region.",
+          "exampleJa": "巨大なバッタの群れが、地域一帯の作物を食い荒らした。"
+        }
+      ],
+      "note": "日本語では「イナゴ」と訳されることも多いが、主にサバクトビバッタなど群れで移動するバッタを指す。"
+    },
+    {
+      "id": "news:avian",
+      "headword": "avian",
+      "kind": "word",
+      "ipa": "/ˈeɪviən/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "鳥の、鳥類の",
+          "example": "Farmers were ordered to cull their chickens after an outbreak of avian flu.",
+          "exampleJa": "鳥インフルエンザの発生を受け、農家は鶏の殺処分を命じられた。"
+        }
+      ],
+      "note": "avian influenza / avian flu（鳥インフルエンザ）の形でよく使う。"
+    },
+    {
+      "id": "news:unvaccinated",
+      "headword": "unvaccinated",
+      "kind": "word",
+      "ipa": "/ʌnˈvæksɪneɪtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ワクチン未接種の",
+          "example": "Most of the patients in the hospital were unvaccinated, officials said.",
+          "exampleJa": "当局によると、その病院の患者の大半はワクチン未接種だった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:walk-away-from",
+      "headword": "walk away from",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（交渉・計画など）から手を引く",
+          "example": "The company walked away from the merger talks after months of negotiation.",
+          "exampleJa": "その会社は、何か月にもわたる交渉の末に合併協議から手を引いた。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（事故など）を大きなけがもなく切り抜ける",
+          "example": "Remarkably, both drivers walked away from the crash with only minor injuries.",
+          "exampleJa": "驚いたことに、両運転手とも軽傷だけで事故を切り抜けた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:stunting",
+      "headword": "stunting",
+      "kind": "word",
+      "ipa": "/ˈstʌntɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（栄養不良などによる）発育阻害",
+          "example": "Poor nutrition has led to high rates of stunting among young children.",
+          "exampleJa": "栄養不良により、幼い子どもの発育阻害の割合が高くなっている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:record-high",
+      "headword": "record-high",
+      "kind": "word",
+      "ipa": "/ˌrekərd ˈhaɪ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "過去最高の、記録的に高い",
+          "example": "Rents in the capital reached record-high levels last month.",
+          "exampleJa": "首都の家賃は先月、過去最高の水準に達した。"
+        }
+      ],
+      "note": "名詞句 a record high（過去最高値）の形も多い。"
+    },
+    {
+      "id": "news:housebuilder",
+      "headword": "housebuilder",
+      "kind": "word",
+      "ipa": "/ˈhaʊsbɪldər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "住宅建設会社",
+          "example": "Shares in major housebuilders fell after interest rates rose again.",
+          "exampleJa": "金利が再び上昇し、大手住宅建設会社の株価が下落した。"
+        }
+      ],
+      "note": "主に英国で使う。米国では homebuilder が一般的。"
+    },
+    {
+      "id": "news:trawler",
+      "headword": "trawler",
+      "kind": "word",
+      "ipa": "/ˈtrɔːlər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "トロール漁船、底引き網漁船",
+          "example": "The coast guard seized a foreign trawler fishing illegally in its waters.",
+          "exampleJa": "沿岸警備隊は、自国の海域で違法操業していた外国のトロール漁船を拿捕した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:brace",
+      "headword": "brace",
+      "kind": "word",
+      "ipa": "/breɪs/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（困難などに）備える、身構える",
+          "example": "Coastal towns are bracing for a powerful storm expected to arrive tonight.",
+          "exampleJa": "沿岸の町は、今夜到来が予想される強い嵐に備えている。"
+        }
+      ],
+      "note": "brace for 〜 / brace oneself for 〜 の形で使う。"
+    },
+    {
+      "id": "news:oilfield",
+      "headword": "oilfield",
+      "kind": "word",
+      "ipa": "/ˈɔɪlfiːld/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "油田",
+          "example": "Production at the country's largest oilfield was halted after a fire.",
+          "exampleJa": "火災の後、その国最大の油田での生産が停止された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:fight-off",
+      "headword": "fight off",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜を撃退する、追い払う",
+          "example": "Soldiers fought off an attack on the base early this morning.",
+          "exampleJa": "兵士たちは今朝早く、基地への攻撃を撃退した。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（病気・感染）を撃退する",
+          "example": "The new drug helps the body fight off the infection more quickly.",
+          "exampleJa": "その新薬は、体が感染をより早く撃退するのを助ける。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（競争相手・買収など）を退ける",
+          "example": "The company fought off a takeover bid from a larger rival.",
+          "exampleJa": "その会社は、より大きな競合他社からの買収提案を退けた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:bycatch",
+      "headword": "bycatch",
+      "kind": "word",
+      "ipa": "/ˈbaɪkætʃ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "混獲（目的外の魚などが一緒に獲れること）",
+          "example": "Dolphins and sea turtles are often killed as bycatch in fishing nets.",
+          "exampleJa": "イルカやウミガメは、漁網で混獲されて死ぬことが多い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:walkover",
+      "headword": "walkover",
+      "kind": "word",
+      "ipa": "/ˈwɔːkoʊvər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "楽勝、不戦勝",
+          "example": "The election was expected to be a walkover for the ruling party.",
+          "exampleJa": "その選挙は与党の楽勝になると予想されていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:hard-fought",
+      "headword": "hard-fought",
+      "kind": "word",
+      "ipa": "/ˌhɑːrd ˈfɔːt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "激戦の、苦労して勝ち取った",
+          "example": "After a hard-fought campaign, the challenger won by just a few hundred votes.",
+          "exampleJa": "激戦の選挙戦の末、挑戦者がわずか数百票差で勝利した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:expiry",
+      "headword": "expiry",
+      "kind": "word",
+      "ipa": "/ɪkˈspaɪəri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（期限の）満了、失効",
+          "example": "Thousands of workers face uncertainty ahead of the expiry of the agreement in March.",
+          "exampleJa": "3月の協定期限切れを前に、数千人の労働者が先行きの不安を抱えている。"
+        }
+      ],
+      "note": "主に英国で使う。米国では expiration が一般的。"
+    },
+    {
+      "id": "news:closed-door",
+      "headword": "closed-door",
+      "kind": "word",
+      "ipa": "/ˌkloʊzd ˈdɔːr/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "非公開の、密室の",
+          "example": "The two leaders held closed-door talks for nearly three hours.",
+          "exampleJa": "両首脳は3時間近く非公開の会談を行った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:reintroduction",
+      "headword": "reintroduction",
+      "kind": "word",
+      "ipa": "/ˌriːɪntrəˈdʌkʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（制度などの）再導入、復活",
+          "example": "Some lawmakers are pushing for the reintroduction of mask rules in schools.",
+          "exampleJa": "一部の議員は、学校でのマスク着用ルールの再導入を求めている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（野生動物の）再導入、野生復帰",
+          "example": "The reintroduction of wolves has changed the local ecosystem.",
+          "exampleJa": "オオカミの再導入により、地域の生態系が変化した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:pressure-group",
+      "headword": "pressure group",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "圧力団体",
+          "example": "A powerful pressure group is campaigning against the new tax on sugary drinks.",
+          "exampleJa": "有力な圧力団体が、甘い飲料への新税に反対する運動をしている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:oil-rich",
+      "headword": "oil-rich",
+      "kind": "word",
+      "ipa": "/ˌɔɪl ˈrɪtʃ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "石油資源の豊富な、産油国の",
+          "example": "The oil-rich nation is trying to reduce its dependence on fossil fuels.",
+          "exampleJa": "その産油国は、化石燃料への依存を減らそうとしている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:pare",
+      "headword": "pare",
+      "kind": "word",
+      "ipa": "/per/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（上げ幅・下げ幅）を縮める",
+          "example": "Stocks pared their early losses after the central bank announced new measures.",
+          "exampleJa": "中央銀行が新たな対策を発表した後、株価は朝方の下げ幅を縮めた。"
+        }
+      ],
+      "note": "pare back / pare down で「（費用など）を削減する」（pare down は eiken-1 に既出）。"
+    },
+    {
+      "id": "news:defamation",
+      "headword": "defamation",
+      "kind": "word",
+      "ipa": "/ˌdefəˈmeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "名誉毀損",
+          "example": "The politician filed a defamation lawsuit against the newspaper.",
+          "exampleJa": "その政治家は、新聞社を相手取って名誉毀損訴訟を起こした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:seditious",
+      "headword": "seditious",
+      "kind": "word",
+      "ipa": "/sɪˈdɪʃəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "扇動的な、反政府的な",
+          "example": "Several activists were arrested for publishing seditious material online.",
+          "exampleJa": "複数の活動家が、扇動的な文書をネットに掲載したとして逮捕された。"
+        }
+      ],
+      "note": "名詞は sedition（扇動罪）。"
+    },
+    {
+      "id": "news:wrongdoer",
+      "headword": "wrongdoer",
+      "kind": "word",
+      "ipa": "/ˈrɔːŋduːər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "不正行為者、悪事を働く者",
+          "example": "The minister promised that all wrongdoers would be held accountable.",
+          "exampleJa": "大臣は、不正を働いた者全員に責任を取らせると約束した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:claim-victory",
+      "headword": "claim victory",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "勝利を宣言する",
+          "example": "Both candidates claimed victory before the final results were announced.",
+          "exampleJa": "最終結果の発表前に、両候補が勝利を宣言した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:anti-vaxxer",
+      "headword": "anti-vaxxer",
+      "kind": "word",
+      "ipa": "/ˌænti ˈvæksər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "反ワクチン派の人",
+          "example": "Health officials are struggling to counter false claims spread by anti-vaxxers online.",
+          "exampleJa": "保健当局は、反ワクチン派がネットで広める虚偽の主張への対応に苦慮している。"
+        }
+      ],
+      "note": "やや軽蔑的な響きがある。"
+    },
+    {
+      "id": "news:upsurge",
+      "headword": "upsurge",
+      "kind": "word",
+      "ipa": "/ˈʌpsɜːrdʒ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "急増、高まり",
+          "example": "Police reported an upsurge in violence in the weeks before the election.",
+          "exampleJa": "警察は、選挙前の数週間に暴力事件が急増したと報告した。"
+        }
+      ],
+      "note": "an upsurge in 〜（〜の急増）の形が多い。"
+    },
+    {
+      "id": "news:ultra-processed",
+      "headword": "ultra-processed",
+      "kind": "word",
+      "ipa": "/ˌʌltrə ˈprɑːsest/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "超加工の",
+          "example": "Eating large amounts of ultra-processed food has been linked to heart disease.",
+          "exampleJa": "超加工食品を大量に食べることは、心臓病と関連があるとされている。"
+        }
+      ],
+      "note": "ultra-processed foods（超加工食品）の形で使う。"
+    },
+    {
+      "id": "news:longshoreman",
+      "headword": "longshoreman",
+      "kind": "word",
+      "ipa": "/ˈlɔːŋʃɔːrmən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "港湾労働者",
+          "example": "Thousands of longshoremen went on strike, closing ports along the coast.",
+          "exampleJa": "数千人の港湾労働者がストライキを行い、沿岸の港が閉鎖された。"
+        }
+      ],
+      "note": "主に米国で使う。英国では docker が一般的。"
+    },
+    {
+      "id": "news:surrogacy",
+      "headword": "surrogacy",
+      "kind": "word",
+      "ipa": "/ˈsɜːrəɡəsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "代理出産",
+          "example": "The government plans to ban paid surrogacy, saying it exploits poor women.",
+          "exampleJa": "政府は、貧しい女性を搾取するものだとして、有償の代理出産を禁止する方針だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:fracking",
+      "headword": "fracking",
+      "kind": "word",
+      "ipa": "/ˈfrækɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "水圧破砕法（シェールガスなどの採掘法）",
+          "example": "Local residents fear that fracking could pollute their drinking water.",
+          "exampleJa": "地元住民は、水圧破砕法によって飲み水が汚染されるのではないかと恐れている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:rolling-blackouts",
+      "headword": "rolling blackouts",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "輪番停電、計画停電",
+          "example": "The heat wave forced the power company to impose rolling blackouts across the state.",
+          "exampleJa": "熱波のため、電力会社は州全域で輪番停電の実施を余儀なくされた。"
+        }
+      ],
+      "note": "blackout（停電）は exam-adv に既出。"
+    },
+    {
+      "id": "news:tuberculosis",
+      "headword": "tuberculosis",
+      "kind": "word",
+      "ipa": "/tuːˌbɜːrkjəˈloʊsɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "結核",
+          "example": "Tuberculosis still kills more than a million people around the world every year.",
+          "exampleJa": "結核は今も世界で毎年100万人以上の命を奪っている。"
+        }
+      ],
+      "note": "TB と略す。"
+    },
+    {
+      "id": "news:agrochemical",
+      "headword": "agrochemical",
+      "kind": "word",
+      "ipa": "/ˌæɡroʊˈkemɪkl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "農薬（農業用化学品）",
+          "example": "The company is one of the world's biggest makers of seeds and agrochemicals.",
+          "exampleJa": "その会社は、世界最大級の種子・農薬メーカーの一つだ。"
+        }
+      ],
+      "note": "多く複数形で使う。"
+    },
+    {
+      "id": "news:poverty-stricken",
+      "headword": "poverty-stricken",
+      "kind": "word",
+      "ipa": "/ˈpɑːvərti ˌstrɪkən/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "貧困にあえぐ、ひどく貧しい",
+          "example": "The charity runs free clinics in poverty-stricken areas of the city.",
+          "exampleJa": "その慈善団体は、市内の貧困地域で無料診療所を運営している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:culling",
+      "headword": "culling",
+      "kind": "word",
+      "ipa": "/ˈkʌlɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（家畜・野生動物の）殺処分、駆除",
+          "example": "The culling of thousands of chickens began after bird flu was detected.",
+          "exampleJa": "鳥インフルエンザが検出された後、数千羽の鶏の殺処分が始まった。"
+        }
+      ],
+      "note": "動詞 cull（〜を間引く、駆除する）は eiken-1 に既出。"
+    },
+    {
+      "id": "news:cladding",
+      "headword": "cladding",
+      "kind": "word",
+      "ipa": "/ˈklædɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（建物の）外装材、外壁材",
+          "example": "Flammable cladding helped the fire spread quickly up the outside of the tower.",
+          "exampleJa": "燃えやすい外装材のせいで、火は高層ビルの外壁を急速に燃え広がった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:backroom",
+      "headword": "backroom",
+      "kind": "word",
+      "ipa": "/ˈbækruːm/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "裏の、密室での",
+          "example": "The deal was the result of backroom negotiations between party leaders.",
+          "exampleJa": "その合意は、党首同士の裏交渉の結果だった。"
+        }
+      ],
+      "note": "backroom deal（裏取引）の形が多い。"
+    },
+    {
+      "id": "news:pork-barrel",
+      "headword": "pork barrel",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（選挙区への）利益誘導型の予算",
+          "example": "Critics dismissed the spending bill as pork barrel politics aimed at winning votes.",
+          "exampleJa": "批判派は、その歳出法案を票目当ての利益誘導政治だと切り捨てた。"
+        }
+      ],
+      "note": "pork barrel politics / pork barrel spending のように名詞の前に置くことが多い（pork-barrel とも書く）。"
+    },
+    {
+      "id": "news:lab-grown",
+      "headword": "lab-grown",
+      "kind": "word",
+      "ipa": "/ˌlæb ˈɡroʊn/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（実験室で）培養された、人工的に作られた",
+          "example": "Some restaurants have started serving lab-grown meat to curious customers.",
+          "exampleJa": "一部のレストランは、興味を持つ客に培養肉を出し始めている。"
+        }
+      ],
+      "note": "lab-grown meat（培養肉）、lab-grown diamonds（人工ダイヤモンド）。"
+    },
+    {
+      "id": "news:ratepayer",
+      "headword": "ratepayer",
+      "kind": "word",
+      "ipa": "/ˈreɪtpeɪər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（電気・水道などの）公共料金の負担者",
+          "example": "Regulators rejected the plan, saying it would raise costs for ratepayers.",
+          "exampleJa": "規制当局は、料金負担者のコストが上がるとしてその計画を却下した。"
+        }
+      ],
+      "note": "主に米国の用法。英国では古く地方税納税者を指した。"
+    },
+    {
+      "id": "news:low-paid",
+      "headword": "low-paid",
+      "kind": "word",
+      "ipa": "/ˌloʊ ˈpeɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "低賃金の",
+          "example": "The new law raises the minimum wage for millions of low-paid workers.",
+          "exampleJa": "新法により、数百万人の低賃金労働者の最低賃金が引き上げられる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:long-running",
+      "headword": "long-running",
+      "kind": "word",
+      "ipa": "/ˌlɔːŋ ˈrʌnɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "長期にわたる、長く続く",
+          "example": "The two companies finally settled their long-running legal dispute.",
+          "exampleJa": "両社は、長期にわたる法廷闘争をついに和解で決着させた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:drilling",
+      "headword": "drilling",
+      "kind": "word",
+      "ipa": "/ˈdrɪlɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（石油・ガスなどの）掘削",
+          "example": "The government has banned new oil drilling in protected areas.",
+          "exampleJa": "政府は、保護区域での新たな石油掘削を禁止した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:run-out-of-steam",
+      "headword": "run out of steam",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "勢いを失う、息切れする",
+          "example": "Analysts warn that the economic recovery could run out of steam next year.",
+          "exampleJa": "アナリストは、景気回復が来年には勢いを失う可能性があると警告している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:agribusiness",
+      "headword": "agribusiness",
+      "kind": "word",
+      "ipa": "/ˈæɡrɪbɪznəs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "農業関連産業、大規模農業企業",
+          "example": "Small farmers say they cannot compete with large agribusinesses on price.",
+          "exampleJa": "小規模農家は、価格面で大規模農業企業には太刀打ちできないと言う。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:overstretched",
+      "headword": "overstretched",
+      "kind": "word",
+      "ipa": "/ˌoʊvərˈstretʃt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（人員・資源が）手一杯の、余裕のない",
+          "example": "Overstretched hospitals are struggling to cope with the rise in patients.",
+          "exampleJa": "手一杯の病院は、患者の増加への対応に苦しんでいる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:rewilding",
+      "headword": "rewilding",
+      "kind": "word",
+      "ipa": "/ˌriːˈwaɪldɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "再野生化（土地を自然の状態に戻すこと）",
+          "example": "Supporters of rewilding want to let farmland return to its natural state.",
+          "exampleJa": "再野生化の支持者は、農地を自然の状態に戻したいと考えている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:hepatitis",
+      "headword": "hepatitis",
+      "kind": "word",
+      "ipa": "/ˌhepəˈtaɪtɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "肝炎",
+          "example": "Officials are investigating an outbreak of hepatitis linked to contaminated water.",
+          "exampleJa": "当局は、汚染された水が原因とみられる肝炎の集団発生を調べている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:hesitancy",
+      "headword": "hesitancy",
+      "kind": "word",
+      "ipa": "/ˈhezɪtənsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ためらい、（ワクチンなどへの）忌避",
+          "example": "Vaccine hesitancy remains a major challenge for health officials in many countries.",
+          "exampleJa": "ワクチン忌避は、多くの国の保健当局にとって依然として大きな課題だ。"
+        }
+      ],
+      "note": "vaccine hesitancy（ワクチン忌避）の形でよく使う。"
+    },
+    {
+      "id": "news:taxpayer-funded",
+      "headword": "taxpayer-funded",
+      "kind": "word",
+      "ipa": "/ˌtækspeɪər ˈfʌndɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "税金で賄われた、公費による",
+          "example": "Critics questioned the cost of the minister's taxpayer-funded trip abroad.",
+          "exampleJa": "批判派は、公費で賄われた大臣の海外出張の費用を問題視した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:hostile-takeover",
+      "headword": "hostile takeover",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "敵対的買収",
+          "example": "The board rejected the offer and prepared to fight a hostile takeover.",
+          "exampleJa": "取締役会はその提案を拒否し、敵対的買収に対抗する準備を進めた。"
+        }
+      ],
+      "note": "takeover（買収）は eiken-p1 に既出。"
+    },
+    {
+      "id": "news:hydropower",
+      "headword": "hydropower",
+      "kind": "word",
+      "ipa": "/ˈhaɪdroʊpaʊər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "水力発電",
+          "example": "Drought has cut hydropower output, forcing the country to import electricity.",
+          "exampleJa": "干ばつで水力発電の出力が落ち、その国は電力の輸入を余儀なくされた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:multibillion",
+      "headword": "multibillion",
+      "kind": "word",
+      "ipa": "/ˌmʌltiˈbɪljən/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "数十億の",
+          "example": "The company announced a multibillion-dollar plan to build new factories.",
+          "exampleJa": "その会社は、新工場を建設する数十億ドル規模の計画を発表した。"
+        }
+      ],
+      "note": "multibillion-dollar（数十億ドル規模の）の形が多い。"
+    },
+    {
+      "id": "news:long-held",
+      "headword": "long-held",
+      "kind": "word",
+      "ipa": "/ˌlɔːŋ ˈheld/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "長年抱いてきた、長年の",
+          "example": "The ruling challenges long-held beliefs about the limits of presidential power.",
+          "exampleJa": "その判決は、大統領権限の限界をめぐる長年の通念に疑問を投げかけている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:make-or-break",
+      "headword": "make-or-break",
+      "kind": "word",
+      "ipa": "/ˌmeɪk ər ˈbreɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "成否を分ける、のるかそるかの",
+          "example": "The summit is seen as a make-or-break moment for the climate talks.",
+          "exampleJa": "その首脳会議は、気候変動交渉の成否を分ける局面と見られている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:whaling",
+      "headword": "whaling",
+      "kind": "word",
+      "ipa": "/ˈweɪlɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "捕鯨",
+          "example": "The country resumed commercial whaling despite strong criticism from abroad.",
+          "exampleJa": "その国は、海外からの強い批判にもかかわらず商業捕鯨を再開した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:undercount",
+      "headword": "undercount",
+      "kind": "word",
+      "ipa": "/ˌʌndərˈkaʊnt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を実際より少なく数える",
+          "example": "Experts believe the official figures undercount the number of homeless people.",
+          "exampleJa": "専門家は、公式の数字がホームレスの人数を実際より少なく見積もっていると考えている。"
+        }
+      ],
+      "note": "名詞（過少集計）は /ˈʌndərkaʊnt/。"
+    },
+    {
+      "id": "news:earnings-season",
+      "headword": "earnings season",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "決算発表シーズン",
+          "example": "Investors are watching closely as earnings season gets under way this week.",
+          "exampleJa": "今週決算発表シーズンが始まり、投資家は注意深く見守っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:cholera",
+      "headword": "cholera",
+      "kind": "word",
+      "ipa": "/ˈkɑːlərə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コレラ",
+          "example": "Aid groups warn of a cholera outbreak in crowded camps without clean water.",
+          "exampleJa": "援助団体は、きれいな水のない過密なキャンプでのコレラ発生を警告している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:also-ran",
+      "headword": "also-ran",
+      "kind": "word",
+      "ipa": "/ˈɔːlsoʊ ræn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（競争・選挙の）敗者、勝ち目のない者",
+          "example": "Once a market leader, the company is now seen as an also-ran.",
+          "exampleJa": "かつて業界首位だったその会社は、今では「その他大勢」の一社と見なされている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:firebreak",
+      "headword": "firebreak",
+      "kind": "word",
+      "ipa": "/ˈfaɪərbreɪk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "防火帯",
+          "example": "Firefighters cleared a firebreak to stop the flames from reaching the town.",
+          "exampleJa": "消防隊は、炎が町に届かないよう防火帯を切り開いた。"
+        }
+      ],
+      "note": "英国では感染拡大を抑える短期集中の規制（firebreak lockdown）の意味でも使われた。"
+    },
+    {
+      "id": "news:single-use",
+      "headword": "single-use",
+      "kind": "word",
+      "ipa": "/ˌsɪŋɡl ˈjuːs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "使い捨ての",
+          "example": "The city will ban single-use plastic bags starting next year.",
+          "exampleJa": "市は来年から使い捨てのレジ袋を禁止する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:medium-term",
+      "headword": "medium-term",
+      "kind": "word",
+      "ipa": "/ˌmiːdiəm ˈtɜːrm/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "中期の",
+          "example": "The government released a medium-term plan to reduce public debt.",
+          "exampleJa": "政府は、政府債務を減らすための中期計画を公表した。"
+        }
+      ],
+      "note": "in the medium term（中期的には）の形も多い。"
+    },
+    {
+      "id": "news:face-charges",
+      "headword": "face charges",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "罪に問われる、起訴される",
+          "example": "The former official could face charges of bribery and fraud.",
+          "exampleJa": "その元当局者は、贈収賄と詐欺の罪に問われる可能性がある。"
+        }
+      ],
+      "note": "face charges of 〜 / face 〜 charges の形で使う。"
+    },
+    {
+      "id": "news:cash-rich",
+      "headword": "cash-rich",
+      "kind": "word",
+      "ipa": "/ˌkæʃ ˈrɪtʃ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "手元資金の豊富な",
+          "example": "Cash-rich tech companies are buying up smaller rivals at a rapid pace.",
+          "exampleJa": "手元資金の豊富なIT企業が、小規模な競合を次々と買収している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:greenwashing",
+      "headword": "greenwashing",
+      "kind": "word",
+      "ipa": "/ˈɡriːnwɑːʃɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "グリーンウォッシング（見せかけの環境配慮）",
+          "example": "Regulators are cracking down on greenwashing in company advertising.",
+          "exampleJa": "規制当局は、企業広告におけるグリーンウォッシングの取り締まりを強めている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:must-win",
+      "headword": "must-win",
+      "kind": "word",
+      "ipa": "/ˌmʌst ˈwɪn/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "絶対に勝たなければならない",
+          "example": "Both parties are pouring money into a handful of must-win districts.",
+          "exampleJa": "両党は、絶対に落とせない一握りの選挙区に資金をつぎ込んでいる。"
+        }
+      ],
+      "note": null
+    }
+  ]
+}
