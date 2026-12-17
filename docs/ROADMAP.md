@@ -39,13 +39,14 @@ Claude Code は上から順に、最初の未完了 `[ ]` から作業する。�
 - [x] レスポンシブ確認（スマホ縦 375px / PC 1280px）。`ui-reviewer` エージェントで点検
 - [x] 主要コンポーネントのテスト（ボタン位置が状態で変わらないこと、一周で終了すること、シャッフルの順番が周の間保たれること、キーボード操作を含む）
 
-## Phase 3: AWS バックエンド（Amplify Gen 2）※AWS操作はユーザー確認必須
-- [ ] ユーザーの AWS 準備状況を確認（AWS CLI v2、`aws configure sso` 等の認証、リージョン。推奨: ap-northeast-1）
-- [ ] `amplify/` に auth（メールログイン、自己サインアップ無効）と data（RemovedWord, FlaggedWord, owner 認可）を定義
-- [ ] `AmplifyProgressStore` を実装し、`VITE_PROGRESS_STORE` で切り替え
-- [ ] `Authenticator`（`hideSignUp`）でログイン画面、ログアウトボタン
-- [ ] ユーザーの許可を得て `npx ampx sandbox` を起動し、テストユーザーを作成して動作確認
-- [ ] 動作確認後、sandbox の削除方法をユーザーに案内（`npx ampx sandbox delete`）
+## Phase 3: AWS バックエンドのコード（Amplify Gen 2）※AWS CLI は使わない方針。デプロイはユーザーが AWS コンソールで行う
+- [x] 方針決定: AWS CLI・`ampx sandbox` は使わない。ユーザーが GitHub 連携＋Amplify コンソールでデプロイし、Cognito のユーザー作成もコンソールで行う（手順は Phase 4 の `/deploy-guide`）
+- [x] Amplify 関連の依存を追加（`aws-amplify`、`@aws-amplify/ui-react`、`@aws-amplify/backend`、`@aws-amplify/backend-cli`、`aws-cdk-lib`、`constructs`）
+- [x] `amplify/` に auth（メールログイン、自己サインアップ無効）と data（RemovedWord, FlaggedWord, owner 認可）を定義し、`tsc` で型を通す
+- [x] `amplify.yml`（Amplify Hosting のビルド設定: backend は `ampx pipeline-deploy`、frontend は `npm run build`）を作成
+- [x] `AmplifyProgressStore` を実装し、`VITE_PROGRESS_STORE` で切り替え（Amplify の呼び出しをモックしたテストを書く）
+- [x] `Authenticator`（`hideSignUp`）でログイン画面、ログアウトボタン（amplify モードのときだけ有効。local は今まで通り AWS なしで動く）
+- 実機での動作確認は、Phase 4 のデプロイ後にユーザーが本番環境で行う（sandbox は使わない）
 
 ## Phase 4: 公開とデプロイ ※push・AWS操作はユーザー確認必須
 - [ ] `/pre-push-check`（publish-safety-reviewer）で公開前チェック

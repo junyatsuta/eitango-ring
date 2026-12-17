@@ -110,7 +110,7 @@ type FlaggedEntry = WordRef & { flaggedAt: string };
 - **自己サインアップを無効化**: `defineAuth` だけではできないので、`backend.ts` で CFn をオーバーライドする:
   `backend.auth.resources.cfnResources.cfnUserPool.adminCreateUserConfig = { allowAdminCreateUserOnly: true };`
   （実装時に Amplify 公式ドキュメントで最新の書き方を確認すること）
-- ユーザー作成は README に `aws cognito-idp admin-create-user` の手順を書く（`/deploy-guide` 参照）。
+- ユーザー作成は AWS コンソール（Cognito のユーザープール →「ユーザーを作成」）で行う。手順は README / `/deploy-guide` に書く（AWS CLI は使わない方針）。
 
 ### データ（amplify/data/resource.ts）
 - モデル `RemovedWord`: `wordId`, `levelId`, `ring`, `removedAt`, `checkStage`, `nextCheckAt`。認可は `allow.owner()`。
@@ -118,8 +118,14 @@ type FlaggedEntry = WordRef & { flaggedAt: string };
 - 同じユーザーが同じ `wordId` を二重に持たないようにする（戻す→外すの繰り返しで重複しない設計に）。
 - 将来の学習ログ（IDEAS.md）用のモデルは、承認されるまで作らない。
 
+### ビルドと切り替え
+- `amplify.yml`: Amplify Hosting のビルド設定。backend は `ampx pipeline-deploy`、frontend は `npm run build`。
+- Amplify コンソールの環境変数に `VITE_PROGRESS_STORE=amplify` を設定すると、本番は Amplify 保存＋ログイン画面になる。未設定ならローカル保存（AWS 不要）。
+- amplify モードのコードは動的 import で分離しており、ローカル保存のビルドには `aws-amplify` が入らない。
+- 重複防止は DynamoDB の一意キーではなく `AmplifyProgressStore` が行う（既存の同じ `wordId` を消してから作る）。
+
 ### 環境固有ファイル
-- `amplify_outputs.json` は sandbox / デプロイ時に生成される接続情報。**コミットしない**（`.gitignore` 済み）。
+- `amplify_outputs.json` はデプロイ時に生成される接続情報（ローカルで amplify モードを試すときは、デプロイ後に Amplify コンソールからダウンロードして置く）。**コミットしない**（`.gitignore` 済み）。
 - Amplify Hosting 上ではビルド時に自動生成される。
 
 ### levels.json の形式

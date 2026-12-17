@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom';
 import Meter from '../components/Meter';
 import Page from '../components/Page';
+import buttons from '../components/buttons.module.css';
+import { useAuth } from '../lib/auth';
 import { countRefs, remaining } from '../lib/counts';
 import { useProgress } from '../lib/progress/ProgressContext';
 import { dueEntries } from '../lib/progress/schedule';
@@ -11,11 +13,21 @@ import styles from './lists.module.css';
 export default function LevelList() {
   const index = useLoaded(loadIndex());
   const progress = useProgress();
+  const auth = useAuth();
   const removedCounts = countRefs(progress.removed);
   const due = dueEntries(progress.removed, progress.now()).length;
 
   return (
-    <Page title="英単語リング">
+    <Page
+      title="英単語リング"
+      actions={
+        auth && (
+          <button type="button" className={buttons.ghost} onClick={auth.signOut}>
+            ログアウト
+          </button>
+        )
+      }
+    >
       {due > 0 && (
         <Link to="/check" className={styles.checkBanner}>
           <span>
