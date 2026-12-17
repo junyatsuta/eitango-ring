@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "novel:crossbow",
-      "headword": "crossbow",
-      "kind": "word",
-      "ipa": "/ˈkrɔːsboʊ/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "石弓、クロスボウ",
-          "example": "The hunter raised his crossbow and aimed at the shadow between the trees.",
-          "exampleJa": "狩人は石弓を構え、木々の間の影に狙いを定めた。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "novel:barrel",
       "headword": "barrel",
       "kind": "word",
@@ -1712,6 +1697,27 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "novel:hog",
+      "headword": "hog",
+      "kind": "word",
+      "ipa": "/hɔːɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（食用の）豚",
+          "example": "The farmer's fat hogs rolled happily in the mud behind the barn.",
+          "exampleJa": "農場主の太った豚たちが、納屋の裏の泥の中で気持ちよさそうに転げ回っていた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を独り占めする",
+          "example": "Her brother hogged the blanket all night, leaving her shivering in the cold.",
+          "exampleJa": "弟が一晩中毛布を独り占めしたので、彼女は寒さに震えていた。"
+        }
+      ],
+      "note": "動詞の「独り占めする」はくだけた表現。発音は /hɑːɡ/ とも。"
     }
   ]
 }

@@ -4,27 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-1:maverick",
-      "headword": "maverick",
-      "kind": "word",
-      "ipa": "/ˈmævərɪk/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "一匹狼、異端者",
-          "example": "The senator was a maverick who often voted against her own party.",
-          "exampleJa": "その上院議員は、しばしば自党に反対票を投じる一匹狼だった。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "型破りな、独自路線の",
-          "example": "A maverick economist challenged the assumptions behind the central bank's policy.",
-          "exampleJa": "型破りな経済学者が、中央銀行の政策の前提に異を唱えた。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "eiken-1:buccaneer",
       "headword": "buccaneer",
       "kind": "word",
@@ -1730,6 +1709,21 @@
         }
       ],
       "note": "主に英。米では a drop in the bucket とも言う"
+    },
+    {
+      "id": "eiken-1:brigand",
+      "headword": "brigand",
+      "kind": "word",
+      "ipa": "/ˈbrɪɡənd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "山賊、盗賊",
+          "example": "In the old story, brigands attacked travelers crossing the lonely mountain pass.",
+          "exampleJa": "その昔話では、山賊が寂しい峠を越える旅人を襲った。"
+        }
+      ],
+      "note": "文語的な語。bandit とほぼ同義"
     }
   ]
 }

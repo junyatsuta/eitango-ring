@@ -4,93 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-p1:brag",
-      "headword": "brag",
-      "kind": "word",
-      "ipa": "/bræɡ/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "自慢する",
-          "example": "He often brags about his high salary, which annoys his coworkers.",
-          "exampleJa": "彼はよく高い給料を自慢するので、同僚たちをうんざりさせている。"
-        }
-      ],
-      "note": "brag about A / brag that ... の形で使う"
-    },
-    {
-      "id": "eiken-p1:decidedly",
-      "headword": "decidedly",
-      "kind": "word",
-      "ipa": "/dɪˈsaɪdɪdli/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "明らかに、確かに",
-          "example": "The new tax policy has been decidedly unpopular among small business owners.",
-          "exampleJa": "新しい税制は、中小企業の経営者の間で明らかに不評だ。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:vivacious",
-      "headword": "vivacious",
-      "kind": "word",
-      "ipa": "/vɪˈveɪʃəs/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "快活な、陽気で生き生きした",
-          "example": "Our vivacious tour guide kept everyone laughing throughout the long bus ride.",
-          "exampleJa": "快活なツアーガイドのおかげで、長いバスの旅の間ずっと皆が笑っていた。"
-        }
-      ],
-      "note": "人の性格や態度について使う"
-    },
-    {
-      "id": "eiken-p1:hinterland",
-      "headword": "hinterland",
-      "kind": "word",
-      "ipa": "/ˈhɪntərlænd/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "後背地、奥地",
-          "example": "The port city depends on farms in its hinterland for fresh food.",
-          "exampleJa": "その港町は、新鮮な食料を後背地の農場に頼っている。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:clamp",
-      "headword": "clamp",
-      "kind": "word",
-      "ipa": "/klæmp/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "（clamp down on で）〜を厳しく取り締まる",
-          "example": "The government promised to clamp down on illegal logging in national forests.",
-          "exampleJa": "政府は国有林での違法伐採を厳しく取り締まると約束した。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "〜を締め付けて固定する",
-          "example": "The carpenter clamped the two boards together while the glue dried.",
-          "exampleJa": "大工は接着剤が乾くまで2枚の板を締め付けて固定した。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "留め具、締め金",
-          "example": "Use a metal clamp to hold the pipe firmly in place.",
-          "exampleJa": "金属の留め具を使ってパイプをしっかり固定しなさい。"
-        }
-      ],
-      "note": "名詞 clampdown は「取り締まり」"
-    },
-    {
       "id": "eiken-p1:panorama",
       "headword": "panorama",
       "kind": "word",
@@ -1748,6 +1661,99 @@
         }
       ],
       "note": "主に英国で使う。fob B off on A（BをAに押しつける）の形もある"
+    },
+    {
+      "id": "eiken-p1:watchful",
+      "headword": "watchful",
+      "kind": "word",
+      "ipa": "/ˈwɑːtʃfl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "用心深い、注意深く見守る",
+          "example": "Parents should keep a watchful eye on how their children use the internet.",
+          "exampleJa": "親は子どもがインターネットをどう使っているか注意深く見守るべきだ。"
+        }
+      ],
+      "note": "keep a watchful eye on 〜（〜を注意して見守る）"
+    },
+    {
+      "id": "eiken-p1:aghast",
+      "headword": "aghast",
+      "kind": "word",
+      "ipa": "/əˈɡæst/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ぎょっとして、愕然として",
+          "example": "Residents were aghast when they learned the forest would be cleared for a highway.",
+          "exampleJa": "高速道路のために森が切り開かれると知って、住民は愕然とした。"
+        }
+      ],
+      "note": "be aghast at 〜。名詞の前には置かない"
+    },
+    {
+      "id": "eiken-p1:gloat",
+      "headword": "gloat",
+      "kind": "word",
+      "ipa": "/ɡloʊt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（他人の失敗や自分の成功に）ほくそ笑む",
+          "example": "The winning party should not gloat over its rivals' defeat after the election.",
+          "exampleJa": "選挙後、勝った政党は対立政党の敗北をほくそ笑むべきではない。"
+        }
+      ],
+      "note": "gloat over / about 〜"
+    },
+    {
+      "id": "eiken-p1:relapse",
+      "headword": "relapse",
+      "kind": "word",
+      "ipa": "/rɪˈlæps/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（病気の）再発、ぶり返し",
+          "example": "Patients who stop taking their medicine too early face a higher risk of relapse.",
+          "exampleJa": "薬を早くやめすぎた患者は、再発の危険が高くなる。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（悪い状態・習慣に）逆戻りする",
+          "example": "Many smokers relapse into their old habits within a few months of quitting.",
+          "exampleJa": "多くの喫煙者は、禁煙して数か月のうちに元の習慣に逆戻りする。"
+        }
+      ],
+      "note": "relapse into 〜。名詞は /ˈriːlæps/ とも発音する"
+    },
+    {
+      "id": "eiken-p1:wrench",
+      "headword": "wrench",
+      "kind": "word",
+      "ipa": "/rentʃ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をねじり取る、ぐいと引っ張る",
+          "example": "The strong wind wrenched the door from his hand and slammed it shut.",
+          "exampleJa": "強風がドアを彼の手からもぎ取り、バタンと閉めた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（別れなどの）つらさ、心の痛み",
+          "example": "Leaving her hometown to work abroad was a terrible wrench for her.",
+          "exampleJa": "海外で働くために故郷を離れるのは、彼女にとってひどくつらいことだった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "レンチ、スパナ",
+          "example": "He used a wrench to tighten the bolts on the bicycle wheel.",
+          "exampleJa": "彼はレンチを使って自転車の車輪のボルトを締めた。"
+        }
+      ],
+      "note": "「レンチ」はイギリス英語では spanner とも言う"
     }
   ]
 }

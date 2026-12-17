@@ -4,66 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-1:glower",
-      "headword": "glower",
-      "kind": "word",
-      "ipa": "/ˈɡlaʊər/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "にらみつける、怖い顔をする",
-          "example": "The senator glowered at the reporters who kept interrupting his speech.",
-          "exampleJa": "その上院議員は、演説を何度も遮る記者たちをにらみつけた。"
-        }
-      ],
-      "note": "glower at 〜（〜をにらみつける）。名詞で「しかめっ面」の意味もある"
-    },
-    {
-      "id": "eiken-1:emotive",
-      "headword": "emotive",
-      "kind": "word",
-      "ipa": "/ɪˈmoʊtɪv/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "感情に訴える、感情をかき立てる",
-          "example": "Immigration remains an emotive issue that divides voters across the country.",
-          "exampleJa": "移民問題は、国中の有権者を分断する感情的になりやすい問題であり続けている。"
-        }
-      ],
-      "note": "emotional（感情的な）に対し、emotive は「人の感情をかき立てる」性質を表す。an emotive issue / emotive language"
-    },
-    {
-      "id": "eiken-1:char",
-      "headword": "char",
-      "kind": "word",
-      "ipa": "/tʃɑːr/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を黒焦げにする、焦がす",
-          "example": "The wildfire charred thousands of acres of forest along the coast.",
-          "exampleJa": "その山火事で、沿岸の森林数千エーカーが黒焦げになった。"
-        }
-      ],
-      "note": "過去分詞 charred（黒焦げの）の形でよく使う"
-    },
-    {
-      "id": "eiken-1:asperity",
-      "headword": "asperity",
-      "kind": "word",
-      "ipa": "/æˈsperəti/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（口調・態度の）とげとげしさ、厳しさ",
-          "example": "She replied with some asperity that the matter had already been settled.",
-          "exampleJa": "彼女はいくぶんとげのある口調で、その件はもう決着済みだと答えた。"
-        }
-      ],
-      "note": "with asperity（とげとげしく）。堅い語"
-    },
-    {
       "id": "eiken-1:antics",
       "headword": "antics",
       "kind": "word",
@@ -656,21 +596,6 @@
         }
       ],
       "note": null
-    },
-    {
-      "id": "eiken-1:dirt-cheap",
-      "headword": "dirt-cheap",
-      "kind": "word",
-      "ipa": "/ˌdɜːrtˈtʃiːp/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "非常に安い、二束三文の",
-          "example": "Many factories moved overseas in search of dirt-cheap labor.",
-          "exampleJa": "多くの工場が、ひどく安い労働力を求めて海外へ移転した。"
-        }
-      ],
-      "note": "くだけた表現。副詞的に buy it dirt-cheap（ただ同然で買う）とも使う"
     },
     {
       "id": "eiken-1:spar",
@@ -1676,6 +1601,93 @@
         }
       ],
       "note": "「持ちこたえる」などの意味の hold out は exam に既出"
+    },
+    {
+      "id": "eiken-1:ungodly",
+      "headword": "ungodly",
+      "kind": "word",
+      "ipa": "/ʌnˈɡɑːdli/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（時間が）とんでもない、非常識な",
+          "example": "The negotiators were still arguing over the treaty at an ungodly hour.",
+          "exampleJa": "交渉担当者たちは、とんでもない時間になってもまだ条約をめぐって議論していた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "神を恐れない、不信心な",
+          "example": "Some preachers once condemned the theater as an ungodly form of entertainment.",
+          "exampleJa": "かつて一部の説教師は、演劇を神を恐れぬ娯楽だと非難した。"
+        }
+      ],
+      "note": "at an ungodly hour（とんでもない時間に）の形でよく使う"
+    },
+    {
+      "id": "eiken-1:interloper",
+      "headword": "interloper",
+      "kind": "word",
+      "ipa": "/ˈɪntərloʊpər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "侵入者、よそ者、でしゃばり",
+          "example": "Long-time residents treated the new developers as interlopers in their quiet village.",
+          "exampleJa": "古くからの住民は、新しい開発業者を静かな村への侵入者として扱った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:inter",
+      "headword": "inter",
+      "kind": "word",
+      "ipa": "/ɪnˈtɜːr/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を埋葬する",
+          "example": "The remains of the unknown soldiers were interred in a national cemetery.",
+          "exampleJa": "身元不明の兵士たちの遺骨は国立墓地に埋葬された。"
+        }
+      ],
+      "note": "硬い語。名詞は interment（埋葬）。過去形は interred"
+    },
+    {
+      "id": "eiken-1:knead",
+      "headword": "knead",
+      "kind": "word",
+      "ipa": "/niːd/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（パン生地など）をこねる",
+          "example": "Knead the dough for about ten minutes until it becomes smooth and elastic.",
+          "exampleJa": "生地がなめらかで弾力が出るまで、10分ほどこねてください。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（筋肉など）をもみほぐす",
+          "example": "The therapist kneaded the stiff muscles in his shoulders and neck.",
+          "exampleJa": "セラピストは彼の肩と首のこった筋肉をもみほぐした。"
+        }
+      ],
+      "note": "need と同じ発音"
+    },
+    {
+      "id": "eiken-1:forthwith",
+      "headword": "forthwith",
+      "kind": "word",
+      "ipa": "/ˌfɔːrθˈwɪθ/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "直ちに、即刻",
+          "example": "The court ordered that the illegal construction be halted forthwith.",
+          "exampleJa": "裁判所はその違法建築を直ちに中止するよう命じた。"
+        }
+      ],
+      "note": "法律文書などで使う硬い語"
     }
   ]
 }

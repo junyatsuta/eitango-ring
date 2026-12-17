@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "novel:stallion",
-      "headword": "stallion",
-      "kind": "word",
-      "ipa": "/ˈstæljən/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "種馬、（成熟した）雄馬",
-          "example": "A black stallion galloped across the field, its mane streaming in the wind.",
-          "exampleJa": "黒い雄馬が、たてがみを風になびかせながら野原を駆け抜けた。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "novel:blowy",
       "headword": "blowy",
       "kind": "word",
@@ -1676,6 +1661,33 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "novel:curse",
+      "headword": "curse",
+      "kind": "word",
+      "ipa": "/kɜːrs/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "悪態をつく、〜をののしる",
+          "example": "He cursed under his breath when the rope slipped from his hands.",
+          "exampleJa": "ロープが手から滑り落ちると、彼は小声で悪態をついた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "呪い",
+          "example": "The old woman claimed that a curse had been placed on the house.",
+          "exampleJa": "その老女は、その家には呪いがかけられていると言った。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜に呪いをかける",
+          "example": "The jealous witch cursed the young prince and turned him into a frog.",
+          "exampleJa": "嫉妬深い魔女は若い王子に呪いをかけ、カエルに変えてしまった。"
+        }
+      ],
+      "note": "curse under one's breath（小声で悪態をつく）の形でよく使う。"
     }
   ]
 }

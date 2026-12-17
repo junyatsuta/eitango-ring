@@ -4,111 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-1:dab",
-      "headword": "dab",
-      "kind": "word",
-      "ipa": "/dæb/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を軽くたたいて塗る（拭く）",
-          "example": "She dabbed a little ointment on the cut before covering it.",
-          "exampleJa": "彼女は傷口を覆う前に、軟膏を少し軽くたたくように塗った。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "少量、ひと塗り",
-          "example": "Add a dab of butter to the sauce just before serving.",
-          "exampleJa": "出す直前に、ソースにバターを少量加えなさい。"
-        }
-      ],
-      "note": "dab A on B（AをBに軽く塗る）、dab at 〜（〜を軽くたたく）"
-    },
-    {
-      "id": "eiken-1:lair",
-      "headword": "lair",
-      "kind": "word",
-      "ipa": "/ler/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（野獣の）巣穴、ねぐら",
-          "example": "The wolves returned to their lair high in the rocky hills.",
-          "exampleJa": "オオカミたちは岩だらけの丘の高所にある巣穴に戻った。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（悪人の）隠れ家、アジト",
-          "example": "The detectives finally located the smugglers' lair in an abandoned warehouse.",
-          "exampleJa": "刑事たちはついに、廃倉庫にある密輸団の隠れ家を突き止めた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:dim-witted",
-      "headword": "dim-witted",
-      "kind": "word",
-      "ipa": "/ˌdɪmˈwɪtɪd/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "頭の鈍い、愚かな",
-          "example": "The film portrays the king's advisers as dim-witted and easily fooled.",
-          "exampleJa": "その映画は王の側近たちを、頭が鈍くすぐにだまされる人物として描いている。"
-        }
-      ],
-      "note": "侮蔑的な語"
-    },
-    {
-      "id": "eiken-1:triviality",
-      "headword": "triviality",
-      "kind": "word",
-      "ipa": "/ˌtrɪviˈæləti/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "些細なこと、取るに足りないこと",
-          "example": "The committee wasted the whole meeting arguing over trivialities.",
-          "exampleJa": "委員会は些細なことで言い争って、会議をまるごと無駄にした。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "些細さ、つまらなさ",
-          "example": "The triviality of the dispute surprised many outside observers.",
-          "exampleJa": "その争いがあまりに些細なことに、多くの外部の観察者は驚いた。"
-        }
-      ],
-      "note": "形容詞は trivial"
-    },
-    {
-      "id": "eiken-1:stub",
-      "headword": "stub",
-      "kind": "word",
-      "ipa": "/stʌb/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（チケットの）半券、（小切手の）控え",
-          "example": "Keep your ticket stub in case you need to leave and come back.",
-          "exampleJa": "途中で出て戻ってくる場合に備えて、チケットの半券を持っていてください。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（鉛筆・たばこなどの）使い残り、吸い殻",
-          "example": "He crushed the cigarette stub under his shoe and walked away.",
-          "exampleJa": "彼はたばこの吸い殻を靴で踏み消して立ち去った。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "（つま先）を〜にぶつける",
-          "example": "I stubbed my toe on the leg of the bed in the dark.",
-          "exampleJa": "暗がりでベッドの脚につま先をぶつけた。"
-        }
-      ],
-      "note": "stub out（たばこをもみ消す）"
-    },
-    {
       "id": "eiken-1:grimy",
       "headword": "grimy",
       "kind": "word",
@@ -1712,6 +1607,87 @@
         }
       ],
       "note": "rack A up の語順も可"
+    },
+    {
+      "id": "eiken-1:gabble",
+      "headword": "gabble",
+      "kind": "word",
+      "ipa": "/ˈɡæbl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "早口でぺちゃくちゃしゃべる、まくし立てる",
+          "example": "Nervous at the podium, the speaker gabbled through his notes and finished early.",
+          "exampleJa": "演壇で緊張した講演者は、原稿を早口でまくし立てて早めに終えた。"
+        }
+      ],
+      "note": "名詞で「早口で聞き取れないおしゃべり」の意味もある。"
+    },
+    {
+      "id": "eiken-1:jut",
+      "headword": "jut",
+      "kind": "word",
+      "ipa": "/dʒʌt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "突き出る、張り出す",
+          "example": "A narrow rocky peninsula juts out into the sea near the old lighthouse.",
+          "exampleJa": "古い灯台の近くで、細い岩の半島が海に突き出している。"
+        }
+      ],
+      "note": "jut out (into / from 〜) の形でよく使う。"
+    },
+    {
+      "id": "eiken-1:feral",
+      "headword": "feral",
+      "kind": "word",
+      "ipa": "/ˈferəl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（動物が）野生化した",
+          "example": "Feral cats have caused a sharp decline in the island's native bird population.",
+          "exampleJa": "野生化した猫のせいで、島の在来の鳥の数が激減している。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "野性的な、獰猛な",
+          "example": "The crowd let out a feral roar when the referee's decision was announced.",
+          "exampleJa": "審判の判定が発表されると、観衆は獣のような叫び声を上げた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:perky",
+      "headword": "perky",
+      "kind": "word",
+      "ipa": "/ˈpɜːrki/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "元気のいい、快活な",
+          "example": "Despite the early hour, the volunteers were perky and eager to start work.",
+          "exampleJa": "朝早い時間にもかかわらず、ボランティアたちは元気いっぱいで、早く作業を始めたがっていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:freewheeling",
+      "headword": "freewheeling",
+      "kind": "word",
+      "ipa": "/ˌfriːˈwiːlɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "自由奔放な、型にはまらない",
+          "example": "The seminar featured a freewheeling discussion of ethics, art, and technology.",
+          "exampleJa": "そのセミナーでは、倫理、芸術、技術について自由闊達な議論が行われた。"
+        }
+      ],
+      "note": null
     }
   ]
 }

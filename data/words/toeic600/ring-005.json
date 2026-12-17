@@ -4,51 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "toeic600:refreshments",
-      "headword": "refreshments",
-      "kind": "word",
-      "ipa": "/rɪˈfreʃmənts/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "軽食、飲み物",
-          "example": "Light refreshments will be served in the lobby after the presentation.",
-          "exampleJa": "発表の後、ロビーで軽食が出されます。"
-        }
-      ],
-      "note": "ふつう複数形で使う"
-    },
-    {
-      "id": "toeic600:pull-over",
-      "headword": "pull over",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "動詞句",
-          "meaning": "（車を）道路わきに寄せて止める",
-          "example": "The driver pulled over to check the map on his phone.",
-          "exampleJa": "運転手は携帯電話の地図を確認するために車を路肩に止めた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic600:pediatrician",
-      "headword": "pediatrician",
-      "kind": "word",
-      "ipa": "/ˌpiːdiəˈtrɪʃn/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "小児科医",
-          "example": "I made an appointment with the pediatrician for my son's checkup.",
-          "exampleJa": "息子の健診のために小児科医の予約を取った。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "toeic600:sociable",
       "headword": "sociable",
       "kind": "word",
@@ -359,21 +314,6 @@
         }
       ],
       "note": null
-    },
-    {
-      "id": "toeic600:coatrack",
-      "headword": "coatrack",
-      "kind": "word",
-      "ipa": "/ˈkoʊtræk/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "コート掛け",
-          "example": "Guests can leave their jackets on the coatrack near the entrance.",
-          "exampleJa": "来客は入り口近くのコート掛けに上着を掛けられる。"
-        }
-      ],
-      "note": "coat rack と2語でも書く"
     },
     {
       "id": "toeic600:walk-in",
@@ -1207,21 +1147,6 @@
       "note": "性別を問わない salesperson もよく使われる"
     },
     {
-      "id": "toeic600:lightbulb",
-      "headword": "lightbulb",
-      "kind": "word",
-      "ipa": "/ˈlaɪtbʌlb/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "電球",
-          "example": "Could you replace the lightbulb in the meeting room?",
-          "exampleJa": "会議室の電球を交換してもらえますか。"
-        }
-      ],
-      "note": "light bulb と2語でも書く"
-    },
-    {
       "id": "toeic600:amplifier",
       "headword": "amplifier",
       "kind": "word",
@@ -1619,6 +1544,87 @@
           "meaning": "文鎮、ペーパーウェイト",
           "example": "She placed a glass paperweight on the documents to keep them from blowing away.",
           "exampleJa": "彼女は書類が飛ばないように、ガラスの文鎮を上に置いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:gala",
+      "headword": "gala",
+      "kind": "word",
+      "ipa": "/ˈɡeɪlə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "祝賀会、（特別な）催し",
+          "example": "The company will hold a gala to celebrate its fiftieth anniversary.",
+          "exampleJa": "その会社は創立50周年を祝って祝賀会を開く。"
+        }
+      ],
+      "note": "/ˈɡælə/ とも発音する。a gala dinner（祝賀晩餐会）の形でも使う。"
+    },
+    {
+      "id": "toeic600:lean-against",
+      "headword": "lean against",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜に立てかけてある、〜に寄りかかる",
+          "example": "A ladder is leaning against the side of the building.",
+          "exampleJa": "はしごが建物の側面に立てかけてある。"
+        }
+      ],
+      "note": "lean（hs3）の「寄りかかる」と同じ動詞の用法。写真描写問題で、物が壁などに立てかけてある様子によく使う。"
+    },
+    {
+      "id": "toeic600:exhibitor",
+      "headword": "exhibitor",
+      "kind": "word",
+      "ipa": "/ɪɡˈzɪbɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（展示会の）出展者、出品者",
+          "example": "More than two hundred exhibitors will set up booths at the trade show.",
+          "exampleJa": "200を超える出展者が見本市にブースを設ける。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:podcast",
+      "headword": "podcast",
+      "kind": "word",
+      "ipa": "/ˈpɑːdkæst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ポッドキャスト（ネット配信の番組）",
+          "example": "Our marketing team launched a weekly podcast about small business tips.",
+          "exampleJa": "当社のマーケティング部は、小規模企業向けの助言を伝える週1回のポッドキャストを始めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:typically",
+      "headword": "typically",
+      "kind": "word",
+      "ipa": "/ˈtɪpɪkli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "通常、たいてい",
+          "example": "Online orders typically arrive within three business days of payment.",
+          "exampleJa": "オンラインの注文品は通常、支払いから3営業日以内に届く。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "典型的に、いかにも",
+          "example": "The hotel serves a typically British breakfast with eggs and toast.",
+          "exampleJa": "そのホテルは卵とトーストの付いた、いかにもイギリス風の朝食を出す。"
         }
       ],
       "note": null

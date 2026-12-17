@@ -4,42 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "univ:synonymous",
-      "headword": "synonymous",
-      "kind": "word",
-      "ipa": "/sɪˈnɑːnɪməs/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（〜と）同義の、同じ意味の",
-          "example": "In everyday speech, \"liberty\" is often treated as synonymous with \"freedom.\"",
-          "exampleJa": "日常会話では、「liberty」はしばしば「freedom」と同義に扱われる。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "（〜の）代名詞となっている、すぐ連想される",
-          "example": "For many people, the city has become synonymous with high technology.",
-          "exampleJa": "多くの人にとって、その都市は先端技術の代名詞となっている。"
-        }
-      ],
-      "note": "be synonymous with A の形で使う。"
-    },
-    {
-      "id": "univ:sociocultural",
-      "headword": "sociocultural",
-      "kind": "word",
-      "ipa": "/ˌsoʊsioʊˈkʌltʃərəl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "社会文化的な",
-          "example": "Language learning is shaped by sociocultural factors as well as individual ability.",
-          "exampleJa": "言語学習は個人の能力だけでなく、社会文化的な要因にも左右される。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "univ:allegation",
       "headword": "allegation",
       "kind": "word",
@@ -1814,6 +1778,42 @@
         }
       ],
       "note": "in isolation from A（Aから切り離して）の形でも使う。"
+    },
+    {
+      "id": "univ:interrelated",
+      "headword": "interrelated",
+      "kind": "word",
+      "ipa": "/ˌɪntərɪˈleɪtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "相互に関連した",
+          "example": "Poverty, health, and education are closely interrelated problems in many developing regions.",
+          "exampleJa": "多くの発展途上地域では、貧困・健康・教育は密接に関連し合った問題である。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:suspension",
+      "headword": "suspension",
+      "kind": "word",
+      "ipa": "/səˈspenʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（一時的な）停止、中断",
+          "example": "The suspension of the research program surprised many scientists at the university.",
+          "exampleJa": "その研究計画の一時停止は、大学の多くの科学者を驚かせた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "停学、停職、出場停止",
+          "example": "The student received a two-week suspension for cheating on the final exam.",
+          "exampleJa": "その学生は期末試験での不正行為により2週間の停学処分を受けた。"
+        }
+      ],
+      "note": null
     }
   ]
 }

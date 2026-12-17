@@ -4,33 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "novel:curse",
-      "headword": "curse",
-      "kind": "word",
-      "ipa": "/kɜːrs/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "悪態をつく、〜をののしる",
-          "example": "He cursed under his breath when the rope slipped from his hands.",
-          "exampleJa": "ロープが手から滑り落ちると、彼は小声で悪態をついた。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "呪い",
-          "example": "The old woman claimed that a curse had been placed on the house.",
-          "exampleJa": "その老女は、その家には呪いがかけられていると言った。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "〜に呪いをかける",
-          "example": "The jealous witch cursed the young prince and turned him into a frog.",
-          "exampleJa": "嫉妬深い魔女は若い王子に呪いをかけ、カエルに変えてしまった。"
-        }
-      ],
-      "note": "curse under one's breath（小声で悪態をつく）の形でよく使う。"
-    },
-    {
       "id": "novel:pillowcase",
       "headword": "pillowcase",
       "kind": "word",
@@ -1697,6 +1670,21 @@
           "meaning": "解けかけた雪、ぬかるんだ雪",
           "example": "Cars splashed through the gray slush on the streets.",
           "exampleJa": "車が通りの灰色の雪解けのぬかるみをはね上げて走っていった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:crossbow",
+      "headword": "crossbow",
+      "kind": "word",
+      "ipa": "/ˈkrɔːsboʊ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "石弓、クロスボウ",
+          "example": "The hunter raised his crossbow and aimed at the shadow between the trees.",
+          "exampleJa": "狩人は石弓を構え、木々の間の影に狙いを定めた。"
         }
       ],
       "note": null

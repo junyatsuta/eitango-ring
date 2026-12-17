@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "novel:lapel",
-      "headword": "lapel",
-      "kind": "word",
-      "ipa": "/ləˈpel/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（上着の）襟の折り返し、ラペル",
-          "example": "He pinned a small silver badge to the lapel of his dark coat.",
-          "exampleJa": "彼は黒っぽいコートの襟に小さな銀のバッジを留めた。"
-        }
-      ],
-      "note": "通例 lapels と複数形で使う。grab A by the lapels は「Aの胸ぐらをつかむ」。"
-    },
-    {
       "id": "novel:scented",
       "headword": "scented",
       "kind": "word",
@@ -1691,6 +1676,21 @@
           "meaning": "心の広い、気前のよい",
           "example": "Their big-hearted neighbor often brought them soup when they were sick.",
           "exampleJa": "心の広い隣人は、彼らが病気のときによくスープを持ってきてくれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:rudder",
+      "headword": "rudder",
+      "kind": "word",
+      "ipa": "/ˈrʌdər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（船の）舵（かじ）",
+          "example": "The old fisherman gripped the rudder and steered the boat toward the harbor.",
+          "exampleJa": "老漁師は舵を握り、船を港へと向けた。"
         }
       ],
       "note": null

@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "toeic800:amortize",
-      "headword": "amortize",
-      "kind": "word",
-      "ipa": "/ˈæmərtaɪz/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を（分割で）償却する、返済する",
-          "example": "The company will amortize the cost of the new equipment over five years.",
-          "exampleJa": "会社は新しい設備の費用を5年かけて償却する予定だ。"
-        }
-      ],
-      "note": "名詞は amortization。/əˈmɔːrtaɪz/ とも発音する"
-    },
-    {
       "id": "toeic800:tie-in",
       "headword": "tie-in",
       "kind": "word",
@@ -1616,6 +1601,27 @@
         }
       ],
       "note": "bankrupt（破産した）は大学受験レベルで既出"
+    },
+    {
+      "id": "toeic800:registered",
+      "headword": "registered",
+      "kind": "word",
+      "ipa": "/ˈredʒɪstərd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "登録された、登録済みの",
+          "example": "Only registered participants may enter the seminar room after nine o'clock.",
+          "exampleJa": "9時以降にセミナー会場に入れるのは、登録済みの参加者だけです。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "書留の",
+          "example": "The signed contract was sent by registered mail to the client's office.",
+          "exampleJa": "署名済みの契約書は、書留郵便で顧客の事務所に送られた。"
+        }
+      ],
+      "note": "registered trademark（登録商標）、registered mail（書留郵便）の形でよく使う。"
     }
   ]
 }

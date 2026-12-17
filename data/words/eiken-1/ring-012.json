@@ -4,93 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-1:ungodly",
-      "headword": "ungodly",
-      "kind": "word",
-      "ipa": "/ʌnˈɡɑːdli/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（時間が）とんでもない、非常識な",
-          "example": "The negotiators were still arguing over the treaty at an ungodly hour.",
-          "exampleJa": "交渉担当者たちは、とんでもない時間になってもまだ条約をめぐって議論していた。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "神を恐れない、不信心な",
-          "example": "Some preachers once condemned the theater as an ungodly form of entertainment.",
-          "exampleJa": "かつて一部の説教師は、演劇を神を恐れぬ娯楽だと非難した。"
-        }
-      ],
-      "note": "at an ungodly hour（とんでもない時間に）の形でよく使う"
-    },
-    {
-      "id": "eiken-1:interloper",
-      "headword": "interloper",
-      "kind": "word",
-      "ipa": "/ˈɪntərloʊpər/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "侵入者、よそ者、でしゃばり",
-          "example": "Long-time residents treated the new developers as interlopers in their quiet village.",
-          "exampleJa": "古くからの住民は、新しい開発業者を静かな村への侵入者として扱った。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:inter",
-      "headword": "inter",
-      "kind": "word",
-      "ipa": "/ɪnˈtɜːr/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を埋葬する",
-          "example": "The remains of the unknown soldiers were interred in a national cemetery.",
-          "exampleJa": "身元不明の兵士たちの遺骨は国立墓地に埋葬された。"
-        }
-      ],
-      "note": "硬い語。名詞は interment（埋葬）。過去形は interred"
-    },
-    {
-      "id": "eiken-1:knead",
-      "headword": "knead",
-      "kind": "word",
-      "ipa": "/niːd/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "（パン生地など）をこねる",
-          "example": "Knead the dough for about ten minutes until it becomes smooth and elastic.",
-          "exampleJa": "生地がなめらかで弾力が出るまで、10分ほどこねてください。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "（筋肉など）をもみほぐす",
-          "example": "The therapist kneaded the stiff muscles in his shoulders and neck.",
-          "exampleJa": "セラピストは彼の肩と首のこった筋肉をもみほぐした。"
-        }
-      ],
-      "note": "need と同じ発音"
-    },
-    {
-      "id": "eiken-1:forthwith",
-      "headword": "forthwith",
-      "kind": "word",
-      "ipa": "/ˌfɔːrθˈwɪθ/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "直ちに、即刻",
-          "example": "The court ordered that the illegal construction be halted forthwith.",
-          "exampleJa": "裁判所はその違法建築を直ちに中止するよう命じた。"
-        }
-      ],
-      "note": "法律文書などで使う硬い語"
-    },
-    {
       "id": "eiken-1:perspicacious",
       "headword": "perspicacious",
       "kind": "word",
@@ -1748,6 +1661,81 @@
         }
       ],
       "note": "bow out of 〜。bow は /baʊ/"
+    },
+    {
+      "id": "eiken-1:cupidity",
+      "headword": "cupidity",
+      "kind": "word",
+      "ipa": "/kjuːˈpɪdəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（金銭・財産への）強欲、貪欲",
+          "example": "The scandal exposed the cupidity of executives who cared only about their bonuses.",
+          "exampleJa": "その不祥事は、自分のボーナスにしか関心のない経営陣の強欲さを露呈させた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:incrementally",
+      "headword": "incrementally",
+      "kind": "word",
+      "ipa": "/ˌɪŋkrəˈmentəli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "少しずつ、段階的に",
+          "example": "The government plans to raise the minimum wage incrementally over five years.",
+          "exampleJa": "政府は5年かけて最低賃金を段階的に引き上げる計画だ。"
+        }
+      ],
+      "note": "形容詞 incremental（漸進的な）"
+    },
+    {
+      "id": "eiken-1:sop",
+      "headword": "sop",
+      "kind": "word",
+      "ipa": "/sɑːp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（なだめるための）譲歩、懐柔策",
+          "example": "The small tax cut was merely a sop to angry voters before the election.",
+          "exampleJa": "そのわずかな減税は、選挙前に怒った有権者をなだめるための懐柔策にすぎなかった。"
+        }
+      ],
+      "note": "a sop to 〜（〜へのご機嫌取り）の形で使うことが多い"
+    },
+    {
+      "id": "eiken-1:gnash",
+      "headword": "gnash",
+      "kind": "word",
+      "ipa": "/næʃ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（歯）をきしらせる、歯ぎしりする",
+          "example": "Opposition leaders gnashed their teeth over the court's unexpected ruling.",
+          "exampleJa": "野党の指導者たちは、裁判所の予想外の判決にひどく悔しがった。"
+        }
+      ],
+      "note": "gnash one's teeth（歯ぎしりする、ひどく悔しがる）の形で使うことが多い"
+    },
+    {
+      "id": "eiken-1:embolden",
+      "headword": "embolden",
+      "kind": "word",
+      "ipa": "/ɪmˈboʊldn/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を大胆にする、勇気づける",
+          "example": "Emboldened by early success, the activists expanded their campaign to other cities.",
+          "exampleJa": "初期の成功に勢いづいて、活動家たちは運動を他の都市へ広げた。"
+        }
+      ],
+      "note": "be emboldened by 〜（〜に勢いづく）の受動態が多い"
     }
   ]
 }

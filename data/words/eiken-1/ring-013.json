@@ -4,81 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-1:cupidity",
-      "headword": "cupidity",
-      "kind": "word",
-      "ipa": "/kjuːˈpɪdəti/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（金銭・財産への）強欲、貪欲",
-          "example": "The scandal exposed the cupidity of executives who cared only about their bonuses.",
-          "exampleJa": "その不祥事は、自分のボーナスにしか関心のない経営陣の強欲さを露呈させた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:incrementally",
-      "headword": "incrementally",
-      "kind": "word",
-      "ipa": "/ˌɪŋkrəˈmentəli/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "少しずつ、段階的に",
-          "example": "The government plans to raise the minimum wage incrementally over five years.",
-          "exampleJa": "政府は5年かけて最低賃金を段階的に引き上げる計画だ。"
-        }
-      ],
-      "note": "形容詞 incremental（漸進的な）"
-    },
-    {
-      "id": "eiken-1:sop",
-      "headword": "sop",
-      "kind": "word",
-      "ipa": "/sɑːp/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（なだめるための）譲歩、懐柔策",
-          "example": "The small tax cut was merely a sop to angry voters before the election.",
-          "exampleJa": "そのわずかな減税は、選挙前に怒った有権者をなだめるための懐柔策にすぎなかった。"
-        }
-      ],
-      "note": "a sop to 〜（〜へのご機嫌取り）の形で使うことが多い"
-    },
-    {
-      "id": "eiken-1:gnash",
-      "headword": "gnash",
-      "kind": "word",
-      "ipa": "/næʃ/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "（歯）をきしらせる、歯ぎしりする",
-          "example": "Opposition leaders gnashed their teeth over the court's unexpected ruling.",
-          "exampleJa": "野党の指導者たちは、裁判所の予想外の判決にひどく悔しがった。"
-        }
-      ],
-      "note": "gnash one's teeth（歯ぎしりする、ひどく悔しがる）の形で使うことが多い"
-    },
-    {
-      "id": "eiken-1:embolden",
-      "headword": "embolden",
-      "kind": "word",
-      "ipa": "/ɪmˈboʊldn/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を大胆にする、勇気づける",
-          "example": "Emboldened by early success, the activists expanded their campaign to other cities.",
-          "exampleJa": "初期の成功に勢いづいて、活動家たちは運動を他の都市へ広げた。"
-        }
-      ],
-      "note": "be emboldened by 〜（〜に勢いづく）の受動態が多い"
-    },
-    {
       "id": "eiken-1:clench",
       "headword": "clench",
       "kind": "word",
@@ -1670,6 +1595,111 @@
         }
       ],
       "note": "mill around とも言う"
+    },
+    {
+      "id": "eiken-1:dab",
+      "headword": "dab",
+      "kind": "word",
+      "ipa": "/dæb/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を軽くたたいて塗る（拭く）",
+          "example": "She dabbed a little ointment on the cut before covering it.",
+          "exampleJa": "彼女は傷口を覆う前に、軟膏を少し軽くたたくように塗った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "少量、ひと塗り",
+          "example": "Add a dab of butter to the sauce just before serving.",
+          "exampleJa": "出す直前に、ソースにバターを少量加えなさい。"
+        }
+      ],
+      "note": "dab A on B（AをBに軽く塗る）、dab at 〜（〜を軽くたたく）"
+    },
+    {
+      "id": "eiken-1:lair",
+      "headword": "lair",
+      "kind": "word",
+      "ipa": "/ler/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（野獣の）巣穴、ねぐら",
+          "example": "The wolves returned to their lair high in the rocky hills.",
+          "exampleJa": "オオカミたちは岩だらけの丘の高所にある巣穴に戻った。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（悪人の）隠れ家、アジト",
+          "example": "The detectives finally located the smugglers' lair in an abandoned warehouse.",
+          "exampleJa": "刑事たちはついに、廃倉庫にある密輸団の隠れ家を突き止めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:dim-witted",
+      "headword": "dim-witted",
+      "kind": "word",
+      "ipa": "/ˌdɪmˈwɪtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "頭の鈍い、愚かな",
+          "example": "The film portrays the king's advisers as dim-witted and easily fooled.",
+          "exampleJa": "その映画は王の側近たちを、頭が鈍くすぐにだまされる人物として描いている。"
+        }
+      ],
+      "note": "侮蔑的な語"
+    },
+    {
+      "id": "eiken-1:triviality",
+      "headword": "triviality",
+      "kind": "word",
+      "ipa": "/ˌtrɪviˈæləti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "些細なこと、取るに足りないこと",
+          "example": "The committee wasted the whole meeting arguing over trivialities.",
+          "exampleJa": "委員会は些細なことで言い争って、会議をまるごと無駄にした。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "些細さ、つまらなさ",
+          "example": "The triviality of the dispute surprised many outside observers.",
+          "exampleJa": "その争いがあまりに些細なことに、多くの外部の観察者は驚いた。"
+        }
+      ],
+      "note": "形容詞は trivial"
+    },
+    {
+      "id": "eiken-1:stub",
+      "headword": "stub",
+      "kind": "word",
+      "ipa": "/stʌb/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（チケットの）半券、（小切手の）控え",
+          "example": "Keep your ticket stub in case you need to leave and come back.",
+          "exampleJa": "途中で出て戻ってくる場合に備えて、チケットの半券を持っていてください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（鉛筆・たばこなどの）使い残り、吸い殻",
+          "example": "He crushed the cigarette stub under his shoe and walked away.",
+          "exampleJa": "彼はたばこの吸い殻を靴で踏み消して立ち去った。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（つま先）を〜にぶつける",
+          "example": "I stubbed my toe on the leg of the bed in the dark.",
+          "exampleJa": "暗がりでベッドの脚につま先をぶつけた。"
+        }
+      ],
+      "note": "stub out（たばこをもみ消す）"
     }
   ]
 }

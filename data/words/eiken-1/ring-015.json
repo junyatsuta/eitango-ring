@@ -4,87 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-1:gabble",
-      "headword": "gabble",
-      "kind": "word",
-      "ipa": "/ˈɡæbl/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "早口でぺちゃくちゃしゃべる、まくし立てる",
-          "example": "Nervous at the podium, the speaker gabbled through his notes and finished early.",
-          "exampleJa": "演壇で緊張した講演者は、原稿を早口でまくし立てて早めに終えた。"
-        }
-      ],
-      "note": "名詞で「早口で聞き取れないおしゃべり」の意味もある。"
-    },
-    {
-      "id": "eiken-1:jut",
-      "headword": "jut",
-      "kind": "word",
-      "ipa": "/dʒʌt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "突き出る、張り出す",
-          "example": "A narrow rocky peninsula juts out into the sea near the old lighthouse.",
-          "exampleJa": "古い灯台の近くで、細い岩の半島が海に突き出している。"
-        }
-      ],
-      "note": "jut out (into / from 〜) の形でよく使う。"
-    },
-    {
-      "id": "eiken-1:feral",
-      "headword": "feral",
-      "kind": "word",
-      "ipa": "/ˈferəl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（動物が）野生化した",
-          "example": "Feral cats have caused a sharp decline in the island's native bird population.",
-          "exampleJa": "野生化した猫のせいで、島の在来の鳥の数が激減している。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "野性的な、獰猛な",
-          "example": "The crowd let out a feral roar when the referee's decision was announced.",
-          "exampleJa": "審判の判定が発表されると、観衆は獣のような叫び声を上げた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:perky",
-      "headword": "perky",
-      "kind": "word",
-      "ipa": "/ˈpɜːrki/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "元気のいい、快活な",
-          "example": "Despite the early hour, the volunteers were perky and eager to start work.",
-          "exampleJa": "朝早い時間にもかかわらず、ボランティアたちは元気いっぱいで、早く作業を始めたがっていた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:freewheeling",
-      "headword": "freewheeling",
-      "kind": "word",
-      "ipa": "/ˌfriːˈwiːlɪŋ/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "自由奔放な、型にはまらない",
-          "example": "The seminar featured a freewheeling discussion of ethics, art, and technology.",
-          "exampleJa": "そのセミナーでは、倫理、芸術、技術について自由闊達な議論が行われた。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "eiken-1:equable",
       "headword": "equable",
       "kind": "word",
@@ -1712,6 +1631,81 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "eiken-1:underwhelm",
+      "headword": "underwhelm",
+      "kind": "word",
+      "ipa": "/ˌʌndərˈwelm/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜の期待を下回る、〜をがっかりさせる",
+          "example": "The long-awaited sequel underwhelmed critics, who found its plot predictable.",
+          "exampleJa": "待望の続編は、筋書きが予想どおりだと感じた批評家たちを失望させた。"
+        }
+      ],
+      "note": "be underwhelmed by 〜 の形が多い。形容詞 underwhelming（期待外れの）"
+    },
+    {
+      "id": "eiken-1:folly",
+      "headword": "folly",
+      "kind": "word",
+      "ipa": "/ˈfɑːli/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "愚かさ、愚行",
+          "example": "Historians now regard the costly war as an act of political folly.",
+          "exampleJa": "歴史家たちは今では、その多大な犠牲を払った戦争を政治的な愚行とみなしている。"
+        }
+      ],
+      "note": "It is folly to do（〜するのは愚かだ）"
+    },
+    {
+      "id": "eiken-1:daunt",
+      "headword": "daunt",
+      "kind": "word",
+      "ipa": "/dɔːnt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をひるませる、〜の気力をくじく",
+          "example": "The scale of the climate crisis should not daunt young activists.",
+          "exampleJa": "気候危機の規模に、若い活動家たちがひるむべきではない。"
+        }
+      ],
+      "note": "be daunted by 〜（〜にひるむ）。形容詞 daunting"
+    },
+    {
+      "id": "eiken-1:elation",
+      "headword": "elation",
+      "kind": "word",
+      "ipa": "/ɪˈleɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "大喜び、高揚感",
+          "example": "The scientists felt a surge of elation when the experiment finally succeeded.",
+          "exampleJa": "実験がついに成功したとき、科学者たちは喜びがこみ上げるのを感じた。"
+        }
+      ],
+      "note": "形容詞 elated"
+    },
+    {
+      "id": "eiken-1:bemused",
+      "headword": "bemused",
+      "kind": "word",
+      "ipa": "/bɪˈmjuːzd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "当惑した、困惑した",
+          "example": "Voters seemed bemused by the candidate's contradictory statements on taxes.",
+          "exampleJa": "有権者たちは、その候補者の税に関する矛盾した発言に当惑しているようだった。"
+        }
+      ],
+      "note": "「面白がっている」の意味で使われることもあるが、本来は「当惑した」"
     }
   ]
 }

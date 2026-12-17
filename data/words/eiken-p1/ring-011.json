@@ -4,93 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-p1:regiment",
-      "headword": "regiment",
-      "kind": "word",
-      "ipa": "/ˈredʒɪmənt/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "連隊",
-          "example": "He served in an infantry regiment for ten years before entering politics.",
-          "exampleJa": "彼は政界に入る前、10年間歩兵連隊に所属していた。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "〜を厳しく統制する、管理する",
-          "example": "Some parents regiment their children's schedules so tightly that no free time remains.",
-          "exampleJa": "子どもの予定を厳しく管理しすぎて、自由な時間がまったく残らない親もいる。"
-        }
-      ],
-      "note": "動詞は /ˈredʒɪment/。形容詞 regimented（厳しく統制された）でよく使う"
-    },
-    {
-      "id": "eiken-p1:parable",
-      "headword": "parable",
-      "kind": "word",
-      "ipa": "/ˈpærəbl/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "たとえ話、寓話",
-          "example": "The speaker used a simple parable to explain the dangers of short-term thinking.",
-          "exampleJa": "講演者は短期的な考え方の危険性を説明するため、簡単なたとえ話を用いた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:reestablish",
-      "headword": "reestablish",
-      "kind": "word",
-      "ipa": "/ˌriːɪˈstæblɪʃ/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を再建する、回復する",
-          "example": "The two countries are working to reestablish trade ties after years of tension.",
-          "exampleJa": "両国は長年の緊張の後、貿易関係の回復に取り組んでいる。"
-        }
-      ],
-      "note": "re-establish とも書く"
-    },
-    {
-      "id": "eiken-p1:debase",
-      "headword": "debase",
-      "kind": "word",
-      "ipa": "/dɪˈbeɪs/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜の価値・品位を下げる",
-          "example": "Critics claim that reality shows debase public taste and reward bad behavior.",
-          "exampleJa": "批評家たちは、リアリティ番組は大衆の趣味の質を下げ、悪い行いを助長すると主張する。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "（通貨）の価値を下げる",
-          "example": "Printing too much money can debase a currency and lead to rapid inflation.",
-          "exampleJa": "お金を刷りすぎると通貨の価値が下がり、急激なインフレにつながりうる。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:effortless",
-      "headword": "effortless",
-      "kind": "word",
-      "ipa": "/ˈefərtləs/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "楽々とした、苦労のない",
-          "example": "Her speech seemed effortless, but she had practiced it for weeks.",
-          "exampleJa": "彼女のスピーチは楽々としているように見えたが、何週間も練習していた。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "eiken-p1:saga",
       "headword": "saga",
       "kind": "word",
@@ -1018,21 +931,6 @@
       "note": "It would be remiss of me not to do（〜しないのは怠慢だ）の形でよく使う"
     },
     {
-      "id": "eiken-p1:tradeoff",
-      "headword": "tradeoff",
-      "kind": "word",
-      "ipa": "/ˈtreɪdɔːf/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（両立しないものの）兼ね合い、トレードオフ",
-          "example": "There is often a tradeoff between economic growth and environmental protection.",
-          "exampleJa": "経済成長と環境保護の間には、しばしば兼ね合いの問題がある。"
-        }
-      ],
-      "note": "trade-off とも書く"
-    },
-    {
       "id": "eiken-p1:hit-the-ground-running",
       "headword": "hit the ground running",
       "kind": "phrase",
@@ -1748,6 +1646,114 @@
         }
       ],
       "note": "Snap out of it!（しっかりして）"
+    },
+    {
+      "id": "eiken-p1:mend",
+      "headword": "mend",
+      "kind": "word",
+      "ipa": "/mend/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を修理する、繕う",
+          "example": "Volunteers gathered on Saturday to mend the fences damaged by the storm.",
+          "exampleJa": "嵐で壊れた柵を直すため、土曜日にボランティアが集まった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（関係など）を修復する、改善する",
+          "example": "The two countries are trying to mend relations after years of trade disputes.",
+          "exampleJa": "両国は長年の貿易摩擦の後、関係を修復しようとしている。"
+        }
+      ],
+      "note": "mend one's ways（行いを改める）"
+    },
+    {
+      "id": "eiken-p1:carefree",
+      "headword": "carefree",
+      "kind": "word",
+      "ipa": "/ˈkerfriː/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "気楽な、心配のない",
+          "example": "Many adults look back fondly on the carefree days of their childhood.",
+          "exampleJa": "多くの大人は、子ども時代の気楽な日々を懐かしく振り返る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:tomb",
+      "headword": "tomb",
+      "kind": "word",
+      "ipa": "/tuːm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "墓、墓所",
+          "example": "Archaeologists discovered pottery and jewelry inside the ancient tomb.",
+          "exampleJa": "考古学者たちはその古代の墓の中から陶器と装飾品を発見した。"
+        }
+      ],
+      "note": "b は発音しない"
+    },
+    {
+      "id": "eiken-p1:straddle",
+      "headword": "straddle",
+      "kind": "word",
+      "ipa": "/ˈstrædl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜にまたがる",
+          "example": "The boy straddled the fallen log and pretended it was a horse.",
+          "exampleJa": "少年は倒れた丸太にまたがり、馬に乗っているふりをした。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（境界・分野など）の両側にまたがる",
+          "example": "The national park straddles the border between two countries.",
+          "exampleJa": "その国立公園は二国間の国境にまたがっている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:beleaguered",
+      "headword": "beleaguered",
+      "kind": "word",
+      "ipa": "/bɪˈliːɡərd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "苦境に立たされた、悩まされている",
+          "example": "The beleaguered airline announced another round of job cuts this spring.",
+          "exampleJa": "苦境に立たされたその航空会社は、この春さらなる人員削減を発表した。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "包囲された",
+          "example": "Supplies finally reached the beleaguered town after weeks of waiting.",
+          "exampleJa": "何週間も待った末、包囲された町にようやく物資が届いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:heinous",
+      "headword": "heinous",
+      "kind": "word",
+      "ipa": "/ˈheɪnəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "極悪な、憎むべき",
+          "example": "Cheating elderly people out of their savings is a heinous crime.",
+          "exampleJa": "高齢者から貯金をだまし取るのは極悪な犯罪だ。"
+        }
+      ],
+      "note": "heinous crime の形でよく使う"
     }
   ]
 }

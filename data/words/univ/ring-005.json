@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "univ:comprehensible",
-      "headword": "comprehensible",
-      "kind": "word",
-      "ipa": "/ˌkɑːmprɪˈhensəbl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "理解できる、分かりやすい",
-          "example": "The professor made complex theories comprehensible to first-year students.",
-          "exampleJa": "教授は複雑な理論を1年生にも理解できるものにした。"
-        }
-      ],
-      "note": "反意語は incomprehensible（理解できない）"
-    },
-    {
       "id": "univ:counterargument",
       "headword": "counterargument",
       "kind": "word",
@@ -1634,6 +1619,21 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "univ:exemption",
+      "headword": "exemption",
+      "kind": "word",
+      "ipa": "/ɪɡˈzempʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（義務・税などの）免除",
+          "example": "Small charities often receive an exemption from certain taxes.",
+          "exampleJa": "小規模な慈善団体は、特定の税の免除を受けることが多い。"
+        }
+      ],
+      "note": "exemption from A（A の免除）。動詞は exempt"
     }
   ]
 }

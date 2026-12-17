@@ -4,42 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "univ:interrelated",
-      "headword": "interrelated",
-      "kind": "word",
-      "ipa": "/ˌɪntərɪˈleɪtɪd/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "相互に関連した",
-          "example": "Poverty, health, and education are closely interrelated problems in many developing regions.",
-          "exampleJa": "多くの発展途上地域では、貧困・健康・教育は密接に関連し合った問題である。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "univ:suspension",
-      "headword": "suspension",
-      "kind": "word",
-      "ipa": "/səˈspenʃn/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（一時的な）停止、中断",
-          "example": "The suspension of the research program surprised many scientists at the university.",
-          "exampleJa": "その研究計画の一時停止は、大学の多くの科学者を驚かせた。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "停学、停職、出場停止",
-          "example": "The student received a two-week suspension for cheating on the final exam.",
-          "exampleJa": "その学生は期末試験での不正行為により2週間の停学処分を受けた。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "univ:cardinal",
       "headword": "cardinal",
       "kind": "word",
@@ -1634,6 +1598,42 @@
         }
       ],
       "note": "be par for the course の形で使う。"
+    },
+    {
+      "id": "univ:progressive",
+      "headword": "progressive",
+      "kind": "word",
+      "ipa": "/prəˈɡresɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "進歩的な、革新的な",
+          "example": "The university adopted progressive policies to support students from low-income families.",
+          "exampleJa": "その大学は低所得家庭の学生を支援する進歩的な方針を採用した。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "段階的な、徐々に進む",
+          "example": "The disease causes a progressive loss of memory over several years.",
+          "exampleJa": "その病気は数年かけて記憶を徐々に失わせる。"
+        }
+      ],
+      "note": "progressive tax（累進課税）のように「累進的な」の意味でも使う。"
+    },
+    {
+      "id": "univ:devoid",
+      "headword": "devoid",
+      "kind": "word",
+      "ipa": "/dɪˈvɔɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（〜が）まったくない、欠けている",
+          "example": "The report was devoid of any evidence to support its bold claims.",
+          "exampleJa": "その報告書には、大胆な主張を裏付ける証拠がまったくなかった。"
+        }
+      ],
+      "note": "be devoid of 〜 の形で使う。"
     }
   ]
 }

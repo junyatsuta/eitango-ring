@@ -4,108 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-p1:parched",
-      "headword": "parched",
-      "kind": "word",
-      "ipa": "/pɑːrtʃt/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（土地が）干からびた、乾ききった",
-          "example": "Months without rain left the farmland parched and the crops dying.",
-          "exampleJa": "何か月も雨が降らず、農地は干からび、作物は枯れかけていた。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "のどがからからの",
-          "example": "After the long hike in the sun, we were all parched.",
-          "exampleJa": "日なたを長時間歩いた後、私たちは皆のどがからからだった。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:deface",
-      "headword": "deface",
-      "kind": "word",
-      "ipa": "/dɪˈfeɪs/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を（落書きなどで）汚す、外観を損なう",
-          "example": "Someone defaced the historic statue with spray paint overnight.",
-          "exampleJa": "誰かが夜のうちに歴史的な像をスプレー塗料で汚した。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:thoughtless",
-      "headword": "thoughtless",
-      "kind": "word",
-      "ipa": "/ˈθɔːtləs/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "思いやりのない",
-          "example": "It was thoughtless of him to forget his mother's birthday again.",
-          "exampleJa": "また母親の誕生日を忘れるなんて、彼は思いやりがなかった。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "軽率な、不注意な",
-          "example": "A single thoughtless comment online can damage a company's reputation.",
-          "exampleJa": "ネット上のたった一つの軽率な発言が企業の評判を傷つけることがある。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:disheveled",
-      "headword": "disheveled",
-      "kind": "word",
-      "ipa": "/dɪˈʃevld/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（髪・服装が）乱れた、だらしない",
-          "example": "He arrived at the meeting late, looking tired and disheveled.",
-          "exampleJa": "彼は疲れた様子で身なりも乱れたまま、会議に遅れて到着した。"
-        }
-      ],
-      "note": "イギリス英語のつづりは dishevelled。"
-    },
-    {
-      "id": "eiken-p1:restrained",
-      "headword": "restrained",
-      "kind": "word",
-      "ipa": "/rɪˈstreɪnd/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "控えめな、抑制のきいた",
-          "example": "The museum's restrained design lets visitors focus on the artwork.",
-          "exampleJa": "その美術館の控えめなデザインのおかげで、来館者は作品に集中できる。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:coddle",
-      "headword": "coddle",
-      "kind": "word",
-      "ipa": "/ˈkɑːdl/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を甘やかす、過保護にする",
-          "example": "Some experts warn that parents who coddle children make them less resilient.",
-          "exampleJa": "子どもを甘やかす親は子どもの回復力を弱めると警告する専門家もいる。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "eiken-p1:ahead-of-the-curve",
       "headword": "ahead of the curve",
       "kind": "phrase",
@@ -1748,6 +1646,114 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "eiken-p1:dote",
+      "headword": "dote",
+      "kind": "word",
+      "ipa": "/doʊt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（dote on で）〜を溺愛する",
+          "example": "Her grandparents dote on her and buy her almost anything she wants.",
+          "exampleJa": "祖父母は彼女を溺愛していて、欲しがるものはほとんど何でも買ってあげる。"
+        }
+      ],
+      "note": "dote on A の形で使う"
+    },
+    {
+      "id": "eiken-p1:thrash",
+      "headword": "thrash",
+      "kind": "word",
+      "ipa": "/θræʃ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を大差で打ち負かす",
+          "example": "The home team thrashed their rivals by six goals in the final.",
+          "exampleJa": "地元チームは決勝でライバルに6点差で圧勝した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "のたうち回る、激しく動く",
+          "example": "The fish thrashed wildly in the net as the fishermen pulled it aboard.",
+          "exampleJa": "漁師たちが網を引き上げると、魚が網の中で激しく暴れた。"
+        }
+      ],
+      "note": "thrash A out（Aを徹底的に話し合って解決する）の形もある"
+    },
+    {
+      "id": "eiken-p1:skittish",
+      "headword": "skittish",
+      "kind": "word",
+      "ipa": "/ˈskɪtɪʃ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（投資家・市場などが）神経質な、びくびくした",
+          "example": "Investors grew skittish after the central bank hinted at another rate increase.",
+          "exampleJa": "中央銀行が追加利上げを示唆すると、投資家は神経質になった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（馬などが）物に驚きやすい",
+          "example": "The skittish horse jumped at every sudden noise on the road.",
+          "exampleJa": "その臆病な馬は、道で突然音がするたびに跳び上がった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:unabashed",
+      "headword": "unabashed",
+      "kind": "word",
+      "ipa": "/ˌʌnəˈbæʃt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "臆面もない、恥じることのない",
+          "example": "The senator was unabashed in his support for the controversial tax plan.",
+          "exampleJa": "その上院議員は、物議を醸す税制案への支持を臆面もなく表明した。"
+        }
+      ],
+      "note": "副詞 unabashedly（臆面もなく）"
+    },
+    {
+      "id": "eiken-p1:heady",
+      "headword": "heady",
+      "kind": "word",
+      "ipa": "/ˈhedi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "気分を高揚させる、わくわくする",
+          "example": "The company enjoyed a heady period of rapid growth in its early years.",
+          "exampleJa": "その会社は創業当初、急成長という高揚した時期を味わった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（香り・酒が）強烈な、頭がくらくらする",
+          "example": "The garden was filled with the heady scent of blooming jasmine.",
+          "exampleJa": "庭は咲き誇るジャスミンの強い香りで満ちていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:glisten",
+      "headword": "glisten",
+      "kind": "word",
+      "ipa": "/ˈɡlɪsn/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（濡れて）光る、きらめく",
+          "example": "The wet streets glistened under the streetlights after the evening rain.",
+          "exampleJa": "夕方の雨の後、濡れた通りが街灯の下で光っていた。"
+        }
+      ],
+      "note": "水・汗・油などで濡れたものが光るときに使う"
     }
   ]
 }

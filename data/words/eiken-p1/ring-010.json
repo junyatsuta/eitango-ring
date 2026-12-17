@@ -4,99 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-p1:watchful",
-      "headword": "watchful",
-      "kind": "word",
-      "ipa": "/ˈwɑːtʃfl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "用心深い、注意深く見守る",
-          "example": "Parents should keep a watchful eye on how their children use the internet.",
-          "exampleJa": "親は子どもがインターネットをどう使っているか注意深く見守るべきだ。"
-        }
-      ],
-      "note": "keep a watchful eye on 〜（〜を注意して見守る）"
-    },
-    {
-      "id": "eiken-p1:aghast",
-      "headword": "aghast",
-      "kind": "word",
-      "ipa": "/əˈɡæst/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "ぎょっとして、愕然として",
-          "example": "Residents were aghast when they learned the forest would be cleared for a highway.",
-          "exampleJa": "高速道路のために森が切り開かれると知って、住民は愕然とした。"
-        }
-      ],
-      "note": "be aghast at 〜。名詞の前には置かない"
-    },
-    {
-      "id": "eiken-p1:gloat",
-      "headword": "gloat",
-      "kind": "word",
-      "ipa": "/ɡloʊt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "（他人の失敗や自分の成功に）ほくそ笑む",
-          "example": "The winning party should not gloat over its rivals' defeat after the election.",
-          "exampleJa": "選挙後、勝った政党は対立政党の敗北をほくそ笑むべきではない。"
-        }
-      ],
-      "note": "gloat over / about 〜"
-    },
-    {
-      "id": "eiken-p1:relapse",
-      "headword": "relapse",
-      "kind": "word",
-      "ipa": "/rɪˈlæps/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（病気の）再発、ぶり返し",
-          "example": "Patients who stop taking their medicine too early face a higher risk of relapse.",
-          "exampleJa": "薬を早くやめすぎた患者は、再発の危険が高くなる。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "（悪い状態・習慣に）逆戻りする",
-          "example": "Many smokers relapse into their old habits within a few months of quitting.",
-          "exampleJa": "多くの喫煙者は、禁煙して数か月のうちに元の習慣に逆戻りする。"
-        }
-      ],
-      "note": "relapse into 〜。名詞は /ˈriːlæps/ とも発音する"
-    },
-    {
-      "id": "eiken-p1:wrench",
-      "headword": "wrench",
-      "kind": "word",
-      "ipa": "/rentʃ/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜をねじり取る、ぐいと引っ張る",
-          "example": "The strong wind wrenched the door from his hand and slammed it shut.",
-          "exampleJa": "強風がドアを彼の手からもぎ取り、バタンと閉めた。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（別れなどの）つらさ、心の痛み",
-          "example": "Leaving her hometown to work abroad was a terrible wrench for her.",
-          "exampleJa": "海外で働くために故郷を離れるのは、彼女にとってひどくつらいことだった。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "レンチ、スパナ",
-          "example": "He used a wrench to tighten the bolts on the bicycle wheel.",
-          "exampleJa": "彼はレンチを使って自転車の車輪のボルトを締めた。"
-        }
-      ],
-      "note": "「レンチ」はイギリス英語では spanner とも言う"
-    },
-    {
       "id": "eiken-p1:improbable",
       "headword": "improbable",
       "kind": "word",
@@ -1667,6 +1574,93 @@
           "meaning": "〜を探り出す、突き止める",
           "example": "Journalists spent months ferreting out the truth about the company's hidden debts.",
           "exampleJa": "記者たちは何か月もかけて、その会社の隠れた負債の真相を探り出した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:regiment",
+      "headword": "regiment",
+      "kind": "word",
+      "ipa": "/ˈredʒɪmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "連隊",
+          "example": "He served in an infantry regiment for ten years before entering politics.",
+          "exampleJa": "彼は政界に入る前、10年間歩兵連隊に所属していた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を厳しく統制する、管理する",
+          "example": "Some parents regiment their children's schedules so tightly that no free time remains.",
+          "exampleJa": "子どもの予定を厳しく管理しすぎて、自由な時間がまったく残らない親もいる。"
+        }
+      ],
+      "note": "動詞は /ˈredʒɪment/。形容詞 regimented（厳しく統制された）でよく使う"
+    },
+    {
+      "id": "eiken-p1:parable",
+      "headword": "parable",
+      "kind": "word",
+      "ipa": "/ˈpærəbl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "たとえ話、寓話",
+          "example": "The speaker used a simple parable to explain the dangers of short-term thinking.",
+          "exampleJa": "講演者は短期的な考え方の危険性を説明するため、簡単なたとえ話を用いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:reestablish",
+      "headword": "reestablish",
+      "kind": "word",
+      "ipa": "/ˌriːɪˈstæblɪʃ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を再建する、回復する",
+          "example": "The two countries are working to reestablish trade ties after years of tension.",
+          "exampleJa": "両国は長年の緊張の後、貿易関係の回復に取り組んでいる。"
+        }
+      ],
+      "note": "re-establish とも書く"
+    },
+    {
+      "id": "eiken-p1:debase",
+      "headword": "debase",
+      "kind": "word",
+      "ipa": "/dɪˈbeɪs/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜の価値・品位を下げる",
+          "example": "Critics claim that reality shows debase public taste and reward bad behavior.",
+          "exampleJa": "批評家たちは、リアリティ番組は大衆の趣味の質を下げ、悪い行いを助長すると主張する。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（通貨）の価値を下げる",
+          "example": "Printing too much money can debase a currency and lead to rapid inflation.",
+          "exampleJa": "お金を刷りすぎると通貨の価値が下がり、急激なインフレにつながりうる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:effortless",
+      "headword": "effortless",
+      "kind": "word",
+      "ipa": "/ˈefərtləs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "楽々とした、苦労のない",
+          "example": "Her speech seemed effortless, but she had practiced it for weeks.",
+          "exampleJa": "彼女のスピーチは楽々としているように見えたが、何週間も練習していた。"
         }
       ],
       "note": null

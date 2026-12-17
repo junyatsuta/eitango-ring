@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "drama:chummy",
-      "headword": "chummy",
-      "kind": "word",
-      "ipa": "/ˈtʃʌmi/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（〜と）仲のよい、親しげな",
-          "example": "You two seem pretty chummy all of a sudden. What's going on?",
-          "exampleJa": "君たち、急にずいぶん仲良さそうだね。どうしたの？"
-        }
-      ],
-      "note": "chummy with A の形。皮肉っぽく使うことも多い。"
-    },
-    {
       "id": "drama:mark-my-words",
       "headword": "mark my words",
       "kind": "phrase",
@@ -1616,6 +1601,21 @@
         }
       ],
       "note": "make a prank call の形でよく使う。"
+    },
+    {
+      "id": "drama:comb-over",
+      "headword": "comb-over",
+      "kind": "word",
+      "ipa": "/ˈkoʊm oʊvər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（薄毛を隠す）バーコード頭",
+          "example": "Nobody's fooled by that comb-over, Dad. Just shave it all off.",
+          "exampleJa": "その髪型じゃ誰もごまかせないよ、父さん。いっそ全部そっちゃいなよ。"
+        }
+      ],
+      "note": null
     }
   ]
 }

@@ -4,93 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-1:strident",
-      "headword": "strident",
-      "kind": "word",
-      "ipa": "/ˈstraɪdnt/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（声・音が）耳障りな、甲高い",
-          "example": "Her strident voice cut through the noise of the crowded hall.",
-          "exampleJa": "彼女の甲高い声が、混雑したホールの騒音を突き抜けて響いた。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "（主張・批判が）強硬な、声高な",
-          "example": "The minister faced strident criticism from opposition lawmakers over the tax plan.",
-          "exampleJa": "大臣は税制案をめぐり、野党議員から激しい批判を浴びた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:roguish",
-      "headword": "roguish",
-      "kind": "word",
-      "ipa": "/ˈroʊɡɪʃ/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "いたずらっぽい、ちゃめっ気のある",
-          "example": "He gave a roguish grin before revealing the surprise he had planned.",
-          "exampleJa": "彼はいたずらっぽくにやりと笑ってから、用意していたサプライズを明かした。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:primordial",
-      "headword": "primordial",
-      "kind": "word",
-      "ipa": "/praɪˈmɔːrdiəl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "原始の、太古からの",
-          "example": "Scientists study how life may have emerged from the primordial oceans of early Earth.",
-          "exampleJa": "科学者たちは、初期の地球の原始の海から生命がどのように誕生したのかを研究している。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "根源的な、本能的な",
-          "example": "Fear of the dark may be a primordial instinct shared by all humans.",
-          "exampleJa": "暗闇への恐怖は、すべての人間に共通する根源的な本能なのかもしれない。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:abeyance",
-      "headword": "abeyance",
-      "kind": "word",
-      "ipa": "/əˈbeɪəns/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "一時停止、保留",
-          "example": "The construction project has been held in abeyance until funding is secured.",
-          "exampleJa": "その建設計画は、資金が確保されるまで保留となっている。"
-        }
-      ],
-      "note": "in abeyance（保留中で、一時停止して）の形で使うことが多い"
-    },
-    {
-      "id": "eiken-1:hauteur",
-      "headword": "hauteur",
-      "kind": "word",
-      "ipa": "/hoʊˈtɜːr/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "傲慢さ、横柄な態度",
-          "example": "The aristocrat treated the servants with a cold hauteur that offended everyone.",
-          "exampleJa": "その貴族は使用人に冷たく横柄な態度で接し、皆の反感を買った。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "eiken-1:malediction",
       "headword": "malediction",
       "kind": "word",
@@ -1598,6 +1511,81 @@
         }
       ],
       "note": "主に英。「考えを改めて同意する」「意識を取り戻す」の意味は come around（準1級レベル）と同じ"
+    },
+    {
+      "id": "eiken-1:tawny",
+      "headword": "tawny",
+      "kind": "word",
+      "ipa": "/ˈtɔːni/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "黄褐色の",
+          "example": "The tawny grass of the savanna hid the lions from view.",
+          "exampleJa": "サバンナの黄褐色の草がライオンの姿を隠していた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:puerile",
+      "headword": "puerile",
+      "kind": "word",
+      "ipa": "/ˈpjʊrəl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "子どもじみた、幼稚な",
+          "example": "Critics dismissed the senator's personal attacks as puerile and beneath the dignity of the office.",
+          "exampleJa": "批評家たちは、その上院議員の個人攻撃を幼稚で職の品位にふさわしくないと一蹴した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:parsimonious",
+      "headword": "parsimonious",
+      "kind": "word",
+      "ipa": "/ˌpɑːrsəˈmoʊniəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ひどくけちな、出し惜しみする",
+          "example": "The parsimonious government refused to increase funding for public libraries for a decade.",
+          "exampleJa": "けちな政府は10年間、公立図書館への予算を増やすことを拒んだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:ill-fated",
+      "headword": "ill-fated",
+      "kind": "word",
+      "ipa": "/ˌɪlˈfeɪtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "不運な、悲運の",
+          "example": "The ill-fated expedition lost half its members to storms and disease.",
+          "exampleJa": "その悲運の探検隊は、嵐と病気で隊員の半数を失った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:disparagement",
+      "headword": "disparagement",
+      "kind": "word",
+      "ipa": "/dɪˈspærɪdʒmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "けなすこと、軽視",
+          "example": "Her constant disparagement of rival scholars eventually damaged her own reputation.",
+          "exampleJa": "対立する学者たちを絶えずけなしたことで、結局彼女自身の評判が傷ついた。"
+        }
+      ],
+      "note": null
     }
   ]
 }

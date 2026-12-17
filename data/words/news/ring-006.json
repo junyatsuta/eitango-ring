@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "news:burial",
-      "headword": "burial",
-      "kind": "word",
-      "ipa": "/ˈberiəl/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "埋葬、葬儀",
-          "example": "The victims' families asked for a quick burial in line with local custom.",
-          "exampleJa": "犠牲者の遺族は、地元の慣習に従って速やかな埋葬を求めた。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "news:smokestack",
       "headword": "smokestack",
       "kind": "word",
@@ -1547,6 +1532,21 @@
           "meaning": "絶対に勝たなければならない",
           "example": "Both parties are pouring money into a handful of must-win districts.",
           "exampleJa": "両党は、絶対に落とせない一握りの選挙区に資金をつぎ込んでいる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:neuroscientist",
+      "headword": "neuroscientist",
+      "kind": "word",
+      "ipa": "/ˈnʊroʊˌsaɪəntɪst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "神経科学者",
+          "example": "A neuroscientist at the university said the findings could change how memory loss is treated.",
+          "exampleJa": "大学の神経科学者は、この研究結果が記憶障害の治療法を変える可能性があると述べた。"
         }
       ],
       "note": null

@@ -4,72 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "drama:pda",
-      "headword": "PDA",
-      "kind": "word",
-      "ipa": "/ˌpiː diː ˈeɪ/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "人前でいちゃつくこと",
-          "example": "Okay, you two, enough with the PDA. We're in a restaurant.",
-          "exampleJa": "ちょっと二人とも、いちゃつくのはそこまで。ここはレストランだよ。"
-        }
-      ],
-      "note": "public display of affection の略。"
-    },
-    {
-      "id": "drama:cover-story",
-      "headword": "cover story",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "名詞句",
-          "meaning": "（本当のことを隠すための）作り話、口実",
-          "example": "We need a good cover story in case your mom asks where we were.",
-          "exampleJa": "君のお母さんにどこにいたか聞かれたときのために、うまい作り話が必要だ。"
-        },
-        {
-          "pos": "名詞句",
-          "meaning": "（雑誌の）表紙を飾る特集記事",
-          "example": "Her interview was the cover story in this month's magazine.",
-          "exampleJa": "彼女のインタビューが今月号の雑誌の巻頭特集だった。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "drama:sorority",
-      "headword": "sorority",
-      "kind": "word",
-      "ipa": "/səˈrɔːrəti/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（米国の大学の）女子学生社交クラブ",
-          "example": "She joined a sorority during her first year of college.",
-          "exampleJa": "彼女は大学1年のときに女子学生社交クラブに入った。"
-        }
-      ],
-      "note": "男子学生の社交クラブは fraternity。"
-    },
-    {
-      "id": "drama:wild-child",
-      "headword": "wild child",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "名詞句",
-          "meaning": "手に負えない子、奔放な若者",
-          "example": "She was a total wild child in high school, but now she's a lawyer.",
-          "exampleJa": "彼女は高校時代は手のつけられない子だったけど、今は弁護士だ。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "drama:stat",
       "headword": "stat",
       "kind": "word",
@@ -218,21 +152,6 @@
         }
       ],
       "note": null
-    },
-    {
-      "id": "drama:guff",
-      "headword": "guff",
-      "kind": "word",
-      "ipa": "/ɡʌf/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "生意気な口答え、たわごと",
-          "example": "I don't want to hear any guff from you. Just clean your room.",
-          "exampleJa": "口答えは聞きたくない。さっさと部屋を片付けなさい。"
-        }
-      ],
-      "note": "くだけた表現。take guff from A（A の文句を黙って聞く）などの形でも使う。"
     },
     {
       "id": "drama:give-it-a-whirl",
@@ -668,21 +587,6 @@
         }
       ],
       "note": null
-    },
-    {
-      "id": "drama:evac",
-      "headword": "evac",
-      "kind": "word",
-      "ipa": "/ˈiːvæk/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "避難、退避",
-          "example": "We need an evac team on the roof in five minutes!",
-          "exampleJa": "5分以内に屋上に救出チームを寄こしてくれ！"
-        }
-      ],
-      "note": "evacuation の略。軍事・救助の場面で使う。"
     },
     {
       "id": "drama:bomb-squad",
@@ -1604,6 +1508,108 @@
         }
       ],
       "note": "give A the third degree（Aを質問攻めにする）の形でよく使う。"
+    },
+    {
+      "id": "drama:bruiser",
+      "headword": "bruiser",
+      "kind": "word",
+      "ipa": "/ˈbruːzər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "たくましい大男、腕っぷしの強い男",
+          "example": "Her new boyfriend is a real bruiser, but he's actually very gentle.",
+          "exampleJa": "彼女の新しい彼氏はすごくごつい大男だけど、実はとても優しいんだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:call-it-quits",
+      "headword": "call it quits",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "やめにする、終わりにする",
+          "example": "It's almost midnight. Let's call it quits and finish this tomorrow.",
+          "exampleJa": "もうすぐ真夜中だ。今日はここまでにして、続きは明日やろう。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（関係を）終わらせる、別れる",
+          "example": "After ten years of marriage, they decided to call it quits.",
+          "exampleJa": "結婚して10年で、2人は別れることにした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:plastered",
+      "headword": "plastered",
+      "kind": "word",
+      "ipa": "/ˈplæstərd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ぐでんぐでんに酔った",
+          "example": "He got completely plastered at the party and fell asleep on the couch.",
+          "exampleJa": "彼はパーティーでべろべろに酔って、ソファで寝てしまった。"
+        }
+      ],
+      "note": "くだけた表現。get plastered の形が多い。"
+    },
+    {
+      "id": "drama:let-bygones-be-bygones",
+      "headword": "let bygones be bygones",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "過去のことは水に流す",
+          "example": "We were both wrong. Why don't we just let bygones be bygones?",
+          "exampleJa": "どっちも悪かったんだ。過ぎたことは水に流そうよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:wimpy",
+      "headword": "wimpy",
+      "kind": "word",
+      "ipa": "/ˈwɪmpi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "弱虫の、意気地のない",
+          "example": "Don't be so wimpy. It's just a little spider.",
+          "exampleJa": "そんなに怖がらないでよ。ただの小さなクモじゃない。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "弱々しい、しょぼい",
+          "example": "This wimpy little fan doesn't cool the room at all.",
+          "exampleJa": "このしょぼい扇風機じゃ、部屋が全然涼しくならない。"
+        }
+      ],
+      "note": "くだけた表現。名詞は wimp（弱虫）。"
+    },
+    {
+      "id": "drama:settle-a-score",
+      "headword": "settle a score",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "仕返しをする、恨みを晴らす",
+          "example": "He came back to town to settle a score with his old partner.",
+          "exampleJa": "彼はかつての相棒に仕返しをするために町へ戻ってきた。"
+        }
+      ],
+      "note": "settle an old score とも言う。with A で相手を示す。"
     }
   ]
 }

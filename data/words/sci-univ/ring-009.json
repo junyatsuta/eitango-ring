@@ -454,21 +454,6 @@
       "note": null
     },
     {
-      "id": "sci-univ:rule-of-thumb",
-      "headword": "rule of thumb",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "名詞句",
-          "meaning": "経験則、大まかな目安",
-          "example": "As a rule of thumb, use at least ten samples per variable.",
-          "exampleJa": "経験則として、変数1つにつき少なくとも10個の標本を使うこと。"
-        }
-      ],
-      "note": "as a rule of thumb（経験則として）の形が多い。"
-    },
-    {
       "id": "sci-univ:lubrication",
       "headword": "lubrication",
       "kind": "word",
@@ -1586,6 +1571,21 @@
         }
       ],
       "note": "strain gage ともつづる。"
+    },
+    {
+      "id": "sci-univ:bicarbonate",
+      "headword": "bicarbonate",
+      "kind": "word",
+      "ipa": "/baɪˈkɑːrbənət/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "炭酸水素塩、炭酸水素イオン",
+          "example": "Blood bicarbonate acts as a buffer that keeps the pH nearly constant.",
+          "exampleJa": "血中の炭酸水素イオンは、pHをほぼ一定に保つ緩衝剤として働く。"
+        }
+      ],
+      "note": "sodium bicarbonate（炭酸水素ナトリウム、重曹）"
     }
   ]
 }

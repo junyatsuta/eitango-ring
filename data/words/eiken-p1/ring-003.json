@@ -4,48 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-p1:interference",
-      "headword": "interference",
-      "kind": "word",
-      "ipa": "/ˌɪntərˈfɪrəns/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "干渉、介入",
-          "example": "Many citizens opposed government interference in the decisions of private companies.",
-          "exampleJa": "多くの市民は、民間企業の決定への政府の干渉に反対した。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（電波の）混信、妨害",
-          "example": "Heavy storms can cause interference with satellite signals and television broadcasts.",
-          "exampleJa": "激しい嵐は、衛星信号やテレビ放送の受信障害を引き起こすことがある。"
-        }
-      ],
-      "note": "interference in/with A（Aへの干渉）"
-    },
-    {
-      "id": "eiken-p1:govern",
-      "headword": "govern",
-      "kind": "word",
-      "ipa": "/ˈɡʌvərn/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を統治する、治める",
-          "example": "The island was governed by a small council of elected local leaders.",
-          "exampleJa": "その島は、選挙で選ばれた地元指導者による小さな評議会が治めていた。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "（規則などが）〜を規定する、左右する",
-          "example": "Strict rules govern how researchers may collect and use personal data.",
-          "exampleJa": "研究者が個人データをどう集めて使えるかは、厳しい規則で定められている。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "eiken-p1:brutality",
       "headword": "brutality",
       "kind": "word",
@@ -86,21 +44,6 @@
           "meaning": "蒸発",
           "example": "Higher temperatures speed up the evaporation of water from lakes and soil.",
           "exampleJa": "気温が上がると、湖や土壌からの水の蒸発が速まる。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:state-of-the-art",
-      "headword": "state-of-the-art",
-      "kind": "word",
-      "ipa": "/ˌsteɪt əv ði ˈɑːrt/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "最先端の、最新式の",
-          "example": "The hospital recently installed state-of-the-art equipment for diagnosing heart disease.",
-          "exampleJa": "その病院は最近、心臓病を診断する最新式の機器を導入した。"
         }
       ],
       "note": null
@@ -155,21 +98,6 @@
         }
       ],
       "note": "動詞は /ˌmɪsˈjuːz/"
-    },
-    {
-      "id": "eiken-p1:heatwave",
-      "headword": "heatwave",
-      "kind": "word",
-      "ipa": "/ˈhiːtweɪv/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "熱波",
-          "example": "Elderly people are especially vulnerable during a long heatwave in summer.",
-          "exampleJa": "夏の長い熱波の間、高齢者は特に危険にさらされやすい。"
-        }
-      ],
-      "note": "heat wave と2語でも書く"
     },
     {
       "id": "eiken-p1:slogan",
@@ -1652,6 +1580,66 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "eiken-p1:wildfire",
+      "headword": "wildfire",
+      "kind": "word",
+      "ipa": "/ˈwaɪldfaɪər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "山火事、野火",
+          "example": "Hot, dry winds caused the wildfire to spread across thousands of acres in a single day.",
+          "exampleJa": "熱く乾いた風のせいで、山火事はたった1日で何千エーカーにも広がった。"
+        }
+      ],
+      "note": "spread like wildfire（〈うわさなどが〉あっという間に広まる）"
+    },
+    {
+      "id": "eiken-p1:vicinity",
+      "headword": "vicinity",
+      "kind": "word",
+      "ipa": "/vəˈsɪnəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "近所、付近",
+          "example": "Residents in the vicinity of the factory complained about the noise at night.",
+          "exampleJa": "工場の付近の住民は、夜間の騒音に苦情を言った。"
+        }
+      ],
+      "note": "in the vicinity of 〜（〜の近くに、およそ〜）"
+    },
+    {
+      "id": "eiken-p1:underdog",
+      "headword": "underdog",
+      "kind": "word",
+      "ipa": "/ˈʌndərdɔːɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（勝ち目の薄い）弱者、劣勢の側",
+          "example": "Many voters sympathized with the underdog and helped him win an unexpected victory.",
+          "exampleJa": "多くの有権者が劣勢の候補に共感し、彼を予想外の勝利に導いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:appall",
+      "headword": "appall",
+      "kind": "word",
+      "ipa": "/əˈpɔːl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をぞっとさせる、愕然とさせる",
+          "example": "The public was appalled by reports of poor conditions in the nursing home.",
+          "exampleJa": "老人ホームのひどい環境に関する報道に、世間は愕然とした。"
+        }
+      ],
+      "note": "be appalled by [at] 〜（〜にぞっとする）の受け身でよく使う。形容詞 appalling（ひどい）"
     }
   ]
 }

@@ -1249,27 +1249,6 @@
       "note": null
     },
     {
-      "id": "novel:worn-out",
-      "headword": "worn-out",
-      "kind": "word",
-      "ipa": "/ˌwɔːrnˈaʊt/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "すり切れた、使い古した",
-          "example": "He pulled on his worn-out boots and went out into the snow.",
-          "exampleJa": "彼はすり切れたブーツをはき、雪の中へ出ていった。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "疲れ果てた",
-          "example": "The worn-out travelers fell asleep as soon as they lay down.",
-          "exampleJa": "疲れ果てた旅人たちは、横になるとすぐに眠り込んだ。"
-        }
-      ],
-      "note": "名詞の前では worn-out、補語では worn out と書くことが多い。"
-    },
-    {
       "id": "novel:nippy",
       "headword": "nippy",
       "kind": "word",
@@ -1688,6 +1667,21 @@
         }
       ],
       "note": "landlord の女性形。宿屋・パブの女主人も指す。"
+    },
+    {
+      "id": "novel:weathervane",
+      "headword": "weathervane",
+      "kind": "word",
+      "ipa": "/ˈweðərveɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "風見、風向計",
+          "example": "The rusty weathervane on the barn roof creaked as it swung toward the north.",
+          "exampleJa": "納屋の屋根のさびた風見が、北へ向きを変えながらきしんだ。"
+        }
+      ],
+      "note": null
     }
   ]
 }

@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "sci-univ:bicarbonate",
-      "headword": "bicarbonate",
-      "kind": "word",
-      "ipa": "/baɪˈkɑːrbənət/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "炭酸水素塩、炭酸水素イオン",
-          "example": "Blood bicarbonate acts as a buffer that keeps the pH nearly constant.",
-          "exampleJa": "血中の炭酸水素イオンは、pHをほぼ一定に保つ緩衝剤として働く。"
-        }
-      ],
-      "note": "sodium bicarbonate（炭酸水素ナトリウム、重曹）"
-    },
-    {
       "id": "sci-univ:polycrystalline",
       "headword": "polycrystalline",
       "kind": "word",
@@ -1562,6 +1547,21 @@
         }
       ],
       "note": "ハッシュ関数でキーを格納位置に変換する"
+    },
+    {
+      "id": "sci-univ:hysteresis",
+      "headword": "hysteresis",
+      "kind": "word",
+      "ipa": "/ˌhɪstəˈriːsɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ヒステリシス、履歴現象",
+          "example": "The magnetic material showed strong hysteresis when the field was reversed.",
+          "exampleJa": "磁場を反転させたとき、その磁性材料は強いヒステリシスを示した。"
+        }
+      ],
+      "note": "出力が現在の入力だけでなく過去の履歴にも依存する現象。hysteresis loop（ヒステリシスループ）"
     }
   ]
 }

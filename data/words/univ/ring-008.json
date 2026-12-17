@@ -4,42 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "univ:postcolonial",
-      "headword": "postcolonial",
-      "kind": "word",
-      "ipa": "/ˌpoʊstkəˈloʊniəl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "植民地独立後の、ポストコロニアルの",
-          "example": "Postcolonial literature often explores questions of identity, language, and power.",
-          "exampleJa": "ポストコロニアル文学は、アイデンティティ、言語、権力の問題をしばしば探究する。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "univ:expectancy",
-      "headword": "expectancy",
-      "kind": "word",
-      "ipa": "/ɪkˈspektənsi/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（平均余命などの）見込み、予測値",
-          "example": "Life expectancy has risen sharply in many countries over the past century.",
-          "exampleJa": "過去1世紀の間に、多くの国で平均寿命が急速に延びた。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "期待（感）",
-          "example": "There was a sense of expectancy in the lecture hall before the speaker arrived.",
-          "exampleJa": "講演者が到着する前、講堂には期待感が漂っていた。"
-        }
-      ],
-      "note": "life expectancy（平均寿命）の形でよく使う"
-    },
-    {
       "id": "univ:peacekeeping",
       "headword": "peacekeeping",
       "kind": "word",
@@ -1697,6 +1661,42 @@
           "meaning": "上から下まで、徹底的に",
           "example": "The new president promised to reform the organization from top to bottom.",
           "exampleJa": "新会長は、組織を徹底的に改革すると約束した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:synonymous",
+      "headword": "synonymous",
+      "kind": "word",
+      "ipa": "/sɪˈnɑːnɪməs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（〜と）同義の、同じ意味の",
+          "example": "In everyday speech, \"liberty\" is often treated as synonymous with \"freedom.\"",
+          "exampleJa": "日常会話では、「liberty」はしばしば「freedom」と同義に扱われる。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（〜の）代名詞となっている、すぐ連想される",
+          "example": "For many people, the city has become synonymous with high technology.",
+          "exampleJa": "多くの人にとって、その都市は先端技術の代名詞となっている。"
+        }
+      ],
+      "note": "be synonymous with A の形で使う。"
+    },
+    {
+      "id": "univ:sociocultural",
+      "headword": "sociocultural",
+      "kind": "word",
+      "ipa": "/ˌsoʊsioʊˈkʌltʃərəl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "社会文化的な",
+          "example": "Language learning is shaped by sociocultural factors as well as individual ability.",
+          "exampleJa": "言語学習は個人の能力だけでなく、社会文化的な要因にも左右される。"
         }
       ],
       "note": null

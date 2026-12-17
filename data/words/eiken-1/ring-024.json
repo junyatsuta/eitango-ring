@@ -4,87 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-1:meretricious",
-      "headword": "meretricious",
-      "kind": "word",
-      "ipa": "/ˌmerəˈtrɪʃəs/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "見かけ倒しの、けばけばしい",
-          "example": "Critics dismissed the film as meretricious entertainment with no real substance.",
-          "exampleJa": "批評家たちはその映画を、中身のない見かけ倒しの娯楽作品だと切り捨てた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:vitriolic",
-      "headword": "vitriolic",
-      "kind": "word",
-      "ipa": "/ˌvɪtriˈɑːlɪk/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "辛辣な、痛烈な",
-          "example": "The senator launched a vitriolic attack on the newspaper that had criticized him.",
-          "exampleJa": "その上院議員は、自分を批判した新聞に痛烈な攻撃を浴びせた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:emollient",
-      "headword": "emollient",
-      "kind": "word",
-      "ipa": "/ɪˈmɑːliənt/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（言葉・態度が）なだめるような、穏やかな",
-          "example": "The minister adopted an emollient tone to calm the angry union leaders.",
-          "exampleJa": "大臣は怒った労働組合の指導者たちをなだめるため、穏やかな口調を取った。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "皮膚軟化剤、保湿剤",
-          "example": "Doctors often recommend an emollient for patients with dry, irritated skin.",
-          "exampleJa": "医師は乾燥して荒れた肌の患者に保湿剤を勧めることが多い。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:trenchant",
-      "headword": "trenchant",
-      "kind": "word",
-      "ipa": "/ˈtrentʃnt/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（批判などが）鋭い、痛烈な",
-          "example": "Her trenchant analysis exposed the weaknesses in the government's economic policy.",
-          "exampleJa": "彼女の鋭い分析は、政府の経済政策の弱点を明らかにした。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:surreptitious",
-      "headword": "surreptitious",
-      "kind": "word",
-      "ipa": "/ˌsɜːrəpˈtɪʃəs/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "ひそかな、こそこそした",
-          "example": "He took a surreptitious glance at his phone during the long meeting.",
-          "exampleJa": "彼は長い会議の最中に、こっそりスマートフォンに目をやった。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "eiken-1:impertinence",
       "headword": "impertinence",
       "kind": "word",
@@ -1610,6 +1529,87 @@
         }
       ],
       "note": "bandy A about の語順も多く、受動態でよく使う"
+    },
+    {
+      "id": "eiken-1:officious",
+      "headword": "officious",
+      "kind": "word",
+      "ipa": "/əˈfɪʃəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "おせっかいな、職権を振りかざす",
+          "example": "The officious clerk insisted on checking every form twice before accepting it.",
+          "exampleJa": "そのおせっかいな事務員は、どの書類も受理する前に2回確認すると言い張った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:impregnate",
+      "headword": "impregnate",
+      "kind": "word",
+      "ipa": "/ɪmˈpreɡneɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜に染み込ませる",
+          "example": "The wood is impregnated with chemicals that protect it from insects.",
+          "exampleJa": "その木材には、虫から守る薬品が染み込ませてある。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を妊娠させる、受精させる",
+          "example": "Farmers often use artificial methods to impregnate their dairy cows.",
+          "exampleJa": "農家は乳牛を妊娠させるのに人工的な方法をよく使う。"
+        }
+      ],
+      "note": "be impregnated with 〜（〜が染み込んでいる）"
+    },
+    {
+      "id": "eiken-1:wheedle",
+      "headword": "wheedle",
+      "kind": "word",
+      "ipa": "/ˈwiːdl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を甘言で釣る、言いくるめる",
+          "example": "She wheedled her parents into letting her stay out late on weekends.",
+          "exampleJa": "彼女は両親をうまく言いくるめて、週末は遅くまで外出させてもらった。"
+        }
+      ],
+      "note": "wheedle A into doing / wheedle B out of A（AからBをうまく引き出す）"
+    },
+    {
+      "id": "eiken-1:sacrosanct",
+      "headword": "sacrosanct",
+      "kind": "word",
+      "ipa": "/ˈsækroʊsæŋkt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "神聖不可侵の、絶対に変えられない",
+          "example": "For many voters, pension benefits are sacrosanct and should never be cut.",
+          "exampleJa": "多くの有権者にとって、年金給付は不可侵であり決して削減されるべきではない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:impudence",
+      "headword": "impudence",
+      "kind": "word",
+      "ipa": "/ˈɪmpjədəns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "厚かましさ、無礼",
+          "example": "The student had the impudence to correct the professor in front of the class.",
+          "exampleJa": "その学生は厚かましくも、クラスの前で教授の誤りを正した。"
+        }
+      ],
+      "note": "have the impudence to do（厚かましくも〜する）。形容詞は impudent"
     }
   ]
 }

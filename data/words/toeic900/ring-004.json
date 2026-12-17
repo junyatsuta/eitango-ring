@@ -4,96 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "toeic900:franchisor",
-      "headword": "franchisor",
-      "kind": "word",
-      "ipa": "/ˈfræntʃaɪzər/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "フランチャイズ本部、フランチャイザー",
-          "example": "The franchisor provides training and marketing support to every new store owner.",
-          "exampleJa": "フランチャイズ本部は、新しい店舗オーナー全員に研修と販促の支援を提供している。"
-        }
-      ],
-      "note": "加盟店側は franchisee"
-    },
-    {
-      "id": "toeic900:whatsoever",
-      "headword": "whatsoever",
-      "kind": "word",
-      "ipa": "/ˌwʌtsoʊˈevər/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "（否定を強めて）まったく、少しも",
-          "example": "The supplier has accepted no responsibility whatsoever for the delayed shipment.",
-          "exampleJa": "その納入業者は、出荷の遅れについて一切の責任を認めていない。"
-        }
-      ],
-      "note": "no / any ＋名詞の後に置いて否定を強める"
-    },
-    {
-      "id": "toeic900:optimally",
-      "headword": "optimally",
-      "kind": "word",
-      "ipa": "/ˈɑːptɪməli/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "最適に、最も効率よく",
-          "example": "The new software helps ensure that warehouse space is used optimally.",
-          "exampleJa": "新しいソフトウェアは、倉庫のスペースが最適に使われるようにするのに役立つ。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic900:hereof",
-      "headword": "hereof",
-      "kind": "word",
-      "ipa": "/ˌhɪrˈʌv/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "本書の、本文書の",
-          "example": "The terms of payment are described in Section 5 hereof.",
-          "exampleJa": "支払条件は本書第5条に記載されている。"
-        }
-      ],
-      "note": "契約書の用語。of this document の意"
-    },
-    {
-      "id": "toeic900:knowledge-based",
-      "headword": "knowledge-based",
-      "kind": "word",
-      "ipa": "/ˈnɑːlɪdʒ beɪst/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "知識集約型の、知識に基づく",
-          "example": "Our region is shifting toward a knowledge-based economy driven by technology and research.",
-          "exampleJa": "私たちの地域は、技術と研究が牽引する知識集約型経済へと移行しつつある。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic900:be-at-liberty-to-do",
-      "headword": "be at liberty to do",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "動詞句",
-          "meaning": "自由に〜してよい、〜する立場にある",
-          "example": "I am not at liberty to discuss the details of the merger at this time.",
-          "exampleJa": "現時点では、合併の詳細についてお話しできる立場にありません。"
-        }
-      ],
-      "note": "否定形 not at liberty to do（〜することは許されていない）でよく使う"
-    },
-    {
       "id": "toeic900:unbudgeted",
       "headword": "unbudgeted",
       "kind": "word",
@@ -1036,21 +946,6 @@
       "note": null
     },
     {
-      "id": "toeic900:therewith",
-      "headword": "therewith",
-      "kind": "word",
-      "ipa": "/ˌðerˈwɪð/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "それとともに、それに関して",
-          "example": "The contract and all documents submitted therewith will be kept confidential.",
-          "exampleJa": "本契約およびそれとともに提出されたすべての書類は、機密として扱われる。"
-        }
-      ],
-      "note": "契約書の用語。with that（it）の意"
-    },
-    {
       "id": "toeic900:masterfully",
       "headword": "masterfully",
       "kind": "word",
@@ -1414,21 +1309,6 @@
       "note": "prohibitively expensive / high の形でよく使う"
     },
     {
-      "id": "toeic900:cosignatory",
-      "headword": "cosignatory",
-      "kind": "word",
-      "ipa": "/koʊˈsɪɡnətɔːri/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "連署人、共同署名者",
-          "example": "Each cosignatory must initial every page of the agreement.",
-          "exampleJa": "各連署人は、契約書の全ページにイニシャルを記入しなければならない。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "toeic900:invalidation",
       "headword": "invalidation",
       "kind": "word",
@@ -1532,6 +1412,132 @@
         }
       ],
       "note": "deem は exam に既出。契約書・規約の定型で、be deemed to have done の形が多い"
+    },
+    {
+      "id": "toeic900:intently",
+      "headword": "intently",
+      "kind": "word",
+      "ipa": "/ɪnˈtentli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "熱心に、じっと（聞く・見る）",
+          "example": "The board members listened intently as the finance director presented the quarterly results.",
+          "exampleJa": "財務責任者が四半期決算を説明する間、取締役たちは熱心に耳を傾けた。"
+        }
+      ],
+      "note": "listen intently / watch intently の形でよく使う。"
+    },
+    {
+      "id": "toeic900:nonconforming",
+      "headword": "nonconforming",
+      "kind": "word",
+      "ipa": "/ˌnɑːnkənˈfɔːrmɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（規格・仕様に）適合しない",
+          "example": "All nonconforming parts must be labeled and removed from the production line immediately.",
+          "exampleJa": "規格に適合しない部品はすべて、ただちに表示を付けて生産ラインから取り除かなければならない。"
+        }
+      ],
+      "note": "nonconforming goods（不適合品）の形で契約書・品質管理文書に多い。"
+    },
+    {
+      "id": "toeic900:definitively",
+      "headword": "definitively",
+      "kind": "word",
+      "ipa": "/dɪˈfɪnətɪvli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "最終的に、決定的に",
+          "example": "The committee will definitively decide on the new office location next month.",
+          "exampleJa": "委員会は来月、新しい事務所の所在地を最終的に決定する。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic900:underwriting",
+      "headword": "underwriting",
+      "kind": "word",
+      "ipa": "/ˈʌndərˌraɪtɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（保険の）引き受け審査",
+          "example": "The insurer tightened its underwriting standards for commercial properties last year.",
+          "exampleJa": "その保険会社は昨年、商業用不動産の引き受け審査基準を厳しくした。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（証券の）引き受け",
+          "example": "The bank earned substantial fees from the underwriting of the company's bond issue.",
+          "exampleJa": "その銀行は、同社の社債発行の引き受けで多額の手数料を得た。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic900:insightfully",
+      "headword": "insightfully",
+      "kind": "word",
+      "ipa": "/ˈɪnsaɪtfəli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "洞察力をもって、鋭く",
+          "example": "The consultant insightfully pointed out several weaknesses in our distribution strategy.",
+          "exampleJa": "コンサルタントは、当社の流通戦略のいくつかの弱点を鋭く指摘した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic900:except-as-otherwise-provided",
+      "headword": "except as otherwise provided",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "別段の定めがある場合を除き",
+          "example": "Except as otherwise provided in this agreement, all fees are payable within thirty days.",
+          "exampleJa": "本契約に別段の定めがある場合を除き、すべての料金は30日以内に支払うものとする。"
+        }
+      ],
+      "note": "契約書の定型表現。except as otherwise provided in this agreement / except as otherwise provided herein の形が多い。"
+    },
+    {
+      "id": "toeic900:insourcing",
+      "headword": "insourcing",
+      "kind": "word",
+      "ipa": "/ˈɪnsɔːrsɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "内製化（外部委託業務を社内に戻すこと）",
+          "example": "The company chose insourcing to regain control over the quality of its customer support.",
+          "exampleJa": "その会社は顧客サポートの品質管理を取り戻すため、内製化を選んだ。"
+        }
+      ],
+      "note": "反意語は outsourcing。"
+    },
+    {
+      "id": "toeic900:nullification",
+      "headword": "nullification",
+      "kind": "word",
+      "ipa": "/ˌnʌlɪfɪˈkeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "無効化、取り消し",
+          "example": "Failure to meet these conditions may result in nullification of the contract.",
+          "exampleJa": "これらの条件を満たさない場合、契約が無効となることがある。"
+        }
+      ],
+      "note": null
     }
   ]
 }

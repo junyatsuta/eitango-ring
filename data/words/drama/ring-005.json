@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "drama:rinky-dink",
-      "headword": "rinky-dink",
-      "kind": "word",
-      "ipa": "/ˈrɪŋki dɪŋk/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "ちゃちな、しょぼい",
-          "example": "We played our first show in some rinky-dink bar outside town.",
-          "exampleJa": "僕らの最初のライブは、町はずれのしょぼいバーだった。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "drama:act-up",
       "headword": "act up",
       "kind": "phrase",
@@ -1574,6 +1559,21 @@
         }
       ],
       "note": "How are you? などへの返事として使う。"
+    },
+    {
+      "id": "drama:chummy",
+      "headword": "chummy",
+      "kind": "word",
+      "ipa": "/ˈtʃʌmi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（〜と）仲のよい、親しげな",
+          "example": "You two seem pretty chummy all of a sudden. What's going on?",
+          "exampleJa": "君たち、急にずいぶん仲良さそうだね。どうしたの？"
+        }
+      ],
+      "note": "chummy with A の形。皮肉っぽく使うことも多い。"
     }
   ]
 }

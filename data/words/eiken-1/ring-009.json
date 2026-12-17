@@ -4,66 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-1:underclass",
-      "headword": "underclass",
-      "kind": "word",
-      "ipa": "/ˈʌndərklæs/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（社会の）最下層階級",
-          "example": "Critics warn that automation could create a permanent underclass of unemployed workers.",
-          "exampleJa": "自動化によって失業者からなる恒久的な最下層階級が生まれかねないと、批評家たちは警告している。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:colossus",
-      "headword": "colossus",
-      "kind": "word",
-      "ipa": "/kəˈlɑːsəs/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "巨大な存在（組織・国など）、巨人",
-          "example": "The company grew into a colossus that dominated the global software market.",
-          "exampleJa": "その会社は世界のソフトウェア市場を支配する巨大企業に成長した。"
-        }
-      ],
-      "note": "もとは「巨像」。複数形は colossi / colossuses"
-    },
-    {
-      "id": "eiken-1:demagoguery",
-      "headword": "demagoguery",
-      "kind": "word",
-      "ipa": "/ˈdeməɡɑːɡəri/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "扇動政治、民衆扇動",
-          "example": "Voters grew tired of the candidate's demagoguery and empty promises about jobs.",
-          "exampleJa": "有権者は、その候補者の扇動的な言動と雇用に関する空約束にうんざりした。"
-        }
-      ],
-      "note": "demagogue（扇動政治家）"
-    },
-    {
-      "id": "eiken-1:memorialize",
-      "headword": "memorialize",
-      "kind": "word",
-      "ipa": "/məˈmɔːriəlaɪz/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を記念する、追悼する",
-          "example": "The town memorialized the flood victims with a simple stone monument by the river.",
-          "exampleJa": "町は川辺に質素な石碑を建てて洪水の犠牲者を追悼した。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "eiken-1:manacle",
       "headword": "manacle",
       "kind": "word",
@@ -1637,6 +1577,78 @@
           "meaning": "〜の後援で、〜の主催で",
           "example": "The peace talks were held under the auspices of an international organization.",
           "exampleJa": "和平交渉はある国際機関の主催のもとで行われた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:fracas",
+      "headword": "fracas",
+      "kind": "word",
+      "ipa": "/ˈfreɪkəs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（騒がしい）けんか、騒動",
+          "example": "A fracas broke out in parliament when the opposition leader was repeatedly interrupted.",
+          "exampleJa": "野党党首の発言が何度も遮られると、議会で騒動が起きた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:dirge",
+      "headword": "dirge",
+      "kind": "word",
+      "ipa": "/dɜːrdʒ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "葬送歌、哀歌",
+          "example": "The band played a slow dirge as the coffin was carried through the village.",
+          "exampleJa": "棺が村を運ばれていく間、楽団はゆっくりとした葬送歌を演奏した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（長く）陰気な曲・話",
+          "example": "Critics called the album a gloomy dirge with no memorable melodies.",
+          "exampleJa": "批評家はそのアルバムを、記憶に残る旋律のない陰気な曲の連続だと評した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:bereavement",
+      "headword": "bereavement",
+      "kind": "word",
+      "ipa": "/bɪˈriːvmənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（近親者との）死別、死別の悲しみ",
+          "example": "Many companies offer paid leave to employees who have suffered a bereavement.",
+          "exampleJa": "多くの企業は、身内を亡くした従業員に有給休暇を与えている。"
+        }
+      ],
+      "note": "bereavement leave（忌引き休暇）。形容詞 bereaved（身内を亡くした）"
+    },
+    {
+      "id": "eiken-1:invalidate",
+      "headword": "invalidate",
+      "kind": "word",
+      "ipa": "/ɪnˈvælɪdeɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を無効にする",
+          "example": "The court invalidated the election results after evidence of widespread fraud emerged.",
+          "exampleJa": "大規模な不正の証拠が出てきたため、裁判所は選挙結果を無効とした。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（説・議論）の誤りを示す",
+          "example": "New data from the telescope may invalidate a long-held theory about the galaxy's age.",
+          "exampleJa": "その望遠鏡の新しいデータは、銀河の年齢に関する長年の説を覆すかもしれない。"
         }
       ],
       "note": null

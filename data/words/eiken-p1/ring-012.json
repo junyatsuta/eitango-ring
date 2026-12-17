@@ -4,114 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-p1:mend",
-      "headword": "mend",
-      "kind": "word",
-      "ipa": "/mend/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を修理する、繕う",
-          "example": "Volunteers gathered on Saturday to mend the fences damaged by the storm.",
-          "exampleJa": "嵐で壊れた柵を直すため、土曜日にボランティアが集まった。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "（関係など）を修復する、改善する",
-          "example": "The two countries are trying to mend relations after years of trade disputes.",
-          "exampleJa": "両国は長年の貿易摩擦の後、関係を修復しようとしている。"
-        }
-      ],
-      "note": "mend one's ways（行いを改める）"
-    },
-    {
-      "id": "eiken-p1:carefree",
-      "headword": "carefree",
-      "kind": "word",
-      "ipa": "/ˈkerfriː/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "気楽な、心配のない",
-          "example": "Many adults look back fondly on the carefree days of their childhood.",
-          "exampleJa": "多くの大人は、子ども時代の気楽な日々を懐かしく振り返る。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:tomb",
-      "headword": "tomb",
-      "kind": "word",
-      "ipa": "/tuːm/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "墓、墓所",
-          "example": "Archaeologists discovered pottery and jewelry inside the ancient tomb.",
-          "exampleJa": "考古学者たちはその古代の墓の中から陶器と装飾品を発見した。"
-        }
-      ],
-      "note": "b は発音しない"
-    },
-    {
-      "id": "eiken-p1:straddle",
-      "headword": "straddle",
-      "kind": "word",
-      "ipa": "/ˈstrædl/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜にまたがる",
-          "example": "The boy straddled the fallen log and pretended it was a horse.",
-          "exampleJa": "少年は倒れた丸太にまたがり、馬に乗っているふりをした。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "（境界・分野など）の両側にまたがる",
-          "example": "The national park straddles the border between two countries.",
-          "exampleJa": "その国立公園は二国間の国境にまたがっている。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:beleaguered",
-      "headword": "beleaguered",
-      "kind": "word",
-      "ipa": "/bɪˈliːɡərd/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "苦境に立たされた、悩まされている",
-          "example": "The beleaguered airline announced another round of job cuts this spring.",
-          "exampleJa": "苦境に立たされたその航空会社は、この春さらなる人員削減を発表した。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "包囲された",
-          "example": "Supplies finally reached the beleaguered town after weeks of waiting.",
-          "exampleJa": "何週間も待った末、包囲された町にようやく物資が届いた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:heinous",
-      "headword": "heinous",
-      "kind": "word",
-      "ipa": "/ˈheɪnəs/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "極悪な、憎むべき",
-          "example": "Cheating elderly people out of their savings is a heinous crime.",
-          "exampleJa": "高齢者から貯金をだまし取るのは極悪な犯罪だ。"
-        }
-      ],
-      "note": "heinous crime の形でよく使う"
-    },
-    {
       "id": "eiken-p1:bring-a-to-light",
       "headword": "bring A to light",
       "kind": "phrase",
@@ -1718,6 +1610,108 @@
         }
       ],
       "note": "反対は lose face（面目を失う）"
+    },
+    {
+      "id": "eiken-p1:takeover",
+      "headword": "takeover",
+      "kind": "word",
+      "ipa": "/ˈteɪkoʊvər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（企業の）買収、乗っ取り",
+          "example": "The company rejected a hostile takeover bid from its larger rival.",
+          "exampleJa": "その会社は、より大きな競合他社からの敵対的買収の提案を拒否した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（政権・支配権の）奪取",
+          "example": "The military takeover was strongly condemned by many countries around the world.",
+          "exampleJa": "その軍による政権奪取は、世界の多くの国から強く非難された。"
+        }
+      ],
+      "note": "hostile takeover（敵対的買収）"
+    },
+    {
+      "id": "eiken-p1:misstep",
+      "headword": "misstep",
+      "kind": "word",
+      "ipa": "/ˈmɪsstep/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（判断・行動の）誤り、失策",
+          "example": "The minister admitted that the new tax policy had been a serious misstep.",
+          "exampleJa": "大臣は、新しい税制が重大な失策だったことを認めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:beset",
+      "headword": "beset",
+      "kind": "word",
+      "ipa": "/bɪˈset/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（問題などが）〜を悩ます、〜に付きまとう",
+          "example": "The project was beset by delays and rising costs from the very beginning.",
+          "exampleJa": "その計画は当初から遅れと費用の増加に悩まされた。"
+        }
+      ],
+      "note": "活用は beset - beset - beset。be beset by[with] A の受け身で使うことが多い"
+    },
+    {
+      "id": "eiken-p1:ration",
+      "headword": "ration",
+      "kind": "word",
+      "ipa": "/ˈræʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（食料などの）配給量、割り当て量",
+          "example": "During the war, each family received a weekly ration of sugar and flour.",
+          "exampleJa": "戦時中、各家庭は砂糖と小麦粉を週ごとに一定量配給された。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜の量を制限する、〜を配給制にする",
+          "example": "The city had to ration water during the long summer drought.",
+          "exampleJa": "その市は、夏の長い干ばつの間、水の使用を制限しなければならなかった。"
+        }
+      ],
+      "note": "/ˈreɪʃn/ と発音されることもある"
+    },
+    {
+      "id": "eiken-p1:reinvent",
+      "headword": "reinvent",
+      "kind": "word",
+      "ipa": "/ˌriːɪnˈvent/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を一新する、作り直す",
+          "example": "The struggling newspaper tried to reinvent itself as an online news service.",
+          "exampleJa": "経営難の新聞社は、オンラインのニュースサービスとして生まれ変わろうとした。"
+        }
+      ],
+      "note": "reinvent oneself（自分を一新する）、reinvent the wheel（すでにあるものを一から作り直す、無駄な努力をする）"
+    },
+    {
+      "id": "eiken-p1:protrude",
+      "headword": "protrude",
+      "kind": "word",
+      "ipa": "/proʊˈtruːd/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "突き出る、はみ出る",
+          "example": "Sharp rocks protrude from the water near the entrance to the harbor.",
+          "exampleJa": "港の入り口付近では、とがった岩が水面から突き出ている。"
+        }
+      ],
+      "note": "protrude from A（Aから突き出る）"
     }
   ]
 }

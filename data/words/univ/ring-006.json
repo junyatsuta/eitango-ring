@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "univ:exemption",
-      "headword": "exemption",
-      "kind": "word",
-      "ipa": "/ɪɡˈzempʃn/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（義務・税などの）免除",
-          "example": "Small charities often receive an exemption from certain taxes.",
-          "exampleJa": "小規模な慈善団体は、特定の税の免除を受けることが多い。"
-        }
-      ],
-      "note": "exemption from A（A の免除）。動詞は exempt"
-    },
-    {
       "id": "univ:crossroads",
       "headword": "crossroads",
       "kind": "word",
@@ -1700,6 +1685,21 @@
         }
       ],
       "note": "論文やレポートの定型表現。as mentioned above とも言う"
+    },
+    {
+      "id": "univ:vantage",
+      "headword": "vantage",
+      "kind": "word",
+      "ipa": "/ˈvæntɪdʒ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "見晴らしのよい位置、（ものを見る）観点",
+          "example": "From the vantage point of economics, the new policy looks quite different.",
+          "exampleJa": "経済学の観点から見ると、その新しい政策はかなり違って見える。"
+        }
+      ],
+      "note": "vantage point（見晴らしのよい地点、観点）の形で使うことが多い。"
     }
   ]
 }

@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "news:neuroscientist",
-      "headword": "neuroscientist",
-      "kind": "word",
-      "ipa": "/ˈnʊroʊˌsaɪəntɪst/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "神経科学者",
-          "example": "A neuroscientist at the university said the findings could change how memory loss is treated.",
-          "exampleJa": "大学の神経科学者は、この研究結果が記憶障害の治療法を変える可能性があると述べた。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "news:technocratic",
       "headword": "technocratic",
       "kind": "word",
@@ -1559,6 +1544,27 @@
           "meaning": "国家建設",
           "example": "Foreign powers spent years on nation-building after the war, with mixed results.",
           "exampleJa": "外国勢力は戦後、何年もかけて国家建設に取り組んだが、成果はまちまちだった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "news:sortie",
+      "headword": "sortie",
+      "kind": "word",
+      "ipa": "/ˈsɔːrti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（軍用機・部隊の）出撃",
+          "example": "Fighter jets flew more than forty sorties over the area on Tuesday.",
+          "exampleJa": "戦闘機は火曜日、その地域の上空で40回以上出撃した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（新分野への）進出、挑戦",
+          "example": "The company's first sortie into the electric car market ended in failure.",
+          "exampleJa": "その会社の電気自動車市場への最初の進出は失敗に終わった。"
         }
       ],
       "note": null

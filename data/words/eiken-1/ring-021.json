@@ -4,87 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-1:nibble",
-      "headword": "nibble",
-      "kind": "word",
-      "ipa": "/ˈnɪbl/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を少しずつかじる",
-          "example": "The rabbit nibbled the carrot slowly while keeping its eyes on us.",
-          "exampleJa": "ウサギは私たちから目を離さずに、ニンジンを少しずつかじった。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "（at, away at）〜を少しずつ減らす、蝕む",
-          "example": "Rising costs are nibbling away at the company's already thin profits.",
-          "exampleJa": "コストの上昇が、もともと薄い会社の利益を少しずつ削っている。"
-        }
-      ],
-      "note": "nibble at / nibble on 〜 の形も多い。名詞で「ひとかじり」"
-    },
-    {
-      "id": "eiken-1:gambit",
-      "headword": "gambit",
-      "kind": "word",
-      "ipa": "/ˈɡæmbɪt/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（優位に立つための）策略、先手",
-          "example": "The senator's opening gambit was to offer a small concession to his rivals.",
-          "exampleJa": "その上院議員の最初の一手は、対立陣営にわずかな譲歩を示すことだった。"
-        }
-      ],
-      "note": "opening gambit（最初の一手、切り出し）の形でよく使う"
-    },
-    {
-      "id": "eiken-1:satiety",
-      "headword": "satiety",
-      "kind": "word",
-      "ipa": "/səˈtaɪəti/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "満腹（感）、飽満",
-          "example": "Foods rich in fiber can increase feelings of satiety and reduce overeating.",
-          "exampleJa": "食物繊維の豊富な食品は満腹感を高め、食べ過ぎを減らすことがある。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:acrimony",
-      "headword": "acrimony",
-      "kind": "word",
-      "ipa": "/ˈækrɪmoʊni/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（言葉・態度の）とげとげしさ、辛辣さ",
-          "example": "The couple settled their divorce without acrimony and remained good friends.",
-          "exampleJa": "その夫婦はいがみ合うことなく離婚を成立させ、良い友人のままでいた。"
-        }
-      ],
-      "note": "形容詞は acrimonious"
-    },
-    {
-      "id": "eiken-1:verdant",
-      "headword": "verdant",
-      "kind": "word",
-      "ipa": "/ˈvɜːrdnt/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "青々とした、緑豊かな",
-          "example": "The train passed through verdant valleys dotted with small farms.",
-          "exampleJa": "列車は小さな農場が点在する緑豊かな谷を通り抜けた。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "eiken-1:sycophancy",
       "headword": "sycophancy",
       "kind": "word",
@@ -1676,6 +1595,93 @@
         }
       ],
       "note": "throw A off balance（Aを動揺させる）、shake off（振り払う）も参照"
+    },
+    {
+      "id": "eiken-1:strident",
+      "headword": "strident",
+      "kind": "word",
+      "ipa": "/ˈstraɪdnt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（声・音が）耳障りな、甲高い",
+          "example": "Her strident voice cut through the noise of the crowded hall.",
+          "exampleJa": "彼女の甲高い声が、混雑したホールの騒音を突き抜けて響いた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（主張・批判が）強硬な、声高な",
+          "example": "The minister faced strident criticism from opposition lawmakers over the tax plan.",
+          "exampleJa": "大臣は税制案をめぐり、野党議員から激しい批判を浴びた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:roguish",
+      "headword": "roguish",
+      "kind": "word",
+      "ipa": "/ˈroʊɡɪʃ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "いたずらっぽい、ちゃめっ気のある",
+          "example": "He gave a roguish grin before revealing the surprise he had planned.",
+          "exampleJa": "彼はいたずらっぽくにやりと笑ってから、用意していたサプライズを明かした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:primordial",
+      "headword": "primordial",
+      "kind": "word",
+      "ipa": "/praɪˈmɔːrdiəl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "原始の、太古からの",
+          "example": "Scientists study how life may have emerged from the primordial oceans of early Earth.",
+          "exampleJa": "科学者たちは、初期の地球の原始の海から生命がどのように誕生したのかを研究している。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "根源的な、本能的な",
+          "example": "Fear of the dark may be a primordial instinct shared by all humans.",
+          "exampleJa": "暗闇への恐怖は、すべての人間に共通する根源的な本能なのかもしれない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:abeyance",
+      "headword": "abeyance",
+      "kind": "word",
+      "ipa": "/əˈbeɪəns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "一時停止、保留",
+          "example": "The construction project has been held in abeyance until funding is secured.",
+          "exampleJa": "その建設計画は、資金が確保されるまで保留となっている。"
+        }
+      ],
+      "note": "in abeyance（保留中で、一時停止して）の形で使うことが多い"
+    },
+    {
+      "id": "eiken-1:hauteur",
+      "headword": "hauteur",
+      "kind": "word",
+      "ipa": "/hoʊˈtɜːr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "傲慢さ、横柄な態度",
+          "example": "The aristocrat treated the servants with a cold hauteur that offended everyone.",
+          "exampleJa": "その貴族は使用人に冷たく横柄な態度で接し、皆の反感を買った。"
+        }
+      ],
+      "note": null
     }
   ]
 }

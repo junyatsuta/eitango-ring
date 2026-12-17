@@ -4,93 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-1:seep",
-      "headword": "seep",
-      "kind": "word",
-      "ipa": "/siːp/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "しみ出る、浸透する",
-          "example": "Chemicals from the old factory have seeped into the local groundwater.",
-          "exampleJa": "古い工場の化学物質が地域の地下水にしみ込んでいる。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "（感情・考えなどが）徐々に広まる",
-          "example": "Doubts about the reform slowly seeped into the minds of ordinary voters.",
-          "exampleJa": "その改革への疑念が、一般の有権者の心に徐々に広がっていった。"
-        }
-      ],
-      "note": "seep into / through / out of 〜 の形で使う"
-    },
-    {
-      "id": "eiken-1:deject",
-      "headword": "deject",
-      "kind": "word",
-      "ipa": "/dɪˈdʒekt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を落胆させる、意気消沈させる",
-          "example": "The repeated rejections dejected the young researcher, but she kept applying for grants.",
-          "exampleJa": "度重なる不採用はその若い研究者を落胆させたが、彼女は助成金への応募を続けた。"
-        }
-      ],
-      "note": "動詞は文語的でまれ。ふつうは形容詞 dejected（落胆した）の形で使う"
-    },
-    {
-      "id": "eiken-1:estimable",
-      "headword": "estimable",
-      "kind": "word",
-      "ipa": "/ˈestɪməbl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "尊敬に値する、立派な",
-          "example": "The estimable scholar spent decades documenting endangered languages in remote villages.",
-          "exampleJa": "その立派な学者は、何十年もかけて辺境の村々で消滅の危機にある言語を記録した。"
-        }
-      ],
-      "note": "文語的"
-    },
-    {
-      "id": "eiken-1:earthy",
-      "headword": "earthy",
-      "kind": "word",
-      "ipa": "/ˈɜːrθi/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "素朴な、飾らない；（話などが）あけすけな",
-          "example": "Her earthy humor made the serious documentary surprisingly easy to watch.",
-          "exampleJa": "彼女の飾らないユーモアのおかげで、その硬いドキュメンタリーは意外なほど見やすくなった。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "土の（ような）、土くさい",
-          "example": "The wild mushrooms gave the soup a rich, earthy flavor.",
-          "exampleJa": "野生のキノコがスープに濃厚で土の香りのする風味を与えた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:accursed",
-      "headword": "accursed",
-      "kind": "word",
-      "ipa": "/əˈkɜːrsɪd/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "のろわれた；いまいましい",
-          "example": "Villagers believed the abandoned mine was an accursed place and refused to enter it.",
-          "exampleJa": "村人たちはその廃鉱をのろわれた場所だと信じ、中に入ろうとしなかった。"
-        }
-      ],
-      "note": "/əˈkɜːrst/ とも発音する。文語的"
-    },
-    {
       "id": "eiken-1:leech",
       "headword": "leech",
       "kind": "word",
@@ -1805,6 +1718,99 @@
           "meaning": "（犬などが）〜をかぎ当てる",
           "example": "Trained dogs can sniff out explosives hidden in luggage.",
           "exampleJa": "訓練された犬は手荷物に隠された爆発物をかぎ当てることができる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:marooned",
+      "headword": "marooned",
+      "kind": "word",
+      "ipa": "/məˈruːnd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（島・災害などで）取り残された、孤立した",
+          "example": "After the storm, dozens of villagers were marooned on the hillside for days.",
+          "exampleJa": "嵐の後、何十人もの村人が何日も丘の斜面に取り残された。"
+        }
+      ],
+      "note": "動詞 maroon（〜を置き去りにする）の過去分詞から"
+    },
+    {
+      "id": "eiken-1:lode",
+      "headword": "lode",
+      "kind": "word",
+      "ipa": "/loʊd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "鉱脈",
+          "example": "Miners discovered a rich lode of silver deep beneath the mountain.",
+          "exampleJa": "鉱夫たちは山の地下深くで豊かな銀の鉱脈を発見した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（知識・資料などの）宝庫、豊富な源",
+          "example": "The old archive proved to be a rich lode of material for historians.",
+          "exampleJa": "その古い記録保管所は、歴史家にとって豊かな資料の宝庫であることが分かった。"
+        }
+      ],
+      "note": "mother lode（主鉱脈、宝庫）"
+    },
+    {
+      "id": "eiken-1:squat",
+      "headword": "squat",
+      "kind": "word",
+      "ipa": "/skwɑːt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "しゃがむ、うずくまる",
+          "example": "She squatted down to look at the tiny plants growing between the stones.",
+          "exampleJa": "彼女はしゃがんで、石の間に生えている小さな植物を眺めた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（空き家・土地を）不法占拠する",
+          "example": "Several families have squatted in the abandoned factory for years.",
+          "exampleJa": "いくつかの家族が何年もその廃工場を不法占拠している。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "ずんぐりした、低くて幅の広い",
+          "example": "The village church is a squat stone building with a low tower.",
+          "exampleJa": "その村の教会は、低い塔のある、ずんぐりした石造りの建物だ。"
+        }
+      ],
+      "note": "squatter（不法占拠者）"
+    },
+    {
+      "id": "eiken-1:trounce",
+      "headword": "trounce",
+      "kind": "word",
+      "ipa": "/traʊns/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を完敗させる、大差で打ち負かす",
+          "example": "The ruling party was trounced in the election after the scandal.",
+          "exampleJa": "不祥事の後、与党は選挙で大敗した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:blustery",
+      "headword": "blustery",
+      "kind": "word",
+      "ipa": "/ˈblʌstəri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（風が）吹きすさぶ、荒れ模様の",
+          "example": "It was a cold, blustery afternoon, and few people were out walking.",
+          "exampleJa": "寒くて風の強い午後で、外を歩いている人はほとんどいなかった。"
         }
       ],
       "note": null

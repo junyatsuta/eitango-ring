@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "novel:fogbound",
-      "headword": "fogbound",
-      "kind": "word",
-      "ipa": "/ˈfɑːɡbaʊnd/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "霧に閉ざされた",
-          "example": "The fogbound harbor lay silent, its boats hidden in a gray haze.",
-          "exampleJa": "霧に閉ざされた港は静まり返り、船は灰色のもやに隠れていた。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "novel:gruffly",
       "headword": "gruffly",
       "kind": "word",
@@ -1658,6 +1643,21 @@
         }
       ],
       "note": "英つづりは sceptre。王権の象徴。"
+    },
+    {
+      "id": "novel:shoelace",
+      "headword": "shoelace",
+      "kind": "word",
+      "ipa": "/ˈʃuːleɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "靴ひも",
+          "example": "He knelt in the mud to tie his loose shoelace.",
+          "exampleJa": "彼はぬかるみにひざをつき、ほどけた靴ひもを結んだ。"
+        }
+      ],
+      "note": null
     }
   ]
 }

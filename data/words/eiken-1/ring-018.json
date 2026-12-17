@@ -4,99 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-1:marooned",
-      "headword": "marooned",
-      "kind": "word",
-      "ipa": "/məˈruːnd/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（島・災害などで）取り残された、孤立した",
-          "example": "After the storm, dozens of villagers were marooned on the hillside for days.",
-          "exampleJa": "嵐の後、何十人もの村人が何日も丘の斜面に取り残された。"
-        }
-      ],
-      "note": "動詞 maroon（〜を置き去りにする）の過去分詞から"
-    },
-    {
-      "id": "eiken-1:lode",
-      "headword": "lode",
-      "kind": "word",
-      "ipa": "/loʊd/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "鉱脈",
-          "example": "Miners discovered a rich lode of silver deep beneath the mountain.",
-          "exampleJa": "鉱夫たちは山の地下深くで豊かな銀の鉱脈を発見した。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（知識・資料などの）宝庫、豊富な源",
-          "example": "The old archive proved to be a rich lode of material for historians.",
-          "exampleJa": "その古い記録保管所は、歴史家にとって豊かな資料の宝庫であることが分かった。"
-        }
-      ],
-      "note": "mother lode（主鉱脈、宝庫）"
-    },
-    {
-      "id": "eiken-1:squat",
-      "headword": "squat",
-      "kind": "word",
-      "ipa": "/skwɑːt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "しゃがむ、うずくまる",
-          "example": "She squatted down to look at the tiny plants growing between the stones.",
-          "exampleJa": "彼女はしゃがんで、石の間に生えている小さな植物を眺めた。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "（空き家・土地を）不法占拠する",
-          "example": "Several families have squatted in the abandoned factory for years.",
-          "exampleJa": "いくつかの家族が何年もその廃工場を不法占拠している。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "ずんぐりした、低くて幅の広い",
-          "example": "The village church is a squat stone building with a low tower.",
-          "exampleJa": "その村の教会は、低い塔のある、ずんぐりした石造りの建物だ。"
-        }
-      ],
-      "note": "squatter（不法占拠者）"
-    },
-    {
-      "id": "eiken-1:trounce",
-      "headword": "trounce",
-      "kind": "word",
-      "ipa": "/traʊns/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を完敗させる、大差で打ち負かす",
-          "example": "The ruling party was trounced in the election after the scandal.",
-          "exampleJa": "不祥事の後、与党は選挙で大敗した。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:blustery",
-      "headword": "blustery",
-      "kind": "word",
-      "ipa": "/ˈblʌstəri/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（風が）吹きすさぶ、荒れ模様の",
-          "example": "It was a cold, blustery afternoon, and few people were out walking.",
-          "exampleJa": "寒くて風の強い午後で、外を歩いている人はほとんどいなかった。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "eiken-1:contrarian",
       "headword": "contrarian",
       "kind": "word",
@@ -1715,6 +1622,87 @@
           "meaning": "（動物が）〜をなめるように飲む",
           "example": "The thirsty dog quickly lapped up the water from its bowl.",
           "exampleJa": "のどの渇いた犬は器の水を勢いよくぴちゃぴちゃと飲み干した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:unfettered",
+      "headword": "unfettered",
+      "kind": "word",
+      "ipa": "/ʌnˈfetərd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "束縛されない、自由な",
+          "example": "The new law gives journalists unfettered access to government records.",
+          "exampleJa": "新しい法律により、記者は政府の記録を自由に閲覧できるようになる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:unspoiled",
+      "headword": "unspoiled",
+      "kind": "word",
+      "ipa": "/ʌnˈspɔɪld/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（自然・景観が）損なわれていない",
+          "example": "The island is famous for its unspoiled beaches and clear water.",
+          "exampleJa": "その島は手つかずの浜辺と澄んだ海で有名だ。"
+        }
+      ],
+      "note": "イギリス英語では unspoilt ともつづる"
+    },
+    {
+      "id": "eiken-1:repast",
+      "headword": "repast",
+      "kind": "word",
+      "ipa": "/rɪˈpæst/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "食事",
+          "example": "After the ceremony, the guests enjoyed a simple repast in the garden.",
+          "exampleJa": "式の後、招待客は庭で簡素な食事を楽しんだ。"
+        }
+      ],
+      "note": "格式ばった語"
+    },
+    {
+      "id": "eiken-1:jaunt",
+      "headword": "jaunt",
+      "kind": "word",
+      "ipa": "/dʒɔːnt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（短い）遊覧旅行、小旅行",
+          "example": "We took a quick jaunt to the coast over the long weekend.",
+          "exampleJa": "私たちは連休にさっと海岸まで小旅行をした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:craggy",
+      "headword": "craggy",
+      "kind": "word",
+      "ipa": "/ˈkræɡi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "岩だらけの、ごつごつした",
+          "example": "The climbers slowly made their way up the craggy slope.",
+          "exampleJa": "登山者たちは岩だらけの斜面をゆっくりと登っていった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（顔が）いかつい、彫りの深い",
+          "example": "The old fisherman had a craggy face weathered by years at sea.",
+          "exampleJa": "その老漁師は、長年の海の暮らしで風雨にさらされた、いかつい顔をしていた。"
         }
       ],
       "note": null

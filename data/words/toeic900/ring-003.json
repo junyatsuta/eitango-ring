@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "toeic900:barring",
-      "headword": "barring",
-      "kind": "word",
-      "ipa": "/ˈbɑːrɪŋ/",
-      "senses": [
-        {
-          "pos": "前置詞",
-          "meaning": "〜がなければ、〜を除けば",
-          "example": "Barring any unexpected delays, the new branch will open in early April.",
-          "exampleJa": "予期せぬ遅れがなければ、新支店は4月初めに開業する。"
-        }
-      ],
-      "note": "barring unforeseen circumstances（不測の事態がなければ）の形でよく使う"
-    },
-    {
       "id": "toeic900:preferential",
       "headword": "preferential",
       "kind": "word",
@@ -158,21 +143,6 @@
         }
       ],
       "note": "動詞 append は英検1級レベルで既出"
-    },
-    {
-      "id": "toeic900:prorate",
-      "headword": "prorate",
-      "kind": "word",
-      "ipa": "/ˌproʊˈreɪt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を（日割りなどで）比例配分する",
-          "example": "Membership fees will be prorated for anyone who joins mid-year.",
-          "exampleJa": "年度途中に入会する人の会費は日割りで計算される。"
-        }
-      ],
-      "note": "/ˈproʊreɪt/ とも発音する。過去分詞 prorated の形でよく使う"
     },
     {
       "id": "toeic900:on-an-as-needed-basis",
@@ -577,21 +547,6 @@
       "note": null
     },
     {
-      "id": "toeic900:erroneously",
-      "headword": "erroneously",
-      "kind": "word",
-      "ipa": "/ɪˈroʊniəsli/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "誤って",
-          "example": "The invoice erroneously listed the shipping charge twice.",
-          "exampleJa": "請求書には送料が誤って二重に記載されていた。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "toeic900:effective-immediately",
       "headword": "effective immediately",
       "kind": "phrase",
@@ -728,36 +683,6 @@
           "meaning": "定量化、数量化",
           "example": "Accurate quantification of the risks is essential before we invest.",
           "exampleJa": "投資する前に、リスクを正確に定量化することが不可欠だ。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic900:deferment",
-      "headword": "deferment",
-      "kind": "word",
-      "ipa": "/dɪˈfɜːrmənt/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（支払いなどの）猶予、延期",
-          "example": "Graduates may apply for a deferment of their student loan payments.",
-          "exampleJa": "卒業生は学生ローンの返済猶予を申請できる。"
-        }
-      ],
-      "note": "deferral とほぼ同じ意味"
-    },
-    {
-      "id": "toeic900:incentivization",
-      "headword": "incentivization",
-      "kind": "word",
-      "ipa": "/ɪnˌsentɪvəˈzeɪʃn/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（報奨による）動機づけ、インセンティブ付与",
-          "example": "The new bonus plan focuses on the incentivization of long-term performance.",
-          "exampleJa": "新しい賞与制度は長期的な業績への動機づけに重点を置いている。"
         }
       ],
       "note": null
@@ -1568,6 +1493,81 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "toeic900:franchisor",
+      "headword": "franchisor",
+      "kind": "word",
+      "ipa": "/ˈfræntʃaɪzər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "フランチャイズ本部、フランチャイザー",
+          "example": "The franchisor provides training and marketing support to every new store owner.",
+          "exampleJa": "フランチャイズ本部は、新しい店舗オーナー全員に研修と販促の支援を提供している。"
+        }
+      ],
+      "note": "加盟店側は franchisee"
+    },
+    {
+      "id": "toeic900:whatsoever",
+      "headword": "whatsoever",
+      "kind": "word",
+      "ipa": "/ˌwʌtsoʊˈevər/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "（否定を強めて）まったく、少しも",
+          "example": "The supplier has accepted no responsibility whatsoever for the delayed shipment.",
+          "exampleJa": "その納入業者は、出荷の遅れについて一切の責任を認めていない。"
+        }
+      ],
+      "note": "no / any ＋名詞の後に置いて否定を強める"
+    },
+    {
+      "id": "toeic900:optimally",
+      "headword": "optimally",
+      "kind": "word",
+      "ipa": "/ˈɑːptɪməli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "最適に、最も効率よく",
+          "example": "The new software helps ensure that warehouse space is used optimally.",
+          "exampleJa": "新しいソフトウェアは、倉庫のスペースが最適に使われるようにするのに役立つ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic900:knowledge-based",
+      "headword": "knowledge-based",
+      "kind": "word",
+      "ipa": "/ˈnɑːlɪdʒ beɪst/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "知識集約型の、知識に基づく",
+          "example": "Our region is shifting toward a knowledge-based economy driven by technology and research.",
+          "exampleJa": "私たちの地域は、技術と研究が牽引する知識集約型経済へと移行しつつある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic900:be-at-liberty-to-do",
+      "headword": "be at liberty to do",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "自由に〜してよい、〜する立場にある",
+          "example": "I am not at liberty to discuss the details of the merger at this time.",
+          "exampleJa": "現時点では、合併の詳細についてお話しできる立場にありません。"
+        }
+      ],
+      "note": "否定形 not at liberty to do（〜することは許されていない）でよく使う"
     }
   ]
 }

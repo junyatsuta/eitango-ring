@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "toeic600:speedometer",
-      "headword": "speedometer",
-      "kind": "word",
-      "ipa": "/spɪˈdɑːmɪtər/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（車の）速度計",
-          "example": "The driver checked the speedometer as she entered the school zone.",
-          "exampleJa": "運転手はスクールゾーンに入るとき、速度計を確認した。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "toeic600:multiplex",
       "headword": "multiplex",
       "kind": "word",
@@ -290,21 +275,6 @@
         }
       ],
       "note": "departure time（出発時刻）、departure gate（出発ゲート）などの形でよく使う。"
-    },
-    {
-      "id": "toeic600:placemat",
-      "headword": "placemat",
-      "kind": "word",
-      "ipa": "/ˈpleɪsmæt/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "ランチョンマット",
-          "example": "The waiter placed a paper placemat and silverware in front of each guest.",
-          "exampleJa": "ウェイターは各客の前に紙のランチョンマットとナイフ・フォーク類を置いた。"
-        }
-      ],
-      "note": "「ランチョンマット」は和製英語。"
     },
     {
       "id": "toeic600:physiotherapist",
@@ -737,21 +707,6 @@
         }
       ],
       "note": "会話では tie と言うことが多い。"
-    },
-    {
-      "id": "toeic600:guestroom",
-      "headword": "guestroom",
-      "kind": "word",
-      "ipa": "/ˈɡestruːm/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（ホテルの）客室、（家の）客用寝室",
-          "example": "Every guestroom has free wireless internet and a coffee maker.",
-          "exampleJa": "どの客室にも無料の無線インターネットとコーヒーメーカーがある。"
-        }
-      ],
-      "note": "guest room と2語でも書く。"
     },
     {
       "id": "toeic600:toolshed",
@@ -1595,6 +1550,51 @@
           "meaning": "（電子メールの）受信箱",
           "example": "My mailbox is full, so I need to delete some old emails.",
           "exampleJa": "受信箱がいっぱいなので、古いメールをいくつか削除しないといけない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:refreshments",
+      "headword": "refreshments",
+      "kind": "word",
+      "ipa": "/rɪˈfreʃmənts/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "軽食、飲み物",
+          "example": "Light refreshments will be served in the lobby after the presentation.",
+          "exampleJa": "発表の後、ロビーで軽食が出されます。"
+        }
+      ],
+      "note": "ふつう複数形で使う"
+    },
+    {
+      "id": "toeic600:pull-over",
+      "headword": "pull over",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（車を）道路わきに寄せて止める",
+          "example": "The driver pulled over to check the map on his phone.",
+          "exampleJa": "運転手は携帯電話の地図を確認するために車を路肩に止めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:pediatrician",
+      "headword": "pediatrician",
+      "kind": "word",
+      "ipa": "/ˌpiːdiəˈtrɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "小児科医",
+          "example": "I made an appointment with the pediatrician for my son's checkup.",
+          "exampleJa": "息子の健診のために小児科医の予約を取った。"
         }
       ],
       "note": null

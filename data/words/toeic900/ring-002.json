@@ -238,21 +238,6 @@
       "note": "動詞 submit は高校3年生レベルで既出。"
     },
     {
-      "id": "toeic900:soldering",
-      "headword": "soldering",
-      "kind": "word",
-      "ipa": "/ˈsɑːdərɪŋ/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "はんだ付け",
-          "example": "Workers on the assembly line must wear safety glasses during soldering.",
-          "exampleJa": "組立ラインの作業員は、はんだ付けの間は保護眼鏡を着用しなければならない。"
-        }
-      ],
-      "note": "solder /ˈsɑːdər/（はんだ、〜をはんだ付けする）の動名詞。"
-    },
-    {
       "id": "toeic900:heavyweight",
       "headword": "heavyweight",
       "kind": "word",
@@ -1616,6 +1601,21 @@
         }
       ],
       "note": "動詞 tailor（〜を目的に合わせて作る）はTOEIC600点レベルで既出。"
+    },
+    {
+      "id": "toeic900:barring",
+      "headword": "barring",
+      "kind": "word",
+      "ipa": "/ˈbɑːrɪŋ/",
+      "senses": [
+        {
+          "pos": "前置詞",
+          "meaning": "〜がなければ、〜を除けば",
+          "example": "Barring any unexpected delays, the new branch will open in early April.",
+          "exampleJa": "予期せぬ遅れがなければ、新支店は4月初めに開業する。"
+        }
+      ],
+      "note": "barring unforeseen circumstances（不測の事態がなければ）の形でよく使う"
     }
   ]
 }

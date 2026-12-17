@@ -4,48 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "univ:extension",
-      "headword": "extension",
-      "kind": "word",
-      "ipa": "/ɪkˈstenʃn/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（期限の）延長、延期",
-          "example": "I asked my professor for an extension because I was sick last week.",
-          "exampleJa": "先週体調を崩したので、教授に締め切りの延長をお願いした。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "拡大、拡張",
-          "example": "The extension of voting rights to women changed politics in many countries.",
-          "exampleJa": "女性への選挙権の拡大は、多くの国の政治を変えた。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "内線（番号）",
-          "example": "Please call the library office at extension 204 for more information.",
-          "exampleJa": "詳しくは図書館事務室の内線204にお電話ください。"
-        }
-      ],
-      "note": "by extension（ひいては、同様に考えれば）の形でも使う。"
-    },
-    {
-      "id": "univ:incremental",
-      "headword": "incremental",
-      "kind": "word",
-      "ipa": "/ˌɪŋkrəˈmentl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "漸進的な、少しずつ増える",
-          "example": "Most scientific progress is incremental rather than sudden and dramatic.",
-          "exampleJa": "科学の進歩の大部分は、突然で劇的なものではなく少しずつ進むものだ。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "univ:bodily",
       "headword": "bodily",
       "kind": "word",
@@ -1658,6 +1616,36 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "univ:decry",
+      "headword": "decry",
+      "kind": "word",
+      "ipa": "/dɪˈkraɪ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を（公然と）非難する",
+          "example": "Many scholars decry the growing influence of money in academic research.",
+          "exampleJa": "多くの学者は、学術研究における金銭の影響力の増大を非難している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:amorphous",
+      "headword": "amorphous",
+      "kind": "word",
+      "ipa": "/əˈmɔːrfəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "はっきりした形のない、漠然とした",
+          "example": "The committee's goals remained amorphous, so members struggled to measure any progress.",
+          "exampleJa": "委員会の目標は漠然としたままだったので、委員たちは進捗を測るのに苦労した。"
+        }
+      ],
+      "note": "化学・物理では「非晶質の」の意味でも使う。"
     }
   ]
 }

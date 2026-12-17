@@ -4,27 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "toeic800:registered",
-      "headword": "registered",
-      "kind": "word",
-      "ipa": "/ˈredʒɪstərd/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "登録された、登録済みの",
-          "example": "Only registered participants may enter the seminar room after nine o'clock.",
-          "exampleJa": "9時以降にセミナー会場に入れるのは、登録済みの参加者だけです。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "書留の",
-          "example": "The signed contract was sent by registered mail to the client's office.",
-          "exampleJa": "署名済みの契約書は、書留郵便で顧客の事務所に送られた。"
-        }
-      ],
-      "note": "registered trademark（登録商標）、registered mail（書留郵便）の形でよく使う。"
-    },
-    {
       "id": "toeic800:partnership",
       "headword": "partnership",
       "kind": "word",
@@ -1628,6 +1607,27 @@
         }
       ],
       "note": "go ahead（進める、どうぞ）は高校2年生レベルで既出。with の後に進める対象を置く。"
+    },
+    {
+      "id": "toeic800:article",
+      "headword": "article",
+      "kind": "word",
+      "ipa": "/ˈɑːrtɪkl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "品物、物品",
+          "example": "Each article of clothing in the sale section is marked down by thirty percent.",
+          "exampleJa": "セール売り場の衣料品はどれも30パーセント値引きされている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（契約・規約の）条項",
+          "example": "Article 5 of the agreement explains how either party may end the contract.",
+          "exampleJa": "契約書の第5条には、どちらの当事者も契約を解除できる方法が説明されている。"
+        }
+      ],
+      "note": "基本の意味「記事」は高校1年生レベルで既出。an article of clothing（衣料品1点）の形でよく使う。"
     }
   ]
 }

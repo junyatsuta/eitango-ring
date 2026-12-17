@@ -4,114 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-p1:pander",
-      "headword": "pander",
-      "kind": "word",
-      "ipa": "/ˈpændər/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "（大衆の欲求など）に迎合する",
-          "example": "Some politicians pander to voters by promising tax cuts they cannot afford.",
-          "exampleJa": "一部の政治家は、財源のない減税を約束して有権者に迎合する。"
-        }
-      ],
-      "note": "pander to A の形で使う"
-    },
-    {
-      "id": "eiken-p1:stalk",
-      "headword": "stalk",
-      "kind": "word",
-      "ipa": "/stɔːk/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜につきまとう、ストーカー行為をする",
-          "example": "The new law makes it a crime to stalk someone online or in person.",
-          "exampleJa": "その新しい法律は、ネット上でも対面でも人につきまとうことを犯罪としている。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（植物の）茎、柄",
-          "example": "Farmers leave the corn stalks in the field to protect the soil.",
-          "exampleJa": "農家は土壌を守るため、トウモロコシの茎を畑に残しておく。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "（獲物）に忍び寄る",
-          "example": "Tigers stalk their prey slowly before making a sudden attack.",
-          "exampleJa": "トラは獲物にゆっくり忍び寄ってから、急に襲いかかる。"
-        }
-      ],
-      "note": "l は発音しない"
-    },
-    {
-      "id": "eiken-p1:touchy",
-      "headword": "touchy",
-      "kind": "word",
-      "ipa": "/ˈtʌtʃi/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（人が）怒りっぽい、神経質な",
-          "example": "He gets touchy whenever anyone mentions his poor sales figures.",
-          "exampleJa": "彼は誰かに売り上げの悪さを指摘されるたびにむっとする。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "（話題が）扱いの難しい",
-          "example": "Immigration remains a touchy subject in many countries.",
-          "exampleJa": "移民は多くの国で依然として扱いの難しい話題だ。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:humdrum",
-      "headword": "humdrum",
-      "kind": "word",
-      "ipa": "/ˈhʌmdrʌm/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "単調な、平凡な",
-          "example": "Many workers find relief from their humdrum routines in weekend hobbies.",
-          "exampleJa": "多くの労働者は、単調な日常の息抜きを週末の趣味に見いだしている。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:repentant",
-      "headword": "repentant",
-      "kind": "word",
-      "ipa": "/rɪˈpentənt/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "後悔している、悔い改めた",
-          "example": "The judge gave a lighter sentence because the defendant seemed truly repentant.",
-          "exampleJa": "被告が心から反省しているようだったので、裁判官は刑を軽くした。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:sleepless",
-      "headword": "sleepless",
-      "kind": "word",
-      "ipa": "/ˈsliːpləs/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "眠れない",
-          "example": "Worries about money caused her many sleepless nights last year.",
-          "exampleJa": "昨年、彼女はお金の心配で眠れない夜を何度も過ごした。"
-        }
-      ],
-      "note": "a sleepless night の形でよく使う"
-    },
-    {
       "id": "eiken-p1:by-the-skin-of-one-s-teeth",
       "headword": "by the skin of one's teeth",
       "kind": "phrase",
@@ -1751,6 +1643,120 @@
           "meaning": "焼失する",
           "example": "The historic wooden theater went up in smoke in less than an hour.",
           "exampleJa": "その歴史ある木造劇場は、1時間足らずで焼け落ちた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:unsound",
+      "headword": "unsound",
+      "kind": "word",
+      "ipa": "/ʌnˈsaʊnd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（計画・考えなどが）不健全な、妥当でない",
+          "example": "Critics argued that the plan was economically unsound and would waste public money.",
+          "exampleJa": "批評家たちは、その計画は経済的に不健全で、公金を無駄にすると主張した。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（建物などが）しっかりしていない、危険な",
+          "example": "Engineers found that the old bridge was structurally unsound and closed it immediately.",
+          "exampleJa": "技術者たちはその古い橋が構造的に危険だと判断し、すぐに通行止めにした。"
+        }
+      ],
+      "note": "environmentally unsound（環境に悪い）"
+    },
+    {
+      "id": "eiken-p1:muffle",
+      "headword": "muffle",
+      "kind": "word",
+      "ipa": "/ˈmʌfl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜（音）を弱める、こもらせる",
+          "example": "Thick curtains helped muffle the noise of the traffic outside the apartment.",
+          "exampleJa": "厚いカーテンのおかげで、アパートの外の車の騒音が和らいだ。"
+        }
+      ],
+      "note": "muffled voice（くぐもった声）"
+    },
+    {
+      "id": "eiken-p1:inaudible",
+      "headword": "inaudible",
+      "kind": "word",
+      "ipa": "/ɪnˈɔːdəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "聞き取れない",
+          "example": "The speaker's voice was almost inaudible to people sitting at the back of the hall.",
+          "exampleJa": "講演者の声は、ホールの後方に座っている人にはほとんど聞き取れなかった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:enthuse",
+      "headword": "enthuse",
+      "kind": "word",
+      "ipa": "/ɪnˈθuːz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "熱く語る、熱中して話す",
+          "example": "She enthused about the new recycling program at every meeting she attended.",
+          "exampleJa": "彼女は出席するどの会議でも、新しいリサイクル制度について熱く語った。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を熱中させる、乗り気にさせる",
+          "example": "The coach's vision for the team enthused even the most doubtful players.",
+          "exampleJa": "コーチのチーム構想は、最も懐疑的な選手たちさえも乗り気にさせた。"
+        }
+      ],
+      "note": "enthuse about [over] A（Aについて熱く語る）"
+    },
+    {
+      "id": "eiken-p1:totter",
+      "headword": "totter",
+      "kind": "word",
+      "ipa": "/ˈtɑːtər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "よろよろ歩く、よろめく",
+          "example": "The exhausted runner tottered across the finish line and collapsed on the grass.",
+          "exampleJa": "疲れ切ったランナーはよろよろとゴールし、芝生に倒れ込んだ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（組織・政権などが）ぐらつく、崩れかける",
+          "example": "Years of debt left the company tottering on the edge of collapse.",
+          "exampleJa": "長年の借金で、その会社は崩壊の瀬戸際でぐらついていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:toothless",
+      "headword": "toothless",
+      "kind": "word",
+      "ipa": "/ˈtuːθləs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（法律・組織が）実効力のない、骨抜きの",
+          "example": "Without the power to impose fines, the new agency will be largely toothless.",
+          "exampleJa": "罰金を科す権限がなければ、新しい機関はほとんど実効力を持たないだろう。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "歯のない",
+          "example": "The toothless old man smiled warmly at the children playing nearby.",
+          "exampleJa": "歯のない老人は、近くで遊ぶ子どもたちに温かくほほえんだ。"
         }
       ],
       "note": null

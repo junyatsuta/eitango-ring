@@ -4,81 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-1:arrant",
-      "headword": "arrant",
-      "kind": "word",
-      "ipa": "/ˈærənt/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "まったくの、紛れもない（悪い意味で）",
-          "example": "Critics dismissed the minister's claims about the economy as arrant nonsense.",
-          "exampleJa": "批評家たちは経済に関する大臣の主張を、まったくのたわごとだと一蹴した。"
-        }
-      ],
-      "note": "arrant nonsense / arrant fool など否定的な名詞と結びつく"
-    },
-    {
-      "id": "eiken-1:askance",
-      "headword": "askance",
-      "kind": "word",
-      "ipa": "/əˈskæns/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "疑わしげに、不信の目で",
-          "example": "Many scientists looked askance at the company's claims of a miracle cure.",
-          "exampleJa": "多くの科学者は、奇跡の治療法だというその会社の主張を疑いの目で見た。"
-        }
-      ],
-      "note": "look askance at 〜（〜を疑いの目で見る）の形で使う"
-    },
-    {
-      "id": "eiken-1:holler",
-      "headword": "holler",
-      "kind": "word",
-      "ipa": "/ˈhɑːlər/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "叫ぶ、大声で呼ぶ",
-          "example": "The coach hollered instructions from the sideline as the players ran past.",
-          "exampleJa": "選手たちが走り過ぎる中、コーチはサイドラインから大声で指示を出した。"
-        }
-      ],
-      "note": "主に米国のくだけた表現。名詞で「叫び声」の意も"
-    },
-    {
-      "id": "eiken-1:expiate",
-      "headword": "expiate",
-      "kind": "word",
-      "ipa": "/ˈekspieɪt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "（罪など）を償う",
-          "example": "He spent years doing volunteer work to expiate his sense of guilt.",
-          "exampleJa": "彼は罪悪感を償うために、何年もボランティア活動をした。"
-        }
-      ],
-      "note": "expiate one's sins / guilt。名詞は expiation"
-    },
-    {
-      "id": "eiken-1:schadenfreude",
-      "headword": "schadenfreude",
-      "kind": "word",
-      "ipa": "/ˈʃɑːdnfrɔɪdə/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "他人の不幸を喜ぶ気持ち",
-          "example": "Some viewers felt a twinge of schadenfreude when the arrogant celebrity lost the contest.",
-          "exampleJa": "傲慢な有名人がコンテストで負けたとき、一部の視聴者はひそかに小気味よさを感じた。"
-        }
-      ],
-      "note": "ドイツ語由来。Schadenfreude と大文字で書くこともある"
-    },
-    {
       "id": "eiken-1:tyro",
       "headword": "tyro",
       "kind": "word",
@@ -1682,6 +1607,87 @@
         }
       ],
       "note": "形容詞 brazen（eiken-p1）から"
+    },
+    {
+      "id": "eiken-1:nibble",
+      "headword": "nibble",
+      "kind": "word",
+      "ipa": "/ˈnɪbl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を少しずつかじる",
+          "example": "The rabbit nibbled the carrot slowly while keeping its eyes on us.",
+          "exampleJa": "ウサギは私たちから目を離さずに、ニンジンを少しずつかじった。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（at, away at）〜を少しずつ減らす、蝕む",
+          "example": "Rising costs are nibbling away at the company's already thin profits.",
+          "exampleJa": "コストの上昇が、もともと薄い会社の利益を少しずつ削っている。"
+        }
+      ],
+      "note": "nibble at / nibble on 〜 の形も多い。名詞で「ひとかじり」"
+    },
+    {
+      "id": "eiken-1:gambit",
+      "headword": "gambit",
+      "kind": "word",
+      "ipa": "/ˈɡæmbɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（優位に立つための）策略、先手",
+          "example": "The senator's opening gambit was to offer a small concession to his rivals.",
+          "exampleJa": "その上院議員の最初の一手は、対立陣営にわずかな譲歩を示すことだった。"
+        }
+      ],
+      "note": "opening gambit（最初の一手、切り出し）の形でよく使う"
+    },
+    {
+      "id": "eiken-1:satiety",
+      "headword": "satiety",
+      "kind": "word",
+      "ipa": "/səˈtaɪəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "満腹（感）、飽満",
+          "example": "Foods rich in fiber can increase feelings of satiety and reduce overeating.",
+          "exampleJa": "食物繊維の豊富な食品は満腹感を高め、食べ過ぎを減らすことがある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:acrimony",
+      "headword": "acrimony",
+      "kind": "word",
+      "ipa": "/ˈækrɪmoʊni/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（言葉・態度の）とげとげしさ、辛辣さ",
+          "example": "The couple settled their divorce without acrimony and remained good friends.",
+          "exampleJa": "その夫婦はいがみ合うことなく離婚を成立させ、良い友人のままでいた。"
+        }
+      ],
+      "note": "形容詞は acrimonious"
+    },
+    {
+      "id": "eiken-1:verdant",
+      "headword": "verdant",
+      "kind": "word",
+      "ipa": "/ˈvɜːrdnt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "青々とした、緑豊かな",
+          "example": "The train passed through verdant valleys dotted with small farms.",
+          "exampleJa": "列車は小さな農場が点在する緑豊かな谷を通り抜けた。"
+        }
+      ],
+      "note": null
     }
   ]
 }

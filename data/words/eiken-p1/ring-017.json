@@ -4,120 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-p1:unsound",
-      "headword": "unsound",
-      "kind": "word",
-      "ipa": "/ʌnˈsaʊnd/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（計画・考えなどが）不健全な、妥当でない",
-          "example": "Critics argued that the plan was economically unsound and would waste public money.",
-          "exampleJa": "批評家たちは、その計画は経済的に不健全で、公金を無駄にすると主張した。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "（建物などが）しっかりしていない、危険な",
-          "example": "Engineers found that the old bridge was structurally unsound and closed it immediately.",
-          "exampleJa": "技術者たちはその古い橋が構造的に危険だと判断し、すぐに通行止めにした。"
-        }
-      ],
-      "note": "environmentally unsound（環境に悪い）"
-    },
-    {
-      "id": "eiken-p1:muffle",
-      "headword": "muffle",
-      "kind": "word",
-      "ipa": "/ˈmʌfl/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜（音）を弱める、こもらせる",
-          "example": "Thick curtains helped muffle the noise of the traffic outside the apartment.",
-          "exampleJa": "厚いカーテンのおかげで、アパートの外の車の騒音が和らいだ。"
-        }
-      ],
-      "note": "muffled voice（くぐもった声）"
-    },
-    {
-      "id": "eiken-p1:inaudible",
-      "headword": "inaudible",
-      "kind": "word",
-      "ipa": "/ɪnˈɔːdəbl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "聞き取れない",
-          "example": "The speaker's voice was almost inaudible to people sitting at the back of the hall.",
-          "exampleJa": "講演者の声は、ホールの後方に座っている人にはほとんど聞き取れなかった。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:enthuse",
-      "headword": "enthuse",
-      "kind": "word",
-      "ipa": "/ɪnˈθuːz/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "熱く語る、熱中して話す",
-          "example": "She enthused about the new recycling program at every meeting she attended.",
-          "exampleJa": "彼女は出席するどの会議でも、新しいリサイクル制度について熱く語った。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "〜を熱中させる、乗り気にさせる",
-          "example": "The coach's vision for the team enthused even the most doubtful players.",
-          "exampleJa": "コーチのチーム構想は、最も懐疑的な選手たちさえも乗り気にさせた。"
-        }
-      ],
-      "note": "enthuse about [over] A（Aについて熱く語る）"
-    },
-    {
-      "id": "eiken-p1:totter",
-      "headword": "totter",
-      "kind": "word",
-      "ipa": "/ˈtɑːtər/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "よろよろ歩く、よろめく",
-          "example": "The exhausted runner tottered across the finish line and collapsed on the grass.",
-          "exampleJa": "疲れ切ったランナーはよろよろとゴールし、芝生に倒れ込んだ。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "（組織・政権などが）ぐらつく、崩れかける",
-          "example": "Years of debt left the company tottering on the edge of collapse.",
-          "exampleJa": "長年の借金で、その会社は崩壊の瀬戸際でぐらついていた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:toothless",
-      "headword": "toothless",
-      "kind": "word",
-      "ipa": "/ˈtuːθləs/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（法律・組織が）実効力のない、骨抜きの",
-          "example": "Without the power to impose fines, the new agency will be largely toothless.",
-          "exampleJa": "罰金を科す権限がなければ、新しい機関はほとんど実効力を持たないだろう。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "歯のない",
-          "example": "The toothless old man smiled warmly at the children playing nearby.",
-          "exampleJa": "歯のない老人は、近くで遊ぶ子どもたちに温かくほほえんだ。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "eiken-p1:take-the-bull-by-the-horns",
       "headword": "take the bull by the horns",
       "kind": "phrase",
@@ -1730,6 +1616,96 @@
         }
       ],
       "note": "run the gauntlet of A（Aの集中砲火を浴びる）"
+    },
+    {
+      "id": "eiken-p1:extricate",
+      "headword": "extricate",
+      "kind": "word",
+      "ipa": "/ˈekstrɪkeɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を（困難・危険から）救い出す、抜け出させる",
+          "example": "The company struggled to extricate itself from a costly contract with its supplier.",
+          "exampleJa": "その会社は、仕入れ先との費用のかさむ契約から抜け出すのに苦労した。"
+        }
+      ],
+      "note": "extricate oneself from 〜（〜から抜け出す）の形が多い"
+    },
+    {
+      "id": "eiken-p1:crafty",
+      "headword": "crafty",
+      "kind": "word",
+      "ipa": "/ˈkræfti/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ずる賢い、悪知恵の働く",
+          "example": "The crafty politician avoided answering the question by changing the subject.",
+          "exampleJa": "そのずる賢い政治家は、話題を変えて質問に答えるのを避けた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:enigmatic",
+      "headword": "enigmatic",
+      "kind": "word",
+      "ipa": "/ˌenɪɡˈmætɪk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "謎めいた、不可解な",
+          "example": "The painting's enigmatic smile has fascinated viewers for centuries.",
+          "exampleJa": "その絵の謎めいた微笑みは、何世紀にもわたって見る人を魅了してきた。"
+        }
+      ],
+      "note": "enigma（謎）"
+    },
+    {
+      "id": "eiken-p1:impassive",
+      "headword": "impassive",
+      "kind": "word",
+      "ipa": "/ɪmˈpæsɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "無表情な、感情を表に出さない",
+          "example": "The judge remained impassive as the lawyer made an emotional appeal to the jury.",
+          "exampleJa": "弁護士が陪審に感情的に訴える間も、裁判官は無表情のままだった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:jittery",
+      "headword": "jittery",
+      "kind": "word",
+      "ipa": "/ˈdʒɪtəri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "神経質な、びくびくした",
+          "example": "Investors grew jittery after the central bank hinted at another rise in interest rates.",
+          "exampleJa": "中央銀行がさらなる利上げを示唆すると、投資家たちは神経質になった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:incarcerate",
+      "headword": "incarcerate",
+      "kind": "word",
+      "ipa": "/ɪnˈkɑːrsəreɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を投獄する、収監する",
+          "example": "Critics argue that incarcerating minor offenders does little to reduce crime.",
+          "exampleJa": "軽微な犯罪者を収監しても犯罪はほとんど減らない、と批判する人々は主張する。"
+        }
+      ],
+      "note": "incarceration（投獄、収監）"
     }
   ]
 }

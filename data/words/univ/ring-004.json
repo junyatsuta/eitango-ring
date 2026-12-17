@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "univ:recreational",
-      "headword": "recreational",
-      "kind": "word",
-      "ipa": "/ˌrekriˈeɪʃənl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "娯楽の、レクリエーションの",
-          "example": "Recreational use of the river has increased since the water quality improved.",
-          "exampleJa": "水質が改善して以来、川の娯楽目的での利用が増えている。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "univ:contamination",
       "headword": "contamination",
       "kind": "word",
@@ -1688,6 +1673,21 @@
         }
       ],
       "note": "lose one's train of thought（何を考えていたか分からなくなる）の形が多い"
+    },
+    {
+      "id": "univ:comprehensible",
+      "headword": "comprehensible",
+      "kind": "word",
+      "ipa": "/ˌkɑːmprɪˈhensəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "理解できる、分かりやすい",
+          "example": "The professor made complex theories comprehensible to first-year students.",
+          "exampleJa": "教授は複雑な理論を1年生にも理解できるものにした。"
+        }
+      ],
+      "note": "反意語は incomprehensible（理解できない）"
     }
   ]
 }

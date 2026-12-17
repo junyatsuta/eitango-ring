@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "drama:comb-over",
-      "headword": "comb-over",
-      "kind": "word",
-      "ipa": "/ˈkoʊm oʊvər/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（薄毛を隠す）バーコード頭",
-          "example": "Nobody's fooled by that comb-over, Dad. Just shave it all off.",
-          "exampleJa": "その髪型じゃ誰もごまかせないよ、父さん。いっそ全部そっちゃいなよ。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "drama:puppy-dog-eyes",
       "headword": "puppy dog eyes",
       "kind": "phrase",
@@ -1562,6 +1547,21 @@
         }
       ],
       "note": "アメリカでは夏休みに数日〜数週間泊まり込みで参加するものが多い。"
+    },
+    {
+      "id": "drama:sugarcoat",
+      "headword": "sugarcoat",
+      "kind": "word",
+      "ipa": "/ˈʃʊɡərkoʊt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を（都合よく）オブラートに包む",
+          "example": "Don't sugarcoat it, doc. Just tell me how bad it is.",
+          "exampleJa": "先生、遠回しに言わないでください。どのくらい悪いのか、はっきり教えてください。"
+        }
+      ],
+      "note": "Don't sugarcoat it. の形でよく使う。"
     }
   ]
 }

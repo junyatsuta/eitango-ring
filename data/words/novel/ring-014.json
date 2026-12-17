@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "novel:shoelace",
-      "headword": "shoelace",
-      "kind": "word",
-      "ipa": "/ˈʃuːleɪs/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "靴ひも",
-          "example": "He knelt in the mud to tie his loose shoelace.",
-          "exampleJa": "彼はぬかるみにひざをつき、ほどけた靴ひもを結んだ。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "novel:daffodil",
       "headword": "daffodil",
       "kind": "word",
@@ -1613,6 +1598,27 @@
           "meaning": "猫背の",
           "example": "The old clerk was a thin, round-shouldered man with tired eyes.",
           "exampleJa": "年配の事務員は、疲れた目をしたやせた猫背の男だった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:conservatory",
+      "headword": "conservatory",
+      "kind": "word",
+      "ipa": "/kənˈsɜːrvətɔːri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（家に付属したガラス張りの）温室、サンルーム",
+          "example": "They took their tea in the conservatory, surrounded by orchids and ferns.",
+          "exampleJa": "彼らはランとシダに囲まれた温室でお茶を飲んだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "音楽学校",
+          "example": "At eighteen she left home to study the violin at a conservatory.",
+          "exampleJa": "18歳で彼女は家を出て、音楽学校でバイオリンを学んだ。"
         }
       ],
       "note": null

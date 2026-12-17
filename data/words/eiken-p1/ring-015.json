@@ -4,114 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-p1:dote",
-      "headword": "dote",
-      "kind": "word",
-      "ipa": "/doʊt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "（dote on で）〜を溺愛する",
-          "example": "Her grandparents dote on her and buy her almost anything she wants.",
-          "exampleJa": "祖父母は彼女を溺愛していて、欲しがるものはほとんど何でも買ってあげる。"
-        }
-      ],
-      "note": "dote on A の形で使う"
-    },
-    {
-      "id": "eiken-p1:thrash",
-      "headword": "thrash",
-      "kind": "word",
-      "ipa": "/θræʃ/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を大差で打ち負かす",
-          "example": "The home team thrashed their rivals by six goals in the final.",
-          "exampleJa": "地元チームは決勝でライバルに6点差で圧勝した。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "のたうち回る、激しく動く",
-          "example": "The fish thrashed wildly in the net as the fishermen pulled it aboard.",
-          "exampleJa": "漁師たちが網を引き上げると、魚が網の中で激しく暴れた。"
-        }
-      ],
-      "note": "thrash A out（Aを徹底的に話し合って解決する）の形もある"
-    },
-    {
-      "id": "eiken-p1:skittish",
-      "headword": "skittish",
-      "kind": "word",
-      "ipa": "/ˈskɪtɪʃ/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（投資家・市場などが）神経質な、びくびくした",
-          "example": "Investors grew skittish after the central bank hinted at another rate increase.",
-          "exampleJa": "中央銀行が追加利上げを示唆すると、投資家は神経質になった。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "（馬などが）物に驚きやすい",
-          "example": "The skittish horse jumped at every sudden noise on the road.",
-          "exampleJa": "その臆病な馬は、道で突然音がするたびに跳び上がった。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:unabashed",
-      "headword": "unabashed",
-      "kind": "word",
-      "ipa": "/ˌʌnəˈbæʃt/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "臆面もない、恥じることのない",
-          "example": "The senator was unabashed in his support for the controversial tax plan.",
-          "exampleJa": "その上院議員は、物議を醸す税制案への支持を臆面もなく表明した。"
-        }
-      ],
-      "note": "副詞 unabashedly（臆面もなく）"
-    },
-    {
-      "id": "eiken-p1:heady",
-      "headword": "heady",
-      "kind": "word",
-      "ipa": "/ˈhedi/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "気分を高揚させる、わくわくする",
-          "example": "The company enjoyed a heady period of rapid growth in its early years.",
-          "exampleJa": "その会社は創業当初、急成長という高揚した時期を味わった。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "（香り・酒が）強烈な、頭がくらくらする",
-          "example": "The garden was filled with the heady scent of blooming jasmine.",
-          "exampleJa": "庭は咲き誇るジャスミンの強い香りで満ちていた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:glisten",
-      "headword": "glisten",
-      "kind": "word",
-      "ipa": "/ˈɡlɪsn/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "（濡れて）光る、きらめく",
-          "example": "The wet streets glistened under the streetlights after the evening rain.",
-          "exampleJa": "夕方の雨の後、濡れた通りが街灯の下で光っていた。"
-        }
-      ],
-      "note": "水・汗・油などで濡れたものが光るときに使う"
-    },
-    {
       "id": "eiken-p1:level-with",
       "headword": "level with",
       "kind": "phrase",
@@ -1694,6 +1586,114 @@
         }
       ],
       "note": "pay through the nose for A。くだけた表現"
+    },
+    {
+      "id": "eiken-p1:pander",
+      "headword": "pander",
+      "kind": "word",
+      "ipa": "/ˈpændər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（大衆の欲求など）に迎合する",
+          "example": "Some politicians pander to voters by promising tax cuts they cannot afford.",
+          "exampleJa": "一部の政治家は、財源のない減税を約束して有権者に迎合する。"
+        }
+      ],
+      "note": "pander to A の形で使う"
+    },
+    {
+      "id": "eiken-p1:stalk",
+      "headword": "stalk",
+      "kind": "word",
+      "ipa": "/stɔːk/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜につきまとう、ストーカー行為をする",
+          "example": "The new law makes it a crime to stalk someone online or in person.",
+          "exampleJa": "その新しい法律は、ネット上でも対面でも人につきまとうことを犯罪としている。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（植物の）茎、柄",
+          "example": "Farmers leave the corn stalks in the field to protect the soil.",
+          "exampleJa": "農家は土壌を守るため、トウモロコシの茎を畑に残しておく。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（獲物）に忍び寄る",
+          "example": "Tigers stalk their prey slowly before making a sudden attack.",
+          "exampleJa": "トラは獲物にゆっくり忍び寄ってから、急に襲いかかる。"
+        }
+      ],
+      "note": "l は発音しない"
+    },
+    {
+      "id": "eiken-p1:touchy",
+      "headword": "touchy",
+      "kind": "word",
+      "ipa": "/ˈtʌtʃi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（人が）怒りっぽい、神経質な",
+          "example": "He gets touchy whenever anyone mentions his poor sales figures.",
+          "exampleJa": "彼は誰かに売り上げの悪さを指摘されるたびにむっとする。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（話題が）扱いの難しい",
+          "example": "Immigration remains a touchy subject in many countries.",
+          "exampleJa": "移民は多くの国で依然として扱いの難しい話題だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:humdrum",
+      "headword": "humdrum",
+      "kind": "word",
+      "ipa": "/ˈhʌmdrʌm/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "単調な、平凡な",
+          "example": "Many workers find relief from their humdrum routines in weekend hobbies.",
+          "exampleJa": "多くの労働者は、単調な日常の息抜きを週末の趣味に見いだしている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:repentant",
+      "headword": "repentant",
+      "kind": "word",
+      "ipa": "/rɪˈpentənt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "後悔している、悔い改めた",
+          "example": "The judge gave a lighter sentence because the defendant seemed truly repentant.",
+          "exampleJa": "被告が心から反省しているようだったので、裁判官は刑を軽くした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:sleepless",
+      "headword": "sleepless",
+      "kind": "word",
+      "ipa": "/ˈsliːpləs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "眠れない",
+          "example": "Worries about money caused her many sleepless nights last year.",
+          "exampleJa": "昨年、彼女はお金の心配で眠れない夜を何度も過ごした。"
+        }
+      ],
+      "note": "a sleepless night の形でよく使う"
     }
   ]
 }

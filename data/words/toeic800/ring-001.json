@@ -1552,21 +1552,6 @@
       "note": null
     },
     {
-      "id": "toeic800:nonsmoking",
-      "headword": "nonsmoking",
-      "kind": "word",
-      "ipa": "/ˌnɑːnˈsmoʊkɪŋ/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "禁煙の",
-          "example": "All of our guest rooms are nonsmoking, including the balconies.",
-          "exampleJa": "当ホテルの客室はバルコニーも含めすべて禁煙です。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "toeic800:lag-behind",
       "headword": "lag behind",
       "kind": "phrase",
@@ -1580,6 +1565,21 @@
         }
       ],
       "note": "lag（遅れる）の代表的な形"
+    },
+    {
+      "id": "toeic800:waterproof",
+      "headword": "waterproof",
+      "kind": "word",
+      "ipa": "/ˈwɔːtərpruːf/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "防水の",
+          "example": "This waterproof jacket is ideal for employees who work outdoors in winter.",
+          "exampleJa": "この防水ジャケットは、冬に屋外で働く従業員に最適だ。"
+        }
+      ],
+      "note": "動詞「〜を防水加工する」としても使う"
     }
   ]
 }

@@ -4,81 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-1:underwhelm",
-      "headword": "underwhelm",
-      "kind": "word",
-      "ipa": "/ˌʌndərˈwelm/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜の期待を下回る、〜をがっかりさせる",
-          "example": "The long-awaited sequel underwhelmed critics, who found its plot predictable.",
-          "exampleJa": "待望の続編は、筋書きが予想どおりだと感じた批評家たちを失望させた。"
-        }
-      ],
-      "note": "be underwhelmed by 〜 の形が多い。形容詞 underwhelming（期待外れの）"
-    },
-    {
-      "id": "eiken-1:folly",
-      "headword": "folly",
-      "kind": "word",
-      "ipa": "/ˈfɑːli/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "愚かさ、愚行",
-          "example": "Historians now regard the costly war as an act of political folly.",
-          "exampleJa": "歴史家たちは今では、その多大な犠牲を払った戦争を政治的な愚行とみなしている。"
-        }
-      ],
-      "note": "It is folly to do（〜するのは愚かだ）"
-    },
-    {
-      "id": "eiken-1:daunt",
-      "headword": "daunt",
-      "kind": "word",
-      "ipa": "/dɔːnt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜をひるませる、〜の気力をくじく",
-          "example": "The scale of the climate crisis should not daunt young activists.",
-          "exampleJa": "気候危機の規模に、若い活動家たちがひるむべきではない。"
-        }
-      ],
-      "note": "be daunted by 〜（〜にひるむ）。形容詞 daunting"
-    },
-    {
-      "id": "eiken-1:elation",
-      "headword": "elation",
-      "kind": "word",
-      "ipa": "/ɪˈleɪʃn/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "大喜び、高揚感",
-          "example": "The scientists felt a surge of elation when the experiment finally succeeded.",
-          "exampleJa": "実験がついに成功したとき、科学者たちは喜びがこみ上げるのを感じた。"
-        }
-      ],
-      "note": "形容詞 elated"
-    },
-    {
-      "id": "eiken-1:bemused",
-      "headword": "bemused",
-      "kind": "word",
-      "ipa": "/bɪˈmjuːzd/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "当惑した、困惑した",
-          "example": "Voters seemed bemused by the candidate's contradictory statements on taxes.",
-          "exampleJa": "有権者たちは、その候補者の税に関する矛盾した発言に当惑しているようだった。"
-        }
-      ],
-      "note": "「面白がっている」の意味で使われることもあるが、本来は「当惑した」"
-    },
-    {
       "id": "eiken-1:warble",
       "headword": "warble",
       "kind": "word",
@@ -1652,6 +1577,93 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "eiken-1:seep",
+      "headword": "seep",
+      "kind": "word",
+      "ipa": "/siːp/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "しみ出る、浸透する",
+          "example": "Chemicals from the old factory have seeped into the local groundwater.",
+          "exampleJa": "古い工場の化学物質が地域の地下水にしみ込んでいる。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（感情・考えなどが）徐々に広まる",
+          "example": "Doubts about the reform slowly seeped into the minds of ordinary voters.",
+          "exampleJa": "その改革への疑念が、一般の有権者の心に徐々に広がっていった。"
+        }
+      ],
+      "note": "seep into / through / out of 〜 の形で使う"
+    },
+    {
+      "id": "eiken-1:deject",
+      "headword": "deject",
+      "kind": "word",
+      "ipa": "/dɪˈdʒekt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を落胆させる、意気消沈させる",
+          "example": "The repeated rejections dejected the young researcher, but she kept applying for grants.",
+          "exampleJa": "度重なる不採用はその若い研究者を落胆させたが、彼女は助成金への応募を続けた。"
+        }
+      ],
+      "note": "動詞は文語的でまれ。ふつうは形容詞 dejected（落胆した）の形で使う"
+    },
+    {
+      "id": "eiken-1:estimable",
+      "headword": "estimable",
+      "kind": "word",
+      "ipa": "/ˈestɪməbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "尊敬に値する、立派な",
+          "example": "The estimable scholar spent decades documenting endangered languages in remote villages.",
+          "exampleJa": "その立派な学者は、何十年もかけて辺境の村々で消滅の危機にある言語を記録した。"
+        }
+      ],
+      "note": "文語的"
+    },
+    {
+      "id": "eiken-1:earthy",
+      "headword": "earthy",
+      "kind": "word",
+      "ipa": "/ˈɜːrθi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "素朴な、飾らない；（話などが）あけすけな",
+          "example": "Her earthy humor made the serious documentary surprisingly easy to watch.",
+          "exampleJa": "彼女の飾らないユーモアのおかげで、その硬いドキュメンタリーは意外なほど見やすくなった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "土の（ような）、土くさい",
+          "example": "The wild mushrooms gave the soup a rich, earthy flavor.",
+          "exampleJa": "野生のキノコがスープに濃厚で土の香りのする風味を与えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:accursed",
+      "headword": "accursed",
+      "kind": "word",
+      "ipa": "/əˈkɜːrsɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "のろわれた；いまいましい",
+          "example": "Villagers believed the abandoned mine was an accursed place and refused to enter it.",
+          "exampleJa": "村人たちはその廃鉱をのろわれた場所だと信じ、中に入ろうとしなかった。"
+        }
+      ],
+      "note": "/əˈkɜːrst/ とも発音する。文語的"
     }
   ]
 }

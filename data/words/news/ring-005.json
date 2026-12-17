@@ -265,27 +265,6 @@
       "note": "主に英国。knock-on effect（波及効果）の形でよく使う。"
     },
     {
-      "id": "news:failsafe",
-      "headword": "failsafe",
-      "kind": "word",
-      "ipa": "/ˈfeɪlseɪf/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（故障時にも）安全が保たれる",
-          "example": "The reactor has a failsafe system that shuts it down automatically.",
-          "exampleJa": "その原子炉には、自動的に停止させる安全装置が備わっている。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "安全装置、万一の備え",
-          "example": "The paper ballots serve as a failsafe if the electronic system fails.",
-          "exampleJa": "電子システムが故障した場合、紙の投票用紙が万一の備えとなる。"
-        }
-      ],
-      "note": "fail-safe とも書く。"
-    },
-    {
       "id": "news:diplomatic-immunity",
       "headword": "diplomatic immunity",
       "kind": "phrase",
@@ -1634,6 +1613,21 @@
         }
       ],
       "note": "名詞の mothball は「防虫剤の玉」。"
+    },
+    {
+      "id": "news:burial",
+      "headword": "burial",
+      "kind": "word",
+      "ipa": "/ˈberiəl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "埋葬、葬儀",
+          "example": "The victims' families asked for a quick burial in line with local custom.",
+          "exampleJa": "犠牲者の遺族は、地元の慣習に従って速やかな埋葬を求めた。"
+        }
+      ],
+      "note": null
     }
   ]
 }

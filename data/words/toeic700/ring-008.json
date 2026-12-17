@@ -4,198 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "toeic700:long-term",
-      "headword": "long-term",
-      "kind": "word",
-      "ipa": "/ˌlɔːŋˈtɜːrm/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "長期の",
-          "example": "The company signed a long-term contract with its main supplier.",
-          "exampleJa": "その会社は主要な供給業者と長期契約を結んだ。"
-        }
-      ],
-      "note": "反対は short-term（短期の）。"
-    },
-    {
-      "id": "toeic700:unsigned",
-      "headword": "unsigned",
-      "kind": "word",
-      "ipa": "/ʌnˈsaɪnd/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "署名のない、未署名の",
-          "example": "Unsigned contracts will be returned to the sender for completion.",
-          "exampleJa": "署名のない契約書は、手続きを完了してもらうため送り主に返送されます。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic700:reroute",
-      "headword": "reroute",
-      "kind": "word",
-      "ipa": "/ˌriːˈruːt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜のルート（経路）を変更する",
-          "example": "Because of road construction, the delivery trucks were rerouted through the north gate.",
-          "exampleJa": "道路工事のため、配送トラックは北門を通るよう経路が変更された。"
-        }
-      ],
-      "note": "/ˌriːˈraʊt/ と発音されることもある。"
-    },
-    {
-      "id": "toeic700:undamaged",
-      "headword": "undamaged",
-      "kind": "word",
-      "ipa": "/ʌnˈdæmɪdʒd/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "損傷のない、無傷の",
-          "example": "Please confirm that all items arrived undamaged before signing the receipt.",
-          "exampleJa": "受領書に署名する前に、すべての品物が無傷で届いたことを確認してください。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic700:billable",
-      "headword": "billable",
-      "kind": "word",
-      "ipa": "/ˈbɪləbl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（顧客に）請求できる",
-          "example": "Consultants must record their billable hours in the system every Friday.",
-          "exampleJa": "コンサルタントは毎週金曜日に、請求対象の作業時間をシステムに記録しなければならない。"
-        }
-      ],
-      "note": "billable hours（請求対象の作業時間）の形でよく使う。"
-    },
-    {
-      "id": "toeic700:workweek",
-      "headword": "workweek",
-      "kind": "word",
-      "ipa": "/ˈwɜːrkwiːk/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "週の労働時間（日数）",
-          "example": "Several staff members asked about switching to a four-day workweek.",
-          "exampleJa": "数人の社員が週4日勤務制への切り替えについて尋ねた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic700:switch-over-to",
-      "headword": "switch over to",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "動詞句",
-          "meaning": "〜に切り替える、移行する",
-          "example": "Our department will switch over to the new accounting software next month.",
-          "exampleJa": "私たちの部署は来月、新しい会計ソフトに切り替える。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic700:face-to-face",
-      "headword": "face-to-face",
-      "kind": "word",
-      "ipa": "/ˌfeɪs tə ˈfeɪs/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "対面の、直接会っての",
-          "example": "We prefer face-to-face meetings when discussing important contracts with clients.",
-          "exampleJa": "顧客と重要な契約について話し合うときは、対面での打ち合わせのほうが望ましい。"
-        },
-        {
-          "pos": "副詞",
-          "meaning": "対面で、直接会って",
-          "example": "The two managers finally met face-to-face to settle the issue.",
-          "exampleJa": "2人の部長は問題を解決するため、ついに直接会った。"
-        }
-      ],
-      "note": "副詞のときは face to face とハイフンなしで書くことも多い。"
-    },
-    {
-      "id": "toeic700:retake",
-      "headword": "retake",
-      "kind": "word",
-      "ipa": "/ˌriːˈteɪk/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を受け直す、撮り直す",
-          "example": "Employees who missed the safety test can retake it next Monday.",
-          "exampleJa": "安全テストを受けられなかった社員は、来週の月曜日に受け直すことができる。"
-        }
-      ],
-      "note": "名詞（再試験、撮り直し）は /ˈriːteɪk/。"
-    },
-    {
-      "id": "toeic700:helpline",
-      "headword": "helpline",
-      "kind": "word",
-      "ipa": "/ˈhelplaɪn/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "電話相談窓口、ヘルプライン",
-          "example": "Customers can call our 24-hour helpline if they have trouble with the product.",
-          "exampleJa": "製品に問題があれば、お客様は24時間対応の電話相談窓口に電話できます。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic700:disconnect",
-      "headword": "disconnect",
-      "kind": "word",
-      "ipa": "/ˌdɪskəˈnekt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜の接続を切る、〜を外す",
-          "example": "Please disconnect the printer before moving it to another desk.",
-          "exampleJa": "別の机に移動させる前に、プリンターの接続を外してください。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "（電気・電話などの供給）を止める",
-          "example": "Your phone service may be disconnected if the bill remains unpaid.",
-          "exampleJa": "料金が未払いのままだと、電話サービスが止められることがあります。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic700:inconvenient",
-      "headword": "inconvenient",
-      "kind": "word",
-      "ipa": "/ˌɪnkənˈviːniənt/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "都合の悪い、不便な",
-          "example": "If Tuesday is inconvenient for you, we can reschedule the interview.",
-          "exampleJa": "火曜日のご都合が悪ければ、面接の日程を変更できます。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "toeic700:bestseller",
       "headword": "bestseller",
       "kind": "word",
@@ -343,36 +151,6 @@
       "note": "名詞の前で使う。副詞句の on time（時間どおりに）は hs1 に既出。"
     },
     {
-      "id": "toeic700:mislabel",
-      "headword": "mislabel",
-      "kind": "word",
-      "ipa": "/ˌmɪsˈleɪbl/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜に誤ったラベルを貼る",
-          "example": "Several boxes were mislabeled, so they were sent to the wrong warehouse.",
-          "exampleJa": "いくつかの箱に誤ったラベルが貼られていたため、違う倉庫に送られた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic700:unsold",
-      "headword": "unsold",
-      "kind": "word",
-      "ipa": "/ʌnˈsoʊld/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "売れ残った",
-          "example": "Unsold items will be returned to the supplier at the end of the season.",
-          "exampleJa": "売れ残った商品はシーズン終了時に仕入れ先へ返品される。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "toeic700:approachable",
       "headword": "approachable",
       "kind": "word",
@@ -383,27 +161,6 @@
           "meaning": "親しみやすい、話しかけやすい",
           "example": "Our new manager is approachable and always willing to listen to staff concerns.",
           "exampleJa": "新しい部長は話しかけやすく、いつも社員の悩みに耳を傾けてくれる。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic700:reposition",
-      "headword": "reposition",
-      "kind": "word",
-      "ipa": "/ˌriːpəˈzɪʃn/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜の位置を変える",
-          "example": "We need to reposition the display so customers can see it from the entrance.",
-          "exampleJa": "入口からお客様に見えるよう、陳列の位置を変える必要がある。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "（商品・ブランド）の市場での位置づけを変える",
-          "example": "The company repositioned its brand to attract younger customers.",
-          "exampleJa": "その会社は若い顧客を引きつけるため、ブランドの位置づけを変えた。"
         }
       ],
       "note": null
@@ -481,36 +238,6 @@
       "note": "on standby（待機して）の形でよく使う。fly standby（キャンセル待ちで搭乗する）という言い方もある。"
     },
     {
-      "id": "toeic700:repaint",
-      "headword": "repaint",
-      "kind": "word",
-      "ipa": "/ˌriːˈpeɪnt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を塗り直す",
-          "example": "The lobby will be repainted over the weekend, so please use the side entrance.",
-          "exampleJa": "週末にロビーの塗り直しを行いますので、通用口をご利用ください。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic700:unsuccessful",
-      "headword": "unsuccessful",
-      "kind": "word",
-      "ipa": "/ˌʌnsəkˈsesfl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "うまくいかなかった、不合格の",
-          "example": "Unsuccessful applicants will be notified by email within two weeks.",
-          "exampleJa": "不採用となった応募者には2週間以内にメールで通知されます。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "toeic700:in-house",
       "headword": "in-house",
       "kind": "word",
@@ -560,21 +287,6 @@
         }
       ],
       "note": "cut 500 jobs のように数を入れることも多い。"
-    },
-    {
-      "id": "toeic700:mistype",
-      "headword": "mistype",
-      "kind": "word",
-      "ipa": "/ˌmɪsˈtaɪp/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を打ち間違える",
-          "example": "If you mistype your password three times, your account will be locked.",
-          "exampleJa": "パスワードを3回打ち間違えると、アカウントがロックされます。"
-        }
-      ],
-      "note": null
     },
     {
       "id": "toeic700:hands-free",
@@ -692,21 +404,6 @@
         }
       ],
       "note": "recapitulate の短縮形。動詞は /ˌriːˈkæp/ とも発音する。"
-    },
-    {
-      "id": "toeic700:undercharge",
-      "headword": "undercharge",
-      "kind": "word",
-      "ipa": "/ˌʌndərˈtʃɑːrdʒ/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜に（本来より）少なく請求する",
-          "example": "The cashier undercharged me, so I went back to pay the difference.",
-          "exampleJa": "レジ係が代金を少なく請求したので、私は差額を払いに戻った。"
-        }
-      ],
-      "note": "反対は overcharge（〜に過大請求する）。"
     },
     {
       "id": "toeic700:collapsible",
@@ -829,21 +526,6 @@
       "note": null
     },
     {
-      "id": "toeic700:rehire",
-      "headword": "rehire",
-      "kind": "word",
-      "ipa": "/ˌriːˈhaɪər/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を再雇用する",
-          "example": "The company rehired several former employees after business improved.",
-          "exampleJa": "業績が回復した後、その会社は元社員数人を再雇用した。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "toeic700:ready-made",
       "headword": "ready-made",
       "kind": "word",
@@ -889,21 +571,6 @@
       "note": null
     },
     {
-      "id": "toeic700:unfinished",
-      "headword": "unfinished",
-      "kind": "word",
-      "ipa": "/ʌnˈfɪnɪʃt/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "未完成の、やりかけの",
-          "example": "I have some unfinished work, so I'll stay at the office a little longer.",
-          "exampleJa": "やりかけの仕事があるので、もう少し会社に残ります。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "toeic700:one-on-one",
       "headword": "one-on-one",
       "kind": "word",
@@ -932,27 +599,6 @@
         }
       ],
       "note": "イギリス英語では customise ともつづる。"
-    },
-    {
-      "id": "toeic700:breakable",
-      "headword": "breakable",
-      "kind": "word",
-      "ipa": "/ˈbreɪkəbl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "壊れやすい",
-          "example": "Please pack breakable items carefully with plenty of paper.",
-          "exampleJa": "壊れやすい品物は紙をたっぷり使って丁寧に梱包してください。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "壊れ物",
-          "example": "Make sure all breakables are wrapped before the movers arrive.",
-          "exampleJa": "引っ越し業者が来る前に、壊れ物がすべて包まれているか確認してください。"
-        }
-      ],
-      "note": "名詞は通例 breakables と複数形で使う。"
     },
     {
       "id": "toeic700:on-a-part-time-basis",
@@ -1085,21 +731,6 @@
         }
       ],
       "note": "bid（入札）は exam に既出。submit a bid for A（A に入札する）。"
-    },
-    {
-      "id": "toeic700:stackable",
-      "headword": "stackable",
-      "kind": "word",
-      "ipa": "/ˈstækəbl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "積み重ねられる",
-          "example": "We ordered stackable chairs so the room can be cleared quickly.",
-          "exampleJa": "部屋をすぐに片付けられるよう、積み重ねられる椅子を注文した。"
-        }
-      ],
-      "note": null
     },
     {
       "id": "toeic700:expandable",
@@ -1357,21 +988,6 @@
       "note": null
     },
     {
-      "id": "toeic700:reship",
-      "headword": "reship",
-      "kind": "word",
-      "ipa": "/ˌriːˈʃɪp/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を再発送する",
-          "example": "We will reship the missing items at no additional cost.",
-          "exampleJa": "不足していた品物は追加料金なしで再発送いたします。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "toeic700:handle-complaints",
       "headword": "handle complaints",
       "kind": "phrase",
@@ -1387,36 +1003,6 @@
       "note": "handle（〜を処理する）は hs2 に既出。deal with complaints とも言う。"
     },
     {
-      "id": "toeic700:unopened",
-      "headword": "unopened",
-      "kind": "word",
-      "ipa": "/ʌnˈoʊpənd/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "未開封の",
-          "example": "Unopened products may be returned within 30 days for a full refund.",
-          "exampleJa": "未開封の商品は30日以内であれば全額返金で返品できます。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic700:reassign",
-      "headword": "reassign",
-      "kind": "word",
-      "ipa": "/ˌriːəˈsaɪn/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を配置換えする、再割り当てする",
-          "example": "She was reassigned to the marketing department after the merger.",
-          "exampleJa": "合併後、彼女はマーケティング部に配置換えになった。"
-        }
-      ],
-      "note": "reassign A to B（A を B に配置換えする）。"
-    },
-    {
       "id": "toeic700:tradesperson",
       "headword": "tradesperson",
       "kind": "word",
@@ -1430,42 +1016,6 @@
         }
       ],
       "note": "tradesman / tradeswoman の性別を問わない言い方。"
-    },
-    {
-      "id": "toeic700:miscount",
-      "headword": "miscount",
-      "kind": "word",
-      "ipa": "/ˌmɪsˈkaʊnt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を数え間違える",
-          "example": "The clerk miscounted the boxes, so the shipment was short by two.",
-          "exampleJa": "係員が箱を数え間違えたため、出荷分が2箱足りなかった。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic700:unpaid",
-      "headword": "unpaid",
-      "kind": "word",
-      "ipa": "/ʌnˈpeɪd/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "未払いの",
-          "example": "Please settle all unpaid invoices by the end of the month.",
-          "exampleJa": "未払いの請求書はすべて月末までに精算してください。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "無給の",
-          "example": "She took two weeks of unpaid leave to care for her father.",
-          "exampleJa": "彼女は父親の介護のため、2週間の無給休暇を取った。"
-        }
-      ],
-      "note": null
     },
     {
       "id": "toeic700:out-of-pocket",
@@ -1496,27 +1046,6 @@
         }
       ],
       "note": "主にイギリス英語。名詞は top-up。"
-    },
-    {
-      "id": "toeic700:reopen",
-      "headword": "reopen",
-      "kind": "word",
-      "ipa": "/ˌriːˈoʊpən/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "再開する、（店などが）再び開く",
-          "example": "The store will reopen on Monday after two weeks of renovations.",
-          "exampleJa": "その店は2週間の改装を終えて月曜日に営業を再開する。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "〜を再開する、再び開く",
-          "example": "The two sides agreed to reopen talks on the new contract.",
-          "exampleJa": "双方は新しい契約についての協議を再開することで合意した。"
-        }
-      ],
-      "note": null
     },
     {
       "id": "toeic700:buyback",

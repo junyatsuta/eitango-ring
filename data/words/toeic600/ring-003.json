@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "toeic600:coupon",
-      "headword": "coupon",
-      "kind": "word",
-      "ipa": "/ˈkuːpɑːn/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "クーポン、割引券",
-          "example": "Bring this coupon to the store and get ten percent off any purchase.",
-          "exampleJa": "このクーポンを店に持ってくると、どの商品も10％引きになります。"
-        }
-      ],
-      "note": "/ˈkjuːpɑːn/ とも発音する"
-    },
-    {
       "id": "toeic600:gourmet",
       "headword": "gourmet",
       "kind": "word",
@@ -1616,6 +1601,21 @@
         }
       ],
       "note": "単数形と複数形が同じ形。"
+    },
+    {
+      "id": "toeic600:speedometer",
+      "headword": "speedometer",
+      "kind": "word",
+      "ipa": "/spɪˈdɑːmɪtər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（車の）速度計",
+          "example": "The driver checked the speedometer as she entered the school zone.",
+          "exampleJa": "運転手はスクールゾーンに入るとき、速度計を確認した。"
+        }
+      ],
+      "note": null
     }
   ]
 }

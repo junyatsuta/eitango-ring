@@ -4,96 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-p1:sycophant",
-      "headword": "sycophant",
-      "kind": "word",
-      "ipa": "/ˈsɪkəfənt/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "おべっか使い、ごますり",
-          "example": "The CEO surrounded himself with sycophants who never questioned his decisions.",
-          "exampleJa": "そのCEOは、自分の決定に決して異を唱えないおべっか使いばかりを周りに置いた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:ulterior",
-      "headword": "ulterior",
-      "kind": "word",
-      "ipa": "/ʌlˈtɪriər/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（動機などが）隠された、裏の",
-          "example": "Some critics suspect the company has an ulterior motive for funding the research.",
-          "exampleJa": "その企業が研究に資金を出すのには裏の動機があると疑う批評家もいる。"
-        }
-      ],
-      "note": "ulterior motive（下心、隠れた動機）の形でよく使う。"
-    },
-    {
-      "id": "eiken-p1:genteel",
-      "headword": "genteel",
-      "kind": "word",
-      "ipa": "/dʒenˈtiːl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "上品な、上流ぶった",
-          "example": "The old town has a genteel atmosphere, with quiet tea rooms and tidy gardens.",
-          "exampleJa": "その古い町には、静かな喫茶室や手入れの行き届いた庭がある上品な雰囲気がある。"
-        }
-      ],
-      "note": "「上品ぶった」という皮肉な含みで使うこともある。"
-    },
-    {
-      "id": "eiken-p1:veritable",
-      "headword": "veritable",
-      "kind": "word",
-      "ipa": "/ˈverɪtəbl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "まさに〜と言える、本当の",
-          "example": "After the heavy storm, the city's main street became a veritable river.",
-          "exampleJa": "激しい嵐の後、市の大通りはまさに川のようになった。"
-        }
-      ],
-      "note": "a veritable 〜 の形で、比喩を強める。"
-    },
-    {
-      "id": "eiken-p1:chivalrous",
-      "headword": "chivalrous",
-      "kind": "word",
-      "ipa": "/ˈʃɪvlrəs/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（特に女性に）礼儀正しい、騎士道的な",
-          "example": "He made the chivalrous gesture of giving up his seat to an elderly woman.",
-          "exampleJa": "彼は年配の女性に席を譲るという紳士的なふるまいをした。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:verbose",
-      "headword": "verbose",
-      "kind": "word",
-      "ipa": "/vɜːrˈboʊs/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "言葉数の多い、冗長な",
-          "example": "The report was so verbose that few managers bothered to read it to the end.",
-          "exampleJa": "その報告書はあまりに冗長だったので、最後まで読む管理職はほとんどいなかった。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "eiken-p1:above-board",
       "headword": "above board",
       "kind": "phrase",
@@ -1562,6 +1472,108 @@
         }
       ],
       "note": "動詞 instigate（扇動する、開始する）の名詞形を使った表現。"
+    },
+    {
+      "id": "eiken-p1:erudite",
+      "headword": "erudite",
+      "kind": "word",
+      "ipa": "/ˈerjədaɪt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "博識な、学識のある",
+          "example": "The professor gave an erudite lecture on the history of global trade.",
+          "exampleJa": "その教授は世界貿易の歴史について学識豊かな講義をした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:lurid",
+      "headword": "lurid",
+      "kind": "word",
+      "ipa": "/ˈlʊrɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（話などが）どぎつい、扇情的な",
+          "example": "Some tabloids publish lurid stories about crimes simply to sell more copies.",
+          "exampleJa": "単に部数を伸ばすために、犯罪についての扇情的な記事を載せるタブロイド紙もある。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（色が）けばけばしい",
+          "example": "The old poster was printed in lurid shades of orange and green.",
+          "exampleJa": "その古いポスターは、けばけばしいオレンジと緑で印刷されていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:brusque",
+      "headword": "brusque",
+      "kind": "word",
+      "ipa": "/brʌsk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "無愛想な、ぶっきらぼうな",
+          "example": "The manager's brusque reply made the new employee feel unwelcome.",
+          "exampleJa": "部長のぶっきらぼうな返事に、新入社員は歓迎されていないと感じた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:rue",
+      "headword": "rue",
+      "kind": "word",
+      "ipa": "/ruː/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を後悔する、悔やむ",
+          "example": "He will rue the day he ignored the warnings about the company's debts.",
+          "exampleJa": "彼は会社の負債に関する警告を無視した日を悔やむことになるだろう。"
+        }
+      ],
+      "note": "rue the day (that) 〜（〜した日を悔やむ）の形が多い。文語的"
+    },
+    {
+      "id": "eiken-p1:bluster",
+      "headword": "bluster",
+      "kind": "word",
+      "ipa": "/ˈblʌstər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "威張り散らす、どなり立てる",
+          "example": "The politician blustered about his achievements but avoided answering the reporters' questions.",
+          "exampleJa": "その政治家は自分の業績を大声で誇ったが、記者の質問に答えるのは避けた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "虚勢、空威張り",
+          "example": "Behind all his bluster, the CEO was worried about falling profits.",
+          "exampleJa": "あれほど虚勢を張っていたが、そのCEOは利益の減少を心配していた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:cajole",
+      "headword": "cajole",
+      "kind": "word",
+      "ipa": "/kəˈdʒoʊl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をおだてて（…）させる、丸め込む",
+          "example": "She cajoled her reluctant colleagues into joining the recycling campaign.",
+          "exampleJa": "彼女は気乗りしない同僚たちをうまく説き伏せて、リサイクル運動に参加させた。"
+        }
+      ],
+      "note": "cajole A into doing（Aをおだてて〜させる）"
     }
   ]
 }

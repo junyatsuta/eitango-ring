@@ -4,93 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-p1:uneasy",
-      "headword": "uneasy",
-      "kind": "word",
-      "ipa": "/ʌnˈiːzi/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "不安な、落ち着かない",
-          "example": "Many investors felt uneasy about the sudden rise in interest rates.",
-          "exampleJa": "多くの投資家が金利の急上昇に不安を感じた。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "（関係などが）不安定な",
-          "example": "The two countries maintained an uneasy peace after the border conflict.",
-          "exampleJa": "両国は国境紛争の後、不安定な平和を保っていた。"
-        }
-      ],
-      "note": "uneasy about 〜（〜について不安だ）"
-    },
-    {
-      "id": "eiken-p1:feisty",
-      "headword": "feisty",
-      "kind": "word",
-      "ipa": "/ˈfaɪsti/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "威勢のいい、気が強い",
-          "example": "The feisty senator refused to back down during the heated debate.",
-          "exampleJa": "その威勢のいい上院議員は、白熱した討論の間、一歩も引かなかった。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:module",
-      "headword": "module",
-      "kind": "word",
-      "ipa": "/ˈmɑːdʒuːl/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（教育課程の）単元、履修単位",
-          "example": "Students must complete an online module on research ethics before starting their projects.",
-          "exampleJa": "学生は研究を始める前に、研究倫理に関するオンライン単元を修了しなければならない。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（機械・宇宙船などの）構成単位、モジュール",
-          "example": "The new laboratory module was attached to the space station last month.",
-          "exampleJa": "新しい実験モジュールが先月、宇宙ステーションに取り付けられた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:conceit",
-      "headword": "conceit",
-      "kind": "word",
-      "ipa": "/kənˈsiːt/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "うぬぼれ、自負心",
-          "example": "His conceit made it difficult for him to accept advice from his colleagues.",
-          "exampleJa": "彼はうぬぼれが強く、同僚の助言を受け入れられなかった。"
-        }
-      ],
-      "note": "形容詞は conceited（うぬぼれた）"
-    },
-    {
-      "id": "eiken-p1:headway",
-      "headword": "headway",
-      "kind": "word",
-      "ipa": "/ˈhedweɪ/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "進歩、前進",
-          "example": "Negotiators reported little headway on the trade deal after three days of talks.",
-          "exampleJa": "3日間の協議の後も、交渉担当者は貿易協定にほとんど進展がないと報告した。"
-        }
-      ],
-      "note": "make headway（前進する）は exam レベルに収録。little / some / no headway のように使うことが多い"
-    },
-    {
       "id": "eiken-p1:upkeep",
       "headword": "upkeep",
       "kind": "word",
@@ -1724,6 +1637,93 @@
         }
       ],
       "note": "put A on the back burner（Aを後回しにする）"
+    },
+    {
+      "id": "eiken-p1:brag",
+      "headword": "brag",
+      "kind": "word",
+      "ipa": "/bræɡ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "自慢する",
+          "example": "He often brags about his high salary, which annoys his coworkers.",
+          "exampleJa": "彼はよく高い給料を自慢するので、同僚たちをうんざりさせている。"
+        }
+      ],
+      "note": "brag about A / brag that ... の形で使う"
+    },
+    {
+      "id": "eiken-p1:decidedly",
+      "headword": "decidedly",
+      "kind": "word",
+      "ipa": "/dɪˈsaɪdɪdli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "明らかに、確かに",
+          "example": "The new tax policy has been decidedly unpopular among small business owners.",
+          "exampleJa": "新しい税制は、中小企業の経営者の間で明らかに不評だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:vivacious",
+      "headword": "vivacious",
+      "kind": "word",
+      "ipa": "/vɪˈveɪʃəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "快活な、陽気で生き生きした",
+          "example": "Our vivacious tour guide kept everyone laughing throughout the long bus ride.",
+          "exampleJa": "快活なツアーガイドのおかげで、長いバスの旅の間ずっと皆が笑っていた。"
+        }
+      ],
+      "note": "人の性格や態度について使う"
+    },
+    {
+      "id": "eiken-p1:hinterland",
+      "headword": "hinterland",
+      "kind": "word",
+      "ipa": "/ˈhɪntərlænd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "後背地、奥地",
+          "example": "The port city depends on farms in its hinterland for fresh food.",
+          "exampleJa": "その港町は、新鮮な食料を後背地の農場に頼っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:clamp",
+      "headword": "clamp",
+      "kind": "word",
+      "ipa": "/klæmp/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（clamp down on で）〜を厳しく取り締まる",
+          "example": "The government promised to clamp down on illegal logging in national forests.",
+          "exampleJa": "政府は国有林での違法伐採を厳しく取り締まると約束した。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を締め付けて固定する",
+          "example": "The carpenter clamped the two boards together while the glue dried.",
+          "exampleJa": "大工は接着剤が乾くまで2枚の板を締め付けて固定した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "留め具、締め金",
+          "example": "Use a metal clamp to hold the pipe firmly in place.",
+          "exampleJa": "金属の留め具を使ってパイプをしっかり固定しなさい。"
+        }
+      ],
+      "note": "名詞 clampdown は「取り締まり」"
     }
   ]
 }

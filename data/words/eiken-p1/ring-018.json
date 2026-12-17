@@ -4,96 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-p1:extricate",
-      "headword": "extricate",
-      "kind": "word",
-      "ipa": "/ˈekstrɪkeɪt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を（困難・危険から）救い出す、抜け出させる",
-          "example": "The company struggled to extricate itself from a costly contract with its supplier.",
-          "exampleJa": "その会社は、仕入れ先との費用のかさむ契約から抜け出すのに苦労した。"
-        }
-      ],
-      "note": "extricate oneself from 〜（〜から抜け出す）の形が多い"
-    },
-    {
-      "id": "eiken-p1:crafty",
-      "headword": "crafty",
-      "kind": "word",
-      "ipa": "/ˈkræfti/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "ずる賢い、悪知恵の働く",
-          "example": "The crafty politician avoided answering the question by changing the subject.",
-          "exampleJa": "そのずる賢い政治家は、話題を変えて質問に答えるのを避けた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:enigmatic",
-      "headword": "enigmatic",
-      "kind": "word",
-      "ipa": "/ˌenɪɡˈmætɪk/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "謎めいた、不可解な",
-          "example": "The painting's enigmatic smile has fascinated viewers for centuries.",
-          "exampleJa": "その絵の謎めいた微笑みは、何世紀にもわたって見る人を魅了してきた。"
-        }
-      ],
-      "note": "enigma（謎）"
-    },
-    {
-      "id": "eiken-p1:impassive",
-      "headword": "impassive",
-      "kind": "word",
-      "ipa": "/ɪmˈpæsɪv/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "無表情な、感情を表に出さない",
-          "example": "The judge remained impassive as the lawyer made an emotional appeal to the jury.",
-          "exampleJa": "弁護士が陪審に感情的に訴える間も、裁判官は無表情のままだった。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:jittery",
-      "headword": "jittery",
-      "kind": "word",
-      "ipa": "/ˈdʒɪtəri/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "神経質な、びくびくした",
-          "example": "Investors grew jittery after the central bank hinted at another rise in interest rates.",
-          "exampleJa": "中央銀行がさらなる利上げを示唆すると、投資家たちは神経質になった。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:incarcerate",
-      "headword": "incarcerate",
-      "kind": "word",
-      "ipa": "/ɪnˈkɑːrsəreɪt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を投獄する、収監する",
-          "example": "Critics argue that incarcerating minor offenders does little to reduce crime.",
-          "exampleJa": "軽微な犯罪者を収監しても犯罪はほとんど減らない、と批判する人々は主張する。"
-        }
-      ],
-      "note": "incarceration（投獄、収監）"
-    },
-    {
       "id": "eiken-p1:the-writing-on-the-wall",
       "headword": "the writing on the wall",
       "kind": "phrase",
@@ -1667,6 +1577,96 @@
           "meaning": "悪化する、衰える",
           "example": "The restaurant's service has gone downhill since the new owners took over.",
           "exampleJa": "新しいオーナーに代わってから、そのレストランのサービスは悪くなった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:sycophant",
+      "headword": "sycophant",
+      "kind": "word",
+      "ipa": "/ˈsɪkəfənt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "おべっか使い、ごますり",
+          "example": "The CEO surrounded himself with sycophants who never questioned his decisions.",
+          "exampleJa": "そのCEOは、自分の決定に決して異を唱えないおべっか使いばかりを周りに置いた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:ulterior",
+      "headword": "ulterior",
+      "kind": "word",
+      "ipa": "/ʌlˈtɪriər/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（動機などが）隠された、裏の",
+          "example": "Some critics suspect the company has an ulterior motive for funding the research.",
+          "exampleJa": "その企業が研究に資金を出すのには裏の動機があると疑う批評家もいる。"
+        }
+      ],
+      "note": "ulterior motive（下心、隠れた動機）の形でよく使う。"
+    },
+    {
+      "id": "eiken-p1:genteel",
+      "headword": "genteel",
+      "kind": "word",
+      "ipa": "/dʒenˈtiːl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "上品な、上流ぶった",
+          "example": "The old town has a genteel atmosphere, with quiet tea rooms and tidy gardens.",
+          "exampleJa": "その古い町には、静かな喫茶室や手入れの行き届いた庭がある上品な雰囲気がある。"
+        }
+      ],
+      "note": "「上品ぶった」という皮肉な含みで使うこともある。"
+    },
+    {
+      "id": "eiken-p1:veritable",
+      "headword": "veritable",
+      "kind": "word",
+      "ipa": "/ˈverɪtəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "まさに〜と言える、本当の",
+          "example": "After the heavy storm, the city's main street became a veritable river.",
+          "exampleJa": "激しい嵐の後、市の大通りはまさに川のようになった。"
+        }
+      ],
+      "note": "a veritable 〜 の形で、比喩を強める。"
+    },
+    {
+      "id": "eiken-p1:chivalrous",
+      "headword": "chivalrous",
+      "kind": "word",
+      "ipa": "/ˈʃɪvlrəs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（特に女性に）礼儀正しい、騎士道的な",
+          "example": "He made the chivalrous gesture of giving up his seat to an elderly woman.",
+          "exampleJa": "彼は年配の女性に席を譲るという紳士的なふるまいをした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:verbose",
+      "headword": "verbose",
+      "kind": "word",
+      "ipa": "/vɜːrˈboʊs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "言葉数の多い、冗長な",
+          "example": "The report was so verbose that few managers bothered to read it to the end.",
+          "exampleJa": "その報告書はあまりに冗長だったので、最後まで読む管理職はほとんどいなかった。"
         }
       ],
       "note": null

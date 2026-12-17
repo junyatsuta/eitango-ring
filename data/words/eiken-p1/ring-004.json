@@ -4,66 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-p1:wildfire",
-      "headword": "wildfire",
-      "kind": "word",
-      "ipa": "/ˈwaɪldfaɪər/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "山火事、野火",
-          "example": "Hot, dry winds caused the wildfire to spread across thousands of acres in a single day.",
-          "exampleJa": "熱く乾いた風のせいで、山火事はたった1日で何千エーカーにも広がった。"
-        }
-      ],
-      "note": "spread like wildfire（〈うわさなどが〉あっという間に広まる）"
-    },
-    {
-      "id": "eiken-p1:vicinity",
-      "headword": "vicinity",
-      "kind": "word",
-      "ipa": "/vəˈsɪnəti/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "近所、付近",
-          "example": "Residents in the vicinity of the factory complained about the noise at night.",
-          "exampleJa": "工場の付近の住民は、夜間の騒音に苦情を言った。"
-        }
-      ],
-      "note": "in the vicinity of 〜（〜の近くに、およそ〜）"
-    },
-    {
-      "id": "eiken-p1:underdog",
-      "headword": "underdog",
-      "kind": "word",
-      "ipa": "/ˈʌndərdɔːɡ/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（勝ち目の薄い）弱者、劣勢の側",
-          "example": "Many voters sympathized with the underdog and helped him win an unexpected victory.",
-          "exampleJa": "多くの有権者が劣勢の候補に共感し、彼を予想外の勝利に導いた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:appall",
-      "headword": "appall",
-      "kind": "word",
-      "ipa": "/əˈpɔːl/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜をぞっとさせる、愕然とさせる",
-          "example": "The public was appalled by reports of poor conditions in the nursing home.",
-          "exampleJa": "老人ホームのひどい環境に関する報道に、世間は愕然とした。"
-        }
-      ],
-      "note": "be appalled by [at] 〜（〜にぞっとする）の受け身でよく使う。形容詞 appalling（ひどい）"
-    },
-    {
       "id": "eiken-p1:prospectus",
       "headword": "prospectus",
       "kind": "word",
@@ -1658,6 +1598,72 @@
         }
       ],
       "note": "take the lead in doing（率先して〜する）"
+    },
+    {
+      "id": "eiken-p1:ledger",
+      "headword": "ledger",
+      "kind": "word",
+      "ipa": "/ˈledʒər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "台帳、元帳",
+          "example": "The accountant recorded every payment and receipt in the company ledger.",
+          "exampleJa": "会計士は支払いと受け取りをすべて会社の台帳に記録した。"
+        }
+      ],
+      "note": "distributed ledger（分散型台帳）"
+    },
+    {
+      "id": "eiken-p1:appealing",
+      "headword": "appealing",
+      "kind": "word",
+      "ipa": "/əˈpiːlɪŋ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "魅力的な、興味をそそる",
+          "example": "Flexible working hours make the job especially appealing to young parents.",
+          "exampleJa": "勤務時間の柔軟さが、その仕事を若い親にとって特に魅力的なものにしている。"
+        }
+      ],
+      "note": "appealing to 〜（〜にとって魅力的な）"
+    },
+    {
+      "id": "eiken-p1:extravagance",
+      "headword": "extravagance",
+      "kind": "word",
+      "ipa": "/ɪkˈstrævəɡəns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "浪費、ぜいたく",
+          "example": "The mayor was criticized for the extravagance of his official trips abroad.",
+          "exampleJa": "市長は公務での海外出張の浪費ぶりを批判された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:restless",
+      "headword": "restless",
+      "kind": "word",
+      "ipa": "/ˈrestləs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "落ち着かない、そわそわした",
+          "example": "Children often grow restless when they are made to sit still for hours.",
+          "exampleJa": "子どもは何時間もじっと座らされると、落ち着かなくなることが多い。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（夜などが）眠れない",
+          "example": "After a restless night, she found it hard to concentrate at work.",
+          "exampleJa": "眠れない夜を過ごしたあと、彼女は仕事に集中するのに苦労した。"
+        }
+      ],
+      "note": null
     }
   ]
 }

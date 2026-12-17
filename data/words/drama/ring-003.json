@@ -232,21 +232,6 @@
       "note": null
     },
     {
-      "id": "drama:anyways",
-      "headword": "anyways",
-      "kind": "word",
-      "ipa": "/ˈeniweɪz/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "とにかく、それはそうと",
-          "example": "Anyways, enough about me. How was your trip to the beach?",
-          "exampleJa": "まあとにかく、僕の話はもういいよ。海への旅行はどうだった？"
-        }
-      ],
-      "note": "anyway（hs1）のくだけた形で、意味は同じ。書き言葉では anyway が無難。"
-    },
-    {
       "id": "drama:you-re-a-lifesaver",
       "headword": "you're a lifesaver",
       "kind": "phrase",
@@ -1574,6 +1559,21 @@
         }
       ],
       "note": "店員や案内係が客を案内するときの決まり文句。"
+    },
+    {
+      "id": "drama:flab",
+      "headword": "flab",
+      "kind": "word",
+      "ipa": "/flæb/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（体の）ぜい肉、たるみ",
+          "example": "I've been going to the gym to lose some of this belly flab.",
+          "exampleJa": "このお腹のぜい肉を落とすためにジムに通ってるんだ。"
+        }
+      ],
+      "note": null
     }
   ]
 }

@@ -4,27 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "toeic800:article",
-      "headword": "article",
-      "kind": "word",
-      "ipa": "/ˈɑːrtɪkl/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "品物、物品",
-          "example": "Each article of clothing in the sale section is marked down by thirty percent.",
-          "exampleJa": "セール売り場の衣料品はどれも30パーセント値引きされている。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（契約・規約の）条項",
-          "example": "Article 5 of the agreement explains how either party may end the contract.",
-          "exampleJa": "契約書の第5条には、どちらの当事者も契約を解除できる方法が説明されている。"
-        }
-      ],
-      "note": "基本の意味「記事」は高校1年生レベルで既出。an article of clothing（衣料品1点）の形でよく使う。"
-    },
-    {
       "id": "toeic800:assignee",
       "headword": "assignee",
       "kind": "word",
@@ -805,21 +784,6 @@
       "note": null
     },
     {
-      "id": "toeic800:contractually",
-      "headword": "contractually",
-      "kind": "word",
-      "ipa": "/kənˈtræktʃuəli/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "契約上",
-          "example": "The supplier is contractually obligated to deliver the parts by Friday.",
-          "exampleJa": "供給業者は契約上、金曜日までに部品を納品する義務がある。"
-        }
-      ],
-      "note": "be contractually obligated to do（契約上〜する義務がある）。"
-    },
-    {
       "id": "toeic800:whichever-comes-first",
       "headword": "whichever comes first",
       "kind": "phrase",
@@ -878,21 +842,6 @@
         }
       ],
       "note": null
-    },
-    {
-      "id": "toeic800:fiscally",
-      "headword": "fiscally",
-      "kind": "word",
-      "ipa": "/ˈfɪskəli/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "財政的に、財政上",
-          "example": "The board wants a fiscally responsible plan that keeps costs under control.",
-          "exampleJa": "取締役会は、コストを抑えた財政的に健全な計画を求めている。"
-        }
-      ],
-      "note": "fiscally responsible（財政的に健全な）の形でよく使う。"
     },
     {
       "id": "toeic800:decisively",
@@ -1085,21 +1034,6 @@
         }
       ],
       "note": null
-    },
-    {
-      "id": "toeic800:diplomatically",
-      "headword": "diplomatically",
-      "kind": "word",
-      "ipa": "/ˌdɪpləˈmætɪkli/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "如才なく、角を立てずに",
-          "example": "She handled the angry customer diplomatically and resolved the issue quickly.",
-          "exampleJa": "彼女は怒った客に如才なく対応し、問題をすぐに解決した。"
-        }
-      ],
-      "note": "「外交上」の意味もある。"
     },
     {
       "id": "toeic800:be-bound-by",
@@ -1408,21 +1342,6 @@
       "note": null
     },
     {
-      "id": "toeic800:administratively",
-      "headword": "administratively",
-      "kind": "word",
-      "ipa": "/ədˈmɪnɪstreɪtɪvli/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "管理上、運営上",
-          "example": "Administratively, the two offices will be merged into a single department.",
-          "exampleJa": "管理上、2つの事務所は1つの部署に統合される。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "toeic800:appropriately",
       "headword": "appropriately",
       "kind": "word",
@@ -1556,6 +1475,81 @@
         }
       ],
       "note": "in addition（そのうえ）は高校1年生レベルで既出。"
+    },
+    {
+      "id": "toeic800:overwhelmingly",
+      "headword": "overwhelmingly",
+      "kind": "word",
+      "ipa": "/ˌoʊvərˈwelmɪŋli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "圧倒的に",
+          "example": "The proposal to extend office hours was overwhelmingly approved by the board.",
+          "exampleJa": "営業時間延長の提案は、取締役会で圧倒的多数により承認された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:legally",
+      "headword": "legally",
+      "kind": "word",
+      "ipa": "/ˈliːɡəli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "法的に、合法的に",
+          "example": "The contract is not legally binding until both parties have signed it.",
+          "exampleJa": "両当事者が署名するまで、その契約に法的拘束力はない。"
+        }
+      ],
+      "note": "legally binding（法的拘束力のある）の形でよく使う。"
+    },
+    {
+      "id": "toeic800:selectively",
+      "headword": "selectively",
+      "kind": "word",
+      "ipa": "/sɪˈlektɪvli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "選択的に、絞り込んで",
+          "example": "We advertise selectively in trade journals that reach our target customers.",
+          "exampleJa": "当社は、対象顧客に届く業界誌に絞って広告を出している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:equitably",
+      "headword": "equitably",
+      "kind": "word",
+      "ipa": "/ˈekwɪtəbli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "公平に、公正に",
+          "example": "The remaining budget will be distributed equitably among the three departments.",
+          "exampleJa": "残りの予算は3つの部門に公平に配分される。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic800:fall-off",
+      "headword": "fall off",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（売上・数量などが）落ち込む、減少する",
+          "example": "Sales tend to fall off sharply after the holiday season ends.",
+          "exampleJa": "休暇シーズンが終わると、売上は急激に落ち込む傾向がある。"
+        }
+      ],
+      "note": "名詞 fall-off（減少、落ち込み）も使う。"
     }
   ]
 }

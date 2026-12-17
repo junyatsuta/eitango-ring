@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "drama:flab",
-      "headword": "flab",
-      "kind": "word",
-      "ipa": "/flæb/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（体の）ぜい肉、たるみ",
-          "example": "I've been going to the gym to lose some of this belly flab.",
-          "exampleJa": "このお腹のぜい肉を落とすためにジムに通ってるんだ。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "drama:what-are-you-getting-at",
       "headword": "what are you getting at",
       "kind": "phrase",
@@ -1646,6 +1631,21 @@
         }
       ],
       "note": "「元気になる」の意味は eiken-1 の perk に掲載。perk A up の語順もある。"
+    },
+    {
+      "id": "drama:rinky-dink",
+      "headword": "rinky-dink",
+      "kind": "word",
+      "ipa": "/ˈrɪŋki dɪŋk/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ちゃちな、しょぼい",
+          "example": "We played our first show in some rinky-dink bar outside town.",
+          "exampleJa": "僕らの最初のライブは、町はずれのしょぼいバーだった。"
+        }
+      ],
+      "note": null
     }
   ]
 }

@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "novel:weathervane",
-      "headword": "weathervane",
-      "kind": "word",
-      "ipa": "/ˈweðərveɪn/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "風見、風向計",
-          "example": "The rusty weathervane on the barn roof creaked as it swung toward the north.",
-          "exampleJa": "納屋の屋根のさびた風見が、北へ向きを変えながらきしんだ。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "novel:candlestick",
       "headword": "candlestick",
       "kind": "word",
@@ -1610,6 +1595,21 @@
         }
       ],
       "note": "アメフト・ラグビーでは「（ボールを）パントする（蹴る）」の意味もある。"
+    },
+    {
+      "id": "novel:stallion",
+      "headword": "stallion",
+      "kind": "word",
+      "ipa": "/ˈstæljən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "種馬、（成熟した）雄馬",
+          "example": "A black stallion galloped across the field, its mane streaming in the wind.",
+          "exampleJa": "黒い雄馬が、たてがみを風になびかせながら野原を駆け抜けた。"
+        }
+      ],
+      "note": null
     }
   ]
 }

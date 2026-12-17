@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "toeic800:waterproof",
-      "headword": "waterproof",
-      "kind": "word",
-      "ipa": "/ˈwɔːtərpruːf/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "防水の",
-          "example": "This waterproof jacket is ideal for employees who work outdoors in winter.",
-          "exampleJa": "この防水ジャケットは、冬に屋外で働く従業員に最適だ。"
-        }
-      ],
-      "note": "動詞「〜を防水加工する」としても使う"
-    },
-    {
       "id": "toeic800:preapproved",
       "headword": "preapproved",
       "kind": "word",
@@ -1610,6 +1595,21 @@
         }
       ],
       "note": "draw A's attention to B（A の注意を B に向けさせる）の形もある"
+    },
+    {
+      "id": "toeic800:amortize",
+      "headword": "amortize",
+      "kind": "word",
+      "ipa": "/ˈæmərtaɪz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を（分割で）償却する、返済する",
+          "example": "The company will amortize the cost of the new equipment over five years.",
+          "exampleJa": "会社は新しい設備の費用を5年かけて償却する予定だ。"
+        }
+      ],
+      "note": "名詞は amortization。/əˈmɔːrtaɪz/ とも発音する"
     }
   ]
 }

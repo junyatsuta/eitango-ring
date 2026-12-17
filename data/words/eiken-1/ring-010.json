@@ -4,78 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-1:fracas",
-      "headword": "fracas",
-      "kind": "word",
-      "ipa": "/ˈfreɪkəs/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（騒がしい）けんか、騒動",
-          "example": "A fracas broke out in parliament when the opposition leader was repeatedly interrupted.",
-          "exampleJa": "野党党首の発言が何度も遮られると、議会で騒動が起きた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:dirge",
-      "headword": "dirge",
-      "kind": "word",
-      "ipa": "/dɜːrdʒ/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "葬送歌、哀歌",
-          "example": "The band played a slow dirge as the coffin was carried through the village.",
-          "exampleJa": "棺が村を運ばれていく間、楽団はゆっくりとした葬送歌を演奏した。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（長く）陰気な曲・話",
-          "example": "Critics called the album a gloomy dirge with no memorable melodies.",
-          "exampleJa": "批評家はそのアルバムを、記憶に残る旋律のない陰気な曲の連続だと評した。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:bereavement",
-      "headword": "bereavement",
-      "kind": "word",
-      "ipa": "/bɪˈriːvmənt/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（近親者との）死別、死別の悲しみ",
-          "example": "Many companies offer paid leave to employees who have suffered a bereavement.",
-          "exampleJa": "多くの企業は、身内を亡くした従業員に有給休暇を与えている。"
-        }
-      ],
-      "note": "bereavement leave（忌引き休暇）。形容詞 bereaved（身内を亡くした）"
-    },
-    {
-      "id": "eiken-1:invalidate",
-      "headword": "invalidate",
-      "kind": "word",
-      "ipa": "/ɪnˈvælɪdeɪt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を無効にする",
-          "example": "The court invalidated the election results after evidence of widespread fraud emerged.",
-          "exampleJa": "大規模な不正の証拠が出てきたため、裁判所は選挙結果を無効とした。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "（説・議論）の誤りを示す",
-          "example": "New data from the telescope may invalidate a long-held theory about the galaxy's age.",
-          "exampleJa": "その望遠鏡の新しいデータは、銀河の年齢に関する長年の説を覆すかもしれない。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "eiken-1:corps",
       "headword": "corps",
       "kind": "word",
@@ -1766,6 +1694,66 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "eiken-1:glower",
+      "headword": "glower",
+      "kind": "word",
+      "ipa": "/ˈɡlaʊər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "にらみつける、怖い顔をする",
+          "example": "The senator glowered at the reporters who kept interrupting his speech.",
+          "exampleJa": "その上院議員は、演説を何度も遮る記者たちをにらみつけた。"
+        }
+      ],
+      "note": "glower at 〜（〜をにらみつける）。名詞で「しかめっ面」の意味もある"
+    },
+    {
+      "id": "eiken-1:emotive",
+      "headword": "emotive",
+      "kind": "word",
+      "ipa": "/ɪˈmoʊtɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "感情に訴える、感情をかき立てる",
+          "example": "Immigration remains an emotive issue that divides voters across the country.",
+          "exampleJa": "移民問題は、国中の有権者を分断する感情的になりやすい問題であり続けている。"
+        }
+      ],
+      "note": "emotional（感情的な）に対し、emotive は「人の感情をかき立てる」性質を表す。an emotive issue / emotive language"
+    },
+    {
+      "id": "eiken-1:char",
+      "headword": "char",
+      "kind": "word",
+      "ipa": "/tʃɑːr/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を黒焦げにする、焦がす",
+          "example": "The wildfire charred thousands of acres of forest along the coast.",
+          "exampleJa": "その山火事で、沿岸の森林数千エーカーが黒焦げになった。"
+        }
+      ],
+      "note": "過去分詞 charred（黒焦げの）の形でよく使う"
+    },
+    {
+      "id": "eiken-1:asperity",
+      "headword": "asperity",
+      "kind": "word",
+      "ipa": "/æˈsperəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（口調・態度の）とげとげしさ、厳しさ",
+          "example": "She replied with some asperity that the matter had already been settled.",
+          "exampleJa": "彼女はいくぶんとげのある口調で、その件はもう決着済みだと答えた。"
+        }
+      ],
+      "note": "with asperity（とげとげしく）。堅い語"
     }
   ]
 }

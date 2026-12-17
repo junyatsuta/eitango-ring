@@ -4,105 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-p1:abruptly",
-      "headword": "abruptly",
-      "kind": "word",
-      "ipa": "/əˈbrʌptli/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "突然、不意に",
-          "example": "The negotiations ended abruptly when one side walked out of the meeting.",
-          "exampleJa": "交渉は一方が会議から退席し、突然打ち切られた。"
-        },
-        {
-          "pos": "副詞",
-          "meaning": "ぶっきらぼうに",
-          "example": "He answered abruptly and refused to discuss the matter any further.",
-          "exampleJa": "彼はぶっきらぼうに答え、その件についてそれ以上話すのを拒んだ。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:outsell",
-      "headword": "outsell",
-      "kind": "word",
-      "ipa": "/ˌaʊtˈsel/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜より多く売れる",
-          "example": "Electric cars may soon outsell gasoline cars in several European countries.",
-          "exampleJa": "いくつかのヨーロッパの国では、まもなく電気自動車がガソリン車より多く売れるかもしれない。"
-        }
-      ],
-      "note": "過去形・過去分詞は outsold"
-    },
-    {
-      "id": "eiken-p1:snare",
-      "headword": "snare",
-      "kind": "word",
-      "ipa": "/sner/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "わな、落とし穴",
-          "example": "Farmers set snares to catch the foxes that were killing their chickens.",
-          "exampleJa": "農家の人々は、ニワトリを殺していたキツネを捕まえるためにわなを仕掛けた。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "〜をわなで捕らえる",
-          "example": "Wild rabbits were snared by hunters in the forest near the village.",
-          "exampleJa": "村の近くの森で、野ウサギが猟師にわなで捕らえられた。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "〜を（うまく）手に入れる",
-          "example": "The small company snared a major contract from a foreign government.",
-          "exampleJa": "その小さな会社は外国政府から大型契約をうまく獲得した。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:resurrect",
-      "headword": "resurrect",
-      "kind": "word",
-      "ipa": "/ˌrezəˈrekt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を復活させる、よみがえらせる",
-          "example": "The new director hopes to resurrect the struggling film studio's reputation.",
-          "exampleJa": "新しい代表は、低迷する映画会社の評判を復活させたいと考えている。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:capsule",
-      "headword": "capsule",
-      "kind": "word",
-      "ipa": "/ˈkæpsl/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（薬の）カプセル",
-          "example": "Take one capsule twice a day after meals with plenty of water.",
-          "exampleJa": "1日2回、食後に1カプセルをたっぷりの水で服用してください。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（宇宙船の）カプセル",
-          "example": "The space capsule landed safely in the ocean after its two-week mission.",
-          "exampleJa": "宇宙カプセルは2週間の任務を終え、海に無事着水した。"
-        }
-      ],
-      "note": "time capsule（タイムカプセル）。/ˈkæpsuːl/ とも発音する"
-    },
-    {
       "id": "eiken-p1:drench",
       "headword": "drench",
       "kind": "word",
@@ -1730,6 +1631,81 @@
         }
       ],
       "note": "pay the price for A（Aの代償を払う）"
+    },
+    {
+      "id": "eiken-p1:cower",
+      "headword": "cower",
+      "kind": "word",
+      "ipa": "/ˈkaʊər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（恐怖で）縮こまる、すくむ",
+          "example": "The frightened villagers cowered in their homes as the storm tore through the region.",
+          "exampleJa": "嵐が地域を襲う中、おびえた村人たちは家の中で縮こまっていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:scrupulously",
+      "headword": "scrupulously",
+      "kind": "word",
+      "ipa": "/ˈskruːpjələsli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "細心の注意を払って、きちょうめんに",
+          "example": "The researchers scrupulously recorded every detail of the experiment to avoid errors.",
+          "exampleJa": "研究者たちは誤りを避けるため、実験の細部をすべて細心の注意を払って記録した。"
+        }
+      ],
+      "note": "scrupulously clean（きわめて清潔な）、scrupulously honest（きわめて誠実な）"
+    },
+    {
+      "id": "eiken-p1:undeniable",
+      "headword": "undeniable",
+      "kind": "word",
+      "ipa": "/ˌʌndɪˈnaɪəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "否定できない、明白な",
+          "example": "There is undeniable evidence that rising temperatures are affecting crop yields.",
+          "exampleJa": "気温の上昇が作物の収穫量に影響しているという否定できない証拠がある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:shutdown",
+      "headword": "shutdown",
+      "kind": "word",
+      "ipa": "/ˈʃʌtdaʊn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（工場・機関などの）閉鎖、操業停止",
+          "example": "The factory shutdown left hundreds of workers without a steady income.",
+          "exampleJa": "工場の閉鎖で、何百人もの労働者が安定した収入を失った。"
+        }
+      ],
+      "note": "動詞句は shut down と2語で書く"
+    },
+    {
+      "id": "eiken-p1:despicable",
+      "headword": "despicable",
+      "kind": "word",
+      "ipa": "/dɪˈspɪkəbl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "卑劣な、軽蔑すべき",
+          "example": "Taking money from elderly people through fake phone calls is a despicable crime.",
+          "exampleJa": "偽の電話で高齢者からお金をだまし取るのは卑劣な犯罪だ。"
+        }
+      ],
+      "note": null
     }
   ]
 }

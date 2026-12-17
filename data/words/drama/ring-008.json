@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "drama:sugarcoat",
-      "headword": "sugarcoat",
-      "kind": "word",
-      "ipa": "/ˈʃʊɡərkoʊt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を（都合よく）オブラートに包む",
-          "example": "Don't sugarcoat it, doc. Just tell me how bad it is.",
-          "exampleJa": "先生、遠回しに言わないでください。どのくらい悪いのか、はっきり教えてください。"
-        }
-      ],
-      "note": "Don't sugarcoat it. の形でよく使う。"
-    },
-    {
       "id": "drama:keep-one-s-shirt-on",
       "headword": "keep one's shirt on",
       "kind": "phrase",
@@ -602,21 +587,6 @@
         }
       ],
       "note": null
-    },
-    {
-      "id": "drama:itty-bitty",
-      "headword": "itty-bitty",
-      "kind": "word",
-      "ipa": "/ˌɪtiˈbɪti/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "ちっちゃな、ちっちゃい",
-          "example": "Look at that itty-bitty puppy! It fits in my hand!",
-          "exampleJa": "見て、あのちっちゃい子犬！手のひらに乗っちゃう！"
-        }
-      ],
-      "note": "子どもっぽい、かわいらしい言い方。itsy-bitsy とも言う。"
     },
     {
       "id": "drama:in-the-doghouse",
@@ -1234,27 +1204,6 @@
       "note": "法廷ドラマでよく出てくる。stand は「証言台」（witness stand）。"
     },
     {
-      "id": "drama:kisser",
-      "headword": "kisser",
-      "kind": "word",
-      "ipa": "/ˈkɪsər/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "キスする人",
-          "example": "So, tell me everything. Is he a good kisser?",
-          "exampleJa": "で、全部聞かせてよ。彼ってキス上手なの？"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "口、顔",
-          "example": "One more word and I'll punch you right in the kisser.",
-          "exampleJa": "もうひと言でも言ってみろ、顔面にパンチをお見舞いするぞ。"
-        }
-      ],
-      "note": "「口、顔」の意味は古風でくだけた表現。"
-    },
-    {
       "id": "drama:caught-red-handed",
       "headword": "caught red-handed",
       "kind": "phrase",
@@ -1298,21 +1247,6 @@
         }
       ],
       "note": "keep A in the dark about B「BのことをAに知らせない」。"
-    },
-    {
-      "id": "drama:uh",
-      "headword": "uh",
-      "kind": "word",
-      "ipa": "/ʌ/",
-      "senses": [
-        {
-          "pos": "間投詞",
-          "meaning": "あー、えっと（戸惑い・気まずさ）",
-          "example": "Uh, that's not the restroom. That's actually my office.",
-          "exampleJa": "あー、そこはトイレじゃなくて、実は私のオフィスなんだ。"
-        }
-      ],
-      "note": "casual の um と同じく言いよどみに使う。uh は戸惑いや気まずさを表すことも多い。"
     },
     {
       "id": "drama:brain-teaser",
@@ -1574,6 +1508,72 @@
         }
       ],
       "note": "皮肉やあきれた気持ちを込めて言う。"
+    },
+    {
+      "id": "drama:pda",
+      "headword": "PDA",
+      "kind": "word",
+      "ipa": "/ˌpiː diː ˈeɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "人前でいちゃつくこと",
+          "example": "Okay, you two, enough with the PDA. We're in a restaurant.",
+          "exampleJa": "ちょっと二人とも、いちゃつくのはそこまで。ここはレストランだよ。"
+        }
+      ],
+      "note": "public display of affection の略。"
+    },
+    {
+      "id": "drama:cover-story",
+      "headword": "cover story",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（本当のことを隠すための）作り話、口実",
+          "example": "We need a good cover story in case your mom asks where we were.",
+          "exampleJa": "君のお母さんにどこにいたか聞かれたときのために、うまい作り話が必要だ。"
+        },
+        {
+          "pos": "名詞句",
+          "meaning": "（雑誌の）表紙を飾る特集記事",
+          "example": "Her interview was the cover story in this month's magazine.",
+          "exampleJa": "彼女のインタビューが今月号の雑誌の巻頭特集だった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:sorority",
+      "headword": "sorority",
+      "kind": "word",
+      "ipa": "/səˈrɔːrəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（米国の大学の）女子学生社交クラブ",
+          "example": "She joined a sorority during her first year of college.",
+          "exampleJa": "彼女は大学1年のときに女子学生社交クラブに入った。"
+        }
+      ],
+      "note": "男子学生の社交クラブは fraternity。"
+    },
+    {
+      "id": "drama:wild-child",
+      "headword": "wild child",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "手に負えない子、奔放な若者",
+          "example": "She was a total wild child in high school, but now she's a lawyer.",
+          "exampleJa": "彼女は高校時代は手のつけられない子だったけど、今は弁護士だ。"
+        }
+      ],
+      "note": null
     }
   ]
 }

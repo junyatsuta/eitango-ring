@@ -430,27 +430,6 @@
       "note": "自国から出ていく移住。他国から入ってくる移住は immigration"
     },
     {
-      "id": "univ:the-bottom-line",
-      "headword": "the bottom line",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "名詞句",
-          "meaning": "要点、肝心なこと",
-          "example": "The bottom line is that we need more evidence before changing the policy.",
-          "exampleJa": "要するに、方針を変える前にもっと証拠が必要だということだ。"
-        },
-        {
-          "pos": "名詞句",
-          "meaning": "（企業の）最終損益、収益",
-          "example": "Cutting energy waste can improve the bottom line for small businesses.",
-          "exampleJa": "エネルギーの無駄を減らすと、中小企業の収益を改善できる。"
-        }
-      ],
-      "note": "The bottom line is (that) 〜 の形でよく使う"
-    },
-    {
       "id": "univ:statistical",
       "headword": "statistical",
       "kind": "word",
@@ -1661,6 +1640,27 @@
           "meaning": "〜する目的で",
           "example": "The law was passed with the aim of reducing air pollution.",
           "exampleJa": "その法律は大気汚染を減らす目的で成立した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "univ:aggression",
+      "headword": "aggression",
+      "kind": "word",
+      "ipa": "/əˈɡreʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "攻撃性、攻撃的な行動",
+          "example": "Researchers studied whether violent video games increase aggression in children.",
+          "exampleJa": "研究者たちは、暴力的なテレビゲームが子どもの攻撃性を高めるかどうかを調べた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（他国への）侵略",
+          "example": "The treaty was meant to prevent military aggression between neighboring states.",
+          "exampleJa": "その条約は、近隣諸国間の軍事的侵略を防ぐためのものだった。"
         }
       ],
       "note": null

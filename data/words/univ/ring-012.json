@@ -4,36 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "univ:disputable",
-      "headword": "disputable",
-      "kind": "word",
-      "ipa": "/dɪˈspjuːtəbl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "議論の余地がある、疑わしい",
-          "example": "Whether the policy actually reduced crime is disputable, given the limited data.",
-          "exampleJa": "データが限られていることを考えると、その政策が実際に犯罪を減らしたかどうかは議論の余地がある。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "univ:lobbyist",
-      "headword": "lobbyist",
-      "kind": "word",
-      "ipa": "/ˈlɑːbiɪst/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "ロビイスト（議員に働きかける人）",
-          "example": "Lobbyists for the oil industry met with lawmakers to oppose the new tax.",
-          "exampleJa": "石油業界のロビイストたちは、新しい税に反対するため議員たちと面会した。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "univ:reinforcement",
       "headword": "reinforcement",
       "kind": "word",
@@ -1694,6 +1664,48 @@
         }
       ],
       "note": "主に米。英では「議論の余地がある点」の意味で使うことが多い"
+    },
+    {
+      "id": "univ:extension",
+      "headword": "extension",
+      "kind": "word",
+      "ipa": "/ɪkˈstenʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（期限の）延長、延期",
+          "example": "I asked my professor for an extension because I was sick last week.",
+          "exampleJa": "先週体調を崩したので、教授に締め切りの延長をお願いした。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "拡大、拡張",
+          "example": "The extension of voting rights to women changed politics in many countries.",
+          "exampleJa": "女性への選挙権の拡大は、多くの国の政治を変えた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "内線（番号）",
+          "example": "Please call the library office at extension 204 for more information.",
+          "exampleJa": "詳しくは図書館事務室の内線204にお電話ください。"
+        }
+      ],
+      "note": "by extension（ひいては、同様に考えれば）の形でも使う。"
+    },
+    {
+      "id": "univ:incremental",
+      "headword": "incremental",
+      "kind": "word",
+      "ipa": "/ˌɪŋkrəˈmentl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "漸進的な、少しずつ増える",
+          "example": "Most scientific progress is incremental rather than sudden and dramatic.",
+          "exampleJa": "科学の進歩の大部分は、突然で劇的なものではなく少しずつ進むものだ。"
+        }
+      ],
+      "note": null
     }
   ]
 }

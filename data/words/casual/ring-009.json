@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "casual:servo",
-      "headword": "servo",
-      "kind": "word",
-      "ipa": "/ˈsɜːrvoʊ/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "ガソリンスタンド",
-          "example": "Let's stop at the next servo for petrol and some snacks.",
-          "exampleJa": "次のガソリンスタンドに寄って、ガソリンとお菓子を買おう。"
-        }
-      ],
-      "note": "service station の略。主にオーストラリアの口語。"
-    },
-    {
       "id": "casual:i-m-out-of-here",
       "headword": "I'm out of here",
       "kind": "phrase",
@@ -107,66 +92,6 @@
         }
       ],
       "note": "party crasher は「押しかけ客」。"
-    },
-    {
-      "id": "casual:bam",
-      "headword": "bam",
-      "kind": "word",
-      "ipa": "/bæm/",
-      "senses": [
-        {
-          "pos": "間投詞",
-          "meaning": "ほら、ジャーン（あっという間にできたとき）",
-          "example": "You just add hot water, stir it, and bam, dinner is ready.",
-          "exampleJa": "お湯を入れて混ぜるだけで、ほら、夕食のできあがり。"
-        }
-      ],
-      "note": "物がぶつかる「バン」という音も表す。"
-    },
-    {
-      "id": "casual:ta",
-      "headword": "ta",
-      "kind": "word",
-      "ipa": "/tɑː/",
-      "senses": [
-        {
-          "pos": "間投詞",
-          "meaning": "ありがとう",
-          "example": "Ta for the lift home last night, I owe you one.",
-          "exampleJa": "昨日の夜は家まで送ってくれてありがとう、借りができたね。"
-        }
-      ],
-      "note": "主にイギリス・オーストラリアの口語。thanks より軽い。"
-    },
-    {
-      "id": "casual:movie-night",
-      "headword": "movie night",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "名詞句",
-          "meaning": "（家などで）映画を見て過ごす夜",
-          "example": "Let's have a movie night at my place on Friday with popcorn.",
-          "exampleJa": "金曜日にうちでポップコーンを食べながら映画を見ようよ。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "casual:whinge",
-      "headword": "whinge",
-      "kind": "word",
-      "ipa": "/wɪndʒ/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "ぐずぐず文句を言う",
-          "example": "Stop whingeing about the weather and just enjoy the trip.",
-          "exampleJa": "天気のことでぐちぐち言わないで、旅行を楽しもうよ。"
-        }
-      ],
-      "note": "主にイギリス・オーストラリア英語。whine とほぼ同じ意味。"
     },
     {
       "id": "casual:sappy",
@@ -457,21 +382,6 @@
       "note": "金額や数の大きさを強調する。"
     },
     {
-      "id": "casual:spud",
-      "headword": "spud",
-      "kind": "word",
-      "ipa": "/spʌd/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "じゃがいも",
-          "example": "Grab a few spuds from the bag, I'm making fries tonight.",
-          "exampleJa": "袋からじゃがいもを何個か取って、今夜はフライドポテトを作るから。"
-        }
-      ],
-      "note": "potato のくだけた言い方。"
-    },
-    {
       "id": "casual:shoot-the-breeze",
       "headword": "shoot the breeze",
       "kind": "phrase",
@@ -515,21 +425,6 @@
         }
       ],
       "note": "bed head と2語で書くこともある。"
-    },
-    {
-      "id": "casual:lazy-sunday",
-      "headword": "lazy Sunday",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "名詞句",
-          "meaning": "のんびりした日曜日",
-          "example": "It was a lazy Sunday, so we stayed in bed and watched cartoons.",
-          "exampleJa": "のんびりした日曜日だったので、ベッドでアニメを見て過ごした。"
-        }
-      ],
-      "note": null
     },
     {
       "id": "casual:threads",
@@ -637,21 +532,6 @@
       "note": null
     },
     {
-      "id": "casual:skivvies",
-      "headword": "skivvies",
-      "kind": "word",
-      "ipa": "/ˈskɪviz/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "下着",
-          "example": "I answered the door in my skivvies, thinking it was just a delivery.",
-          "exampleJa": "ただの配達だと思って、下着姿で玄関に出てしまった。"
-        }
-      ],
-      "note": "主にアメリカの口語。複数形で使う。"
-    },
-    {
       "id": "casual:touch",
       "headword": "touché",
       "kind": "word",
@@ -677,51 +557,6 @@
           "meaning": "Aに手紙・メッセージを送る、連絡する",
           "example": "Drop me a line when you get settled in your new city.",
           "exampleJa": "新しい町で落ち着いたら連絡してね。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "casual:ow",
-      "headword": "ow",
-      "kind": "word",
-      "ipa": "/aʊ/",
-      "senses": [
-        {
-          "pos": "間投詞",
-          "meaning": "痛っ",
-          "example": "Ow! I just hit my knee on the table again.",
-          "exampleJa": "痛っ！またテーブルにひざをぶつけた。"
-        }
-      ],
-      "note": "ouch と同じく、急な痛みで思わず出る声。"
-    },
-    {
-      "id": "casual:gee",
-      "headword": "gee",
-      "kind": "word",
-      "ipa": "/dʒiː/",
-      "senses": [
-        {
-          "pos": "間投詞",
-          "meaning": "わあ、へえ",
-          "example": "Gee, thanks for remembering my birthday, that's really sweet of you.",
-          "exampleJa": "わあ、誕生日を覚えててくれてありがとう、本当に優しいね。"
-        }
-      ],
-      "note": "主にアメリカ英語。少し古風な響きもある。"
-    },
-    {
-      "id": "casual:house-party",
-      "headword": "house party",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "名詞句",
-          "meaning": "自宅で開くパーティー",
-          "example": "My roommate is having a house party tonight, so it'll be loud.",
-          "exampleJa": "ルームメイトが今夜家でパーティーをするから、うるさくなりそう。"
         }
       ],
       "note": null
@@ -755,21 +590,6 @@
         }
       ],
       "note": null
-    },
-    {
-      "id": "casual:guac",
-      "headword": "guac",
-      "kind": "word",
-      "ipa": "/ɡwɑːk/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "ワカモレ（アボカドのディップ）",
-          "example": "Can I get extra guac on my burrito, please?",
-          "exampleJa": "ブリトーにワカモレを多めにのせてもらえますか？"
-        }
-      ],
-      "note": "guacamole の略。"
     },
     {
       "id": "casual:cliffhanger",
@@ -847,21 +667,6 @@
       "note": "やや品のない言い方なので、目上の人の前では mess up が無難。名詞 screw-up は「失敗」。"
     },
     {
-      "id": "casual:yippee",
-      "headword": "yippee",
-      "kind": "word",
-      "ipa": "/ˈjɪpi/",
-      "senses": [
-        {
-          "pos": "間投詞",
-          "meaning": "やったー",
-          "example": "Yippee, no school tomorrow because of the snow!",
-          "exampleJa": "やったー、雪で明日は学校が休みだ！"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "casual:basket-case",
       "headword": "basket case",
       "kind": "phrase",
@@ -875,21 +680,6 @@
         }
       ],
       "note": "他人に使うと失礼になりうる。自分について使うことが多い。"
-    },
-    {
-      "id": "casual:psst",
-      "headword": "psst",
-      "kind": "word",
-      "ipa": "/pst/",
-      "senses": [
-        {
-          "pos": "間投詞",
-          "meaning": "ねえ、ちょっと（小声で呼ぶ）",
-          "example": "Psst, do you have an extra pen I could borrow?",
-          "exampleJa": "ねえ、ちょっと、借りられるペン余ってない？"
-        }
-      ],
-      "note": null
     },
     {
       "id": "casual:must-see",
@@ -1072,21 +862,6 @@
       "note": "what's the deal with A? の形で「Aはどうなってるの」と事情を尋ねる"
     },
     {
-      "id": "casual:eek",
-      "headword": "eek",
-      "kind": "word",
-      "ipa": "/iːk/",
-      "senses": [
-        {
-          "pos": "間投詞",
-          "meaning": "きゃっ、ひえっ（驚き・恐怖）",
-          "example": "Eek! There's a really huge spider on my pillow!",
-          "exampleJa": "きゃっ！枕の上にものすごく大きいクモがいる！"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "casual:umpteen",
       "headword": "umpteen",
       "kind": "word",
@@ -1213,21 +988,6 @@
       "note": null
     },
     {
-      "id": "casual:pecs",
-      "headword": "pecs",
-      "kind": "word",
-      "ipa": "/peks/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "胸筋",
-          "example": "He's been working out a lot, and his pecs look huge now.",
-          "exampleJa": "彼はずっと筋トレしてて、今や胸筋がすごく大きく見える。"
-        }
-      ],
-      "note": "pectoral muscles の短縮形。ふつう複数形で使う"
-    },
-    {
       "id": "casual:bad-hair-day",
       "headword": "bad hair day",
       "kind": "phrase",
@@ -1336,21 +1096,6 @@
       "note": null
     },
     {
-      "id": "casual:zillion",
-      "headword": "zillion",
-      "kind": "word",
-      "ipa": "/ˈzɪljən/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（a zillion で）ものすごい数",
-          "example": "I have a zillion things to do before the weekend.",
-          "exampleJa": "週末までにやることが山ほどある。"
-        }
-      ],
-      "note": "大げさに言う語で、実際の数ではない。zillions of A の形もある"
-    },
-    {
       "id": "casual:onesie",
       "headword": "onesie",
       "kind": "word",
@@ -1417,36 +1162,6 @@
       "note": null
     },
     {
-      "id": "casual:woohoo",
-      "headword": "woohoo",
-      "kind": "word",
-      "ipa": "/wuːˈhuː/",
-      "senses": [
-        {
-          "pos": "間投詞",
-          "meaning": "やったー、わーい",
-          "example": "Woohoo! We finally finished our exams, so let's celebrate tonight!",
-          "exampleJa": "やったー！やっと試験が終わったから、今夜はお祝いしよう！"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "casual:tush",
-      "headword": "tush",
-      "kind": "word",
-      "ipa": "/tʊʃ/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "お尻",
-          "example": "Get your tush off the couch and help me clean up.",
-          "exampleJa": "ソファからお尻を上げて、片付けを手伝ってよ。"
-        }
-      ],
-      "note": "子どもっぽく遠回しな言い方"
-    },
-    {
       "id": "casual:hands-down",
       "headword": "hands down",
       "kind": "phrase",
@@ -1462,36 +1177,6 @@
       "note": null
     },
     {
-      "id": "casual:hypebeast",
-      "headword": "hypebeast",
-      "kind": "word",
-      "ipa": "/ˈhaɪpbiːst/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "流行りのブランド品を買いあさる人",
-          "example": "He's such a hypebeast; he waited in line all night for those sneakers.",
-          "exampleJa": "彼は本当に流行りものに目がなくて、あのスニーカーのために一晩中並んだんだよ。"
-        }
-      ],
-      "note": "やや否定的・からかう響きがある"
-    },
-    {
-      "id": "casual:peepers",
-      "headword": "peepers",
-      "kind": "word",
-      "ipa": "/ˈpiːpərz/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "目、おめめ",
-          "example": "Open your peepers, sleepyhead! It's already noon, and breakfast is getting cold.",
-          "exampleJa": "おめめを開けて、お寝坊さん！もうお昼だし、朝ごはんが冷めちゃうよ。"
-        }
-      ],
-      "note": "おどけた言い方。ふつう複数形で使う"
-    },
-    {
       "id": "casual:don-t-get-me-started",
       "headword": "don't get me started",
       "kind": "phrase",
@@ -1505,21 +1190,6 @@
         }
       ],
       "note": "don't get me started on A の形が多い。不満が山ほどあることを示す"
-    },
-    {
-      "id": "casual:mayo",
-      "headword": "mayo",
-      "kind": "word",
-      "ipa": "/ˈmeɪoʊ/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "マヨネーズ",
-          "example": "Can I get my sandwich with extra mayo and no onions?",
-          "exampleJa": "サンドイッチ、マヨネーズ多めで玉ねぎ抜きにしてもらえますか？"
-        }
-      ],
-      "note": "mayonnaise の短縮形"
     },
     {
       "id": "casual:comfort-food",
@@ -1550,6 +1220,342 @@
         }
       ],
       "note": "tiny をかわいらしく言う語"
+    },
+    {
+      "id": "casual:beat-a-to-it",
+      "headword": "beat A to it",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aより先にやる、Aの先を越す",
+          "example": "I was going to grab the last donut, but my brother beat me to it.",
+          "exampleJa": "最後のドーナツを取ろうと思ったのに、兄に先を越された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:hotshot",
+      "headword": "hotshot",
+      "kind": "word",
+      "ipa": "/ˈhɑːtʃɑːt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "やり手、（自信満々の）切れ者",
+          "example": "He acts like a hotshot just because he got one good grade.",
+          "exampleJa": "彼は一度いい成績を取っただけで、やり手みたいにふるまっている。"
+        }
+      ],
+      "note": "皮肉をこめて使うことも多い"
+    },
+    {
+      "id": "casual:phubbing",
+      "headword": "phubbing",
+      "kind": "word",
+      "ipa": "/ˈfʌbɪŋ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（一緒にいる人を無視して）スマホをいじること",
+          "example": "Phubbing during dinner is so rude; please put your phone away.",
+          "exampleJa": "食事中にスマホばかり見るのはすごく失礼だよ。スマホはしまって。"
+        }
+      ],
+      "note": "phone と snubbing（無視すること）を合わせた語。動詞は phub"
+    },
+    {
+      "id": "casual:talk-smack",
+      "headword": "talk smack",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "悪口を言う、挑発的なことを言う",
+          "example": "Stop talking smack about my team; we'll beat you next time.",
+          "exampleJa": "うちのチームの悪口はやめて。次は勝つからね。"
+        }
+      ],
+      "note": "talk smack about A の形が多い"
+    },
+    {
+      "id": "casual:blah",
+      "headword": "blah",
+      "kind": "word",
+      "ipa": "/blɑː/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "（blah blah blah で）あれこれ、うんぬん",
+          "example": "He kept talking about his new car, blah blah blah, for an hour.",
+          "exampleJa": "彼は新しい車の話を、あれこれうんぬんと1時間も話し続けた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "つまらない、さえない",
+          "example": "I feel kind of blah today, so I'm just staying in.",
+          "exampleJa": "今日はなんだか気分がさえないから、家でじっとしてるよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:voila",
+      "headword": "voila",
+      "kind": "word",
+      "ipa": "/vwɑːˈlɑː/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "ほら（できた）、じゃーん",
+          "example": "Add some cheese, bake it for ten minutes, and voila, dinner is ready!",
+          "exampleJa": "チーズをのせて10分焼けば、じゃーん、夕食のできあがり！"
+        }
+      ],
+      "note": "フランス語 voilà から。voilà とも書く"
+    },
+    {
+      "id": "casual:people-person",
+      "headword": "people person",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "人付き合いが好きな（得意な）人",
+          "example": "I'm not really a people person, so big parties make me tired.",
+          "exampleJa": "私はあまり人付き合いが得意なタイプじゃないから、大きなパーティーは疲れる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:welp",
+      "headword": "welp",
+      "kind": "word",
+      "ipa": "/welp/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "まあ、しょうがない（あきらめ）",
+          "example": "Welp, the last train just left, so I guess we're walking home.",
+          "exampleJa": "まあしょうがない、終電は出ちゃったし、歩いて帰るしかないか。"
+        }
+      ],
+      "note": "well をくだけて言った形。チャットでよく見る"
+    },
+    {
+      "id": "casual:fusspot",
+      "headword": "fusspot",
+      "kind": "word",
+      "ipa": "/ˈfʌspɑːt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "細かいことにうるさい人",
+          "example": "Don't be such a fusspot; the soup tastes fine without more salt.",
+          "exampleJa": "そんなに細かいこと言わないで。塩を足さなくてもスープはおいしいよ。"
+        }
+      ],
+      "note": "主にイギリス英語。アメリカでは fussbudget とも言う"
+    },
+    {
+      "id": "casual:hit-the-shower",
+      "headword": "hit the shower",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "シャワーを浴びる",
+          "example": "I'm all sweaty from soccer, so I'm going to hit the shower.",
+          "exampleJa": "サッカーで汗だくだから、シャワーを浴びてくるね。"
+        }
+      ],
+      "note": "hit the showers とも言う"
+    },
+    {
+      "id": "casual:busybody",
+      "headword": "busybody",
+      "kind": "word",
+      "ipa": "/ˈbɪzibɑːdi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "おせっかいな人、詮索好きな人",
+          "example": "Our neighbor is a real busybody who always asks about my love life.",
+          "exampleJa": "隣の人は本当に詮索好きで、いつも私の恋愛事情を聞いてくる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:don-t-be-a-stranger",
+      "headword": "don't be a stranger",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "また連絡してね、たまには顔を見せてね",
+          "example": "It was great seeing you again, so don't be a stranger, okay?",
+          "exampleJa": "また会えてうれしかった。これからもちょくちょく連絡してね。"
+        }
+      ],
+      "note": "別れ際のあいさつとして使う"
+    },
+    {
+      "id": "casual:aha",
+      "headword": "aha",
+      "kind": "word",
+      "ipa": "/ɑːˈhɑː/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "なるほど、ははあ（発見・理解）",
+          "example": "Aha! So that's where you've been hiding my charger all week!",
+          "exampleJa": "ははあ！1週間ずっと私の充電器をそこに隠してたんだな！"
+        }
+      ],
+      "note": "aha moment で「ひらめきの瞬間」"
+    },
+    {
+      "id": "casual:wuss",
+      "headword": "wuss",
+      "kind": "word",
+      "ipa": "/wʊs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "弱虫、意気地なし",
+          "example": "Don't be a wuss; the roller coaster isn't that scary.",
+          "exampleJa": "弱虫だなあ。そのジェットコースター、そんなに怖くないよ。"
+        }
+      ],
+      "note": "からかう言葉で、失礼になりうる"
+    },
+    {
+      "id": "casual:don-t-hold-your-breath",
+      "headword": "don't hold your breath",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "期待しないほうがいいよ",
+          "example": "He said he'd pay me back soon, but don't hold your breath.",
+          "exampleJa": "彼はすぐお金を返すって言ってたけど、期待しないほうがいいよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:hairdo",
+      "headword": "hairdo",
+      "kind": "word",
+      "ipa": "/ˈherduː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（セットした）髪型",
+          "example": "I love your new hairdo! Did you get it done for the wedding?",
+          "exampleJa": "新しい髪型すてき！結婚式のためにセットしたの？"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:give-a-a-shout",
+      "headword": "give A a shout",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aに連絡する、Aに声をかける",
+          "example": "Give me a shout when you get to the station, and I'll pick you up.",
+          "exampleJa": "駅に着いたら連絡して。迎えに行くから。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:youngster",
+      "headword": "youngster",
+      "kind": "word",
+      "ipa": "/ˈjʌŋstər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "子ども、若者",
+          "example": "Back in my day, youngsters played outside instead of staring at screens.",
+          "exampleJa": "私の若いころは、子どもは画面を見つめるより外で遊んだものだ。"
+        }
+      ],
+      "note": "年配の人が使うことが多い"
+    },
+    {
+      "id": "casual:gazillion",
+      "headword": "gazillion",
+      "kind": "word",
+      "ipa": "/ɡəˈzɪljən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（a gazillion で）ものすごい数",
+          "example": "I've sent you a gazillion messages today; why aren't you answering?",
+          "exampleJa": "今日は山ほどメッセージを送ったのに、なんで返事くれないの？"
+        }
+      ],
+      "note": "zillion と同じく大げさに言う語"
+    },
+    {
+      "id": "casual:not-in-a-million-years",
+      "headword": "not in a million years",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "絶対にありえない",
+          "example": "Would I ever go skydiving? Not in a million years!",
+          "exampleJa": "私がスカイダイビングをするかって？絶対ありえない！"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:lifesaver",
+      "headword": "lifesaver",
+      "kind": "word",
+      "ipa": "/ˈlaɪfseɪvər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "救いの神、とても助かるもの（人）",
+          "example": "Thanks for lending me your notes; you're a total lifesaver!",
+          "exampleJa": "ノートを貸してくれてありがとう。本当に助かったよ！"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:ginormous",
+      "headword": "ginormous",
+      "kind": "word",
+      "ipa": "/dʒaɪˈnɔːrməs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ばかでかい",
+          "example": "They gave us a ginormous pizza that was bigger than the table.",
+          "exampleJa": "テーブルより大きい、ばかでかいピザが出てきた。"
+        }
+      ],
+      "note": "giant と enormous を合わせた語"
     }
   ]
 }

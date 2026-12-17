@@ -427,21 +427,6 @@
       "note": null
     },
     {
-      "id": "eiken-p1:long-standing",
-      "headword": "long-standing",
-      "kind": "word",
-      "ipa": "/ˌlɔːŋ ˈstændɪŋ/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "長年の、長く続く",
-          "example": "The two countries finally settled their long-standing dispute over the border.",
-          "exampleJa": "両国は長年の国境紛争をついに解決した。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "eiken-p1:crop-up",
       "headword": "crop up",
       "kind": "phrase",
@@ -1414,21 +1399,6 @@
       "note": "英では tranquillity とつづることが多い"
     },
     {
-      "id": "eiken-p1:frontrunner",
-      "headword": "frontrunner",
-      "kind": "word",
-      "ipa": "/ˈfrʌntrʌnər/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "最有力候補、首位を走る人",
-          "example": "She is considered the frontrunner in next year's presidential election.",
-          "exampleJa": "彼女は来年の大統領選挙の最有力候補とみなされている。"
-        }
-      ],
-      "note": "front-runner ともつづる"
-    },
-    {
       "id": "eiken-p1:makeover",
       "headword": "makeover",
       "kind": "word",
@@ -1595,6 +1565,48 @@
           "meaning": "〜は言うまでもない",
           "example": "It goes without saying that safety must come first on any construction site.",
           "exampleJa": "どんな建設現場でも安全が最優先であることは言うまでもない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:interference",
+      "headword": "interference",
+      "kind": "word",
+      "ipa": "/ˌɪntərˈfɪrəns/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "干渉、介入",
+          "example": "Many citizens opposed government interference in the decisions of private companies.",
+          "exampleJa": "多くの市民は、民間企業の決定への政府の干渉に反対した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（電波の）混信、妨害",
+          "example": "Heavy storms can cause interference with satellite signals and television broadcasts.",
+          "exampleJa": "激しい嵐は、衛星信号やテレビ放送の受信障害を引き起こすことがある。"
+        }
+      ],
+      "note": "interference in/with A（Aへの干渉）"
+    },
+    {
+      "id": "eiken-p1:govern",
+      "headword": "govern",
+      "kind": "word",
+      "ipa": "/ˈɡʌvərn/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を統治する、治める",
+          "example": "The island was governed by a small council of elected local leaders.",
+          "exampleJa": "その島は、選挙で選ばれた地元指導者による小さな評議会が治めていた。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（規則などが）〜を規定する、左右する",
+          "example": "Strict rules govern how researchers may collect and use personal data.",
+          "exampleJa": "研究者が個人データをどう集めて使えるかは、厳しい規則で定められている。"
         }
       ],
       "note": null

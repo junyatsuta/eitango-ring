@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-1:brigand",
-      "headword": "brigand",
-      "kind": "word",
-      "ipa": "/ˈbrɪɡənd/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "山賊、盗賊",
-          "example": "In the old story, brigands attacked travelers crossing the lonely mountain pass.",
-          "exampleJa": "その昔話では、山賊が寂しい峠を越える旅人を襲った。"
-        }
-      ],
-      "note": "文語的な語。bandit とほぼ同義"
-    },
-    {
       "id": "eiken-1:brouhaha",
       "headword": "brouhaha",
       "kind": "word",
@@ -718,21 +703,6 @@
       "note": null
     },
     {
-      "id": "eiken-1:the-status-quo",
-      "headword": "the status quo",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "名詞句",
-          "meaning": "現状",
-          "example": "Many voters are unhappy with the status quo and want real change.",
-          "exampleJa": "多くの有権者は現状に不満を持ち、本当の変化を望んでいる。"
-        }
-      ],
-      "note": "maintain/challenge the status quo（現状を維持する／に異を唱える）"
-    },
-    {
       "id": "eiken-1:expediency",
       "headword": "expediency",
       "kind": "word",
@@ -1288,21 +1258,6 @@
       "note": null
     },
     {
-      "id": "eiken-1:rank-and-file",
-      "headword": "rank and file",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "名詞句",
-          "meaning": "（組織の）一般構成員、平社員",
-          "example": "The union leaders lost the support of the rank and file.",
-          "exampleJa": "組合の幹部たちは一般組合員の支持を失った。"
-        }
-      ],
-      "note": "rank-and-file members のように形容詞的にも使う"
-    },
-    {
       "id": "eiken-1:prophet",
       "headword": "prophet",
       "kind": "word",
@@ -1658,6 +1613,51 @@
         }
       ],
       "note": "hair-splitting（へりくつ）"
+    },
+    {
+      "id": "eiken-1:metaphorical",
+      "headword": "metaphorical",
+      "kind": "word",
+      "ipa": "/ˌmetəˈfɔːrɪkl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "比喩的な",
+          "example": "When she called the city a jungle, she was speaking in a metaphorical sense.",
+          "exampleJa": "彼女が都会をジャングルと呼んだのは、比喩的な意味で言ったのだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:theocracy",
+      "headword": "theocracy",
+      "kind": "word",
+      "ipa": "/θiˈɑːkrəsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "神権政治、神権国家",
+          "example": "In a theocracy, religious leaders hold supreme political authority over the state.",
+          "exampleJa": "神権政治では、宗教指導者が国家に対する最高の政治権力を握る。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:antitrust",
+      "headword": "antitrust",
+      "kind": "word",
+      "ipa": "/ˌæntiˈtrʌst/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "独占禁止の、反トラストの",
+          "example": "Regulators launched an antitrust investigation into the largest technology companies.",
+          "exampleJa": "規制当局は最大手のテクノロジー企業に対する独占禁止法違反の調査を始めた。"
+        }
+      ],
+      "note": "antitrust law(s)（独占禁止法）の形でよく使う"
     }
   ]
 }

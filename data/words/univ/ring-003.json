@@ -4,27 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "univ:aggression",
-      "headword": "aggression",
-      "kind": "word",
-      "ipa": "/əˈɡreʃn/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "攻撃性、攻撃的な行動",
-          "example": "Researchers studied whether violent video games increase aggression in children.",
-          "exampleJa": "研究者たちは、暴力的なテレビゲームが子どもの攻撃性を高めるかどうかを調べた。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（他国への）侵略",
-          "example": "The treaty was meant to prevent military aggression between neighboring states.",
-          "exampleJa": "その条約は、近隣諸国間の軍事的侵略を防ぐためのものだった。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "univ:interchangeable",
       "headword": "interchangeable",
       "kind": "word",
@@ -1700,6 +1679,21 @@
         }
       ],
       "note": "反対は play down（〜を軽く扱う）。"
+    },
+    {
+      "id": "univ:recreational",
+      "headword": "recreational",
+      "kind": "word",
+      "ipa": "/ˌrekriˈeɪʃənl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "娯楽の、レクリエーションの",
+          "example": "Recreational use of the river has increased since the water quality improved.",
+          "exampleJa": "水質が改善して以来、川の娯楽目的での利用が増えている。"
+        }
+      ],
+      "note": null
     }
   ]
 }

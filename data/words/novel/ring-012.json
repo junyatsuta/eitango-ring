@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "novel:rudder",
-      "headword": "rudder",
-      "kind": "word",
-      "ipa": "/ˈrʌdər/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（船の）舵（かじ）",
-          "example": "The old fisherman gripped the rudder and steered the boat toward the harbor.",
-          "exampleJa": "老漁師は舵を握り、船を港へと向けた。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "novel:croaky",
       "headword": "croaky",
       "kind": "word",
@@ -1631,6 +1616,21 @@
           "meaning": "（チェスの）ルーク",
           "example": "She moved her rook across the board and smiled at her opponent.",
           "exampleJa": "彼女はルークを盤上で大きく動かし、相手にほほえんだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "novel:fogbound",
+      "headword": "fogbound",
+      "kind": "word",
+      "ipa": "/ˈfɑːɡbaʊnd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "霧に閉ざされた",
+          "example": "The fogbound harbor lay silent, its boats hidden in a gray haze.",
+          "exampleJa": "霧に閉ざされた港は静まり返り、船は灰色のもやに隠れていた。"
         }
       ],
       "note": null

@@ -4,87 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-1:unfettered",
-      "headword": "unfettered",
-      "kind": "word",
-      "ipa": "/ʌnˈfetərd/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "束縛されない、自由な",
-          "example": "The new law gives journalists unfettered access to government records.",
-          "exampleJa": "新しい法律により、記者は政府の記録を自由に閲覧できるようになる。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:unspoiled",
-      "headword": "unspoiled",
-      "kind": "word",
-      "ipa": "/ʌnˈspɔɪld/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "（自然・景観が）損なわれていない",
-          "example": "The island is famous for its unspoiled beaches and clear water.",
-          "exampleJa": "その島は手つかずの浜辺と澄んだ海で有名だ。"
-        }
-      ],
-      "note": "イギリス英語では unspoilt ともつづる"
-    },
-    {
-      "id": "eiken-1:repast",
-      "headword": "repast",
-      "kind": "word",
-      "ipa": "/rɪˈpæst/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "食事",
-          "example": "After the ceremony, the guests enjoyed a simple repast in the garden.",
-          "exampleJa": "式の後、招待客は庭で簡素な食事を楽しんだ。"
-        }
-      ],
-      "note": "格式ばった語"
-    },
-    {
-      "id": "eiken-1:jaunt",
-      "headword": "jaunt",
-      "kind": "word",
-      "ipa": "/dʒɔːnt/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（短い）遊覧旅行、小旅行",
-          "example": "We took a quick jaunt to the coast over the long weekend.",
-          "exampleJa": "私たちは連休にさっと海岸まで小旅行をした。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:craggy",
-      "headword": "craggy",
-      "kind": "word",
-      "ipa": "/ˈkræɡi/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "岩だらけの、ごつごつした",
-          "example": "The climbers slowly made their way up the craggy slope.",
-          "exampleJa": "登山者たちは岩だらけの斜面をゆっくりと登っていった。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "（顔が）いかつい、彫りの深い",
-          "example": "The old fisherman had a craggy face weathered by years at sea.",
-          "exampleJa": "その老漁師は、長年の海の暮らしで風雨にさらされた、いかつい顔をしていた。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "eiken-1:apace",
       "headword": "apace",
       "kind": "word",
@@ -1718,6 +1637,81 @@
         }
       ],
       "note": "chip in とほぼ同じ意味だが、主に労力の提供に使う"
+    },
+    {
+      "id": "eiken-1:arrant",
+      "headword": "arrant",
+      "kind": "word",
+      "ipa": "/ˈærənt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "まったくの、紛れもない（悪い意味で）",
+          "example": "Critics dismissed the minister's claims about the economy as arrant nonsense.",
+          "exampleJa": "批評家たちは経済に関する大臣の主張を、まったくのたわごとだと一蹴した。"
+        }
+      ],
+      "note": "arrant nonsense / arrant fool など否定的な名詞と結びつく"
+    },
+    {
+      "id": "eiken-1:askance",
+      "headword": "askance",
+      "kind": "word",
+      "ipa": "/əˈskæns/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "疑わしげに、不信の目で",
+          "example": "Many scientists looked askance at the company's claims of a miracle cure.",
+          "exampleJa": "多くの科学者は、奇跡の治療法だというその会社の主張を疑いの目で見た。"
+        }
+      ],
+      "note": "look askance at 〜（〜を疑いの目で見る）の形で使う"
+    },
+    {
+      "id": "eiken-1:holler",
+      "headword": "holler",
+      "kind": "word",
+      "ipa": "/ˈhɑːlər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "叫ぶ、大声で呼ぶ",
+          "example": "The coach hollered instructions from the sideline as the players ran past.",
+          "exampleJa": "選手たちが走り過ぎる中、コーチはサイドラインから大声で指示を出した。"
+        }
+      ],
+      "note": "主に米国のくだけた表現。名詞で「叫び声」の意も"
+    },
+    {
+      "id": "eiken-1:expiate",
+      "headword": "expiate",
+      "kind": "word",
+      "ipa": "/ˈekspieɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（罪など）を償う",
+          "example": "He spent years doing volunteer work to expiate his sense of guilt.",
+          "exampleJa": "彼は罪悪感を償うために、何年もボランティア活動をした。"
+        }
+      ],
+      "note": "expiate one's sins / guilt。名詞は expiation"
+    },
+    {
+      "id": "eiken-1:schadenfreude",
+      "headword": "schadenfreude",
+      "kind": "word",
+      "ipa": "/ˈʃɑːdnfrɔɪdə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "他人の不幸を喜ぶ気持ち",
+          "example": "Some viewers felt a twinge of schadenfreude when the arrogant celebrity lost the contest.",
+          "exampleJa": "傲慢な有名人がコンテストで負けたとき、一部の視聴者はひそかに小気味よさを感じた。"
+        }
+      ],
+      "note": "ドイツ語由来。Schadenfreude と大文字で書くこともある"
     }
   ]
 }

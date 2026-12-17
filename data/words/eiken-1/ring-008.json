@@ -4,51 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-1:metaphorical",
-      "headword": "metaphorical",
-      "kind": "word",
-      "ipa": "/ˌmetəˈfɔːrɪkl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "比喩的な",
-          "example": "When she called the city a jungle, she was speaking in a metaphorical sense.",
-          "exampleJa": "彼女が都会をジャングルと呼んだのは、比喩的な意味で言ったのだ。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:theocracy",
-      "headword": "theocracy",
-      "kind": "word",
-      "ipa": "/θiˈɑːkrəsi/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "神権政治、神権国家",
-          "example": "In a theocracy, religious leaders hold supreme political authority over the state.",
-          "exampleJa": "神権政治では、宗教指導者が国家に対する最高の政治権力を握る。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-1:antitrust",
-      "headword": "antitrust",
-      "kind": "word",
-      "ipa": "/ˌæntiˈtrʌst/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "独占禁止の、反トラストの",
-          "example": "Regulators launched an antitrust investigation into the largest technology companies.",
-          "exampleJa": "規制当局は最大手のテクノロジー企業に対する独占禁止法違反の調査を始めた。"
-        }
-      ],
-      "note": "antitrust law(s)（独占禁止法）の形でよく使う"
-    },
-    {
       "id": "eiken-1:jumpstart",
       "headword": "jumpstart",
       "kind": "word",
@@ -1099,21 +1054,6 @@
       "note": "主にイギリス英語。くだけた語"
     },
     {
-      "id": "eiken-1:heartrending",
-      "headword": "heartrending",
-      "kind": "word",
-      "ipa": "/ˈhɑːrtrendɪŋ/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "胸が張り裂けるような、悲痛な",
-          "example": "The documentary told the heartrending story of families separated by war.",
-          "exampleJa": "そのドキュメンタリーは戦争で引き裂かれた家族の悲痛な物語を伝えた。"
-        }
-      ],
-      "note": "heart-rending とも書く"
-    },
-    {
       "id": "eiken-1:besotted",
       "headword": "besotted",
       "kind": "word",
@@ -1592,6 +1532,66 @@
         }
       ],
       "note": "くだけた表現"
+    },
+    {
+      "id": "eiken-1:underclass",
+      "headword": "underclass",
+      "kind": "word",
+      "ipa": "/ˈʌndərklæs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（社会の）最下層階級",
+          "example": "Critics warn that automation could create a permanent underclass of unemployed workers.",
+          "exampleJa": "自動化によって失業者からなる恒久的な最下層階級が生まれかねないと、批評家たちは警告している。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-1:colossus",
+      "headword": "colossus",
+      "kind": "word",
+      "ipa": "/kəˈlɑːsəs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "巨大な存在（組織・国など）、巨人",
+          "example": "The company grew into a colossus that dominated the global software market.",
+          "exampleJa": "その会社は世界のソフトウェア市場を支配する巨大企業に成長した。"
+        }
+      ],
+      "note": "もとは「巨像」。複数形は colossi / colossuses"
+    },
+    {
+      "id": "eiken-1:demagoguery",
+      "headword": "demagoguery",
+      "kind": "word",
+      "ipa": "/ˈdeməɡɑːɡəri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "扇動政治、民衆扇動",
+          "example": "Voters grew tired of the candidate's demagoguery and empty promises about jobs.",
+          "exampleJa": "有権者は、その候補者の扇動的な言動と雇用に関する空約束にうんざりした。"
+        }
+      ],
+      "note": "demagogue（扇動政治家）"
+    },
+    {
+      "id": "eiken-1:memorialize",
+      "headword": "memorialize",
+      "kind": "word",
+      "ipa": "/məˈmɔːriəlaɪz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を記念する、追悼する",
+          "example": "The town memorialized the flood victims with a simple stone monument by the river.",
+          "exampleJa": "町は川辺に質素な石碑を建てて洪水の犠牲者を追悼した。"
+        }
+      ],
+      "note": null
     }
   ]
 }

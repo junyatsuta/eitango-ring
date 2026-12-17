@@ -4,108 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "eiken-p1:takeover",
-      "headword": "takeover",
-      "kind": "word",
-      "ipa": "/ˈteɪkoʊvər/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（企業の）買収、乗っ取り",
-          "example": "The company rejected a hostile takeover bid from its larger rival.",
-          "exampleJa": "その会社は、より大きな競合他社からの敵対的買収の提案を拒否した。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（政権・支配権の）奪取",
-          "example": "The military takeover was strongly condemned by many countries around the world.",
-          "exampleJa": "その軍による政権奪取は、世界の多くの国から強く非難された。"
-        }
-      ],
-      "note": "hostile takeover（敵対的買収）"
-    },
-    {
-      "id": "eiken-p1:misstep",
-      "headword": "misstep",
-      "kind": "word",
-      "ipa": "/ˈmɪsstep/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（判断・行動の）誤り、失策",
-          "example": "The minister admitted that the new tax policy had been a serious misstep.",
-          "exampleJa": "大臣は、新しい税制が重大な失策だったことを認めた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "eiken-p1:beset",
-      "headword": "beset",
-      "kind": "word",
-      "ipa": "/bɪˈset/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "（問題などが）〜を悩ます、〜に付きまとう",
-          "example": "The project was beset by delays and rising costs from the very beginning.",
-          "exampleJa": "その計画は当初から遅れと費用の増加に悩まされた。"
-        }
-      ],
-      "note": "活用は beset - beset - beset。be beset by[with] A の受け身で使うことが多い"
-    },
-    {
-      "id": "eiken-p1:ration",
-      "headword": "ration",
-      "kind": "word",
-      "ipa": "/ˈræʃn/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（食料などの）配給量、割り当て量",
-          "example": "During the war, each family received a weekly ration of sugar and flour.",
-          "exampleJa": "戦時中、各家庭は砂糖と小麦粉を週ごとに一定量配給された。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "〜の量を制限する、〜を配給制にする",
-          "example": "The city had to ration water during the long summer drought.",
-          "exampleJa": "その市は、夏の長い干ばつの間、水の使用を制限しなければならなかった。"
-        }
-      ],
-      "note": "/ˈreɪʃn/ と発音されることもある"
-    },
-    {
-      "id": "eiken-p1:reinvent",
-      "headword": "reinvent",
-      "kind": "word",
-      "ipa": "/ˌriːɪnˈvent/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を一新する、作り直す",
-          "example": "The struggling newspaper tried to reinvent itself as an online news service.",
-          "exampleJa": "経営難の新聞社は、オンラインのニュースサービスとして生まれ変わろうとした。"
-        }
-      ],
-      "note": "reinvent oneself（自分を一新する）、reinvent the wheel（すでにあるものを一から作り直す、無駄な努力をする）"
-    },
-    {
-      "id": "eiken-p1:protrude",
-      "headword": "protrude",
-      "kind": "word",
-      "ipa": "/proʊˈtruːd/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "突き出る、はみ出る",
-          "example": "Sharp rocks protrude from the water near the entrance to the harbor.",
-          "exampleJa": "港の入り口付近では、とがった岩が水面から突き出ている。"
-        }
-      ],
-      "note": "protrude from A（Aから突き出る）"
-    },
-    {
       "id": "eiken-p1:make-waves",
       "headword": "make waves",
       "kind": "phrase",
@@ -1724,6 +1622,108 @@
         }
       ],
       "note": "bring A off の語順もある"
+    },
+    {
+      "id": "eiken-p1:parched",
+      "headword": "parched",
+      "kind": "word",
+      "ipa": "/pɑːrtʃt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（土地が）干からびた、乾ききった",
+          "example": "Months without rain left the farmland parched and the crops dying.",
+          "exampleJa": "何か月も雨が降らず、農地は干からび、作物は枯れかけていた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "のどがからからの",
+          "example": "After the long hike in the sun, we were all parched.",
+          "exampleJa": "日なたを長時間歩いた後、私たちは皆のどがからからだった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:deface",
+      "headword": "deface",
+      "kind": "word",
+      "ipa": "/dɪˈfeɪs/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を（落書きなどで）汚す、外観を損なう",
+          "example": "Someone defaced the historic statue with spray paint overnight.",
+          "exampleJa": "誰かが夜のうちに歴史的な像をスプレー塗料で汚した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:thoughtless",
+      "headword": "thoughtless",
+      "kind": "word",
+      "ipa": "/ˈθɔːtləs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "思いやりのない",
+          "example": "It was thoughtless of him to forget his mother's birthday again.",
+          "exampleJa": "また母親の誕生日を忘れるなんて、彼は思いやりがなかった。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "軽率な、不注意な",
+          "example": "A single thoughtless comment online can damage a company's reputation.",
+          "exampleJa": "ネット上のたった一つの軽率な発言が企業の評判を傷つけることがある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:disheveled",
+      "headword": "disheveled",
+      "kind": "word",
+      "ipa": "/dɪˈʃevld/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（髪・服装が）乱れた、だらしない",
+          "example": "He arrived at the meeting late, looking tired and disheveled.",
+          "exampleJa": "彼は疲れた様子で身なりも乱れたまま、会議に遅れて到着した。"
+        }
+      ],
+      "note": "イギリス英語のつづりは dishevelled。"
+    },
+    {
+      "id": "eiken-p1:restrained",
+      "headword": "restrained",
+      "kind": "word",
+      "ipa": "/rɪˈstreɪnd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "控えめな、抑制のきいた",
+          "example": "The museum's restrained design lets visitors focus on the artwork.",
+          "exampleJa": "その美術館の控えめなデザインのおかげで、来館者は作品に集中できる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "eiken-p1:coddle",
+      "headword": "coddle",
+      "kind": "word",
+      "ipa": "/ˈkɑːdl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を甘やかす、過保護にする",
+          "example": "Some experts warn that parents who coddle children make them less resilient.",
+          "exampleJa": "子どもを甘やかす親は子どもの回復力を弱めると警告する専門家もいる。"
+        }
+      ],
+      "note": null
     }
   ]
 }

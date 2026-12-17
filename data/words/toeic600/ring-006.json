@@ -4,87 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "toeic600:gala",
-      "headword": "gala",
-      "kind": "word",
-      "ipa": "/ˈɡeɪlə/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "祝賀会、（特別な）催し",
-          "example": "The company will hold a gala to celebrate its fiftieth anniversary.",
-          "exampleJa": "その会社は創立50周年を祝って祝賀会を開く。"
-        }
-      ],
-      "note": "/ˈɡælə/ とも発音する。a gala dinner（祝賀晩餐会）の形でも使う。"
-    },
-    {
-      "id": "toeic600:lean-against",
-      "headword": "lean against",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "動詞句",
-          "meaning": "〜に立てかけてある、〜に寄りかかる",
-          "example": "A ladder is leaning against the side of the building.",
-          "exampleJa": "はしごが建物の側面に立てかけてある。"
-        }
-      ],
-      "note": "lean（hs3）の「寄りかかる」と同じ動詞の用法。写真描写問題で、物が壁などに立てかけてある様子によく使う。"
-    },
-    {
-      "id": "toeic600:exhibitor",
-      "headword": "exhibitor",
-      "kind": "word",
-      "ipa": "/ɪɡˈzɪbɪtər/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（展示会の）出展者、出品者",
-          "example": "More than two hundred exhibitors will set up booths at the trade show.",
-          "exampleJa": "200を超える出展者が見本市にブースを設ける。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic600:podcast",
-      "headword": "podcast",
-      "kind": "word",
-      "ipa": "/ˈpɑːdkæst/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "ポッドキャスト（ネット配信の番組）",
-          "example": "Our marketing team launched a weekly podcast about small business tips.",
-          "exampleJa": "当社のマーケティング部は、小規模企業向けの助言を伝える週1回のポッドキャストを始めた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic600:typically",
-      "headword": "typically",
-      "kind": "word",
-      "ipa": "/ˈtɪpɪkli/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "通常、たいてい",
-          "example": "Online orders typically arrive within three business days of payment.",
-          "exampleJa": "オンラインの注文品は通常、支払いから3営業日以内に届く。"
-        },
-        {
-          "pos": "副詞",
-          "meaning": "典型的に、いかにも",
-          "example": "The hotel serves a typically British breakfast with eggs and toast.",
-          "exampleJa": "そのホテルは卵とトーストの付いた、いかにもイギリス風の朝食を出す。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "toeic600:tanker",
       "headword": "tanker",
       "kind": "word",
@@ -550,21 +469,6 @@
       "note": null
     },
     {
-      "id": "toeic600:dishrack",
-      "headword": "dishrack",
-      "kind": "word",
-      "ipa": "/ˈdɪʃræk/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（食器の）水切りかご",
-          "example": "Clean plates are drying in the dishrack next to the sink.",
-          "exampleJa": "洗った皿が流しの横の水切りかごで乾かしてある。"
-        }
-      ],
-      "note": "dish rack と2語でも書く。"
-    },
-    {
       "id": "toeic600:pastry",
       "headword": "pastry",
       "kind": "word",
@@ -614,21 +518,6 @@
         }
       ],
       "note": "反対は clock out（退勤時刻を記録する）。"
-    },
-    {
-      "id": "toeic600:seatbelt",
-      "headword": "seatbelt",
-      "kind": "word",
-      "ipa": "/ˈsiːtbelt/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "シートベルト",
-          "example": "Passengers should keep their seatbelts fastened while seated.",
-          "exampleJa": "乗客は着席中、シートベルトを締めておく必要がある。"
-        }
-      ],
-      "note": "seat belt と2語でも書く。"
     },
     {
       "id": "toeic600:ramp",
@@ -716,21 +605,6 @@
         }
       ],
       "note": null
-    },
-    {
-      "id": "toeic600:hairdryer",
-      "headword": "hairdryer",
-      "kind": "word",
-      "ipa": "/ˈherdraɪər/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "ヘアドライヤー",
-          "example": "Each room comes with a hairdryer and an iron.",
-          "exampleJa": "各部屋にはヘアドライヤーとアイロンが備え付けてある。"
-        }
-      ],
-      "note": "hair dryer と2語でも書く。"
     },
     {
       "id": "toeic600:temporarily",
@@ -1640,6 +1514,138 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "toeic600:furnished",
+      "headword": "furnished",
+      "kind": "word",
+      "ipa": "/ˈfɜːrnɪʃt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "家具付きの",
+          "example": "The company provides a fully furnished apartment for employees on long business trips.",
+          "exampleJa": "会社は長期出張の社員に家具付きのアパートを用意している。"
+        }
+      ],
+      "note": "fully furnished（家具完備の）の形でよく使う。"
+    },
+    {
+      "id": "toeic600:in-the-back",
+      "headword": "in the back",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "後ろ（の方）に、後部に",
+          "example": "Please take a seat in the back if the front rows are full.",
+          "exampleJa": "前の列が埋まっていたら、後ろの席にお座りください。"
+        },
+        {
+          "pos": "副詞句",
+          "meaning": "（店の）奥に、奥の倉庫に",
+          "example": "Let me check if we have this jacket in your size in the back.",
+          "exampleJa": "このジャケットのお客様のサイズが奥にあるか確認してまいります。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:high-rise",
+      "headword": "high-rise",
+      "kind": "word",
+      "ipa": "/ˈhaɪraɪz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "高層ビル",
+          "example": "Our new office is on the twentieth floor of a high-rise near the station.",
+          "exampleJa": "新しいオフィスは駅近くの高層ビルの20階にある。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "高層の",
+          "example": "Many high-rise apartments have been built along the river.",
+          "exampleJa": "川沿いに多くの高層マンションが建てられた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:cooler",
+      "headword": "cooler",
+      "kind": "word",
+      "ipa": "/ˈkuːlər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "クーラーボックス、保冷容器",
+          "example": "We packed drinks and sandwiches in a cooler for the company picnic.",
+          "exampleJa": "会社のピクニック用に、飲み物とサンドイッチをクーラーボックスに詰めた。"
+        }
+      ],
+      "note": "冷房の「クーラー」は英語では air conditioner。"
+    },
+    {
+      "id": "toeic600:dolly",
+      "headword": "dolly",
+      "kind": "word",
+      "ipa": "/ˈdɑːli/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（荷物運搬用の）台車",
+          "example": "The worker is using a dolly to move boxes into the elevator.",
+          "exampleJa": "作業員が台車を使って箱をエレベーターに運び入れている。"
+        }
+      ],
+      "note": "hand truck とも言う。"
+    },
+    {
+      "id": "toeic600:freelancer",
+      "headword": "freelancer",
+      "kind": "word",
+      "ipa": "/ˈfriːlænsər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "フリーランスの人、自由契約者",
+          "example": "We hired a freelancer to design the new company website.",
+          "exampleJa": "新しい会社のウェブサイトのデザインをフリーランスの人に依頼した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:bleachers",
+      "headword": "bleachers",
+      "kind": "word",
+      "ipa": "/ˈbliːtʃərz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（屋外競技場の）観覧席、外野席",
+          "example": "Fans are sitting in the bleachers watching the baseball game.",
+          "exampleJa": "ファンが観覧席に座って野球の試合を見ている。"
+        }
+      ],
+      "note": "通例複数形で使う。"
+    },
+    {
+      "id": "toeic600:run-behind-schedule",
+      "headword": "run behind schedule",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "予定より遅れている",
+          "example": "The construction project is running behind schedule because of the heavy rain.",
+          "exampleJa": "大雨のため、建設工事は予定より遅れている。"
+        }
+      ],
+      "note": "behind schedule（予定より遅れて）は大学受験レベルに既出。"
     }
   ]
 }
