@@ -1,0 +1,1609 @@
+{
+  "levelId": "drama",
+  "ring": 6,
+  "title": null,
+  "words": [
+    {
+      "id": "drama:throw-up",
+      "headword": "throw up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "吐く、もどす",
+          "example": "I think I'm going to throw up. Pull the car over, please.",
+          "exampleJa": "吐きそう。車を止めて、お願い。"
+        }
+      ],
+      "note": "puke より穏やかな言い方。throw up one's hands は「お手上げだと諦める」。"
+    },
+    {
+      "id": "drama:off-color",
+      "headword": "off-color",
+      "kind": "word",
+      "ipa": "/ˌɔːf ˈkʌlər/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（冗談などが）下品な、きわどい",
+          "example": "Grandpa told an off-color joke at dinner, and Mom looked horrified.",
+          "exampleJa": "おじいちゃんが夕食の席できわどい冗談を言って、ママはぎょっとしていた。"
+        }
+      ],
+      "note": "英では「体調がすぐれない」の意味でも使う。"
+    },
+    {
+      "id": "drama:give-a-the-creeps",
+      "headword": "give A the creeps",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aをぞっとさせる、気味悪がらせる",
+          "example": "That old doll in the attic really gives me the creeps.",
+          "exampleJa": "屋根裏のあの古い人形、本当に気味が悪い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:chaser",
+      "headword": "chaser",
+      "kind": "word",
+      "ipa": "/ˈtʃeɪsər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "チェイサー（強い酒の後に飲む水など）",
+          "example": "He downed the shot and grabbed a glass of water as a chaser.",
+          "exampleJa": "彼はショットを一気に飲み干し、チェイサーに水を1杯つかんだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:what-goes-around-comes-around",
+      "headword": "what goes around comes around",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "因果応報だ、したことは自分に返ってくる",
+          "example": "He cheated everyone, and now he's been cheated. What goes around comes around.",
+          "exampleJa": "あいつはみんなをだましてきて、今度は自分がだまされた。因果応報だよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:sorted",
+      "headword": "sorted",
+      "kind": "word",
+      "ipa": "/ˈsɔːrtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（問題などが）片付いた、手配済みの",
+          "example": "Don't worry about the tickets for tonight. It's all sorted.",
+          "exampleJa": "今夜のチケットのことは心配しないで。全部手配済みだから。"
+        }
+      ],
+      "note": "主に英のくだけた表現。get A sorted「Aを片付ける」。"
+    },
+    {
+      "id": "drama:can-t-complain",
+      "headword": "can't complain",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "まあまあだよ、悪くないよ",
+          "example": "How's business these days? — Can't complain. We're busier than last year.",
+          "exampleJa": "最近、商売はどう？――まあまあだね。去年より忙しいよ。"
+        }
+      ],
+      "note": "How are you? などへの返事として使う。"
+    },
+    {
+      "id": "drama:chummy",
+      "headword": "chummy",
+      "kind": "word",
+      "ipa": "/ˈtʃʌmi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（〜と）仲のよい、親しげな",
+          "example": "You two seem pretty chummy all of a sudden. What's going on?",
+          "exampleJa": "君たち、急にずいぶん仲良さそうだね。どうしたの？"
+        }
+      ],
+      "note": "chummy with A の形。皮肉っぽく使うことも多い。"
+    },
+    {
+      "id": "drama:mark-my-words",
+      "headword": "mark my words",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "私の言うことを覚えておけ（きっとそうなる）",
+          "example": "Mark my words, that guy is going to cause trouble someday.",
+          "exampleJa": "覚えておけよ、あいつはいつか問題を起こすぞ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:kaboom",
+      "headword": "kaboom",
+      "kind": "word",
+      "ipa": "/kəˈbuːm/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "ドカーン（爆発音）",
+          "example": "You light the fuse on the firework, run back, and then kaboom!",
+          "exampleJa": "花火の導火線に火をつけて、走って下がったら、ドカーン！"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:a-piece-of-work",
+      "headword": "a piece of work",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "手に負えない人、ひどいやつ",
+          "example": "Your ex-boyfriend is a real piece of work, you know that?",
+          "exampleJa": "あなたの元カレって本当にひどいやつだよね、わかってる？"
+        }
+      ],
+      "note": "皮肉を込めて言う。a real piece of work の形が多い。"
+    },
+    {
+      "id": "drama:penny-pincher",
+      "headword": "penny-pincher",
+      "kind": "word",
+      "ipa": "/ˈpeniˌpɪntʃər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "けちな人、しみったれ",
+          "example": "My dad's such a penny-pincher that he reuses tea bags three times.",
+          "exampleJa": "父はすごくけちで、ティーバッグを3回使い回す。"
+        }
+      ],
+      "note": "cheapskate とほぼ同じ意味。"
+    },
+    {
+      "id": "drama:rough-a-up",
+      "headword": "rough A up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aを痛めつける、Aに手荒なことをする",
+          "example": "A couple of guys roughed him up outside the bar last night.",
+          "exampleJa": "昨夜、バーの外で何人かの男が彼を痛めつけた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:bookworm",
+      "headword": "bookworm",
+      "kind": "word",
+      "ipa": "/ˈbʊkwɜːrm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "本の虫、読書好き",
+          "example": "My sister was a total bookworm who spent every lunch break in the library.",
+          "exampleJa": "姉は完全な本の虫で、昼休みはいつも図書室で過ごしていた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:go-overboard",
+      "headword": "go overboard",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "やりすぎる、度を越す",
+          "example": "It's just a small party, so don't go overboard with the decorations.",
+          "exampleJa": "ただの小さなパーティーだから、飾り付けをやりすぎないでね。"
+        }
+      ],
+      "note": "go overboard with A「Aをやりすぎる」。"
+    },
+    {
+      "id": "drama:vitals",
+      "headword": "vitals",
+      "kind": "word",
+      "ipa": "/ˈvaɪtlz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "バイタルサイン（脈拍・血圧など）",
+          "example": "Check his vitals and call the doctor right away.",
+          "exampleJa": "彼のバイタルを確認して、すぐに先生を呼んで。"
+        }
+      ],
+      "note": "vital signs の略。医療ドラマで頻出。"
+    },
+    {
+      "id": "drama:fist-bump",
+      "headword": "fist bump",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "グータッチ（こぶし同士を合わせるあいさつ）",
+          "example": "He gave his teammate a fist bump after the winning goal.",
+          "exampleJa": "彼は決勝ゴールの後、チームメイトとグータッチした。"
+        }
+      ],
+      "note": "fist-bump A「Aとグータッチする」と動詞でも使う。"
+    },
+    {
+      "id": "drama:top-shelf",
+      "headword": "top-shelf",
+      "kind": "word",
+      "ipa": "/ˌtɑːp ˈʃelf/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "最高級の、一流の",
+          "example": "We're celebrating tonight, so let's order the top-shelf champagne.",
+          "exampleJa": "今夜はお祝いだから、最高級のシャンパンを頼もう。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:get-a-load-of-a",
+      "headword": "get a load of A",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aを見て［聞いて］みろよ（驚き・あきれ）",
+          "example": "Get a load of that guy's hat! It's bigger than an umbrella.",
+          "exampleJa": "あの男の帽子見てみろよ！傘よりでかいぞ。"
+        }
+      ],
+      "note": "命令形で使うことが多い。"
+    },
+    {
+      "id": "drama:bloodsucker",
+      "headword": "bloodsucker",
+      "kind": "word",
+      "ipa": "/ˈblʌdsʌkər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "人を食い物にする人、搾取する人",
+          "example": "That landlord is a total bloodsucker. He raised our rent again.",
+          "exampleJa": "あの大家は完全に人を食い物にしてる。また家賃を上げたんだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "吸血動物（ヒル・蚊など）",
+          "example": "Mosquitoes are tiny bloodsuckers that love warm summer nights.",
+          "exampleJa": "蚊は暖かい夏の夜が大好きな小さな吸血動物だ。"
+        }
+      ],
+      "note": "くだけた表現。人に対して使うと侮辱になりうる。"
+    },
+    {
+      "id": "drama:mixed-bag",
+      "headword": "mixed bag",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "良いものと悪いものの混在、玉石混交",
+          "example": "Honestly, the new season of the show is a bit of a mixed bag.",
+          "exampleJa": "正直、あのドラマの新シーズンは出来がまちまちだね。"
+        }
+      ],
+      "note": "a mixed bag の形で使う。"
+    },
+    {
+      "id": "drama:micromanage",
+      "headword": "micromanage",
+      "kind": "word",
+      "ipa": "/ˌmaɪkroʊˈmænɪdʒ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を細かく管理しすぎる、〜に口を出しすぎる",
+          "example": "Stop trying to micromanage me. I know how to do my job.",
+          "exampleJa": "いちいち細かく指図しないで。自分の仕事のやり方はわかってる。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:easier-said-than-done",
+      "headword": "easier said than done",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "言うは易く行うは難し",
+          "example": "Just forget about her? That's easier said than done.",
+          "exampleJa": "彼女のことは忘れろって？言うのは簡単だけどね。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:zap",
+      "headword": "zap",
+      "kind": "word",
+      "ipa": "/zæp/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を電子レンジで温める",
+          "example": "Just zap the leftovers in the microwave for two minutes.",
+          "exampleJa": "残り物はレンジで2分チンすればいいよ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜にビリッと電気ショックを与える",
+          "example": "Don't touch that wire, or it'll zap you.",
+          "exampleJa": "その電線に触らないで、ビリッとくるよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:free-spirit",
+      "headword": "free spirit",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "自由人、型にはまらない人",
+          "example": "My aunt is a free spirit who's lived in six different countries.",
+          "exampleJa": "おばは自由人で、これまで6つの国に住んだことがある。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:last-ditch",
+      "headword": "last-ditch",
+      "kind": "word",
+      "ipa": "/ˌlæst ˈdɪtʃ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "土壇場の、最後の頼みの",
+          "example": "In a last-ditch effort to save the date, he bought her flowers.",
+          "exampleJa": "デートを何とか立て直そうと、彼は最後の手段として彼女に花を買った。"
+        }
+      ],
+      "note": "a last-ditch effort [attempt] の形が多い。"
+    },
+    {
+      "id": "drama:don-t-push-it",
+      "headword": "don't push it",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "調子に乗るな、図に乗るな",
+          "example": "I already said you can stay up late. Don't push it.",
+          "exampleJa": "夜更かししていいってもう言ったでしょ。調子に乗らないの。"
+        }
+      ],
+      "note": "Don't push your luck. もほぼ同じ意味。"
+    },
+    {
+      "id": "drama:rev",
+      "headword": "rev",
+      "kind": "word",
+      "ipa": "/rev/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（エンジン）の回転を上げる、空ぶかしする",
+          "example": "He revved the engine and waited for the light to turn green.",
+          "exampleJa": "彼はエンジンをふかして、信号が青になるのを待った。"
+        }
+      ],
+      "note": "rev up の形も多い。"
+    },
+    {
+      "id": "drama:private-eye",
+      "headword": "private eye",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "私立探偵",
+          "example": "She hired a private eye to find out where her husband went at night.",
+          "exampleJa": "彼女は夫が夜どこへ行っているのか探るため、私立探偵を雇った。"
+        }
+      ],
+      "note": "private investigator のくだけた言い方。"
+    },
+    {
+      "id": "drama:lip-sync",
+      "headword": "lip-sync",
+      "kind": "word",
+      "ipa": "/ˈlɪp sɪŋk/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "口パクで歌う、（音声に）口の動きを合わせる",
+          "example": "Everyone knew the singer was lip-syncing during the live show.",
+          "exampleJa": "その歌手が生放送で口パクしていたのはみんな気づいていた。"
+        }
+      ],
+      "note": "lip-synch ともつづる。"
+    },
+    {
+      "id": "drama:that-does-it",
+      "headword": "that does it",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "もう我慢の限界だ、もうたくさんだ",
+          "example": "That does it! If you're late one more time, you're fired.",
+          "exampleJa": "もう限界だ！今度遅刻したらクビだからな。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:squeaky-clean",
+      "headword": "squeaky-clean",
+      "kind": "word",
+      "ipa": "/ˌskwiːki ˈkliːn/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "清廉潔白な、品行方正な",
+          "example": "The mayor has a squeaky-clean image, but I don't trust him.",
+          "exampleJa": "市長はクリーンなイメージだけど、私は信用していない。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "ぴかぴかに清潔な",
+          "example": "I want this kitchen squeaky-clean before your grandmother arrives.",
+          "exampleJa": "おばあちゃんが来る前に、この台所をぴかぴかにしておきたいの。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:have-one-s-work-cut-out-for-one",
+      "headword": "have one's work cut out for one",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "大変な仕事を抱えている、苦労しそうだ",
+          "example": "With three kids and a new job, she has her work cut out for her.",
+          "exampleJa": "子ども3人に新しい仕事で、彼女はこれから大変だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:noogie",
+      "headword": "noogie",
+      "kind": "word",
+      "ipa": "/ˈnʊɡi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "頭をげんこつでぐりぐりすること",
+          "example": "My big brother used to give me noogies whenever I beat him at video games.",
+          "exampleJa": "兄はゲームで僕に負けるたびに、頭をげんこつでぐりぐりしてきた。"
+        }
+      ],
+      "note": "give A a noogie の形で使う。"
+    },
+    {
+      "id": "drama:have-a-heart",
+      "headword": "have a heart",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "勘弁してよ、情けをかけてよ",
+          "example": "Have a heart! I've been working all day without a break.",
+          "exampleJa": "勘弁してよ！一日中休みなしで働いてたんだから。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:brown-noser",
+      "headword": "brown-noser",
+      "kind": "word",
+      "ipa": "/ˈbraʊnˌnoʊzər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ごますり、おべっか使い",
+          "example": "That brown-noser laughs at every single one of the boss's jokes.",
+          "exampleJa": "あのごますり野郎は上司の冗談に一つ残らず笑うんだ。"
+        }
+      ],
+      "note": "くだけた表現で、失礼になりうる。"
+    },
+    {
+      "id": "drama:stay-at-home-dad",
+      "headword": "stay-at-home dad",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "専業主夫",
+          "example": "After the twins were born, he became a stay-at-home dad.",
+          "exampleJa": "双子が生まれてから、彼は専業主夫になった。"
+        }
+      ],
+      "note": "stay-at-home mom「専業主婦」。"
+    },
+    {
+      "id": "drama:whoopsie",
+      "headword": "whoopsie",
+      "kind": "word",
+      "ipa": "/ˈwʊpsi/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "おっと（ちょっとした失敗のとき）",
+          "example": "Whoopsie! I spilled a little juice on the new carpet.",
+          "exampleJa": "おっと！新しいカーペットにジュースを少しこぼしちゃった。"
+        }
+      ],
+      "note": "whoops の子どもっぽい・おどけた言い方。"
+    },
+    {
+      "id": "drama:middle-child",
+      "headword": "middle child",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "（3人以上のきょうだいの）真ん中の子",
+          "example": "As the middle child, I always got my sister's old clothes.",
+          "exampleJa": "真ん中の子だったから、いつも姉のお下がりを着ていた。"
+        }
+      ],
+      "note": "目立たない存在になりがち、という含みで語られることが多い。"
+    },
+    {
+      "id": "drama:bloody",
+      "headword": "bloody",
+      "kind": "word",
+      "ipa": "/ˈblʌdi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "いまいましい、ひどい（強意）",
+          "example": "Where are my bloody keys? I'm going to be late!",
+          "exampleJa": "いまいましい鍵はどこ？遅刻しちゃう！"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "すごく、ひどく",
+          "example": "It's bloody cold out there, so take a warm coat.",
+          "exampleJa": "外はめちゃくちゃ寒いから、暖かいコートを持っていって。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "血まみれの、血の出ている",
+          "example": "He came home from football practice with a bloody nose.",
+          "exampleJa": "彼はサッカーの練習から鼻血を出して帰ってきた。"
+        }
+      ],
+      "note": "1・2は主に英のくだけた表現で、下品に感じる人もいる。"
+    },
+    {
+      "id": "drama:tell-on-a",
+      "headword": "tell on A",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aのことを告げ口する",
+          "example": "If you eat my cake again, I'm going to tell on you!",
+          "exampleJa": "また私のケーキを食べたら、言いつけてやるから！"
+        }
+      ],
+      "note": "tell on A to B「AのことをBに言いつける」。"
+    },
+    {
+      "id": "drama:bod",
+      "headword": "bod",
+      "kind": "word",
+      "ipa": "/bɑːd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "体、体つき",
+          "example": "He's working out every day to get a better bod for summer.",
+          "exampleJa": "彼は夏に向けていい体になろうと、毎日鍛えている。"
+        }
+      ],
+      "note": "body のくだけた言い方。"
+    },
+    {
+      "id": "drama:take-the-heat",
+      "headword": "take the heat",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "非難を受ける、責任をかぶる",
+          "example": "I'm not going to take the heat for your mistake this time.",
+          "exampleJa": "今回はお前のミスの責任をかぶるつもりはないからな。"
+        }
+      ],
+      "note": "take the heat for A「Aの責任をかぶる」。"
+    },
+    {
+      "id": "drama:scalpel",
+      "headword": "scalpel",
+      "kind": "word",
+      "ipa": "/ˈskælpl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（外科用の）メス",
+          "example": "Nurse, hand me the scalpel. We need to start right now.",
+          "exampleJa": "看護師さん、メスを。今すぐ始めないと。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:go-for-broke",
+      "headword": "go for broke",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "一か八かやってみる、全力を賭ける",
+          "example": "We've got nothing to lose, so let's go for broke.",
+          "exampleJa": "失うものは何もないんだから、一か八かやってみよう。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:iota",
+      "headword": "iota",
+      "kind": "word",
+      "ipa": "/aɪˈoʊtə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ほんの少し、みじん",
+          "example": "I don't care one iota about what they think of me.",
+          "exampleJa": "あいつらが私をどう思おうと、これっぽっちも気にしない。"
+        }
+      ],
+      "note": "not one iota / not an iota のように否定文で使う。"
+    },
+    {
+      "id": "drama:let-sleeping-dogs-lie",
+      "headword": "let sleeping dogs lie",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "寝た子を起こすな、そっとしておく",
+          "example": "Don't ask him about his divorce. Just let sleeping dogs lie.",
+          "exampleJa": "彼に離婚のことは聞かないで。そっとしておこうよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:jaywalk",
+      "headword": "jaywalk",
+      "kind": "word",
+      "ipa": "/ˈdʒeɪwɔːk/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（信号・横断歩道を無視して）道路を横断する",
+          "example": "You'll get a ticket if you jaywalk right in front of a cop.",
+          "exampleJa": "警官の目の前で信号無視して渡ったら、切符を切られるよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:on-again-off-again",
+      "headword": "on-again off-again",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "くっついたり別れたりの、断続的な",
+          "example": "They've had an on-again off-again relationship since high school.",
+          "exampleJa": "あの二人は高校のころからくっついたり別れたりを繰り返している。"
+        }
+      ],
+      "note": "on-again, off-again とコンマを入れて書くこともある。"
+    },
+    {
+      "id": "drama:hocus-pocus",
+      "headword": "hocus-pocus",
+      "kind": "word",
+      "ipa": "/ˌhoʊkəs ˈpoʊkəs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "まやかし、いんちき",
+          "example": "All that talk about lucky crystals is just hocus-pocus.",
+          "exampleJa": "幸運を呼ぶ水晶の話なんて全部まやかしだよ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（手品の）呪文、ちちんぷいぷい",
+          "example": "The magician waved his wand, said hocus-pocus, and the rabbit disappeared.",
+          "exampleJa": "手品師が杖を振って呪文を唱えると、ウサギが消えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:i-ll-be-damned",
+      "headword": "I'll be damned",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "こりゃ驚いた、まさか",
+          "example": "Well, I'll be damned. You actually fixed the old truck!",
+          "exampleJa": "いやあ驚いた。本当にあの古いトラックを直したのか！"
+        }
+      ],
+      "note": "くだけた表現で、失礼になりうる。"
+    },
+    {
+      "id": "drama:snot",
+      "headword": "snot",
+      "kind": "word",
+      "ipa": "/snɑːt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "鼻水",
+          "example": "Wipe the snot off your face before you go to school.",
+          "exampleJa": "学校に行く前に顔の鼻水をふきなさい。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "生意気なやつ（特に子ども）",
+          "example": "That little snot just stuck his tongue out at me!",
+          "exampleJa": "あの生意気なガキ、今あたしにあっかんべーしたよ！"
+        }
+      ],
+      "note": "くだけた表現。形容詞 snotty は「生意気な」。"
+    },
+    {
+      "id": "drama:all-hell-breaks-loose",
+      "headword": "all hell breaks loose",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "大混乱になる、大騒ぎになる",
+          "example": "When the lights went out at the concert, all hell broke loose.",
+          "exampleJa": "コンサートで照明が消えると、大混乱になった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:macho",
+      "headword": "macho",
+      "kind": "word",
+      "ipa": "/ˈmɑːtʃoʊ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "男らしさを誇示する、男っぽさをひけらかす",
+          "example": "He thinks it's macho to never ask anyone for directions.",
+          "exampleJa": "誰にも道を聞かないのが男らしいと彼は思っている。"
+        }
+      ],
+      "note": "日本語の「マッチョ（筋肉質）」より、態度について使うことが多い。"
+    },
+    {
+      "id": "drama:play-it-cool",
+      "headword": "play it cool",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "平静を装う、落ち着いて振る舞う",
+          "example": "She's walking over here right now. Just play it cool, okay?",
+          "exampleJa": "彼女が今こっちに来るぞ。とにかく平静を装えよ、いいな？"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:canoodle",
+      "headword": "canoodle",
+      "kind": "word",
+      "ipa": "/kəˈnuːdl/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "いちゃつく",
+          "example": "Those two were canoodling in the back row of the movie theater.",
+          "exampleJa": "あの二人、映画館の後ろの列でいちゃついてたよ。"
+        }
+      ],
+      "note": "おどけた言い方。"
+    },
+    {
+      "id": "drama:you-heard-me",
+      "headword": "you heard me",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "聞こえたでしょ、言ったとおりだ",
+          "example": "Did you just tell me to leave? — You heard me. Get out.",
+          "exampleJa": "今、出て行けって言った？――聞こえただろ。出て行け。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:bupkis",
+      "headword": "bupkis",
+      "kind": "word",
+      "ipa": "/ˈbʊpkɪs/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ゼロ、何もないこと",
+          "example": "I worked on that project for months, and I got bupkis for it.",
+          "exampleJa": "何か月もあの企画をやったのに、何ももらえなかった。"
+        }
+      ],
+      "note": "くだけた表現。bupkes / bubkes などのつづりもある。"
+    },
+    {
+      "id": "drama:it-takes-two-to-tango",
+      "headword": "it takes two to tango",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "片方だけが悪いのではない",
+          "example": "Don't blame only him for the fight. It takes two to tango.",
+          "exampleJa": "けんかを彼だけのせいにしないで。どっちもどっちよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:windbag",
+      "headword": "windbag",
+      "kind": "word",
+      "ipa": "/ˈwɪndbæɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "よくしゃべる自慢屋、大口をたたく人",
+          "example": "Nobody wanted to sit next to that windbag at the long dinner.",
+          "exampleJa": "長い夕食会で、あのおしゃべりな自慢屋の隣に座りたい人は誰もいなかった。"
+        }
+      ],
+      "note": "くだけた表現。人に対して使うと失礼になりうる。"
+    },
+    {
+      "id": "drama:soccer-mom",
+      "headword": "soccer mom",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "子どもの習い事に熱心な（郊外の）母親",
+          "example": "Every weekend she drives a minivan full of kids like a typical soccer mom.",
+          "exampleJa": "毎週末、典型的な教育熱心ママのように、彼女は子どもでいっぱいのミニバンを運転している。"
+        }
+      ],
+      "note": "主に米。"
+    },
+    {
+      "id": "drama:backtalk",
+      "headword": "backtalk",
+      "kind": "word",
+      "ipa": "/ˈbæktɔːk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "口答え",
+          "example": "I don't want any backtalk from you. Go clean your room.",
+          "exampleJa": "口答えは聞きたくない。部屋を片付けてきなさい。"
+        }
+      ],
+      "note": "back talk と2語でも書く。"
+    },
+    {
+      "id": "drama:spring-break",
+      "headword": "spring break",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "春休み（主に大学などの春の休暇）",
+          "example": "We're going to the beach for spring break this year.",
+          "exampleJa": "今年の春休みはビーチに行くんだ。"
+        }
+      ],
+      "note": "米国では3月ごろの1週間ほどの休みを指すことが多い。"
+    },
+    {
+      "id": "drama:patsy",
+      "headword": "patsy",
+      "kind": "word",
+      "ipa": "/ˈpætsi/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "だまされやすい人、身代わりにされる人",
+          "example": "They needed a patsy to take the blame, and they picked me.",
+          "exampleJa": "やつらには罪をかぶる身代わりが必要で、俺が選ばれたんだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:rat-race",
+      "headword": "rat race",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "熾烈な出世競争、あくせくした生活",
+          "example": "He quit the rat race and opened a small café by the sea.",
+          "exampleJa": "彼はあくせくした生活をやめて、海辺に小さなカフェを開いた。"
+        }
+      ],
+      "note": "the rat race の形で使う。"
+    },
+    {
+      "id": "drama:hush-hush",
+      "headword": "hush-hush",
+      "kind": "word",
+      "ipa": "/ˌhʌʃ ˈhʌʃ/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "極秘の、内密の",
+          "example": "The new project is very hush-hush, so don't tell anyone.",
+          "exampleJa": "新しいプロジェクトは極秘だから、誰にも言わないで。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:sit-out",
+      "headword": "sit out",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（活動など）に加わらずに休む、〜を見送る",
+          "example": "My knee still hurts, so I'll sit this game out.",
+          "exampleJa": "まだひざが痛いから、この試合は休むよ。"
+        }
+      ],
+      "note": "sit A out / sit out A の両方の語順がある。"
+    },
+    {
+      "id": "drama:codger",
+      "headword": "codger",
+      "kind": "word",
+      "ipa": "/ˈkɑːdʒər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（変わり者の）じいさん",
+          "example": "The old codger next door yells at kids who step on his lawn.",
+          "exampleJa": "隣の偏屈じいさんは、芝生を踏む子どもを怒鳴りつける。"
+        }
+      ],
+      "note": "old codger の形でよく使う。失礼になりうる。"
+    },
+    {
+      "id": "drama:keep-one-s-eyes-peeled",
+      "headword": "keep one's eyes peeled",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "よく見張っておく、目を凝らして探す",
+          "example": "Keep your eyes peeled for a gas station. We're almost out.",
+          "exampleJa": "ガソリンスタンドがないか、よく見ておいて。もうほとんど空なんだ。"
+        }
+      ],
+      "note": "keep one's eyes peeled for A「Aがないか目を光らせる」。"
+    },
+    {
+      "id": "drama:screwball",
+      "headword": "screwball",
+      "kind": "word",
+      "ipa": "/ˈskruːbɔːl/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "変わり者、変人",
+          "example": "Our neighbor is a real screwball who talks to his plants.",
+          "exampleJa": "うちの隣人は植物に話しかける、とんでもない変わり者だ。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（喜劇などが）風変わりな、ドタバタの",
+          "example": "It's a screwball comedy about two cousins who switch lives.",
+          "exampleJa": "それは人生を入れ替えた2人のいとこを描くドタバタ喜劇だ。"
+        }
+      ],
+      "note": "野球の「スクリューボール」の意味もある。"
+    },
+    {
+      "id": "drama:doll-up",
+      "headword": "doll up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "着飾る、めかし込む",
+          "example": "She got all dolled up for her first date with him.",
+          "exampleJa": "彼女は彼との初デートのために、すっかりめかし込んだ。"
+        }
+      ],
+      "note": "get dolled up / doll oneself up の形が多い。"
+    },
+    {
+      "id": "drama:swab",
+      "headword": "swab",
+      "kind": "word",
+      "ipa": "/swɑːb/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（医療用の）綿棒、綿棒で採った検体",
+          "example": "The nurse took a swab from the inside of my cheek.",
+          "exampleJa": "看護師は私のほおの内側から綿棒で検体を採った。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜を綿棒などでぬぐう、拭く",
+          "example": "We need to swab the wound before we put the bandage on.",
+          "exampleJa": "包帯を巻く前に、傷口をぬぐわないといけない。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:double-agent",
+      "headword": "double agent",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "二重スパイ",
+          "example": "It turns out the man we trusted was a double agent.",
+          "exampleJa": "私たちが信頼していた男は、実は二重スパイだったんだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:dui",
+      "headword": "DUI",
+      "kind": "word",
+      "ipa": "/ˌdiː juː ˈaɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "飲酒運転（による違反）",
+          "example": "He lost his license after getting a DUI last year.",
+          "exampleJa": "彼は去年、飲酒運転で捕まって免許を失った。"
+        }
+      ],
+      "note": "driving under the influence の略。get a DUI「飲酒運転で捕まる」。"
+    },
+    {
+      "id": "drama:not-one-s-day",
+      "headword": "not one's day",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "ついていない日だ",
+          "example": "First I missed the bus, then I spilled coffee. It's just not my day.",
+          "exampleJa": "まずバスに乗り遅れて、次にコーヒーをこぼした。今日はついてないな。"
+        }
+      ],
+      "note": "It's not my day. の形が多い。"
+    },
+    {
+      "id": "drama:showy",
+      "headword": "showy",
+      "kind": "word",
+      "ipa": "/ˈʃoʊi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "派手な、これ見よがしの",
+          "example": "He drives a showy red sports car to impress people.",
+          "exampleJa": "彼は人に見せびらかすため、派手な赤いスポーツカーに乗っている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:keep-tabs-on-a",
+      "headword": "keep tabs on A",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aを見張る、Aの動向を把握しておく",
+          "example": "Keep tabs on him and let me know if he leaves the building.",
+          "exampleJa": "あいつを見張って、建物を出たら知らせてくれ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:housesit",
+      "headword": "housesit",
+      "kind": "word",
+      "ipa": "/ˈhaʊssɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（他人の家の）留守番をする",
+          "example": "Can you housesit for us while we're away next week?",
+          "exampleJa": "来週私たちが留守の間、家の留守番をしてくれる？"
+        }
+      ],
+      "note": "house-sit ともつづる。"
+    },
+    {
+      "id": "drama:kick-the-bucket",
+      "headword": "kick the bucket",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "くたばる、死ぬ",
+          "example": "Before I kick the bucket, I want to travel around the world.",
+          "exampleJa": "くたばる前に、世界一周旅行がしたいんだ。"
+        }
+      ],
+      "note": "おどけた言い方。深刻な場面では使わない。"
+    },
+    {
+      "id": "drama:madcap",
+      "headword": "madcap",
+      "kind": "word",
+      "ipa": "/ˈmædkæp/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "無茶な、むちゃくちゃな",
+          "example": "Whose madcap idea was it to drive across the country in two days?",
+          "exampleJa": "2日で国を横断しようなんて無茶なことを考えたのは誰？"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:get-it-over-with",
+      "headword": "get it over with",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（嫌なことを）さっさと済ませる",
+          "example": "Let's just go to the dentist and get it over with.",
+          "exampleJa": "さっさと歯医者に行って済ませちゃおう。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:head-scratcher",
+      "headword": "head-scratcher",
+      "kind": "word",
+      "ipa": "/ˈhedˌskrætʃər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "難問、首をかしげるようなこと",
+          "example": "Why he left without saying goodbye is a real head-scratcher.",
+          "exampleJa": "彼がさよならも言わずに去った理由は本当に謎だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:open-up",
+      "headword": "open up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "心を開く、（〜について）打ち明ける",
+          "example": "It took months for him to open up about his past.",
+          "exampleJa": "彼が自分の過去を打ち明けるまでに何か月もかかった。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（ドアを）開ける",
+          "example": "Come on, open up! I know you're in there.",
+          "exampleJa": "ほら、開けて！中にいるのはわかってるんだから。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（店などが）開業する、オープンする",
+          "example": "A new pizza place is opening up across the street.",
+          "exampleJa": "通りの向かいに新しいピザ屋がオープンする。"
+        }
+      ],
+      "note": "open up to A「Aに心を開く」。"
+    },
+    {
+      "id": "drama:screwup",
+      "headword": "screwup",
+      "kind": "word",
+      "ipa": "/ˈskruːʌp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "へま、大失敗",
+          "example": "Sorry, that was my screwup. I sent the email to the wrong person.",
+          "exampleJa": "ごめん、僕のへまだ。メールを違う人に送っちゃった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "へまばかりする人、だめなやつ",
+          "example": "Everyone thinks I'm a screwup, but I'm going to prove them wrong.",
+          "exampleJa": "みんな俺のことをだめなやつだと思ってるけど、見返してやる。"
+        }
+      ],
+      "note": "screw up（casual に既出）の名詞形。screw-up ともつづる。くだけた表現。"
+    },
+    {
+      "id": "drama:make-a-pass-at-a",
+      "headword": "make a pass at A",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aに言い寄る、Aを口説こうとする",
+          "example": "Did that guy at the bar just make a pass at you?",
+          "exampleJa": "バーのあの男、今あなたを口説こうとしてた？"
+        }
+      ],
+      "note": "hit on A（casual に既出）とほぼ同じ意味。"
+    },
+    {
+      "id": "drama:fuzz",
+      "headword": "fuzz",
+      "kind": "word",
+      "ipa": "/fʌz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（the 〜）サツ、警察",
+          "example": "Turn the music down, or someone's going to call the fuzz.",
+          "exampleJa": "音楽を小さくしろよ、誰かがサツを呼ぶぞ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "綿毛、うぶ毛、けば",
+          "example": "There's a little fuzz on your sweater from the blanket.",
+          "exampleJa": "セーターに毛布のけばが少し付いてるよ。"
+        }
+      ],
+      "note": "警察の意味はやや古風なくだけた表現。"
+    },
+    {
+      "id": "drama:the-last-thing-i-need",
+      "headword": "the last thing I need",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "一番困ること、勘弁してほしいこと",
+          "example": "A flat tire is the last thing I need right now.",
+          "exampleJa": "今パンクなんて一番勘弁してほしいよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:interrogation",
+      "headword": "interrogation",
+      "kind": "word",
+      "ipa": "/ɪnˌterəˈɡeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "取り調べ、尋問",
+          "example": "The suspect is waiting for you in the interrogation room.",
+          "exampleJa": "容疑者が取調室であなたを待っています。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:you-snooze-you-lose",
+      "headword": "you snooze you lose",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "ぼやぼやしてると損をする、早い者勝ち",
+          "example": "Sorry, I ate the last slice of pizza. You snooze, you lose.",
+          "exampleJa": "ごめん、ピザの最後の一切れ食べちゃった。早い者勝ちだよ。"
+        }
+      ],
+      "note": "You snooze, you lose. とコンマを入れて書くことが多い。"
+    },
+    {
+      "id": "drama:has-been",
+      "headword": "has-been",
+      "kind": "word",
+      "ipa": "/ˈhæz bɪn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "盛りを過ぎた人、過去の人",
+          "example": "Everyone called him a has-been, but he won the championship again.",
+          "exampleJa": "みんな彼を過去の人と呼んだが、彼は再び優勝した。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:hang-by-a-thread",
+      "headword": "hang by a thread",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "風前の灯火だ、危うい状態にある",
+          "example": "His job is hanging by a thread after that disaster of a meeting.",
+          "exampleJa": "あの最悪な会議の後、彼の職は風前の灯火だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:uncool",
+      "headword": "uncool",
+      "kind": "word",
+      "ipa": "/ʌnˈkuːl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ダサい、かっこ悪い",
+          "example": "I'm not wearing that hat to school. It's so uncool.",
+          "exampleJa": "あの帽子をかぶって学校には行かない。すごくダサいもん。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "ひどい、感じの悪い",
+          "example": "Reading your sister's diary is totally uncool, you know.",
+          "exampleJa": "妹の日記を読むなんて、本当にひどいことだよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:cheer-a-on",
+      "headword": "cheer A on",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aを声援する、応援する",
+          "example": "The whole family came to cheer her on at the race.",
+          "exampleJa": "家族全員がレースで彼女を応援しに来た。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:josh",
+      "headword": "josh",
+      "kind": "word",
+      "ipa": "/dʒɑːʃ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（〜を）からかう、冗談を言う",
+          "example": "Relax, I'm just joshing you. Your haircut looks great.",
+          "exampleJa": "落ち着いて、ちょっとからかっただけ。その髪型、すごくいいよ。"
+        }
+      ],
+      "note": "やや古風。You're joshing me!「冗談だろ」。"
+    },
+    {
+      "id": "drama:you-win",
+      "headword": "you win",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "君の勝ちだ、わかったよ（降参）",
+          "example": "Okay, you win. We'll watch your movie tonight.",
+          "exampleJa": "わかった、降参。今夜は君の見たい映画にしよう。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:intubate",
+      "headword": "intubate",
+      "kind": "word",
+      "ipa": "/ˈɪntubeɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜に（気管）挿管する",
+          "example": "His breathing is getting worse. We need to intubate him now.",
+          "exampleJa": "呼吸が悪化している。今すぐ挿管しないと。"
+        }
+      ],
+      "note": "医療ドラマで頻出。名詞は intubation。"
+    },
+    {
+      "id": "drama:love-triangle",
+      "headword": "love triangle",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "三角関係",
+          "example": "The show is basically a love triangle between three college friends.",
+          "exampleJa": "そのドラマは要するに、大学の友人3人の三角関係の話だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:six-pack",
+      "headword": "six-pack",
+      "kind": "word",
+      "ipa": "/ˈsɪks pæk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（缶・瓶の）6本パック",
+          "example": "He brought a six-pack of soda to the barbecue.",
+          "exampleJa": "彼はバーベキューに炭酸飲料の6本パックを持ってきた。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "割れた腹筋",
+          "example": "He's been doing sit-ups every day to get a six-pack.",
+          "exampleJa": "彼は腹筋を割るために毎日腹筋運動をしている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:over-one-s-head",
+      "headword": "over one's head",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "（話などが）難しすぎて理解できない",
+          "example": "That science lecture went way over my head.",
+          "exampleJa": "あの科学の講義は難しすぎて全然わからなかった。"
+        },
+        {
+          "pos": "副詞句",
+          "meaning": "（in 〜で）手に負えなくなって",
+          "example": "I think I'm in over my head with this new job.",
+          "exampleJa": "この新しい仕事、手に負えなくなってる気がする。"
+        }
+      ],
+      "note": "go over one's head / be in over one's head の形で使う。"
+    },
+    {
+      "id": "drama:heaps",
+      "headword": "heaps",
+      "kind": "word",
+      "ipa": "/hiːps/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（heaps of A で）たくさんのA",
+          "example": "Don't worry, we've got heaps of time before the movie starts.",
+          "exampleJa": "心配しないで、映画が始まるまで時間はたっぷりあるよ。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "ずっと、とても",
+          "example": "I feel heaps better after a good night's sleep.",
+          "exampleJa": "ぐっすり眠ったら、ずっと気分がよくなった。"
+        }
+      ],
+      "note": "主に英・豪のくだけた表現。"
+    }
+  ]
+}
