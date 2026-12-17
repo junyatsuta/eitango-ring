@@ -14,7 +14,13 @@
     "format": "prettier --write .",
     "data:build": "tsx scripts/data-build.ts",
     "data:check": "tsx scripts/data-check.ts",
-    "data:find": "tsx scripts/data-find.ts"
+    "data:find": "tsx scripts/data-find.ts",
+    "data:import": "tsx scripts/data-import.ts",
+    "data:dup": "tsx scripts/data-dup.ts",
+    "data:extract": "tsx scripts/data-extract.ts",
+    "data:patch": "tsx scripts/data-patch.ts",
+    "data:lint": "tsx scripts/data-lint.ts",
+    "data:status": "tsx scripts/data-status.ts"
   },
   "dependencies": {
     "react": "^19.3.1",

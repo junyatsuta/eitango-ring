@@ -145,10 +145,19 @@
 
 ## 6. 生成手順（`/generate-ring` が実行する流れ）
 
-1. `data/levels.json` と既存の `data/words/` から、対象レベル・次のリング番号を決める。
-2. `word-data-generator` エージェントが、重複チェック（`data:find`）をしながら1リング分（最大100語）を作る。
-3. `npm run data:check` でスキーマ・id・重複・リングサイズを検証。エラーがあれば修正する。
-4. `word-data-reviewer` エージェントが内容を点検し、指摘を修正する。
-5. ユーザーに「レベル・リング・語数・主な語の例」を報告する。
+AI は JSON を書かず、簡潔な中間形式（TSV）だけを書く。id・slug・kind・JSON 構造・検証はスクリプトが行う。
 
-1回の生成は1リング（100語）単位で行う。全体では2万語規模になるため、複数回のセッションに分けて進める。
+1. `npm run data:status` で対象レベル・次のリング番号を決める。
+2. 候補語を書き、`npm run data:dup -- <levelId> <候補.txt>` で一括重複チェック（重複・要確認だけ出力）。
+3. `word-data-generator` が TSV（`.work/tsv/`、gitignore 済み）を書き、`npm run data:import` で JSON に変換する。機械的な検証（スキーマ・語義数・品詞・例文長・見出し語の有無・不正文字・id/見出し語の重複・語義重複の疑い）はここで行われ、エラーは行番号つきで返る。
+4. `word-data-reviewer` が `npm run data:extract` のTSVで全語の言語的品質（意味・例文・和訳・IPA・レベル）を確認し、問題のある語だけを `npm run data:patch` で反映する。
+5. `npm run data:check` で最終検証し、「レベル・リング・語数・直した件数」を簡潔に報告する。
+
+### 中間形式（TSV）
+
+```
+headword<TAB>ipa<TAB>note<TAB>kind        ipa/note/kind は省略・"-"・空で null/自動（空白があれば phrase）
+><TAB>pos<TAB>meaning<TAB>example<TAB>exampleJa   語義行（1〜3行）。pos は略号可（n v adj adv prep conj pron aux int vp np adjp advp prepp idm）
+```
+
+`#` 始まりと空行は無視。1回の生成は1リング（100語）単位。全体では2万語規模になるため、複数回のセッションに分けて進める。

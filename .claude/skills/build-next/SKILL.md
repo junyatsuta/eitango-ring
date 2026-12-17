@@ -5,7 +5,7 @@ description: docs/ROADMAP.md の次の未完了タスクを進める。ユーザ
 
 # build-next — ROADMAP の次のタスクを進める
 
-1. `CLAUDE.md` と `docs/ROADMAP.md` を読む。まだこのセッションで読んでいなければ `docs/SPEC.md`・`docs/ARCHITECTURE.md`・`docs/DATA_SPEC.md` も読む。
+1. `docs/ROADMAP.md` を読む。タスクに必要なドキュメントだけ読む（UI なら `docs/SPEC.md` の関連箇所、構成・AWS なら `docs/ARCHITECTURE.md`）。全部は読まない。同一セッションで変更のないものは読み直さない。
 2. ROADMAP の **最初の未完了 `[ ]` タスク** を特定し、何をやるかを1〜2行でユーザーに伝える。
 3. そのタスクを実装する。
    - AWS リソースの作成・変更、`git push`、大きな依存追加、IDEAS.md の機能は、実行前にユーザーの許可を取る（CLAUDE.md「必ずユーザーの確認を取ること」）。

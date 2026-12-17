@@ -1,86 +1,65 @@
 # CLAUDE.md — 英単語リング（eitango-ring）
 
-このファイルは Claude Code がこのリポジトリで作業するときの指示書です。作業を始める前に必ず全文を読んでください。
+紙の単語カード（リング）をWebで再現する個人用の英単語学習サイト。単語を最大100語の「リング」に分け、覚えた語を外し、7/30/90日後に抜き打ちチェックする。学習状態はクラウド（Amplify）に保存して端末間で同期する。リポジトリは **GitHub で public**（他の人が clone して自分のAWSに立てられる）。
 
-## プロジェクト概要
+## ドキュメントは必要なものだけ読む（全部を最初に読まない）
 
-紙の「単語カード（リング）」をWebで再現する、個人用の英単語学習サイト。
-- 単語を最大100語ずつの「リング」に分け、覚えた単語はリングから「外す」ことができる。
-- 外した単語は「外れた単語一覧」で確認でき、「戻す」で元のリングに戻せる。外した単語は 7日 / 30日 / 90日後に抜き打ちチェックされる。
-- リングは一周したら終了（循環しない）。シャッフル、「あやしい」印、PCのキーボード操作に対応する。
-- PCとスマホのブラウザから使え、学習状態（外した単語）はクラウドに保存して端末間で同期する。
-- リポジトリは **GitHub で public** に公開する。他の人が clone して、自分のAWSアカウントに自分専用のサイトを立ち上げられるようにする。
+| 作業 | 読むもの |
+|---|---|
+| 単語データ生成・校閲 | `/generate-ring` スキル（必要なら `docs/DATA_SPEC.md` の該当節だけ） |
+| UIの変更 | `docs/SPEC.md` の関連箇所 |
+| 構成・保存方式・AWS | `docs/ARCHITECTURE.md` |
+| 進捗・次のタスク | `docs/ROADMAP.md`（`/build-next`） |
+| 新機能の検討 | `docs/IDEAS.md`（**承認なしに実装しない**） |
 
-## 最初に読むドキュメント（この順）
+同一セッションで変更のないドキュメントは読み直さない。
 
-1. `docs/SPEC.md` — 機能・画面仕様（ユーザーの要望そのもの。最優先）
-2. `docs/ARCHITECTURE.md` — 技術構成・ディレクトリ構成・データの置き場所
-3. `docs/DATA_SPEC.md` — 単語データの形式・レベル定義・重複ルール・生成手順
-4. `docs/ROADMAP.md` — 作業フェーズとチェックリスト（進捗管理）
-5. `docs/IDEAS.md` — 追加機能の候補（**ユーザーの承認なしに実装しない**）
+## 進め方
 
-## 作業の進め方
+- 「続きをやって」等は `docs/ROADMAP.md` の最初の未完了タスクから（`/build-next`）。終えたらチェックボックスを更新し、フェーズ完了時に日本語で短く報告して次へ進んでよいか確認する。
+- 曖昧・矛盾する仕様は大きく作り込まず質問する。小さな判断は妥当な方を選び、報告で触れる。
+- 返答・コミットメッセージ・ドキュメントは **日本語**。識別子は英語、コメントは日本語可。
+- TypeScript strict、`any` 禁止。学習状態の保存は `ProgressStore` 越し（UIからAmplifyを直接呼ばない）。モバイルファースト、タップ領域44px以上。機能を変えたらテストも更新。
 
-- ユーザーが「作り始めて」「続きをやって」「次へ進めて」などと言ったら、`docs/ROADMAP.md` の **最初の未完了タスク** から着手する（`/build-next` スキルと同じ動き）。
-- 1タスク終えるごとに `docs/ROADMAP.md` のチェックボックスを更新する。
-- 1フェーズが終わったら、何ができたか・どう動作確認するかをユーザーに日本語で短く報告し、次のフェーズに進んでよいか確認する。
-- 仕様が曖昧な点・矛盾する点は、推測で大きく作り込まず、ユーザーに質問する。小さな判断は妥当な方を選び、報告で触れる。
-- ユーザーへの返答・コミットメッセージ・ドキュメントは **日本語**。コード中の識別子は英語、コメントは日本語でよい。
+## トークン節約（標準ルール）
+
+- 大きなJSON・単語データを全文読まない。検索・集計・抽出・変換は **スクリプト**（下記 `data:*`）で行い、出力は必要な行だけにする。
+- ファイルは必要な範囲だけ読む。`git diff` は対象を絞る。`node_modules`・`dist`・`public/data` は探索しない。
+- 正常な検証結果を会話に貼らない。エラー時だけ原因調査に必要な分を取る。同じ検証を変更なしで繰り返さない。
+- 軽い作業はサブエージェントを使わず直接行う。サブエージェントには最小限の情報（指示1〜2行 + ファイルパス）だけ渡し、返答は「結果3行 + 問題点」に限る。並列起動は同時3つまで。
+- 全件一覧が要るときはファイル（`.work/`、gitignore済み）に保存して要約だけ報告する。報告は簡潔に。
+- 長い作業は区切りで進捗を保存し（`.work/RESUME-*.txt` など）、必要なら `/compact` `/clear` をユーザーに提案する。モデルは単語生成・校閲は Sonnet、Opus は高度な判断のみ。
 
 ## 必ずユーザーの確認を取ること
 
-- AWSリソースを作る・変更する・削除する操作（`npx ampx sandbox`、`ampx pipeline-deploy`、`aws` コマンドによる変更など）。費用が発生しうるため。
-- `git push`、GitHubリポジトリの作成や公開設定の変更。
-- 依存パッケージの大きな追加（UIフレームワーク等）や、ARCHITECTURE.md の方針変更。
+- AWSリソースの作成・変更・削除（`npx ampx sandbox`、`ampx pipeline-deploy`、`aws` による変更など。費用が発生しうる）。
+- `git push`、GitHubリポジトリの作成・公開設定の変更。
+- 大きな依存追加（UIフレームワーク等）や ARCHITECTURE.md の方針変更。
 - `docs/IDEAS.md` の機能の実装。
 
 ## public リポジトリとしての絶対ルール
 
 - 秘密情報（AWSアクセスキー、パスワード、トークン、`.env` の中身）を **コミットしない・コードに書かない・ログに出さない**。
-- 環境固有ファイル（`amplify_outputs.json`、`.amplify/`、`.env*`）は `.gitignore` 済み。これらをコミットしない。見本が必要なら `*.example` を作る。
+- 環境固有ファイル（`amplify_outputs.json`、`.amplify/`、`.env*`）は `.gitignore` 済み。コミットしない。見本が必要なら `*.example` を作る。
 - `~/.aws/` や `.env` を読まない。AWS認証はユーザーが WSL 上で `aws configure sso` / `aws configure` 等で済ませる前提。
-- 単語データは市販の単語帳・辞書・有料コンテンツから **コピーしない**。意味・例文は独自に作成する（`docs/DATA_SPEC.md` 参照）。
-- push 前には `publish-safety-reviewer` エージェント（または `/pre-push-check`）でチェックする。
+- 単語データは市販の単語帳・辞書・有料コンテンツから **コピーしない**。意味・例文は独自に作成する。
+- push 前には `publish-safety-reviewer`（または `/pre-push-check`）でチェックする。
 
-## 環境
+## 環境とコマンド
 
-- Windows + WSL2 (Ubuntu) 上の VSCode（Remote - WSL）で作業する。リポジトリは WSL 側のファイルシステム（例: `~/projects/eitango-ring`）に置く。
-- Node.js は LTS（nvm で導入）。パッケージマネージャは npm。
-- コマンドは WSL の bash で実行する。Windows のパス（`C:\...`）は使わない。
-
-## よく使うコマンド（Phase 0 完了後に実在するもの）
+WSL2 (Ubuntu) の bash、Node LTS、npm。Windows のパスは使わない。
 
 ```bash
-npm run dev          # 開発サーバー（ローカル保存モード、AWS不要）
-npm run build        # 本番ビルド（単語データのビルドも含む）
-npm run test         # 単体テスト（Vitest）
-npm run lint         # ESLint + Prettier のチェック
-npm run format       # Prettier で整形
-npm run data:build   # data/words → public/data へ検証しつつ出力
-npm run data:check   # 単語データの検証のみ（スキーマ・重複・リングサイズ）
-npm run data:find -- "<headword>"  # 既存データにその見出し語があるか検索（複数指定可、--partial で部分一致）
+npm run dev | build | test | lint | format      # 開発サーバー(AWS不要) / 本番ビルド / Vitest / ESLint+Prettier
+npm run data:check                              # 全データの検証（スキーマ・id・重複・リングサイズ）
+npm run data:build                              # data/words → public/data
+npm run data:status                             # レベル別の語数・達成率・次のリング番号
+npm run data:dup -- <level> <候補.txt|->        # 候補語の一括重複チェック（重複だけ出力）
+npm run data:import -- <level> <ring> <x.tsv> [--title 名] [--force] [--dry]   # TSV→JSON変換＋機械検証
+npm run data:extract -- <level> <ring> [--out f.tsv]   # 既存リングをレビュー用TSVで出力
+npm run data:patch -- <level> <ring> <fix.tsv>  # 直した語だけを反映（idは不変）
+npm run data:lint -- <level> [ring]             # 既存JSONの機械チェック（正常なら1行）
+npm run data:find -- [--partial] "<語>" ...     # 見出し語の検索（少数の確認用。多数は data:dup）
 ```
 
-新しいスクリプトを追加したら、この一覧を更新する。
-
-## スキルとエージェント
-
-スキル（`.claude/skills/`、スラッシュコマンドで呼べる）:
-- `/build-next` — ROADMAP の次のタスクを進める
-- `/generate-ring <levelId> [ringNo]` — 単語データを1リング分生成→検証→レビュー
-- `/data-status` — レベル別・リング別の単語数と、目標数に対する進捗を表示
-- `/pre-push-check` — public 公開前の安全チェック
-- `/deploy-guide` — AWS Amplify へのデプロイと初期ユーザー作成の案内
-
-エージェント（`.claude/agents/`）:
-- `word-data-generator` — 単語データ（1リング分）を作る
-- `word-data-reviewer` — 生成済みデータの正確さ・重複・自然さを点検する
-- `publish-safety-reviewer` — 秘密情報・環境固有ファイル・権利的に問題あるデータの混入を点検する
-- `ui-reviewer` — スマホ/PCでの操作性、特に「答え」「次へ」ボタン位置の固定を点検する
-
-## コーディング規約（要点）
-
-- TypeScript strict。`any` は避ける。
-- 学習状態の保存は `ProgressStore` インターフェース越しに行い、UI から Amplify を直接呼ばない（ARCHITECTURE.md 参照）。
-- UI はモバイルファースト。タップ領域は 44px 以上。
-- 機能を追加・変更したらテストも追加・更新する。
+新しいスクリプトを追加したらこの一覧を更新する。スキル（`.claude/skills/`）: `/build-next` `/generate-ring` `/data-status` `/pre-push-check` `/deploy-guide`。エージェント（`.claude/agents/`）: `word-data-generator` `word-data-reviewer` `publish-safety-reviewer` `ui-reviewer`。

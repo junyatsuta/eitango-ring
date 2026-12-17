@@ -6,7 +6,7 @@ import globals from 'globals';
 import tseslint from 'typescript-eslint';
 
 export default tseslint.config(
-  { ignores: ['dist', 'coverage', 'public/data', 'node_modules', '.amplify'] },
+  { ignores: ['dist', 'coverage', 'public/data', 'node_modules', '.amplify', '.work'] },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   {

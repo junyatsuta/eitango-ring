@@ -1,13 +1,10 @@
 ---
 name: data-status
-description: 単語データの進捗（レベル別・リング別の語数、目標に対する割合、未着手レベル）を表で表示する。
+description: 単語データの進捗（レベル別の語数・熟語数・目標に対する達成率・次のリング番号）を表で表示する。
 ---
 
-# data-status — 単語データの進捗表示
+# data-status
 
-1. `data/levels.json` と `data/words/**/ring-*.json` を読み、レベルごとに次を集計する:
-   - リング数、総語数（うち熟語数）、目標語数、達成率
-   - ジャンル別レベルでは、ジャンルごとの語数と未作成ジャンル
-2. order 順の Markdown の表で表示する。
-3. `npm run data:check` を実行し、警告・エラーの件数を添える。
-4. 「次に生成すべきもの」（order の小さい順で最初の未達成レベル）を1行で提案する。
+1. `npm run data:status` を実行する（レベル別の表が出る。JSONは読まない）。
+2. 表をそのまま Markdown で示し、「次に生成すべきもの」（order が小さい順で最初の未達成レベル）を1行で提案する。
+3. ジャンル別の未作成ジャンルが必要なときだけ、`data/levels.json` の genres と `data/words/genre` の title を突き合わせる。
