@@ -2,10 +2,19 @@ import type { Word } from '../types';
 import styles from './AnswerView.module.css';
 
 /** 答えの中身: 発音記号、語義（品詞・意味・例文・和訳）、補足 */
-export default function AnswerView({ word }: { word: Word }) {
+export default function AnswerView({
+  word,
+  compact = false,
+  hideIpa = false,
+}: {
+  word: Word;
+  compact?: boolean;
+  /** 発音記号をカード側（「答え」の行）に出すときは true */
+  hideIpa?: boolean;
+}) {
   return (
-    <div className={styles.answer}>
-      {word.ipa && (
+    <div className={compact ? `${styles.answer} ${styles.compact}` : styles.answer}>
+      {word.ipa && !hideIpa && (
         <p className={styles.ipa} lang="en" aria-label={`発音記号 ${word.ipa}`}>
           {word.ipa}
         </p>

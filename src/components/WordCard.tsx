@@ -24,8 +24,14 @@ export default function WordCard({
   answerAction,
 }: Props) {
   const long = word.headword.length > 16;
+  // 意味が複数ある語の答えは縦に長くなるので、スマホでは表側と答えを詰めて表示する（CSS のメディアクエリで適用）
+  const compact = showAnswer && word.senses.length > 1;
   return (
-    <article className={styles.card} aria-label="単語カード">
+    <article
+      className={compact ? `${styles.card} ${styles.compact}` : styles.card}
+      aria-label="単語カード"
+      data-compact={compact || undefined}
+    >
       <div className={styles.front}>
         <p className={long ? `${styles.headword} ${styles.long}` : styles.headword} lang="en">
           {flagged && (
@@ -64,10 +70,18 @@ export default function WordCard({
       {showAnswer && (
         <div className={styles.back} data-testid="answer">
           <div className={styles.backHead}>
-            <span className={styles.backLabel}>答え</span>
+            {compact && word.ipa ? (
+              // 詰めた表示: 「答え」の行に発音記号を置いて1行減らす（「答え」は読み上げ用に残す）
+              <span className={styles.backIpa} lang="en">
+                <span className={styles.visuallyHidden}>答え </span>
+                <span aria-label={`発音記号 ${word.ipa}`}>{word.ipa}</span>
+              </span>
+            ) : (
+              <span className={styles.backLabel}>答え</span>
+            )}
             {answerAction}
           </div>
-          <AnswerView word={word} />
+          <AnswerView word={word} compact={compact} hideIpa={compact} />
         </div>
       )}
     </article>

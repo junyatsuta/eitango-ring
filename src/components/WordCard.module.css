@@ -127,3 +127,42 @@
   letter-spacing: 0.2em;
   color: var(--ink-soft);
 }
+
+/* 意味が複数ある語の答え（スマホ）: 表側を縮めて答えを1画面に収めやすくする */
+@media (max-width: 640px) {
+  .compact .front {
+    min-height: 0;
+    padding: 30px 12px 8px;
+    gap: 8px;
+  }
+
+  .compact .headword,
+  .compact .headword.long {
+    font-size: clamp(26px, 7vw, 32px);
+  }
+
+  .compact .back {
+    padding: 4px 14px 12px;
+  }
+
+  .compact .backHead {
+    margin-bottom: 0;
+  }
+}
+
+.backIpa {
+  min-width: 0;
+  font-size: 15px;
+  color: var(--ink-soft);
+  font-family: 'Lucida Sans Unicode', 'Segoe UI', 'Noto Sans', system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

@@ -58,3 +58,41 @@
   font-size: 14px;
   color: var(--ink-soft);
 }
+
+/* 意味が複数ある語（スマホ）: 文字と余白を少し小さくする */
+@media (max-width: 640px) {
+  .compact .ipa {
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+
+  .compact .senses {
+    gap: 8px;
+  }
+
+  .compact .sense {
+    padding-left: 10px;
+  }
+
+  .compact .meaning {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .compact .example {
+    margin-top: 2px;
+    font-size: 15px;
+    line-height: 1.4;
+  }
+
+  .compact .exampleJa {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .compact .note {
+    margin-top: 8px;
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+}
