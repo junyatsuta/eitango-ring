@@ -52,10 +52,10 @@ Claude Code は上から順に、最初の未完了 `[ ]` から作業する。�
 - [x] `/pre-push-check`（publish-safety-reviewer）で公開前チェック
 - [x] GitHub に public リポジトリを作成して push（ユーザーが行うか、許可を得て `gh` で実行）。Secret scanning / Push protection を有効化するよう案内
 - [x] `/deploy-guide` に沿って Amplify Hosting と GitHub を連携し、main を自動デプロイ
-- [ ] Amplify Hosting に SPA 用のリライト（存在しないパスを `/index.html` に 200 で返す）を設定する（React Router の BrowserRouter を使っているため、`/levels/hs1` などを直接開いたり再読み込みしたときに必要）
-- [ ] 本番の Cognito にユーザー本人を作成、ログイン確認
-- [ ] AWS Budgets の予算アラート設定を案内
-- [ ] README に「clone して自分用にデプロイする手順」を完成させる
+- [x] Amplify Hosting に SPA 用のリライト（存在しないパスを `/index.html` に 200 で返す）を設定する（React Router の BrowserRouter を使っているため、`/levels/hs1` などを直接開いたり再読み込みしたときに必要）
+- [x] 本番の Cognito にユーザー本人を作成、ログイン確認
+- [x] AWS Budgets の予算アラート設定を案内
+- [x] README に「clone して自分用にデプロイする手順」を完成させる
 
 ## Phase 5: 単語データの本生成（長期・複数セッション）
 - [x] レベル順（order 1 → 19）に `/generate-ring` で1リングずつ生成。進捗は `/data-status` で確認（全20レベル・22,867語。語彙の在庫に合わせて、目標語数を現在の実数で確定済み）
