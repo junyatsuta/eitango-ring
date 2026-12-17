@@ -265,7 +265,7 @@ describe('リポジトリの実データ', () => {
   it('data/ がエラーなく検証を通る', () => {
     const r = validateData(loadSource(process.cwd()));
     expect(r.errors).toEqual([]);
-    expect(r.levels).toHaveLength(19);
+    expect(r.levels).toHaveLength(20);
     expect(r.genres).toHaveLength(32);
   });
 });
