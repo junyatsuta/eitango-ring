@@ -3,7 +3,7 @@
 紙の単語カードの「リング」を Web で再現した、自分専用の英単語学習サイトです。
 覚えた単語はリングから「外し」、忘れたら「戻す」ことができます。PC とスマホで学習状態が同期します。
 
-> このリポジトリは開発中です。仕様は [docs/SPEC.md](docs/SPEC.md)、進捗は [docs/ROADMAP.md](docs/ROADMAP.md) を参照してください。
+> 仕様は [docs/SPEC.md](docs/SPEC.md)、進捗は [docs/ROADMAP.md](docs/ROADMAP.md) を参照してください。
 
 ## できること
 
@@ -29,7 +29,7 @@ npm run dev        # http://localhost:5173 を開く
 
 PC では キーボードでも操作できます（Space / Enter: 答え ⇔ 次へ、X: 外す、M: あやしい、P: 発音、Esc: 戻る、?: 一覧）。
 
-> 現在の単語データは動作確認用のサンプル（高校1年生レベル 10語、ジャンル別「野菜」10語）だけです。本番データは今後追加します。
+> 単語データは全20レベル・約2.3万語を収録しています（意味・例文は独自に作成したものです）。
 
 | コマンド | 内容 |
 |---|---|
@@ -63,7 +63,7 @@ git config --global user.name  "あなたの名前"
 git config --global user.email "あなたのメールアドレス"
 ```
 
-AWS CLI v2 は Phase 3（AWS 連携）で必要になります。その時点で Claude Code が案内します。
+AWS のデプロイは AWS コンソール（ブラウザ）だけで行えます。AWS CLI は不要です。
 
 VSCode（Windows 側）には次の拡張機能を入れておきます:
 - **WSL**（ms-vscode-remote.remote-wsl）
@@ -102,11 +102,24 @@ CLAUDE.md を読んで、ROADMAP に沿って作り始めてください
 
 ## 自分用にデプロイする（clone して使う人向け）
 
-Phase 4 で手順を完成させます。概要:
-1. このリポジトリを fork / clone する
-2. AWS Amplify Hosting で自分のリポジトリを連携してデプロイする
-3. Cognito に自分のユーザーを1人作成する（サインアップは無効なので他人は使えません）
-4. AWS Budgets で予算アラートを設定する
+AWS CLI は使わず、AWS コンソール（ブラウザ）だけで行います。リージョンは ap-northeast-1（東京）がおすすめです。
+Amplify Gen 2 の画面は変わることがあります。違う場合は [公式ドキュメント](https://docs.amplify.aws/) を参照してください。
+
+1. **予算アラートを先に設定する**: 請求とコスト管理 → Budgets → 予算を作成 → コスト予算（月次、例: 5 USD）→ メール通知。個人利用ならほぼ無料の範囲ですが、念のため。
+2. **リポジトリを用意する**: このリポジトリを自分の GitHub に fork（または clone して自分のリポジトリに push）する。
+3. **Amplify Hosting と連携する**: AWS コンソール → AWS Amplify → 新しいアプリ → GitHub → リポジトリと `main` ブランチを選ぶ。ビルド設定はリポジトリの `amplify.yml` が使われます。
+4. **環境変数を設定する**: 同じ画面の環境変数に `VITE_PROGRESS_STORE` = `amplify` を追加して、保存してデプロイ。初回はバックエンド（Cognito・AppSync・DynamoDB）の作成を含むため数分かかります。
+5. **SPA 用のリライトを追加する**: Amplify → ホスティング → リライトとリダイレクト → 次を追加（`/levels/hs1` を直接開いたり再読み込みするために必要）。
+   - ソース: `</^[^.]+$|\.(?!(css|gif|ico|jpg|js|png|txt|svg|woff|woff2|ttf|map|json|webp)$)([^.]+$)/>`
+   - ターゲット: `/index.html`、タイプ: `200 (Rewrite)`
+6. **自分のユーザーを1人作る**: サインアップは無効なので、コンソールで作ります。Cognito → ユーザープール（アプリ名が付いたもの）→ ユーザー → ユーザーを作成 → メールアドレスを入力、「メールアドレスを検証済みとしてマーク」にチェック、仮パスワードを設定。
+7. **ログインする**: デプロイされた URL を開き、メールアドレスと仮パスワードでログインして、新しいパスワードを設定します。他人はユーザーを作れないので使えません。
+
+**費用について**: 個人1人が使う程度なら、Amplify Hosting・Cognito・AppSync・DynamoDB はほぼ無料枠〜数十円/月に収まる想定ですが、無料枠の条件はアカウントや時期で変わります。必ず手順1の予算アラートを設定し、請求を確認してください。
+
+使わなくなったら、Amplify のアプリ設定 → 全般 → 「アプリを削除」で、関連リソースも削除されます（CloudFormation に残っていないか確認してください）。
+
+ローカルで amplify モードを試す場合は、デプロイ後に Amplify コンソールから `amplify_outputs.json` をダウンロードしてリポジトリ直下に置き、`VITE_PROGRESS_STORE=amplify npm run dev` で起動します（`amplify_outputs.json` はコミットしないでください）。
 
 ## ライセンス
 

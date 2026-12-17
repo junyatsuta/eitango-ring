@@ -49,7 +49,7 @@ Claude Code は上から順に、最初の未完了 `[ ]` から作業する。�
 - 実機での動作確認は、Phase 4 のデプロイ後にユーザーが本番環境で行う（sandbox は使わない）
 
 ## Phase 4: 公開とデプロイ ※push・AWS操作はユーザー確認必須
-- [ ] `/pre-push-check`（publish-safety-reviewer）で公開前チェック
+- [x] `/pre-push-check`（publish-safety-reviewer）で公開前チェック
 - [ ] GitHub に public リポジトリを作成して push（ユーザーが行うか、許可を得て `gh` で実行）。Secret scanning / Push protection を有効化するよう案内
 - [ ] `/deploy-guide` に沿って Amplify Hosting と GitHub を連携し、main を自動デプロイ
 - [ ] Amplify Hosting に SPA 用のリライト（存在しないパスを `/index.html` に 200 で返す）を設定する（React Router の BrowserRouter を使っているため、`/levels/hs1` などを直接開いたり再読み込みしたときに必要）
