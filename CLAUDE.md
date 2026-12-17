@@ -53,7 +53,7 @@ WSL2 (Ubuntu) の bash、Node LTS、npm。Windows のパスは使わない。
 npm run dev | build | test | lint | format      # 開発サーバー(AWS不要) / 本番ビルド / Vitest / ESLint+Prettier
 npm run data:check                              # 全データの検証（スキーマ・id・重複・リングサイズ）
 npm run data:build                              # data/words → public/data
-npm run data:status                             # レベル別の語数・達成率・次のリング番号
+npm run data:status                             # レベル別（order順）の語数・達成率・次のリング番号
 npm run data:dup -- <level> <候補.txt|->        # 候補語の一括重複チェック（重複だけ出力）
 npm run data:import -- <level> <ring> <x.tsv> [--title 名] [--force] [--dry]   # TSV→JSON変換＋機械検証
 npm run data:extract -- <level> <ring> [--out f.tsv]   # 既存リングをレビュー用TSVで出力

@@ -1,5 +1,6 @@
 import type { z } from 'zod';
 import type {
+  groupDefSchema,
   levelDefSchema,
   levelsFileSchema,
   ringFileSchema,
@@ -13,6 +14,8 @@ export type Sense = z.infer<typeof senseSchema>;
 export type Word = z.infer<typeof wordSchema>;
 /** リング1つ分のデータ（data/words/<levelId>/ring-XXX.json） */
 export type RingData = z.infer<typeof ringFileSchema>;
+/** 表示グループ定義 */
+export type GroupDef = z.infer<typeof groupDefSchema>;
 /** レベル定義 */
 export type LevelDef = z.infer<typeof levelDefSchema>;
 /** data/levels.json */
@@ -35,6 +38,9 @@ export type LevelIndex = LevelDef & {
 
 /** public/data/index.json */
 export type DataIndex = {
+  /** 表示順（displayOrder）に並べたグループ */
+  groups: GroupDef[];
+  /** 重複ルールの優先順（order）に並べたレベル */
   levels: LevelIndex[];
 };
 

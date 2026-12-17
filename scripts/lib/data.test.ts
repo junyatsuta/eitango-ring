@@ -16,10 +16,36 @@ import {
 } from './data';
 
 const levels = {
+  groups: [
+    { id: 'school', name: '学校・受験', displayOrder: 1 },
+    { id: 'conversation', name: '会話・ジャンル', displayOrder: 2 },
+    { id: 'toeic', name: 'TOEIC', displayOrder: 3 },
+  ],
   levels: [
-    { id: 'hs1', name: '高校1年生レベル', order: 1, targetWords: 1000, description: '' },
-    { id: 'toeic600', name: 'TOEIC600点レベル', order: 9, targetWords: 800, description: '' },
-    { id: 'genre', name: 'ジャンル別英単語', order: 13, targetWords: 1500, description: '' },
+    {
+      id: 'hs1',
+      name: '高校1年生レベル',
+      order: 1,
+      group: 'school',
+      targetWords: 1000,
+      description: '',
+    },
+    {
+      id: 'genre',
+      name: 'ジャンル別英単語',
+      order: 2,
+      group: 'conversation',
+      targetWords: 1500,
+      description: '',
+    },
+    {
+      id: 'toeic600',
+      name: 'TOEIC600点レベル',
+      order: 3,
+      group: 'toeic',
+      targetWords: 800,
+      description: '',
+    },
   ],
   genres: ['野菜', '果物・ナッツ'],
 };
@@ -197,7 +223,7 @@ describe('validateData', () => {
   });
 
   it('levels.json が壊れていればエラー', () => {
-    const r = validateData({ levels: { levels: [] }, rings: [] });
+    const r = validateData({ levels: { groups: [], levels: [] }, rings: [] });
     expect(r.errors.length).toBeGreaterThan(0);
   });
 });
@@ -231,7 +257,7 @@ describe('buildIndex / writeOutput', () => {
 
   it('全レベルの語数とリング一覧を作る（データの無いレベルも含む）', () => {
     const index = buildIndex(data);
-    expect(index.levels.map((l) => l.id)).toEqual(['hs1', 'toeic600', 'genre']);
+    expect(index.levels.map((l) => l.id)).toEqual(['hs1', 'genre', 'toeic600']);
     expect(index.levels[0]).toMatchObject({
       totalWords: 101,
       rings: [
@@ -239,8 +265,8 @@ describe('buildIndex / writeOutput', () => {
         { ring: 2, title: null, count: 1 },
       ],
     });
-    expect(index.levels[1]).toMatchObject({ totalWords: 0, rings: [] });
-    expect(index.levels[2]?.rings[0]).toEqual({ ring: 1, title: '野菜', count: 2 });
+    expect(index.levels[2]).toMatchObject({ totalWords: 0, rings: [] });
+    expect(index.levels[1]?.rings[0]).toEqual({ ring: 1, title: '野菜', count: 2 });
   });
 
   it('index.json と各リングの JSON を出力し、読み込み直せる', () => {
@@ -267,5 +293,61 @@ describe('リポジトリの実データ', () => {
     expect(r.errors).toEqual([]);
     expect(r.levels).toHaveLength(20);
     expect(r.genres).toHaveLength(32);
+  });
+});
+
+describe('levels.json の group と order の検証', () => {
+  const run = (patch: (l: typeof levels) => unknown) =>
+    validateData({ levels: patch(structuredClone(levels)), rings: [] }).errors.map(
+      (e) => e.message,
+    );
+
+  it('正しい定義はエラーなし', () => expect(run((l) => l)).toEqual([]));
+
+  it('定義されていない group はエラー', () => {
+    const e = run((l) => {
+      l.levels[0]!.group = 'nope';
+      return l;
+    });
+    expect(e.join()).toContain('group "nope" が groups に定義されていません');
+  });
+
+  it('group が無いレベルはエラー（スキーマ）', () => {
+    const e = run((l) => {
+      delete (l.levels[0] as { group?: string }).group;
+      return l;
+    });
+    expect(e.length).toBeGreaterThan(0);
+  });
+
+  it('order の欠番・範囲外・重複を検出する', () => {
+    const gap = run((l) => {
+      l.levels[2]!.order = 5;
+      return l;
+    });
+    expect(gap.join()).toContain('欠番');
+    expect(gap.join()).toContain('範囲外');
+    const dup = run((l) => {
+      l.levels[1]!.order = 1;
+      return l;
+    });
+    expect(dup.join()).toContain('order が重複');
+  });
+
+  it('グループ id・displayOrder の重複を検出する', () => {
+    const e = run((l) => {
+      l.groups[1]!.id = 'school';
+      l.groups[2]!.displayOrder = 1;
+      return l;
+    });
+    expect(e.join()).toContain('グループ id が重複');
+    expect(e.join()).toContain('displayOrder が重複');
+  });
+
+  it('index.json にグループが入り、レベルは order 順', () => {
+    const r = validateData({ levels, rings: [] });
+    const idx = buildIndex(r);
+    expect(idx.groups.map((g) => g.id)).toEqual(['school', 'conversation', 'toeic']);
+    expect(idx.levels.map((x) => x.id)).toEqual(['hs1', 'genre', 'toeic600']);
   });
 });

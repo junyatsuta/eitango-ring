@@ -7,7 +7,7 @@ import {
   levelsFileSchema,
   ringFileSchema,
 } from '../../src/lib/schema';
-import type { DataIndex, LevelDef, LevelsFile, RingData, Word } from '../../src/types';
+import type { DataIndex, GroupDef, LevelDef, LevelsFile, RingData, Word } from '../../src/types';
 
 export type Issue = { file: string; message: string };
 
@@ -22,6 +22,7 @@ export type ValidationResult = {
   warnings: Issue[];
   /** スキーマを通ったデータ（errors があっても、通った分は入る） */
   levels: LevelDef[];
+  groups: GroupDef[];
   genres: string[];
   rings: { file: string; data: RingData }[];
 };
@@ -126,7 +127,14 @@ type Located = { word: Word; file: string; level: LevelDef; ring: number };
 export function validateData(source: RawSource): ValidationResult {
   const errors: Issue[] = [];
   const warnings: Issue[] = [];
-  const result: ValidationResult = { errors, warnings, levels: [], genres: [], rings: [] };
+  const result: ValidationResult = {
+    errors,
+    warnings,
+    levels: [],
+    groups: [],
+    genres: [],
+    rings: [],
+  };
 
   // --- levels.json ---
   const parsedLevels = levelsFileSchema.safeParse(source.levels);
@@ -139,6 +147,22 @@ export function validateData(source: RawSource): ValidationResult {
   const levelsFile: LevelsFile = parsedLevels.data;
   result.levels = [...levelsFile.levels].sort((a, b) => a.order - b.order);
   result.genres = levelsFile.genres;
+  result.groups = [...levelsFile.groups].sort((a, b) => a.displayOrder - b.displayOrder);
+  const groupIds = new Set<string>();
+  const displayOrders = new Set<number>();
+  for (const g of levelsFile.groups) {
+    if (groupIds.has(g.id)) {
+      errors.push({ file: LEVELS_FILE, message: `グループ id が重複しています: ${g.id}` });
+    }
+    if (displayOrders.has(g.displayOrder)) {
+      errors.push({
+        file: LEVELS_FILE,
+        message: `グループの displayOrder が重複しています: ${g.displayOrder}`,
+      });
+    }
+    groupIds.add(g.id);
+    displayOrders.add(g.displayOrder);
+  }
   const levelById = new Map<string, LevelDef>();
   const orders = new Set<number>();
   for (const level of levelsFile.levels) {
@@ -148,8 +172,31 @@ export function validateData(source: RawSource): ValidationResult {
     if (orders.has(level.order)) {
       errors.push({ file: LEVELS_FILE, message: `order が重複しています: ${level.order}` });
     }
+    if (!groupIds.has(level.group)) {
+      errors.push({
+        file: LEVELS_FILE,
+        message: `レベル ${level.id} の group "${level.group}" が groups に定義されていません`,
+      });
+    }
     levelById.set(level.id, level);
     orders.add(level.order);
+  }
+  // order は 1〜レベル数 の連番（重複・欠番なし）
+  for (let n = 1; n <= levelsFile.levels.length; n++) {
+    if (!orders.has(n)) {
+      errors.push({
+        file: LEVELS_FILE,
+        message: `order に欠番があります: ${n}（1〜${levelsFile.levels.length} にしてください）`,
+      });
+    }
+  }
+  for (const o of orders) {
+    if (o > levelsFile.levels.length) {
+      errors.push({
+        file: LEVELS_FILE,
+        message: `order が範囲外です: ${o}（1〜${levelsFile.levels.length}）`,
+      });
+    }
   }
   if (new Set(levelsFile.genres).size !== levelsFile.genres.length) {
     errors.push({ file: LEVELS_FILE, message: 'ジャンル名が重複しています' });
@@ -320,6 +367,7 @@ export function findHeadword(data: ValidationResult, query: string, partial = fa
 /** public/data/index.json の内容を作る */
 export function buildIndex(data: ValidationResult): DataIndex {
   return {
+    groups: data.groups,
     levels: data.levels.map((level) => {
       const rings = data.rings
         .filter((r) => r.data.levelId === level.id)

@@ -7,6 +7,19 @@
   color: var(--ink-soft);
 }
 
+.groupHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.groupCount {
+  font-size: 13px;
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+
 .list {
   display: grid;
   gap: 8px;

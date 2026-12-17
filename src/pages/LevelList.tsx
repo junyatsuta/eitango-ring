@@ -32,38 +32,55 @@ export default function LevelList() {
           あやしい単語一覧 <span className={styles.count}>{progress.flagged.length}語</span>
         </Link>
       </nav>
-      <h2 className={styles.sectionTitle}>レベル</h2>
-      <ol className={styles.list}>
-        {index.levels.map((level) => {
-          const left = remaining(level.totalWords, removedCounts.byLevel.get(level.id));
-          const content = (
-            <>
-              <span className={styles.order} aria-hidden="true">
-                {level.order}
-              </span>
-              <span className={styles.rowMain}>
-                <span className={styles.rowTitle}>{level.name}</span>
-                {level.totalWords > 0 ? (
-                  <Meter left={left} total={level.totalWords} />
-                ) : (
-                  <span className={styles.muted}>準備中</span>
-                )}
-              </span>
-            </>
-          );
-          return (
-            <li key={level.id}>
-              {level.totalWords > 0 ? (
-                <Link to={`/levels/${level.id}`} className={styles.row}>
-                  {content}
-                </Link>
-              ) : (
-                <div className={`${styles.row} ${styles.rowDisabled}`}>{content}</div>
+      {index.groups.map((group) => {
+        const levels = index.levels.filter((l) => l.group === group.id);
+        if (levels.length === 0) return null;
+        const total = levels.reduce((sum, l) => sum + l.totalWords, 0);
+        const left = levels.reduce(
+          (sum, l) => sum + remaining(l.totalWords, removedCounts.byLevel.get(l.id)),
+          0,
+        );
+        return (
+          <section key={group.id} aria-labelledby={`group-${group.id}`}>
+            <div className={styles.groupHead}>
+              <h2 id={`group-${group.id}`} className={styles.sectionTitle}>
+                {group.name}
+              </h2>
+              {total > 0 && (
+                <span className={styles.groupCount}>
+                  残り <strong>{left}</strong> / {total}
+                </span>
               )}
-            </li>
-          );
-        })}
-      </ol>
+            </div>
+            <ul className={styles.list}>
+              {levels.map((level) => {
+                const levelLeft = remaining(level.totalWords, removedCounts.byLevel.get(level.id));
+                const content = (
+                  <span className={styles.rowMain}>
+                    <span className={styles.rowTitle}>{level.name}</span>
+                    {level.totalWords > 0 ? (
+                      <Meter left={levelLeft} total={level.totalWords} />
+                    ) : (
+                      <span className={styles.muted}>準備中</span>
+                    )}
+                  </span>
+                );
+                return (
+                  <li key={level.id}>
+                    {level.totalWords > 0 ? (
+                      <Link to={`/levels/${level.id}`} className={styles.row}>
+                        {content}
+                      </Link>
+                    ) : (
+                      <div className={`${styles.row} ${styles.rowDisabled}`}>{content}</div>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        );
+      })}
     </Page>
   );
 }

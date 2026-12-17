@@ -47,6 +47,22 @@ describe('レベル選択画面', () => {
     expect(screen.getByRole('link', { name: /あやしい単語一覧/ })).toHaveTextContent('0語');
   });
 
+  it('グループ見出しごとにレベルを並べ、グループ全体の残りを表示する', async () => {
+    seed([['hs1:apple', 'hs1', 1, '2026-01-01T00:00:00.000Z']]);
+    renderApp('/');
+    await screen.findByText('高校1年生レベル');
+    const heads = screen.getAllByRole('heading', { level: 2 }).map((h) => h.textContent);
+    expect(heads).toEqual(['学校・受験', '会話・ジャンル']);
+    const school = screen.getByRole('region', { name: '学校・受験' });
+    expect(school).toHaveTextContent('残り 4 / 5');
+    expect(
+      within(school)
+        .getAllByRole('listitem')
+        .map((li) => li.querySelector('span span')?.textContent),
+    ).toEqual(['高校1年生レベル', '大学レベル']);
+    expect(screen.getByRole('region', { name: '会話・ジャンル' })).toHaveTextContent('残り 2 / 2');
+  });
+
   it('レベルを選ぶとリング選択へ進む', async () => {
     const { user } = renderApp('/');
     await user.click(await screen.findByRole('link', { name: /高校1年生レベル/ }));
@@ -157,6 +173,21 @@ describe('外れた単語一覧', () => {
     expect(
       within(screen.getByLabelText('リング')).getByRole('option', { name: '野菜' }),
     ).toBeInTheDocument();
+  });
+
+  it('グループ → レベル → リングの順に絞り込める', async () => {
+    const { user } = renderApp('/removed');
+    await screen.findByText('kale');
+    await user.selectOptions(screen.getByLabelText('グループ'), '会話・ジャンル');
+    expect(words()).toEqual(['kale']);
+    expect(
+      within(screen.getByLabelText('レベル')).queryByRole('option', { name: '高校1年生レベル' }),
+    ).not.toBeInTheDocument();
+    await user.selectOptions(screen.getByLabelText('グループ'), '学校・受験');
+    expect(words()).toEqual(['dog', 'apple']);
+    await user.selectOptions(screen.getByLabelText('レベル'), '高校1年生レベル');
+    await user.selectOptions(screen.getByLabelText('リング'), 'リング2');
+    expect(words()).toEqual(['dog']);
   });
 
   it('単語をタップすると答え（意味・例文）が見られる', async () => {

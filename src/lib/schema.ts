@@ -31,15 +31,26 @@ export const ringFileSchema = z.strictObject({
   words: z.array(wordSchema).min(1).max(MAX_RING_SIZE),
 });
 
+export const groupDefSchema = z.strictObject({
+  id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
+  name: text,
+  /** 画面での表示順（1 から） */
+  displayOrder: z.number().int().positive(),
+});
+
 export const levelDefSchema = z.strictObject({
   id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
   name: text,
+  /** 重複ルールの優先順（難易度順）。画面には出さない */
   order: z.number().int().positive(),
+  /** 画面での表示グループ（groups の id） */
+  group: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
   targetWords: z.number().int().positive(),
   description: z.string(),
 });
 
 export const levelsFileSchema = z.strictObject({
+  groups: z.array(groupDefSchema).min(1),
   levels: z.array(levelDefSchema).min(1),
   genres: z.array(text),
 });

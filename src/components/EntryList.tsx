@@ -27,6 +27,7 @@ export default function EntryList<T extends WordRef>({
   action,
   emptyText,
 }: Props<T>) {
+  const [groupId, setGroupId] = useState('');
   const [levelId, setLevelId] = useState('');
   const [ring, setRing] = useState('');
   const [openId, setOpenId] = useState<string | null>(null);
@@ -34,7 +35,9 @@ export default function EntryList<T extends WordRef>({
 
   if (entries.length === 0) return <p className={styles.empty}>{emptyText}</p>;
 
-  const levels = index.levels.filter((l) => entries.some((e) => e.levelId === l.id));
+  const levelsWithEntries = index.levels.filter((l) => entries.some((e) => e.levelId === l.id));
+  const groups = index.groups.filter((g) => levelsWithEntries.some((l) => l.group === g.id));
+  const levels = levelsWithEntries.filter((l) => groupId === '' || l.group === groupId);
   const level = index.levels.find((l) => l.id === levelId);
   const ringNumbers = [
     ...new Set(entries.filter((e) => e.levelId === levelId).map((e) => e.ring)),
@@ -44,14 +47,37 @@ export default function EntryList<T extends WordRef>({
     return info ? ringLabel(info) : `リング${no}`;
   };
 
+  const groupOfLevel = (id: string) => index.levels.find((l) => l.id === id)?.group;
   const filtered = entries.filter(
-    (e) => (levelId === '' || e.levelId === levelId) && (ring === '' || String(e.ring) === ring),
+    (e) =>
+      (groupId === '' || groupOfLevel(e.levelId) === groupId) &&
+      (levelId === '' || e.levelId === levelId) &&
+      (ring === '' || String(e.ring) === ring),
   );
   const shown = filtered.slice(0, limit);
 
   return (
     <>
       <div className={styles.filters}>
+        <label>
+          グループ
+          <select
+            value={groupId}
+            onChange={(e) => {
+              setGroupId(e.target.value);
+              setLevelId('');
+              setRing('');
+              setLimit(PAGE_SIZE);
+            }}
+          >
+            <option value="">すべてのグループ</option>
+            {groups.map((g) => (
+              <option key={g.id} value={g.id}>
+                {g.name}
+              </option>
+            ))}
+          </select>
+        </label>
         <label>
           レベル
           <select

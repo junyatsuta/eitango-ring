@@ -32,7 +32,7 @@ eitango-ring/
 │  ├─ auth/resource.ts
 │  └─ data/resource.ts
 ├─ data/
-│  ├─ levels.json               # レベル定義（id, 名前, 順番, 目標語数, ジャンル一覧）
+│  ├─ levels.json               # グループ・レベル定義（id, 名前, order, group, 目標語数）、ジャンル一覧
 │  └─ words/<levelId>/ring-001.json ...   # 単語データ本体（人が編集・生成する元データ）
 ├─ public/data/                 # data:build が生成（.gitignore しない。デプロイ対象）
 │  ├─ index.json                # レベル・リング一覧と語数
@@ -121,6 +121,14 @@ type FlaggedEntry = WordRef & { flaggedAt: string };
 ### 環境固有ファイル
 - `amplify_outputs.json` は sandbox / デプロイ時に生成される接続情報。**コミットしない**（`.gitignore` 済み）。
 - Amplify Hosting 上ではビルド時に自動生成される。
+
+### levels.json の形式
+
+- `groups`: 画面の表示グループ（`id`・`name`・`displayOrder`）。
+- `levels`: `order` は重複ルールの優先順＝難易度順（内部用・画面には出さない）、`group` は `groups` の id。
+- `genres`: ジャンル別レベルのジャンル一覧。
+- `data:check` が「全レベルに定義済みの group がある」「order が 1〜レベル数で重複・欠番なし」「group の id・displayOrder が重複しない」を検証する。
+- `public/data/index.json` は `groups`（displayOrder 順）と `levels`（order 順）を持つ。画面は group ごとにレベルをまとめ、グループ内は order 順に表示する。
 
 ## 5. 単語データの配信
 

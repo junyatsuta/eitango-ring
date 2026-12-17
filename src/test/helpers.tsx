@@ -43,14 +43,20 @@ export const defaultRings: RingData[] = [
   makeRing('genre', 1, ['kale', 'leek'], '野菜'),
 ];
 
+const groupDefs = [
+  { id: 'school', name: '学校・受験', displayOrder: 1 },
+  { id: 'conversation', name: '会話・ジャンル', displayOrder: 2 },
+];
+
 const levelDefs = [
-  { id: 'hs1', name: '高校1年生レベル', order: 1 },
-  { id: 'univ', name: '大学レベル', order: 6 },
-  { id: 'genre', name: 'ジャンル別英単語', order: 13 },
+  { id: 'hs1', name: '高校1年生レベル', order: 1, group: 'school' },
+  { id: 'genre', name: 'ジャンル別英単語', order: 2, group: 'conversation' },
+  { id: 'univ', name: '大学レベル', order: 3, group: 'school' },
 ];
 
 export function makeIndex(rings: RingData[]): DataIndex {
   return {
+    groups: groupDefs,
     levels: levelDefs.map((def) => {
       const own = rings
         .filter((r) => r.levelId === def.id)

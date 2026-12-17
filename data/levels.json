@@ -1,9 +1,42 @@
 {
+  "groups": [
+    {
+      "id": "school",
+      "name": "学校・受験",
+      "displayOrder": 1
+    },
+    {
+      "id": "conversation",
+      "name": "会話・ジャンル",
+      "displayOrder": 2
+    },
+    {
+      "id": "toeic",
+      "name": "TOEIC",
+      "displayOrder": 3
+    },
+    {
+      "id": "eiken",
+      "name": "英検",
+      "displayOrder": 4
+    },
+    {
+      "id": "science",
+      "name": "理系",
+      "displayOrder": 5
+    },
+    {
+      "id": "media",
+      "name": "ニュース・ドラマ・小説",
+      "displayOrder": 6
+    }
+  ],
   "levels": [
     {
       "id": "hs1",
       "name": "高校1年生レベル",
       "order": 1,
+      "group": "school",
       "targetWords": 1000,
       "description": "中学英語の復習＋高1教科書頻出"
     },
@@ -11,6 +44,7 @@
       "id": "hs2",
       "name": "高校2年生レベル",
       "order": 2,
+      "group": "school",
       "targetWords": 1000,
       "description": "高2教科書・共通テスト基礎"
     },
@@ -18,6 +52,7 @@
       "id": "hs3",
       "name": "高校3年生レベル",
       "order": 3,
+      "group": "school",
       "targetWords": 1000,
       "description": "高3教科書・共通テスト"
     },
@@ -25,120 +60,137 @@
       "id": "daily",
       "name": "日常会話頻出レベル",
       "order": 4,
+      "group": "conversation",
       "targetWords": 1200,
       "description": "日常会話で自分が話すときの標準的な表現（丁寧すぎずくだけすぎない）。基本語の会話特有の語義、会話の決まり文句、相づち・つなぎ言葉。熟語・フレーズを7割程度"
     },
     {
-      "id": "exam",
-      "name": "大学受験レベル",
+      "id": "genre",
+      "name": "ジャンル別英単語",
       "order": 5,
+      "group": "conversation",
       "targetWords": 1500,
-      "description": "中堅〜上位私大・国公立の頻出"
+      "description": "日常会話で役立つジャンル別の具体的な語。1ジャンル＝1リング以上"
     },
     {
-      "id": "exam-adv",
-      "name": "難関大受験レベル",
+      "id": "sci-basic",
+      "name": "理系基礎レベル",
       "order": 6,
-      "targetWords": 1500,
-      "description": "難関国公立・難関私大の頻出"
-    },
-    {
-      "id": "univ",
-      "name": "大学レベル",
-      "order": 7,
-      "targetWords": 1500,
-      "description": "大学の教養英語・学術的な一般語彙"
-    },
-    {
-      "id": "eiken-p1",
-      "name": "英検準1級レベル",
-      "order": 8,
-      "targetWords": 2000,
-      "description": "準1級の語彙問題・長文頻出"
-    },
-    {
-      "id": "eiken-1",
-      "name": "英検1級レベル",
-      "order": 9,
-      "targetWords": 2500,
-      "description": "1級の語彙問題・長文頻出"
+      "group": "science",
+      "targetWords": 800,
+      "description": "数学・物理・化学・生物・情報の基礎用語"
     },
     {
       "id": "toeic600",
       "name": "TOEIC600点レベル",
-      "order": 10,
+      "order": 7,
+      "group": "toeic",
       "targetWords": 800,
       "description": "ビジネス・日常の基本語"
     },
     {
+      "id": "exam",
+      "name": "大学受験レベル",
+      "order": 8,
+      "group": "school",
+      "targetWords": 1500,
+      "description": "中堅〜上位私大・国公立の頻出"
+    },
+    {
       "id": "toeic700",
       "name": "TOEIC700点レベル",
-      "order": 11,
+      "order": 9,
+      "group": "toeic",
       "targetWords": 800,
       "description": "ビジネス文書・会議・メールの頻出語"
+    },
+    {
+      "id": "casual",
+      "name": "カジュアル英語が理解できるレベル",
+      "order": 10,
+      "group": "conversation",
+      "targetWords": 1000,
+      "description": "口語表現・スラング（下品すぎないもの）・SNS略語"
+    },
+    {
+      "id": "exam-adv",
+      "name": "難関大受験レベル",
+      "order": 11,
+      "group": "school",
+      "targetWords": 1500,
+      "description": "難関国公立・難関私大の頻出"
     },
     {
       "id": "toeic800",
       "name": "TOEIC800点レベル",
       "order": 12,
+      "group": "toeic",
       "targetWords": 800,
       "description": "契約・人事・財務などやや専門的なビジネス語"
     },
     {
-      "id": "toeic900",
-      "name": "TOEIC900点レベル",
+      "id": "univ",
+      "name": "大学レベル",
       "order": 13,
-      "targetWords": 800,
-      "description": "高得点者向けの難しめのビジネス語・言い回し"
-    },
-    {
-      "id": "genre",
-      "name": "ジャンル別英単語",
-      "order": 14,
+      "group": "school",
       "targetWords": 1500,
-      "description": "日常会話で役立つジャンル別の具体的な語。1ジャンル＝1リング以上"
-    },
-    {
-      "id": "casual",
-      "name": "カジュアル英語が理解できるレベル",
-      "order": 15,
-      "targetWords": 1000,
-      "description": "口語表現・スラング（下品すぎないもの）・SNS略語"
-    },
-    {
-      "id": "sci-basic",
-      "name": "理系基礎レベル",
-      "order": 16,
-      "targetWords": 800,
-      "description": "数学・物理・化学・生物・情報の基礎用語"
+      "description": "大学の教養英語・学術的な一般語彙"
     },
     {
       "id": "sci-univ",
       "name": "大学理系レベル",
-      "order": 17,
+      "order": 14,
+      "group": "science",
       "targetWords": 1200,
       "description": "大学教養〜専門入門の理系用語、論文の定型表現"
     },
     {
+      "id": "eiken-p1",
+      "name": "英検準1級レベル",
+      "order": 15,
+      "group": "eiken",
+      "targetWords": 2000,
+      "description": "準1級の語彙問題・長文頻出"
+    },
+    {
+      "id": "toeic900",
+      "name": "TOEIC900点レベル",
+      "order": 16,
+      "group": "toeic",
+      "targetWords": 800,
+      "description": "高得点者向けの難しめのビジネス語・言い回し"
+    },
+    {
       "id": "news",
       "name": "英語ニュースがスラスラ読めるレベル",
-      "order": 18,
+      "order": 17,
+      "group": "media",
       "targetWords": 1200,
       "description": "政治・経済・国際・社会・科学ニュースの頻出語"
+    },
+    {
+      "id": "drama",
+      "name": "英語ドラマ・映画を字幕なしで聴けるレベル",
+      "order": 18,
+      "group": "media",
+      "targetWords": 1500,
+      "description": "口語の決まり文句・句動詞・会話特有の言い回し"
     },
     {
       "id": "novel",
       "name": "英語小説がスラスラ読めるレベル",
       "order": 19,
+      "group": "media",
       "targetWords": 1500,
       "description": "描写語彙（動作・表情・感情・情景）、文語的表現"
     },
     {
-      "id": "drama",
-      "name": "英語ドラマ・映画を字幕なしで聴けるレベル",
+      "id": "eiken-1",
+      "name": "英検1級レベル",
       "order": 20,
-      "targetWords": 1500,
-      "description": "口語の決まり文句・句動詞・会話特有の言い回し"
+      "group": "eiken",
+      "targetWords": 2500,
+      "description": "1級の語彙問題・長文頻出"
     }
   ],
   "genres": [
