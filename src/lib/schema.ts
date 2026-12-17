@@ -41,7 +41,7 @@ export const groupDefSchema = z.strictObject({
 export const levelDefSchema = z.strictObject({
   id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
   name: text,
-  /** 重複ルールの優先順（難易度順）。画面には出さない */
+  /** 重複ルールの優先順（難易度順）。画面では「オススメの学習順」として表示する */
   order: z.number().int().positive(),
   /** 画面での表示グループ（groups の id） */
   group: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),

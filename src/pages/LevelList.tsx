@@ -32,6 +32,10 @@ export default function LevelList() {
           あやしい単語一覧 <span className={styles.count}>{progress.flagged.length}語</span>
         </Link>
       </nav>
+      <p className={styles.orderNote}>
+        丸の数字は<strong>オススメの学習順</strong>
+        です。1から順に進めると、前のレベルで覚えた単語と重ならずに学べます。
+      </p>
       {index.groups.map((group) => {
         const levels = index.levels.filter((l) => l.group === group.id);
         if (levels.length === 0) return null;
@@ -56,14 +60,23 @@ export default function LevelList() {
               {levels.map((level) => {
                 const levelLeft = remaining(level.totalWords, removedCounts.byLevel.get(level.id));
                 const content = (
-                  <span className={styles.rowMain}>
-                    <span className={styles.rowTitle}>{level.name}</span>
-                    {level.totalWords > 0 ? (
-                      <Meter left={levelLeft} total={level.totalWords} />
-                    ) : (
-                      <span className={styles.muted}>準備中</span>
-                    )}
-                  </span>
+                  <>
+                    <span
+                      className={styles.order}
+                      role="img"
+                      aria-label={`オススメ順 ${level.order}番`}
+                    >
+                      {level.order}
+                    </span>
+                    <span className={styles.rowMain}>
+                      <span className={styles.rowTitle}>{level.name}</span>
+                      {level.totalWords > 0 ? (
+                        <Meter left={levelLeft} total={level.totalWords} />
+                      ) : (
+                        <span className={styles.muted}>準備中</span>
+                      )}
+                    </span>
+                  </>
                 );
                 return (
                   <li key={level.id}>

@@ -47,6 +47,13 @@ a.row:hover {
   min-height: 56px;
 }
 
+.orderNote {
+  margin: 16px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
 .order {
   flex: none;
   width: 32px;

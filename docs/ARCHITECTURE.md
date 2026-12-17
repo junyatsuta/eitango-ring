@@ -125,7 +125,7 @@ type FlaggedEntry = WordRef & { flaggedAt: string };
 ### levels.json の形式
 
 - `groups`: 画面の表示グループ（`id`・`name`・`displayOrder`）。
-- `levels`: `order` は重複ルールの優先順＝難易度順（内部用・画面には出さない）、`group` は `groups` の id。
+- `levels`: `order` は重複ルールの優先順＝難易度順（画面では「オススメの学習順」として表示する）、`group` は `groups` の id。
 - `genres`: ジャンル別レベルのジャンル一覧。
 - `data:check` が「全レベルに定義済みの group がある」「order が 1〜レベル数で重複・欠番なし」「group の id・displayOrder が重複しない」を検証する。
 - `public/data/index.json` は `groups`（displayOrder 順）と `levels`（order 順）を持つ。画面は group ごとにレベルをまとめ、グループ内は order 順に表示する。

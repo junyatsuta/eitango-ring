@@ -61,6 +61,10 @@ describe('レベル選択画面', () => {
         .map((li) => li.querySelector('span span')?.textContent),
     ).toEqual(['高校1年生レベル', '大学レベル']);
     expect(screen.getByRole('region', { name: '会話・ジャンル' })).toHaveTextContent('残り 2 / 2');
+    // order は「オススメの学習順」として丸の数字で表示する（グループをまたいで通し番号）
+    expect(screen.getByRole('img', { name: 'オススメ順 1番' })).toHaveTextContent('1');
+    expect(screen.getByRole('img', { name: 'オススメ順 3番' })).toHaveTextContent('3');
+    expect(screen.getByText(/オススメの学習順/)).toBeInTheDocument();
   });
 
   it('レベルを選ぶとリング選択へ進む', async () => {
