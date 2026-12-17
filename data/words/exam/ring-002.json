@@ -4,42 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "exam:congestion",
-      "headword": "congestion",
-      "kind": "word",
-      "ipa": "/kənˈdʒestʃən/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（交通の）渋滞、混雑",
-          "example": "Traffic congestion in the city center gets worse every evening.",
-          "exampleJa": "都心部の交通渋滞は毎晩ひどくなる。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（鼻などの）詰まり、充血",
-          "example": "This medicine helps relieve nasal congestion caused by a cold.",
-          "exampleJa": "この薬は風邪による鼻詰まりを和らげるのに役立つ。"
-        }
-      ],
-      "note": "traffic congestion（交通渋滞）の形でよく使う。形容詞は congested（混雑した）。"
-    },
-    {
-      "id": "exam:expire",
-      "headword": "expire",
-      "kind": "word",
-      "ipa": "/ɪkˈspaɪər/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "（期限が）切れる、失効する",
-          "example": "My passport expires next month, so I need to renew it soon.",
-          "exampleJa": "パスポートが来月切れるので、すぐに更新する必要がある。"
-        }
-      ],
-      "note": "名詞は expiration（満了、期限切れ）。expiration date（有効期限、賞味期限）。"
-    },
-    {
       "id": "exam:marginal",
       "headword": "marginal",
       "kind": "word",
@@ -1898,6 +1862,36 @@
         }
       ],
       "note": "blow up at A（Aに対してかっとなる）。「（写真）を引き伸ばす」の意味もある。"
+    },
+    {
+      "id": "exam:lottery",
+      "headword": "lottery",
+      "kind": "word",
+      "ipa": "/ˈlɑːtəri/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "宝くじ、くじ引き",
+          "example": "He bought a lottery ticket every week but never won anything.",
+          "exampleJa": "彼は毎週宝くじを買ったが、何も当たらなかった。"
+        }
+      ],
+      "note": "win the lottery（宝くじに当たる）の形でよく使う。"
+    },
+    {
+      "id": "exam:milestone",
+      "headword": "milestone",
+      "kind": "word",
+      "ipa": "/ˈmaɪlstoʊn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "画期的な出来事、節目",
+          "example": "Graduating from university was an important milestone in her life.",
+          "exampleJa": "大学の卒業は彼女の人生の重要な節目だった。"
+        }
+      ],
+      "note": null
     }
   ]
 }

@@ -4,42 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "exam:smash",
-      "headword": "smash",
-      "kind": "word",
-      "ipa": "/smæʃ/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を粉々に割る、打ち砕く",
-          "example": "The ball flew over the fence and smashed the kitchen window.",
-          "exampleJa": "ボールはフェンスを越えて飛び、台所の窓を粉々に割った。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "激しくぶつかる、衝突する",
-          "example": "The car skidded on the ice and smashed into a wall.",
-          "exampleJa": "車は氷の上でスリップし、壁に激突した。"
-        }
-      ],
-      "note": "smash into A（Aに激突する）。名詞で a smash hit（大ヒット）とも言う。"
-    },
-    {
-      "id": "exam:potent",
-      "headword": "potent",
-      "kind": "word",
-      "ipa": "/ˈpoʊtnt/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "強力な、効き目の強い",
-          "example": "This medicine is quite potent, so you should take only one tablet a day.",
-          "exampleJa": "この薬はかなり強力なので、1日1錠だけ飲むようにしてください。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "exam:venture",
       "headword": "venture",
       "kind": "word",
@@ -1760,6 +1724,42 @@
         }
       ],
       "note": "face に近いが、思いがけず問題にぶつかるというニュアンスがある。"
+    },
+    {
+      "id": "exam:swift",
+      "headword": "swift",
+      "kind": "word",
+      "ipa": "/swɪft/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "素早い、迅速な",
+          "example": "The company made a swift decision to recall the faulty products.",
+          "exampleJa": "その会社は欠陥製品を回収するという迅速な決定を下した。"
+        }
+      ],
+      "note": "swift response（迅速な対応）、swift action（素早い行動）の形でよく使う。"
+    },
+    {
+      "id": "exam:trauma",
+      "headword": "trauma",
+      "kind": "word",
+      "ipa": "/ˈtraʊmə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "心的外傷、トラウマ",
+          "example": "Many survivors of the earthquake suffered from trauma for years afterward.",
+          "exampleJa": "その地震の生存者の多くは、その後何年もトラウマに苦しんだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（体の）外傷、けが",
+          "example": "Doctors at the hospital are trained to treat severe head trauma.",
+          "exampleJa": "その病院の医師たちは重い頭部外傷を治療する訓練を受けている。"
+        }
+      ],
+      "note": "形容詞は traumatic（心に傷を残すような）。/ˈtrɔːmə/ とも発音する。"
     }
   ]
 }

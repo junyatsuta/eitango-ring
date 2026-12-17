@@ -4,36 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "drama:i-m-here-for-you",
-      "headword": "I'm here for you",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "私がついてるよ、力になるよ",
-          "example": "Whatever happens with your dad, I'm here for you, okay?",
-          "exampleJa": "お父さんのことがどうなっても、私がついてるからね。"
-        }
-      ],
-      "note": "落ち込んでいる相手を励まし、支えるときの言葉。"
-    },
-    {
-      "id": "drama:cpr",
-      "headword": "CPR",
-      "kind": "word",
-      "ipa": "/ˌsiː piː ˈɑːr/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "心肺蘇生（法）",
-          "example": "He's not breathing! Does anyone here know how to do CPR?",
-          "exampleJa": "彼、息をしてない！誰か心肺蘇生ができる人はいませんか？"
-        }
-      ],
-      "note": "cardiopulmonary resuscitation の略。do CPR / perform CPR の形で使う。"
-    },
-    {
       "id": "drama:rough-day",
       "headword": "rough day",
       "kind": "phrase",
@@ -368,21 +338,6 @@
         }
       ],
       "note": "deadbeat dad（養育費を払わない父親）の形でよく使う。相手を見下す言い方で、失礼になりうる。"
-    },
-    {
-      "id": "drama:i-m-in",
-      "headword": "I'm in",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "乗った、私も参加する",
-          "example": "Pizza and a movie tonight? Sounds great, I'm in.",
-          "exampleJa": "今夜はピザと映画？いいね、乗った。"
-        }
-      ],
-      "note": "反対は I'm out.（私は抜ける）。"
     },
     {
       "id": "drama:munchkin",
@@ -1354,21 +1309,6 @@
       "note": null
     },
     {
-      "id": "drama:what-s-going-on",
-      "headword": "what's going on",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "どうしたの？、何が起きてるの？",
-          "example": "Why is the front door open? What's going on here?",
-          "exampleJa": "なんで玄関が開いてるの？ここで何があったの？"
-        }
-      ],
-      "note": "Hey, what's going on? のようにあいさつとしても使う。"
-    },
-    {
       "id": "drama:pushover",
       "headword": "pushover",
       "kind": "word",
@@ -1546,21 +1486,6 @@
       "note": "くだけた表現。料理の「蒸した」の意味もある。"
     },
     {
-      "id": "drama:is-that-so",
-      "headword": "is that so",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "へえ、そうなの？",
-          "example": "You never make mistakes? Is that so? Then explain this.",
-          "exampleJa": "ミスは絶対しないって？へえ、そう？じゃあこれを説明してよ。"
-        }
-      ],
-      "note": "単に「そうなんですか」と相づちを打つほか、疑いや皮肉を込めることも多い。"
-    },
-    {
       "id": "drama:hustle",
       "headword": "hustle",
       "kind": "word",
@@ -1586,6 +1511,93 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "drama:step-aside",
+      "headword": "step aside",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "脇へどく、道をあける",
+          "example": "Step aside, please. The paramedics need to get through here.",
+          "exampleJa": "どいてください。救急隊員が通ります。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（地位から）身を引く、辞任する",
+          "example": "After the scandal, the coach decided to step aside for the good of the team.",
+          "exampleJa": "不祥事の後、監督はチームのために身を引くことにした。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:alimony",
+      "headword": "alimony",
+      "kind": "word",
+      "ipa": "/ˈælɪmoʊni/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（離婚後に元配偶者へ払う）扶養料",
+          "example": "He's been paying alimony to his ex-wife for almost ten years now.",
+          "exampleJa": "彼はもう10年近く元妻に扶養料を払い続けている。"
+        }
+      ],
+      "note": "離婚後、元配偶者の生活費として定期的に支払うお金。日本語の「慰謝料」とは異なる。"
+    },
+    {
+      "id": "drama:hold-that-thought",
+      "headword": "hold that thought",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "その話、ちょっと待って（後で続きを聞かせて）",
+          "example": "Hold that thought, my phone is ringing. I'll be right back.",
+          "exampleJa": "その話ちょっと待って、電話が鳴ってる。すぐ戻るよ。"
+        }
+      ],
+      "note": "相手の話を一時中断させるときの決まり文句。"
+    },
+    {
+      "id": "drama:mighty",
+      "headword": "mighty",
+      "kind": "word",
+      "ipa": "/ˈmaɪti/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "強大な、力強い",
+          "example": "Even the mighty champion lost to a teenager last night.",
+          "exampleJa": "あの最強のチャンピオンでさえ、昨夜は10代の選手に負けた。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "とても、すごく",
+          "example": "That's a mighty fine car you've got there, son.",
+          "exampleJa": "そりゃまたずいぶんいい車に乗ってるじゃないか、坊や。"
+        }
+      ],
+      "note": "副詞の用法はアメリカ南部などのくだけた言い方。"
+    },
+    {
+      "id": "drama:it-s-your-funeral",
+      "headword": "it's your funeral",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "どうなっても知らないよ",
+          "example": "Go ahead and skip the exam if you want. It's your funeral.",
+          "exampleJa": "試験をさぼりたいならどうぞ。どうなっても知らないからね。"
+        }
+      ],
+      "note": "忠告を聞かない相手に「自分で責任を取れ」という意味で言う。"
     }
   ]
 }

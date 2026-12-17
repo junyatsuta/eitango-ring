@@ -97,21 +97,6 @@
       "note": "book a flight / book a room のように使う。reserve とほぼ同じ意味。"
     },
     {
-      "id": "toeic600:keep-the-change",
-      "headword": "keep the change",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "おつりはとっておいてください",
-          "example": "The fare was eighteen dollars, so I handed the driver a twenty and said, \"Keep the change.\"",
-          "exampleJa": "運賃が18ドルだったので、運転手に20ドル札を渡して「おつりはとっておいて」と言った。"
-        }
-      ],
-      "note": "タクシーや飲食店でチップ代わりにおつりを渡すときの決まり文句。"
-    },
-    {
       "id": "toeic600:software",
       "headword": "software",
       "kind": "word",
@@ -1718,6 +1703,27 @@
         }
       ],
       "note": "複数形 on the shelves もよく使う。比喩的に「棚上げされて」の意味もある。"
+    },
+    {
+      "id": "toeic600:seasonal",
+      "headword": "seasonal",
+      "kind": "word",
+      "ipa": "/ˈsiːzənl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "季節の、季節限定の",
+          "example": "The café offers a seasonal menu that changes every three months.",
+          "exampleJa": "そのカフェは3か月ごとに変わる季節のメニューを出している。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（仕事が）特定の時期だけの",
+          "example": "The resort hires seasonal workers every summer to handle the crowds.",
+          "exampleJa": "そのリゾートは毎年夏、混雑に対応するため季節雇用の従業員を雇う。"
+        }
+      ],
+      "note": "seasonal staff（季節雇用のスタッフ）、seasonal sale（季節のセール）"
     }
   ]
 }

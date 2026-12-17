@@ -4,117 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "drama:i-told-you-so",
-      "headword": "I told you so",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "だから言ったでしょ",
-          "example": "The car broke down again? I told you so! You should have sold it.",
-          "exampleJa": "また車が故障したの？だから言ったでしょ！売っちゃえばよかったのに。"
-        }
-      ],
-      "note": "相手が忠告を聞かずに失敗したときに使う。I hate to say I told you so, but ... の形も多い。"
-    },
-    {
-      "id": "drama:nada",
-      "headword": "nada",
-      "kind": "word",
-      "ipa": "/ˈnɑːdə/",
-      "senses": [
-        {
-          "pos": "代名詞",
-          "meaning": "何も〜ない、ゼロ",
-          "example": "I searched the whole apartment for my keys and found nada.",
-          "exampleJa": "部屋中で鍵を探したけど、何も見つからなかった。"
-        }
-      ],
-      "note": "スペイン語由来のくだけた語。nothing の意味で使う。"
-    },
-    {
-      "id": "drama:don-t-you-dare",
-      "headword": "don't you dare",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "絶対にやめてよ、やったら承知しない",
-          "example": "Don't you dare tell Mom about the broken vase, okay?",
-          "exampleJa": "割れた花瓶のこと、ママに言ったら承知しないからね。"
-        }
-      ],
-      "note": "後ろに動詞の原形が続く。単独で Don't you dare! とも言う。"
-    },
-    {
-      "id": "drama:second-guess",
-      "headword": "second-guess",
-      "kind": "word",
-      "ipa": "/ˌsekəndˈɡes/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "（決定など）をあとから疑う、あれこれ悩み直す",
-          "example": "Stop second-guessing yourself. You made the right call.",
-          "exampleJa": "自分を疑うのはやめて。君の判断は正しかったよ。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "〜の考え・行動を先読みする",
-          "example": "Don't try to second-guess the boss. Just ask her what she wants.",
-          "exampleJa": "上司の考えを先読みしようとしないで。何がほしいか直接聞けばいい。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "drama:you-ll-pay-for-this",
-      "headword": "you'll pay for this",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "覚えてろよ、このままでは済まさないぞ",
-          "example": "You tricked me in front of everyone. You'll pay for this!",
-          "exampleJa": "みんなの前で私をだましたな。覚えてろよ！"
-        }
-      ],
-      "note": "捨てぜりふとして使う。"
-    },
-    {
-      "id": "drama:smidgen",
-      "headword": "smidgen",
-      "kind": "word",
-      "ipa": "/ˈsmɪdʒən/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "ほんの少し",
-          "example": "Could you add just a smidgen more sugar to my coffee?",
-          "exampleJa": "私のコーヒーに砂糖をほんの少しだけ足してくれる？"
-        }
-      ],
-      "note": "a smidgen (of A) の形で使う。副詞的に a smidgen bigger（ほんの少し大きい）とも言う。"
-    },
-    {
-      "id": "drama:right-this-way",
-      "headword": "right this way",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "こちらへどうぞ",
-          "example": "Your table is ready, sir. Right this way, please.",
-          "exampleJa": "お席の準備ができました。こちらへどうぞ。"
-        }
-      ],
-      "note": "店員や案内係が客を案内するときの決まり文句。"
-    },
-    {
       "id": "drama:flab",
       "headword": "flab",
       "kind": "word",
@@ -1634,6 +1523,129 @@
         }
       ],
       "note": "credibility の略。street cred（若者・仲間内での評判）の形が多い。"
+    },
+    {
+      "id": "drama:off-the-hook",
+      "headword": "off the hook",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "形容詞句",
+          "meaning": "（責任・困難から）解放されて、免れて",
+          "example": "Relax, you're off the hook. I already finished the report myself.",
+          "exampleJa": "安心して、もう君は責任なしだよ。報告書は僕が自分で仕上げたから。"
+        },
+        {
+          "pos": "副詞句",
+          "meaning": "（電話が）鳴りっぱなしで",
+          "example": "Our phones have been ringing off the hook since the ad came out.",
+          "exampleJa": "広告が出てから、うちの電話は鳴りっぱなしだ。"
+        }
+      ],
+      "note": "let A off the hook（Aを見逃す、Aの責任を免除する）の形も多い。"
+    },
+    {
+      "id": "drama:lowlife",
+      "headword": "lowlife",
+      "kind": "word",
+      "ipa": "/ˈloʊlaɪf/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ろくでなし、クズ",
+          "example": "That lowlife stole money from his own grandmother's purse.",
+          "exampleJa": "あのろくでなしは自分のおばあさんの財布からお金を盗んだんだ。"
+        }
+      ],
+      "note": "強い侮辱の語。"
+    },
+    {
+      "id": "drama:rub-salt-in-the-wound",
+      "headword": "rub salt in the wound",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "傷口に塩を塗る、追い打ちをかける",
+          "example": "I already feel terrible, so please don't rub salt in the wound.",
+          "exampleJa": "もう十分落ち込んでるんだから、傷口に塩を塗るようなことはやめて。"
+        }
+      ],
+      "note": "rub salt into the wound(s) とも言う。"
+    },
+    {
+      "id": "drama:lug",
+      "headword": "lug",
+      "kind": "word",
+      "ipa": "/lʌɡ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を（重そうに）引きずって運ぶ",
+          "example": "I had to lug this suitcase up five flights of stairs.",
+          "exampleJa": "このスーツケースを5階分も階段で引きずり上げなきゃならなかったんだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（体が大きくて）のろまなやつ",
+          "example": "Get out of the way, you big lug!",
+          "exampleJa": "どいてよ、このでくの坊！"
+        }
+      ],
+      "note": "you big lug は親しみをこめて言うこともある。"
+    },
+    {
+      "id": "drama:the-best-of-both-worlds",
+      "headword": "the best of both worlds",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "両方のいいとこ取り",
+          "example": "Working from home two days a week gives me the best of both worlds.",
+          "exampleJa": "週2日の在宅勤務で、両方のいいとこ取りができてるんだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:hoopla",
+      "headword": "hoopla",
+      "kind": "word",
+      "ipa": "/ˈhuːplɑː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "大騒ぎ、空騒ぎ",
+          "example": "I don't understand all the hoopla over that new phone.",
+          "exampleJa": "あの新しいスマホをめぐる大騒ぎがさっぱり分からないよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:perk-up",
+      "headword": "perk up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜を元気づける",
+          "example": "A hot cup of coffee will perk you up.",
+          "exampleJa": "熱いコーヒーを一杯飲めば元気が出るよ。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（話を聞いて）急に興味を示す",
+          "example": "The kids perked up when I mentioned ice cream.",
+          "exampleJa": "アイスの話をしたとたん、子どもたちが目を輝かせた。"
+        }
+      ],
+      "note": "「元気になる」の意味は eiken-1 の perk に掲載。perk A up の語順もある。"
     }
   ]
 }

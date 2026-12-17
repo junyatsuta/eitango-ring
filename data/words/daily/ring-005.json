@@ -1,0 +1,388 @@
+{
+  "levelId": "daily",
+  "ring": 5,
+  "title": null,
+  "words": [
+    {
+      "id": "daily:no-worries",
+      "headword": "no worries",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "気にしないで、大丈夫",
+          "example": "A: Sorry I'm late! B: No worries. The movie hasn't started yet.",
+          "exampleJa": "A: 遅れてごめん！ B: 気にしないで。映画はまだ始まってないよ。"
+        },
+        {
+          "pos": "慣用句",
+          "meaning": "どういたしまして",
+          "example": "A: Thanks for watering my plants. B: No worries. Happy to help.",
+          "exampleJa": "A: 植物に水やってくれてありがとう。 B: どういたしまして。お安いご用だよ。"
+        }
+      ],
+      "note": "友人・同僚・店員との会話で、謝罪やお礼に気軽に返すとき。ていねいな場面では That's all right. などを使う。"
+    },
+    {
+      "id": "daily:what-s-up",
+      "headword": "what's up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "やあ、元気？",
+          "example": "A: Hey, what's up? B: Not much. You?",
+          "exampleJa": "A: やあ、元気？ B: 特に変わりないよ。そっちは？"
+        },
+        {
+          "pos": "慣用句",
+          "meaning": "どうしたの？",
+          "example": "A: What's up? You look upset. B: I just had a bad day at work.",
+          "exampleJa": "A: どうしたの？落ち込んでるみたいだけど。 B: 仕事でちょっと嫌なことがあってね。"
+        }
+      ],
+      "note": "友人・同僚へのくだけたあいさつ。返事は Not much. が定番。目上の人にはふつう使わない。"
+    },
+    {
+      "id": "daily:i-owe-you-one",
+      "headword": "I owe you one",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "恩に着るよ、借りができたね",
+          "example": "A: I covered your shift today. B: Thanks so much. I owe you one!",
+          "exampleJa": "A: 今日、君のシフトを代わったよ。 B: ありがとう。恩に着るよ！"
+        }
+      ],
+      "note": "友人や同僚に助けてもらったとき、お礼として。同じ程度のお返しをするつもりだという含みがある。"
+    },
+    {
+      "id": "daily:i-m-starving",
+      "headword": "I'm starving",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "お腹ぺこぺこだ",
+          "example": "A: I'm starving. Can we grab some burgers on the way home? B: Good idea. Me too.",
+          "exampleJa": "A: お腹ぺこぺこ。帰りにハンバーガー食べていかない？ B: いいね。私もだよ。"
+        }
+      ],
+      "note": "友人・家族との会話で、空腹を大げさに伝える決まり文句。starve（hs3）の be starving と同じ意味。"
+    },
+    {
+      "id": "daily:i-m-good",
+      "headword": "I'm good",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "（申し出を断って）大丈夫、結構です",
+          "example": "A: Want another slice of pizza? B: I'm good, thanks. I'm totally full.",
+          "exampleJa": "A: ピザもう一切れどう？ B: 大丈夫、ありがとう。もうお腹いっぱい。"
+        },
+        {
+          "pos": "慣用句",
+          "meaning": "元気だよ、順調だよ",
+          "example": "A: Hey, how's it going? B: I'm good, just busy with school stuff.",
+          "exampleJa": "A: やあ、調子どう？ B: 元気だよ、学校のことで忙しいだけ。"
+        }
+      ],
+      "note": "店員に勧められたときや友人の誘いを断るとき。No, thanks. とほぼ同じ働きで、あいさつへの返事にも使う。"
+    },
+    {
+      "id": "daily:works-for-me",
+      "headword": "works for me",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "それでいいよ、賛成",
+          "example": "A: Let's meet at the station at seven. B: Yeah, works for me.",
+          "exampleJa": "A: 7時に駅で待ち合わせよう。 B: うん、それでいいよ。"
+        }
+      ],
+      "note": "友人・同僚との日程や提案の調整で。That works for me. の省略形。"
+    },
+    {
+      "id": "daily:fine-by-me",
+      "headword": "fine by me",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "私はそれでいいよ",
+          "example": "A: Pizza again tonight? B: Fine by me. I could eat it every day.",
+          "exampleJa": "A: 今夜もピザ？ B: 僕はいいよ。毎日でも食べられるし。"
+        }
+      ],
+      "note": "友人・同僚の提案に、特にこだわりなく同意するとき。That's fine by me. の省略形。"
+    },
+    {
+      "id": "daily:you-made-it",
+      "headword": "you made it",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "よく来たね、来られたんだね",
+          "example": "A: Sorry I'm late. B: You made it! Come in, everyone's been waiting for you.",
+          "exampleJa": "A: 遅れてごめん。 B: 来られたんだね！入って、みんな待ってたよ。"
+        },
+        {
+          "pos": "慣用句",
+          "meaning": "やったね、成功したね",
+          "example": "A: I passed the exam! B: You made it! I knew you could do it.",
+          "exampleJa": "A: 試験に受かったよ！ B: やったね！君ならできると思ってたよ。"
+        }
+      ],
+      "note": "友人・同僚が来たときや、相手が成功したときに。make it（hs2：間に合う・成功する）を使った決まり文句。"
+    },
+    {
+      "id": "daily:it-s-a-deal",
+      "headword": "it's a deal",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "それで決まり、いいよ",
+          "example": "A: You cook tonight and I'll wash the dishes. B: It's a deal.",
+          "exampleJa": "A: 今夜は君が料理して、僕が皿を洗う。 B: それで決まりね。"
+        }
+      ],
+      "note": "友人・同僚との話し合いで、条件に合意したとき。Deal! だけでも同じ意味。"
+    },
+    {
+      "id": "daily:i-m-in",
+      "headword": "I'm in",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "乗った、私も参加する",
+          "example": "A: Pizza and a movie tonight? B: Sounds great. I'm in.",
+          "exampleJa": "A: 今夜はピザと映画はどう？ B: いいね。乗った。"
+        }
+      ],
+      "note": "友人・同僚の誘いや企画に「乗る」と答えるとき。反対は I'm out.（私は抜ける）。"
+    },
+    {
+      "id": "daily:what-s-going-on",
+      "headword": "what's going on",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "どうしたの？、何が起きてるの？",
+          "example": "A: Why is the front door open? What's going on here? B: Sorry, I was carrying groceries.",
+          "exampleJa": "A: なんで玄関が開いてるの？どうなってるの？ B: ごめん、買い物の荷物を運んでたの。"
+        }
+      ],
+      "note": "友人・同僚・家族に状況を尋ねるとき。Hey, what's going on? のようにあいさつとしても使う。"
+    },
+    {
+      "id": "daily:is-that-so",
+      "headword": "is that so",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "へえ、そうなの？",
+          "example": "A: I never make mistakes. B: Is that so? Then explain this.",
+          "exampleJa": "A: 僕は絶対ミスしないよ。 B: へえ、そう？じゃあこれを説明してよ。"
+        }
+      ],
+      "note": "友人・同僚の話への相づち。単に「そうなんですか」と聞く場合のほか、疑いや皮肉を込めることも多い。"
+    },
+    {
+      "id": "daily:it-s-about-time",
+      "headword": "it's about time",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "やっとか、遅いよ",
+          "example": "A: Sorry, I'm here! B: It's about time! We've been waiting an hour.",
+          "exampleJa": "A: ごめん、来たよ！ B: やっとか！1時間も待ってたんだよ。"
+        }
+      ],
+      "note": "友人・家族・同僚の遅れた行動に「やっとか」と言うとき。やや皮肉を含むので、目上の人には使わない。"
+    },
+    {
+      "id": "daily:apparently",
+      "headword": "apparently",
+      "kind": "word",
+      "ipa": "/əˈpærəntli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "聞いたところでは、どうやら〜らしい",
+          "example": "A: Who's the new guy? B: Apparently, he used to be a professional dancer.",
+          "exampleJa": "A: 新しく来た人は誰？ B: どうやら、昔プロのダンサーだったらしいよ。"
+        }
+      ],
+      "note": "友人・同僚との会話で、伝え聞いた話を紹介するとき。文頭に置くことが多い。"
+    },
+    {
+      "id": "daily:come-to-think-of-it",
+      "headword": "come to think of it",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "そういえば、考えてみると",
+          "example": "A: Have you seen Ken lately? B: Come to think of it, I haven't seen him all week.",
+          "exampleJa": "A: 最近ケンを見た？ B: そういえば、今週は一度も見てないな。"
+        }
+      ],
+      "note": "友人・同僚との会話で、ふと思い出したことを話すとき。文頭に置くことが多い。"
+    },
+    {
+      "id": "daily:lend-a-hand",
+      "headword": "lend a hand",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "手を貸す、手伝う",
+          "example": "A: Could you lend a hand moving these chairs? B: Sure, where do they go?",
+          "exampleJa": "A: このいすを運ぶのに手を貸してくれる？ B: もちろん、どこに置くの？"
+        }
+      ],
+      "note": "友人・同僚・家族に手伝いを頼むとき。lend A a hand（Aに手を貸す）の形でも使う。help より口語的な言い方。"
+    },
+    {
+      "id": "daily:in-a-way",
+      "headword": "in a way",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "ある意味では、ある程度は",
+          "example": "A: Do you regret losing the game? B: In a way, yes, but we learned a lot.",
+          "exampleJa": "A: 試合に負けたこと、後悔してる？ B: ある意味ではね。でもそこから多くを学んだよ。"
+        }
+      ],
+      "note": "友人・同僚との会話で、意見を少し控えめにして述べるとき。"
+    },
+    {
+      "id": "daily:hang-on",
+      "headword": "hang on",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "ちょっと待つ",
+          "example": "A: Are you ready to go? B: Hang on a minute. I need to grab my coat.",
+          "exampleJa": "A: 出かける準備はいい？ B: ちょっと待って。コートを取ってくるから。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "しっかりつかまる、持ちこたえる",
+          "example": "A: Hang on tight. The road gets bumpy from here. B: Okay, I'm holding on!",
+          "exampleJa": "A: しっかりつかまって。ここから道がでこぼこになるよ。 B: わかった、つかまってる！"
+        }
+      ],
+      "note": "友人・同僚に「待って」と頼むとき。「待つ」の意味は hold on とほぼ同じで、くだけた言い方。"
+    },
+    {
+      "id": "daily:keep-the-change",
+      "headword": "keep the change",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "おつりはとっておいてください",
+          "example": "A: That's eighteen dollars. B: Here's twenty. Keep the change.",
+          "exampleJa": "A: 18ドルです。 B: 20ドルどうぞ。おつりはとっておいてください。"
+        }
+      ],
+      "note": "タクシーや飲食店で、店員・運転手におつりを渡すときの決まり文句。"
+    },
+    {
+      "id": "daily:drop-off",
+      "headword": "drop off",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（人）を車から降ろす、送り届ける",
+          "example": "A: How are you getting to the station? B: I can drop you off on my way.",
+          "exampleJa": "A: 駅までどうやって行くの？ B: 出勤のついでに送っていけるよ。"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "〜を置いていく、届ける",
+          "example": "A: Where should I leave the key? B: Please drop it off at the front desk.",
+          "exampleJa": "A: 鍵はどこに置けばいいですか？ B: フロントに預けてください。"
+        }
+      ],
+      "note": "友人や家族を車で送るとき、荷物を届けるとき。drop A off / drop off A の両方の語順をとる。反対は pick up（〜を迎えに行く、受け取る）。"
+    },
+    {
+      "id": "daily:just-in-case",
+      "headword": "just in case",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "念のため",
+          "example": "A: Should I bring an umbrella? B: Yes, just in case. It might rain.",
+          "exampleJa": "A: 傘を持っていったほうがいい？ B: うん、念のためね。雨が降るかもしれないから。"
+        }
+      ],
+      "note": "友人・同僚・家族との会話で、備えを勧めるとき。in case（hs2、接続詞）に just を付け、文末に単独で置く副詞的な用法。"
+    },
+    {
+      "id": "daily:stop-by",
+      "headword": "stop by",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（〜に）立ち寄る",
+          "example": "A: Can you stop by the store on your way home? B: Sure. What do you need?",
+          "exampleJa": "A: 帰りにお店に寄ってくれる？ B: いいよ。何がいるの？"
+        }
+      ],
+      "note": "友人宅や店・職場に、ついでに短時間立ち寄るとき。stop by A の形で場所を続けられる。"
+    },
+    {
+      "id": "daily:check-on",
+      "headword": "check on",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜の状況・様子を確認する",
+          "example": "A: Has my order arrived yet? B: I'll check on it and call you back.",
+          "exampleJa": "A: 注文品はもう届きましたか？ B: 確認して折り返しお電話します。"
+        }
+      ],
+      "note": "職場で客や同僚に対して、様子や状況を確認すると伝えるとき。check（確認する）とは違い、on で対象の「その後の様子」を見に行く含みがある。"
+    }
+  ]
+}

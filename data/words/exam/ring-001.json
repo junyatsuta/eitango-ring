@@ -1045,21 +1045,6 @@
       "note": "stop よりかたい語。cease to do / cease doing の形もある。"
     },
     {
-      "id": "exam:in-a-way",
-      "headword": "in a way",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "副詞句",
-          "meaning": "ある意味では、ある程度は",
-          "example": "In a way, losing that game taught us more than winning would have.",
-          "exampleJa": "ある意味では、その試合に負けたことは勝つ以上に多くを教えてくれた。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "exam:compromise",
       "headword": "compromise",
       "kind": "word",
@@ -1660,27 +1645,6 @@
       "note": "file a lawsuit against A（Aを相手に訴訟を起こす）。"
     },
     {
-      "id": "exam:hang-on",
-      "headword": "hang on",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "動詞句",
-          "meaning": "ちょっと待つ",
-          "example": "Hang on a minute, I need to grab my coat before we go.",
-          "exampleJa": "ちょっと待って、出かける前にコートを取ってこないと。"
-        },
-        {
-          "pos": "動詞句",
-          "meaning": "しっかりつかまる、持ちこたえる",
-          "example": "Hang on tight, the road gets very bumpy from here.",
-          "exampleJa": "しっかりつかまって。ここから道がすごくでこぼこになるよ。"
-        }
-      ],
-      "note": "「待つ」の意味は hold on とほぼ同じで、くだけた言い方。"
-    },
-    {
       "id": "exam:distort",
       "headword": "distort",
       "kind": "word",
@@ -1766,6 +1730,42 @@
         }
       ],
       "note": "hold onto とも書く。hold on to hope（希望を捨てない）のようにも使う。"
+    },
+    {
+      "id": "exam:congestion",
+      "headword": "congestion",
+      "kind": "word",
+      "ipa": "/kənˈdʒestʃən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（交通の）渋滞、混雑",
+          "example": "Traffic congestion in the city center gets worse every evening.",
+          "exampleJa": "都心部の交通渋滞は毎晩ひどくなる。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（鼻などの）詰まり、充血",
+          "example": "This medicine helps relieve nasal congestion caused by a cold.",
+          "exampleJa": "この薬は風邪による鼻詰まりを和らげるのに役立つ。"
+        }
+      ],
+      "note": "traffic congestion（交通渋滞）の形でよく使う。形容詞は congested（混雑した）。"
+    },
+    {
+      "id": "exam:expire",
+      "headword": "expire",
+      "kind": "word",
+      "ipa": "/ɪkˈspaɪər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（期限が）切れる、失効する",
+          "example": "My passport expires next month, so I need to renew it soon.",
+          "exampleJa": "パスポートが来月切れるので、すぐに更新する必要がある。"
+        }
+      ],
+      "note": "名詞は expiration（満了、期限切れ）。expiration date（有効期限、賞味期限）。"
     }
   ]
 }

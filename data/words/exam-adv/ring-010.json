@@ -235,21 +235,6 @@
       "note": "名詞は impulse（衝動）。"
     },
     {
-      "id": "exam-adv:come-to-think-of-it",
-      "headword": "come to think of it",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "副詞句",
-          "meaning": "そういえば、考えてみると",
-          "example": "Come to think of it, I haven't seen him at school all week.",
-          "exampleJa": "そういえば、今週は学校で彼を一度も見ていない。"
-        }
-      ],
-      "note": "会話で文頭に置くことが多い。"
-    },
-    {
       "id": "exam-adv:avalanche",
       "headword": "avalanche",
       "kind": "word",
@@ -1766,6 +1751,21 @@
         }
       ],
       "note": "something along the lines of A（Aのようなこと）の形でよく使う。"
+    },
+    {
+      "id": "exam-adv:brink",
+      "headword": "brink",
+      "kind": "word",
+      "ipa": "/brɪŋk/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（破滅などの）瀬戸際、寸前",
+          "example": "The company was on the brink of collapse when a new investor stepped in.",
+          "exampleJa": "新しい投資家が現れたとき、その会社は倒産寸前だった。"
+        }
+      ],
+      "note": "on the brink of 〜（〜の瀬戸際で）の形でよく使う"
     }
   ]
 }

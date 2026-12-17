@@ -4,93 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "drama:step-aside",
-      "headword": "step aside",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "動詞句",
-          "meaning": "脇へどく、道をあける",
-          "example": "Step aside, please. The paramedics need to get through here.",
-          "exampleJa": "どいてください。救急隊員が通ります。"
-        },
-        {
-          "pos": "動詞句",
-          "meaning": "（地位から）身を引く、辞任する",
-          "example": "After the scandal, the coach decided to step aside for the good of the team.",
-          "exampleJa": "不祥事の後、監督はチームのために身を引くことにした。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "drama:alimony",
-      "headword": "alimony",
-      "kind": "word",
-      "ipa": "/ˈælɪmoʊni/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（離婚後に元配偶者へ払う）扶養料",
-          "example": "He's been paying alimony to his ex-wife for almost ten years now.",
-          "exampleJa": "彼はもう10年近く元妻に扶養料を払い続けている。"
-        }
-      ],
-      "note": "離婚後、元配偶者の生活費として定期的に支払うお金。日本語の「慰謝料」とは異なる。"
-    },
-    {
-      "id": "drama:hold-that-thought",
-      "headword": "hold that thought",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "その話、ちょっと待って（後で続きを聞かせて）",
-          "example": "Hold that thought, my phone is ringing. I'll be right back.",
-          "exampleJa": "その話ちょっと待って、電話が鳴ってる。すぐ戻るよ。"
-        }
-      ],
-      "note": "相手の話を一時中断させるときの決まり文句。"
-    },
-    {
-      "id": "drama:mighty",
-      "headword": "mighty",
-      "kind": "word",
-      "ipa": "/ˈmaɪti/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "強大な、力強い",
-          "example": "Even the mighty champion lost to a teenager last night.",
-          "exampleJa": "あの最強のチャンピオンでさえ、昨夜は10代の選手に負けた。"
-        },
-        {
-          "pos": "副詞",
-          "meaning": "とても、すごく",
-          "example": "That's a mighty fine car you've got there, son.",
-          "exampleJa": "そりゃまたずいぶんいい車に乗ってるじゃないか、坊や。"
-        }
-      ],
-      "note": "副詞の用法はアメリカ南部などのくだけた言い方。"
-    },
-    {
-      "id": "drama:it-s-your-funeral",
-      "headword": "it's your funeral",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "どうなっても知らないよ",
-          "example": "Go ahead and skip the exam if you want. It's your funeral.",
-          "exampleJa": "試験をさぼりたいならどうぞ。どうなっても知らないからね。"
-        }
-      ],
-      "note": "忠告を聞かない相手に「自分で責任を取れ」という意味で言う。"
-    },
-    {
       "id": "drama:insane",
       "headword": "insane",
       "kind": "word",
@@ -862,21 +775,6 @@
       "note": "uh-huh（うん、はい）と区別する。2音節目を低く言う。"
     },
     {
-      "id": "drama:it-s-about-time",
-      "headword": "it's about time",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "やっとか、遅いよ",
-          "example": "It's about time you showed up! We've been waiting an hour.",
-          "exampleJa": "やっと来たか！1時間も待ってたんだよ。"
-        }
-      ],
-      "note": "It's about time + 主語 + 過去形 の形でも使う。"
-    },
-    {
       "id": "drama:one-liner",
       "headword": "one-liner",
       "kind": "word",
@@ -1315,21 +1213,6 @@
       "note": null
     },
     {
-      "id": "drama:apparently",
-      "headword": "apparently",
-      "kind": "word",
-      "ipa": "/əˈpærəntli/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "聞いたところでは、どうやら〜らしい",
-          "example": "Apparently, the new guy used to be a professional dancer.",
-          "exampleJa": "どうやら、新しく来た人は昔プロのダンサーだったらしい。"
-        }
-      ],
-      "note": "会話では文頭に置いて、伝え聞いた話を紹介するのによく使う。"
-    },
-    {
       "id": "drama:what-s-the-holdup",
       "headword": "what's the holdup",
       "kind": "phrase",
@@ -1580,6 +1463,117 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "drama:i-told-you-so",
+      "headword": "I told you so",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "だから言ったでしょ",
+          "example": "The car broke down again? I told you so! You should have sold it.",
+          "exampleJa": "また車が故障したの？だから言ったでしょ！売っちゃえばよかったのに。"
+        }
+      ],
+      "note": "相手が忠告を聞かずに失敗したときに使う。I hate to say I told you so, but ... の形も多い。"
+    },
+    {
+      "id": "drama:nada",
+      "headword": "nada",
+      "kind": "word",
+      "ipa": "/ˈnɑːdə/",
+      "senses": [
+        {
+          "pos": "代名詞",
+          "meaning": "何も〜ない、ゼロ",
+          "example": "I searched the whole apartment for my keys and found nada.",
+          "exampleJa": "部屋中で鍵を探したけど、何も見つからなかった。"
+        }
+      ],
+      "note": "スペイン語由来のくだけた語。nothing の意味で使う。"
+    },
+    {
+      "id": "drama:don-t-you-dare",
+      "headword": "don't you dare",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "絶対にやめてよ、やったら承知しない",
+          "example": "Don't you dare tell Mom about the broken vase, okay?",
+          "exampleJa": "割れた花瓶のこと、ママに言ったら承知しないからね。"
+        }
+      ],
+      "note": "後ろに動詞の原形が続く。単独で Don't you dare! とも言う。"
+    },
+    {
+      "id": "drama:second-guess",
+      "headword": "second-guess",
+      "kind": "word",
+      "ipa": "/ˌsekəndˈɡes/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（決定など）をあとから疑う、あれこれ悩み直す",
+          "example": "Stop second-guessing yourself. You made the right call.",
+          "exampleJa": "自分を疑うのはやめて。君の判断は正しかったよ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜の考え・行動を先読みする",
+          "example": "Don't try to second-guess the boss. Just ask her what she wants.",
+          "exampleJa": "上司の考えを先読みしようとしないで。何がほしいか直接聞けばいい。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:you-ll-pay-for-this",
+      "headword": "you'll pay for this",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "覚えてろよ、このままでは済まさないぞ",
+          "example": "You tricked me in front of everyone. You'll pay for this!",
+          "exampleJa": "みんなの前で私をだましたな。覚えてろよ！"
+        }
+      ],
+      "note": "捨てぜりふとして使う。"
+    },
+    {
+      "id": "drama:smidgen",
+      "headword": "smidgen",
+      "kind": "word",
+      "ipa": "/ˈsmɪdʒən/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ほんの少し",
+          "example": "Could you add just a smidgen more sugar to my coffee?",
+          "exampleJa": "私のコーヒーに砂糖をほんの少しだけ足してくれる？"
+        }
+      ],
+      "note": "a smidgen (of A) の形で使う。副詞的に a smidgen bigger（ほんの少し大きい）とも言う。"
+    },
+    {
+      "id": "drama:right-this-way",
+      "headword": "right this way",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "こちらへどうぞ",
+          "example": "Your table is ready, sir. Right this way, please.",
+          "exampleJa": "お席の準備ができました。こちらへどうぞ。"
+        }
+      ],
+      "note": "店員や案内係が客を案内するときの決まり文句。"
     }
   ]
 }

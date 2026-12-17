@@ -4,117 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "drama:hit-rock-bottom",
-      "headword": "hit rock bottom",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "動詞句",
-          "meaning": "どん底に落ちる",
-          "example": "After I lost my job and my apartment, I really hit rock bottom.",
-          "exampleJa": "仕事も部屋も失って、本当にどん底に落ちたんだ。"
-        }
-      ],
-      "note": "価格や数値が「最低になる」の意味でも使う。"
-    },
-    {
-      "id": "drama:knock-knock",
-      "headword": "knock-knock",
-      "kind": "word",
-      "ipa": "/ˈnɑːk nɑːk/",
-      "senses": [
-        {
-          "pos": "間投詞",
-          "meaning": "トントン（ダジャレ問答の出だし）",
-          "example": "Knock-knock. Who's there? Come on, just play along with my joke!",
-          "exampleJa": "トントン。どちらさま？ほら、ちゃんと私のジョークに付き合ってよ！"
-        }
-      ],
-      "note": "Knock-knock. — Who's there? — … と続く言葉遊びを knock-knock joke という。ドアをノックするときに口で言うこともある。"
-    },
-    {
-      "id": "drama:end-of-story",
-      "headword": "end of story",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "話はそれで終わり、以上",
-          "example": "You're not going to that party tonight, end of story.",
-          "exampleJa": "今夜のパーティーには行かせません、以上。"
-        }
-      ],
-      "note": "これ以上議論しないという強い言い切り。period. とも言う。"
-    },
-    {
-      "id": "drama:safecracker",
-      "headword": "safecracker",
-      "kind": "word",
-      "ipa": "/ˈseɪfkrækər/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "金庫破り（人）",
-          "example": "The gang hired an old safecracker to open the bank's vault.",
-          "exampleJa": "一味は銀行の金庫室を開けるために、年配の金庫破りを雇った。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "drama:lovers-quarrel",
-      "headword": "lovers' quarrel",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "名詞句",
-          "meaning": "痴話げんか",
-          "example": "Don't worry about them; it's just a lovers' quarrel. They'll make up soon.",
-          "exampleJa": "あの二人なら心配ないよ。ただの痴話げんかだから、すぐ仲直りするって。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "drama:sideswipe",
-      "headword": "sideswipe",
-      "kind": "word",
-      "ipa": "/ˈsaɪdswaɪp/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "（車が）〜の側面をこする、〜に横からぶつかる",
-          "example": "Some guy sideswiped my car in the parking lot and just drove off.",
-          "exampleJa": "駐車場でどこかの男が私の車の横をこすって、そのまま走り去ったんだ。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "ついでの当てこすり、皮肉",
-          "example": "She took a sideswipe at her ex during her wedding speech.",
-          "exampleJa": "彼女は結婚式のスピーチで、元恋人にちくりと皮肉を言った。"
-        }
-      ],
-      "note": "名詞は take a sideswipe at A「Aに当てこすりを言う」の形が多い。"
-    },
-    {
-      "id": "drama:summer-camp",
-      "headword": "summer camp",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "名詞句",
-          "meaning": "サマーキャンプ（子ども向けの夏の合宿）",
-          "example": "I met my best friend at summer camp when we were ten.",
-          "exampleJa": "親友とは10歳のときにサマーキャンプで出会ったんだ。"
-        }
-      ],
-      "note": "アメリカでは夏休みに数日〜数週間泊まり込みで参加するものが多い。"
-    },
-    {
       "id": "drama:sugarcoat",
       "headword": "sugarcoat",
       "kind": "word",
@@ -1574,6 +1463,117 @@
         }
       ],
       "note": "obstetrics and gynecology（産科と婦人科）の略。OB/GYN とも書く。"
+    },
+    {
+      "id": "drama:it-s-over",
+      "headword": "it's over",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "（関係などが）もう終わりだ",
+          "example": "I'm sorry, but it's over between us. I need to move on.",
+          "exampleJa": "ごめん、でも私たちはもう終わりよ。前に進まなきゃ。"
+        },
+        {
+          "pos": "慣用句",
+          "meaning": "（危機などが）もう済んだ、もう大丈夫",
+          "example": "Shh, it's okay. It's over now, and nobody's going to hurt you.",
+          "exampleJa": "しーっ、大丈夫。もう終わったから、誰も君を傷つけたりしないよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:iv",
+      "headword": "IV",
+      "kind": "word",
+      "ipa": "/ˌaɪ ˈviː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "点滴",
+          "example": "We need to get an IV in him right now. He's losing fluids.",
+          "exampleJa": "今すぐ彼に点滴を入れる必要がある。脱水が進んでいる。"
+        }
+      ],
+      "note": "intravenous（静脈内の）の略。医療ドラマで頻出。"
+    },
+    {
+      "id": "drama:pull-a-fast-one",
+      "headword": "pull a fast one",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（〜を）だます、一杯食わせる",
+          "example": "Don't try to pull a fast one on me. I know what you did.",
+          "exampleJa": "俺をだまそうとするなよ。お前が何をしたか分かってるんだ。"
+        }
+      ],
+      "note": "pull a fast one on A（A をだます）の形が多い。"
+    },
+    {
+      "id": "drama:out-there",
+      "headword": "out-there",
+      "kind": "word",
+      "ipa": "/ˌaʊt ˈðer/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "風変わりな、突飛な",
+          "example": "Her ideas are a little out-there, but sometimes they actually work.",
+          "exampleJa": "彼女のアイデアはちょっと突飛だけど、たまに本当にうまくいくんだ。"
+        }
+      ],
+      "note": "叙述用法では out there とハイフンなしで書くことも多い。"
+    },
+    {
+      "id": "drama:get-hitched",
+      "headword": "get hitched",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "結婚する",
+          "example": "So when are you two finally going to get hitched?",
+          "exampleJa": "で、君たちはいつになったら結婚するの？"
+        }
+      ],
+      "note": "くだけた表現。"
+    },
+    {
+      "id": "drama:goop",
+      "headword": "goop",
+      "kind": "word",
+      "ipa": "/ɡuːp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ねばねば・どろどろしたもの",
+          "example": "What is this green goop all over my shoes?",
+          "exampleJa": "靴じゅうについてるこの緑のどろどろは何だ？"
+        }
+      ],
+      "note": "くだけた表現。形容詞は goopy（どろどろした）。"
+    },
+    {
+      "id": "drama:what-else-is-new",
+      "headword": "what else is new",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "いつものことだ、今さら驚かない",
+          "example": "He's late again? Well, what else is new?",
+          "exampleJa": "また遅刻？まあ、いつものことだね。"
+        }
+      ],
+      "note": "皮肉やあきれた気持ちを込めて言う。"
     }
   ]
 }

@@ -4,66 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "toeic600:mainly",
-      "headword": "mainly",
-      "kind": "word",
-      "ipa": "/ˈmeɪnli/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "主に、大部分は",
-          "example": "Our customers are mainly small businesses in the local area.",
-          "exampleJa": "当社の顧客は主に地元の小規模企業だ。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic600:doorstop",
-      "headword": "doorstop",
-      "kind": "word",
-      "ipa": "/ˈdɔːrstɑːp/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "ドアストッパー",
-          "example": "Please put a doorstop under the door so it stays open.",
-          "exampleJa": "ドアが開いたままになるよう、下にドアストッパーを置いてください。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic600:wiper",
-      "headword": "wiper",
-      "kind": "word",
-      "ipa": "/ˈwaɪpər/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（車の）ワイパー",
-          "example": "The mechanic replaced both wipers because they left streaks on the windshield.",
-          "exampleJa": "フロントガラスに筋が残るので、整備士はワイパーを両方交換した。"
-        }
-      ],
-      "note": "windshield wiper の形でもよく使う。"
-    },
-    {
-      "id": "toeic600:paperweight",
-      "headword": "paperweight",
-      "kind": "word",
-      "ipa": "/ˈpeɪpərweɪt/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "文鎮、ペーパーウェイト",
-          "example": "She placed a glass paperweight on the documents to keep them from blowing away.",
-          "exampleJa": "彼女は書類が飛ばないように、ガラスの文鎮を上に置いた。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "toeic600:gala",
       "headword": "gala",
       "kind": "word",
@@ -1637,6 +1577,66 @@
           "meaning": "（人が）〜で始める",
           "example": "The speaker opened with a short story about her first job.",
           "exampleJa": "講演者は最初の仕事についての短い話から始めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:keypad",
+      "headword": "keypad",
+      "kind": "word",
+      "ipa": "/ˈkiːpæd/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（数字の）キーパッド、テンキー",
+          "example": "Enter your four-digit code on the keypad to open the office door.",
+          "exampleJa": "オフィスのドアを開けるには、キーパッドで4桁の暗証番号を入力してください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:normally",
+      "headword": "normally",
+      "kind": "word",
+      "ipa": "/ˈnɔːrməli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "普通は、通常は",
+          "example": "The store normally closes at eight, but tonight it is open until ten.",
+          "exampleJa": "その店は普段8時に閉まるが、今夜は10時まで開いている。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:coffeemaker",
+      "headword": "coffeemaker",
+      "kind": "word",
+      "ipa": "/ˈkɔːfiˌmeɪkər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "コーヒーメーカー",
+          "example": "Someone left the coffeemaker on in the break room all weekend.",
+          "exampleJa": "誰かが休憩室のコーヒーメーカーを週末中つけっぱなしにしていた。"
+        }
+      ],
+      "note": "coffee maker と2語で書くことも多い。"
+    },
+    {
+      "id": "toeic600:runway",
+      "headword": "runway",
+      "kind": "word",
+      "ipa": "/ˈrʌnweɪ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "滑走路",
+          "example": "Our plane waited on the runway for twenty minutes before taking off.",
+          "exampleJa": "私たちの飛行機は離陸前に滑走路で20分待機した。"
         }
       ],
       "note": null

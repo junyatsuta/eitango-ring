@@ -19,21 +19,6 @@
       "note": "be right back の略。チャットやオンラインゲームで席を外すときに使う。"
     },
     {
-      "id": "casual:how-s-it-going",
-      "headword": "how's it going",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "元気？、調子どう？",
-          "example": "Hey, long time no see! How's it going these days?",
-          "exampleJa": "やあ、久しぶり！最近調子どう？"
-        }
-      ],
-      "note": "返事は Good. / Not bad. などと軽く答え、How about you? と聞き返すことが多い。"
-    },
-    {
       "id": "casual:tmi",
       "headword": "tmi",
       "kind": "word",
@@ -229,33 +214,6 @@
       "note": "It's no big deal. の形が多い。"
     },
     {
-      "id": "casual:seriously",
-      "headword": "seriously",
-      "kind": "word",
-      "ipa": "/ˈsɪriəsli/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "マジで？、本当に？（驚き・あきれ）",
-          "example": "Seriously? You finished the whole pizza by yourself in ten minutes?",
-          "exampleJa": "マジで？10分でピザを丸ごと1人で食べちゃったの？"
-        },
-        {
-          "pos": "副詞",
-          "meaning": "真剣に、本気で",
-          "example": "I'm thinking seriously about moving to another city next year.",
-          "exampleJa": "来年ほかの町に引っ越すことを本気で考えている。"
-        },
-        {
-          "pos": "副詞",
-          "meaning": "ひどく、深刻に",
-          "example": "Nobody was seriously hurt in the accident, thank goodness.",
-          "exampleJa": "その事故で大けがをした人はいなかった。よかった。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "casual:tbh",
       "headword": "tbh",
       "kind": "word",
@@ -311,27 +269,6 @@
         }
       ],
       "note": "brother の短縮形。主に男性同士で使う。"
-    },
-    {
-      "id": "casual:take-care",
-      "headword": "take care",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "じゃあね、元気でね（別れのあいさつ）",
-          "example": "It was great seeing you. Take care, and text me when you get home!",
-          "exampleJa": "会えてうれしかったよ。元気でね、家に着いたらメッセージちょうだい！"
-        },
-        {
-          "pos": "動詞句",
-          "meaning": "気をつける",
-          "example": "Take care not to slip on the icy road this morning.",
-          "exampleJa": "今朝は凍った道で滑らないように気をつけてね。"
-        }
-      ],
-      "note": "take care of（〜の世話をする）とは別の決まり文句。"
     },
     {
       "id": "casual:yeah",
@@ -721,33 +658,6 @@
       "note": "newb、noob とも言う。"
     },
     {
-      "id": "casual:honestly",
-      "headword": "honestly",
-      "kind": "word",
-      "ipa": "/ˈɑːnɪstli/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "正直言って、本当に",
-          "example": "Honestly, I think the first movie was much better than this one.",
-          "exampleJa": "正直言って、1作目のほうがこれよりずっとよかったと思う。"
-        },
-        {
-          "pos": "間投詞",
-          "meaning": "（あきれて）まったくもう",
-          "example": "Honestly! You forgot your keys again? That's the third time this week.",
-          "exampleJa": "まったくもう！また鍵を忘れたの？今週3回目だよ。"
-        },
-        {
-          "pos": "副詞",
-          "meaning": "正直に",
-          "example": "Please answer honestly. I won't be angry, I promise.",
-          "exampleJa": "正直に答えてね。怒らないって約束するから。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "casual:just-saying",
       "headword": "just saying",
       "kind": "phrase",
@@ -916,21 +826,6 @@
       "note": null
     },
     {
-      "id": "casual:sounds-good",
-      "headword": "sounds good",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "いいね、了解",
-          "example": "\"Let's meet at the café at noon.\" \"Sounds good, see you there!\"",
-          "exampleJa": "「正午にカフェで会おう。」「いいね、じゃあそこで！」"
-        }
-      ],
-      "note": "That sounds good. の主語が省略された形。"
-    },
-    {
       "id": "casual:freaking",
       "headword": "freaking",
       "kind": "word",
@@ -1001,21 +896,6 @@
         }
       ],
       "note": "geez ともつづる。"
-    },
-    {
-      "id": "casual:count-me-in",
-      "headword": "count me in",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "私も参加する、仲間に入れて",
-          "example": "\"We're going camping next weekend.\" \"Sounds fun! Count me in.\"",
-          "exampleJa": "「来週末キャンプに行くんだ。」「楽しそう！私も入れて。」"
-        }
-      ],
-      "note": "反対は Count me out.（私は抜けるよ）。"
     },
     {
       "id": "casual:um",
@@ -1480,21 +1360,6 @@
       "note": "(have) got to のくだけた発音つづり。"
     },
     {
-      "id": "casual:what-a-shame",
-      "headword": "what a shame",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "それは残念",
-          "example": "You can't come to the party? What a shame! Maybe next time.",
-          "exampleJa": "パーティーに来られないの？残念！じゃあまた今度ね。"
-        }
-      ],
-      "note": "shame（残念なこと）を使った決まり文句。"
-    },
-    {
       "id": "casual:dm",
       "headword": "dm",
       "kind": "word",
@@ -1606,21 +1471,6 @@
       "note": "what are you / what have you のくだけた発音つづり。"
     },
     {
-      "id": "casual:tell-me-about-it",
-      "headword": "tell me about it",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "本当にそうだよね",
-          "example": "\"This homework is taking forever.\" \"Tell me about it. I'm only halfway done.\"",
-          "exampleJa": "「この宿題、いつまでたっても終わらない。」「ほんとそれ。まだ半分しか終わってないよ。」"
-        }
-      ],
-      "note": "文字どおり「それについて話して」の意味でも使うので、文脈で判断する。"
-    },
-    {
       "id": "casual:totally",
       "headword": "totally",
       "kind": "word",
@@ -1646,6 +1496,138 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "casual:yum",
+      "headword": "yum",
+      "kind": "word",
+      "ipa": "/jʌm/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "おいしい！、うまそう",
+          "example": "Yum, this pizza is amazing. Can I have another slice?",
+          "exampleJa": "うまっ、このピザ最高。もう1切れもらっていい？"
+        }
+      ],
+      "note": "形容詞 yummy（おいしい）もよく使う"
+    },
+    {
+      "id": "casual:what-the-heck",
+      "headword": "what the heck",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "いったい（何だ）（驚き・いら立ち）",
+          "example": "What the heck is that loud noise coming from the kitchen?",
+          "exampleJa": "台所から聞こえるあの大きな音はいったい何？"
+        },
+        {
+          "pos": "慣用句",
+          "meaning": "まあいいか、やっちゃえ",
+          "example": "I wasn't going to order dessert, but what the heck, let's share one.",
+          "exampleJa": "デザートは頼まないつもりだったけど、まあいいや、1つ分けよう。"
+        }
+      ],
+      "note": "what the hell を遠回しにした言い方。くだけた表現"
+    },
+    {
+      "id": "casual:smh",
+      "headword": "smh",
+      "kind": "word",
+      "ipa": "/ˌes em ˈeɪtʃ/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "あきれた、やれやれ",
+          "example": "My brother ate all the cookies and blamed the dog, smh.",
+          "exampleJa": "弟がクッキーを全部食べて、犬のせいにしてた。やれやれ。"
+        }
+      ],
+      "note": "shaking my head の略。あきれ・失望を表すSNS略語"
+    },
+    {
+      "id": "casual:who-cares",
+      "headword": "who cares",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "どうでもいいよ、知るもんか",
+          "example": "Who cares if it rains? We can still have fun inside.",
+          "exampleJa": "雨が降ったって構わないよ。家の中でも楽しめるし。"
+        }
+      ],
+      "note": "言い方によっては冷たく聞こえる"
+    },
+    {
+      "id": "casual:wow",
+      "headword": "wow",
+      "kind": "word",
+      "ipa": "/waʊ/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "わあ、すごい",
+          "example": "Wow, you finished the whole puzzle in just one hour?",
+          "exampleJa": "わあ、パズルを全部たった1時間で完成させたの？"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "〜をうならせる、感動させる",
+          "example": "Her singing totally wowed everyone at the party.",
+          "exampleJa": "彼女の歌はパーティーにいた全員をすっかりうならせた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:comfy",
+      "headword": "comfy",
+      "kind": "word",
+      "ipa": "/ˈkʌmfi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "心地よい、楽な",
+          "example": "These pants are so comfy that I wear them every weekend.",
+          "exampleJa": "このズボンはすごく楽だから、毎週末はいてるんだ。"
+        }
+      ],
+      "note": "comfortable のくだけた言い方"
+    },
+    {
+      "id": "casual:yeah-right",
+      "headword": "yeah right",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "まさか、そんなわけない（皮肉）",
+          "example": "You'll clean your room today? Yeah right, I'll believe it when I see it.",
+          "exampleJa": "今日部屋を片付けるって？まさか。この目で見るまで信じないよ。"
+        }
+      ],
+      "note": "皮肉で「信じられない」の意を表す。言葉どおりの「その通り」ではない"
+    },
+    {
+      "id": "casual:jk",
+      "headword": "jk",
+      "kind": "word",
+      "ipa": "/ˌdʒeɪ ˈkeɪ/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "冗談だよ",
+          "example": "I'm never talking to you again, jk, see you tomorrow!",
+          "exampleJa": "もう二度と口きかないから。なんてね、また明日！"
+        }
+      ],
+      "note": "just kidding の略"
     }
   ]
 }

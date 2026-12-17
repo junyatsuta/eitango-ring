@@ -4,42 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "exam:swift",
-      "headword": "swift",
-      "kind": "word",
-      "ipa": "/swɪft/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "素早い、迅速な",
-          "example": "The company made a swift decision to recall the faulty products.",
-          "exampleJa": "その会社は欠陥製品を回収するという迅速な決定を下した。"
-        }
-      ],
-      "note": "swift response（迅速な対応）、swift action（素早い行動）の形でよく使う。"
-    },
-    {
-      "id": "exam:trauma",
-      "headword": "trauma",
-      "kind": "word",
-      "ipa": "/ˈtraʊmə/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "心的外傷、トラウマ",
-          "example": "Many survivors of the earthquake suffered from trauma for years afterward.",
-          "exampleJa": "その地震の生存者の多くは、その後何年もトラウマに苦しんだ。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（体の）外傷、けが",
-          "example": "Doctors at the hospital are trained to treat severe head trauma.",
-          "exampleJa": "その病院の医師たちは重い頭部外傷を治療する訓練を受けている。"
-        }
-      ],
-      "note": "形容詞は traumatic（心に傷を残すような）。/ˈtrɔːmə/ とも発音する。"
-    },
-    {
       "id": "exam:warfare",
       "headword": "warfare",
       "kind": "word",
@@ -1832,6 +1796,36 @@
         }
       ],
       "note": "be likely to do / tend to do に近い。よくない傾向について使うことが多い。"
+    },
+    {
+      "id": "exam:redundant",
+      "headword": "redundant",
+      "kind": "word",
+      "ipa": "/rɪˈdʌndənt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "余分な、冗長な",
+          "example": "Please remove the redundant words from your essay to make it clearer.",
+          "exampleJa": "文章をもっと明快にするために、余分な語を削ってください。"
+        }
+      ],
+      "note": "名詞は redundancy（余剰、冗長）。"
+    },
+    {
+      "id": "exam:monetary",
+      "headword": "monetary",
+      "kind": "word",
+      "ipa": "/ˈmɑːnəteri/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "金銭の、通貨の",
+          "example": "The government changed its monetary policy to control rising prices.",
+          "exampleJa": "政府は物価の上昇を抑えるために金融政策を変更した。"
+        }
+      ],
+      "note": "monetary policy（金融政策）の形でよく使う。"
     }
   ]
 }

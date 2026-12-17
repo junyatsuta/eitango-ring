@@ -4,36 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "exam:hinder",
-      "headword": "hinder",
-      "kind": "word",
-      "ipa": "/ˈhɪndər/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を妨げる、遅らせる",
-          "example": "Heavy snow hindered the rescue team from reaching the mountain village.",
-          "exampleJa": "大雪に阻まれて、救助隊は山の村になかなかたどり着けなかった。"
-        }
-      ],
-      "note": "hinder A from doing（Aが〜するのを妨げる）の形でよく使う。"
-    },
-    {
-      "id": "exam:cuisine",
-      "headword": "cuisine",
-      "kind": "word",
-      "ipa": "/kwɪˈziːn/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（ある地域・国の）料理、料理法",
-          "example": "The restaurant serves traditional Japanese cuisine made with local vegetables.",
-          "exampleJa": "そのレストランは地元の野菜を使った伝統的な日本料理を出している。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "exam:lure",
       "headword": "lure",
       "kind": "word",
@@ -1694,6 +1664,48 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "exam:limb",
+      "headword": "limb",
+      "kind": "word",
+      "ipa": "/lɪm/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "手足、（腕・脚などの）肢",
+          "example": "After the accident, he could not move his limbs for several hours.",
+          "exampleJa": "事故のあと、彼は数時間手足を動かすことができなかった。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（木の）大枝",
+          "example": "A heavy limb fell from the old tree during the storm.",
+          "exampleJa": "嵐の間に、その古い木から重い大枝が落ちた。"
+        }
+      ],
+      "note": "発音は b を読まない。"
+    },
+    {
+      "id": "exam:chop",
+      "headword": "chop",
+      "kind": "word",
+      "ipa": "/tʃɑːp/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を（細かく）切る、刻む",
+          "example": "Chop the onions finely and fry them in a little oil.",
+          "exampleJa": "玉ねぎを細かく刻み、少量の油で炒めてください。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（斧などで）〜をたたき切る、割る",
+          "example": "My grandfather chopped wood every morning to heat the house.",
+          "exampleJa": "祖父は家を暖めるために毎朝まきを割っていた。"
+        }
+      ],
+      "note": "chop A up（Aを細かく刻む）、chop A down（Aを切り倒す）の形でもよく使う。"
     }
   ]
 }

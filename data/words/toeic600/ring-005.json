@@ -4,72 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "toeic600:condo",
-      "headword": "condo",
-      "kind": "word",
-      "ipa": "/ˈkɑːndoʊ/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "分譲マンション（の一戸）",
-          "example": "They bought a two-bedroom condo near the train station last year.",
-          "exampleJa": "彼らは昨年、駅の近くに寝室が2つある分譲マンションを買った。"
-        }
-      ],
-      "note": "condominium の短縮形"
-    },
-    {
-      "id": "toeic600:unfurnished",
-      "headword": "unfurnished",
-      "kind": "word",
-      "ipa": "/ʌnˈfɜːrnɪʃt/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "家具の付いていない",
-          "example": "The apartment is unfurnished, so you will need to bring your own bed.",
-          "exampleJa": "そのアパートは家具なしなので、ベッドは自分で用意する必要がある。"
-        }
-      ],
-      "note": "反対は furnished（家具付きの）"
-    },
-    {
-      "id": "toeic600:originally",
-      "headword": "originally",
-      "kind": "word",
-      "ipa": "/əˈrɪdʒənəli/",
-      "senses": [
-        {
-          "pos": "副詞",
-          "meaning": "もともとは、当初は",
-          "example": "The meeting was originally scheduled for Monday but was moved to Wednesday.",
-          "exampleJa": "会議は当初月曜日の予定だったが、水曜日に変更された。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "toeic600:mailbox",
-      "headword": "mailbox",
-      "kind": "word",
-      "ipa": "/ˈmeɪlbɑːks/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "郵便受け、郵便ポスト",
-          "example": "Please check the mailbox before you leave the office each evening.",
-          "exampleJa": "毎晩退社する前に郵便受けを確認してください。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（電子メールの）受信箱",
-          "example": "My mailbox is full, so I need to delete some old emails.",
-          "exampleJa": "受信箱がいっぱいなので、古いメールをいくつか削除しないといけない。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "toeic600:refreshments",
       "headword": "refreshments",
       "kind": "word",
@@ -1625,6 +1559,66 @@
           "meaning": "仕事を終える、退社する",
           "example": "What time do you usually get off work on Fridays?",
           "exampleJa": "金曜日はふだん何時に仕事が終わりますか。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:mainly",
+      "headword": "mainly",
+      "kind": "word",
+      "ipa": "/ˈmeɪnli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "主に、大部分は",
+          "example": "Our customers are mainly small businesses in the local area.",
+          "exampleJa": "当社の顧客は主に地元の小規模企業だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:doorstop",
+      "headword": "doorstop",
+      "kind": "word",
+      "ipa": "/ˈdɔːrstɑːp/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "ドアストッパー",
+          "example": "Please put a doorstop under the door so it stays open.",
+          "exampleJa": "ドアが開いたままになるよう、下にドアストッパーを置いてください。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:wiper",
+      "headword": "wiper",
+      "kind": "word",
+      "ipa": "/ˈwaɪpər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（車の）ワイパー",
+          "example": "The mechanic replaced both wipers because they left streaks on the windshield.",
+          "exampleJa": "フロントガラスに筋が残るので、整備士はワイパーを両方交換した。"
+        }
+      ],
+      "note": "windshield wiper の形でもよく使う。"
+    },
+    {
+      "id": "toeic600:paperweight",
+      "headword": "paperweight",
+      "kind": "word",
+      "ipa": "/ˈpeɪpərweɪt/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "文鎮、ペーパーウェイト",
+          "example": "She placed a glass paperweight on the documents to keep them from blowing away.",
+          "exampleJa": "彼女は書類が飛ばないように、ガラスの文鎮を上に置いた。"
         }
       ],
       "note": null

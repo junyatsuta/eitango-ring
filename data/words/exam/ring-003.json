@@ -4,36 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "exam:lottery",
-      "headword": "lottery",
-      "kind": "word",
-      "ipa": "/ˈlɑːtəri/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "宝くじ、くじ引き",
-          "example": "He bought a lottery ticket every week but never won anything.",
-          "exampleJa": "彼は毎週宝くじを買ったが、何も当たらなかった。"
-        }
-      ],
-      "note": "win the lottery（宝くじに当たる）の形でよく使う。"
-    },
-    {
-      "id": "exam:milestone",
-      "headword": "milestone",
-      "kind": "word",
-      "ipa": "/ˈmaɪlstoʊn/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "画期的な出来事、節目",
-          "example": "Graduating from university was an important milestone in her life.",
-          "exampleJa": "大学の卒業は彼女の人生の重要な節目だった。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "exam:bet",
       "headword": "bet",
       "kind": "word",
@@ -1754,6 +1724,36 @@
         }
       ],
       "note": "hs2 pace（速度）を使った表現。keep up with A とほぼ同じ意味。"
+    },
+    {
+      "id": "exam:hinder",
+      "headword": "hinder",
+      "kind": "word",
+      "ipa": "/ˈhɪndər/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を妨げる、遅らせる",
+          "example": "Heavy snow hindered the rescue team from reaching the mountain village.",
+          "exampleJa": "大雪に阻まれて、救助隊は山の村になかなかたどり着けなかった。"
+        }
+      ],
+      "note": "hinder A from doing（Aが〜するのを妨げる）の形でよく使う。"
+    },
+    {
+      "id": "exam:cuisine",
+      "headword": "cuisine",
+      "kind": "word",
+      "ipa": "/kwɪˈziːn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "（ある地域・国の）料理、料理法",
+          "example": "The restaurant serves traditional Japanese cuisine made with local vegetables.",
+          "exampleJa": "そのレストランは地元の野菜を使った伝統的な日本料理を出している。"
+        }
+      ],
+      "note": null
     }
   ]
 }

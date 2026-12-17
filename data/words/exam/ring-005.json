@@ -4,48 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "exam:limb",
-      "headword": "limb",
-      "kind": "word",
-      "ipa": "/lɪm/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "手足、（腕・脚などの）肢",
-          "example": "After the accident, he could not move his limbs for several hours.",
-          "exampleJa": "事故のあと、彼は数時間手足を動かすことができなかった。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（木の）大枝",
-          "example": "A heavy limb fell from the old tree during the storm.",
-          "exampleJa": "嵐の間に、その古い木から重い大枝が落ちた。"
-        }
-      ],
-      "note": "発音は b を読まない。"
-    },
-    {
-      "id": "exam:chop",
-      "headword": "chop",
-      "kind": "word",
-      "ipa": "/tʃɑːp/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を（細かく）切る、刻む",
-          "example": "Chop the onions finely and fry them in a little oil.",
-          "exampleJa": "玉ねぎを細かく刻み、少量の油で炒めてください。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "（斧などで）〜をたたき切る、割る",
-          "example": "My grandfather chopped wood every morning to heat the house.",
-          "exampleJa": "祖父は家を暖めるために毎朝まきを割っていた。"
-        }
-      ],
-      "note": "chop A up（Aを細かく刻む）、chop A down（Aを切り倒す）の形でもよく使う。"
-    },
-    {
       "id": "exam:asset",
       "headword": "asset",
       "kind": "word",
@@ -1874,6 +1832,42 @@
         }
       ],
       "note": "as to の後には wh- 節や名詞が続く。about や regarding とほぼ同じ意味。"
+    },
+    {
+      "id": "exam:precipitation",
+      "headword": "precipitation",
+      "kind": "word",
+      "ipa": "/prɪˌsɪpɪˈteɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "降水（量）",
+          "example": "Heavy precipitation is expected in the mountains over the weekend.",
+          "exampleJa": "週末にかけて山間部では激しい降水が予想されている。"
+        }
+      ],
+      "note": "雨・雪・ひょうなどをまとめていう語。"
+    },
+    {
+      "id": "exam:exclusive",
+      "headword": "exclusive",
+      "kind": "word",
+      "ipa": "/ɪkˈskluːsɪv/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "独占的な、専用の",
+          "example": "The magazine got an exclusive interview with the famous scientist.",
+          "exampleJa": "その雑誌は有名な科学者への独占インタビューを手に入れた。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "高級な、限られた人だけの",
+          "example": "They stayed at an exclusive hotel that only wealthy people could afford.",
+          "exampleJa": "彼らは裕福な人しか泊まれない高級ホテルに滞在した。"
+        }
+      ],
+      "note": "mutually exclusive「互いに相いれない」、exclusive of 〜「〜を除いて」。"
     }
   ]
 }

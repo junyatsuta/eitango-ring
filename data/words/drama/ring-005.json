@@ -4,129 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "drama:off-the-hook",
-      "headword": "off the hook",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "形容詞句",
-          "meaning": "（責任・困難から）解放されて、免れて",
-          "example": "Relax, you're off the hook. I already finished the report myself.",
-          "exampleJa": "安心して、もう君は責任なしだよ。報告書は僕が自分で仕上げたから。"
-        },
-        {
-          "pos": "副詞句",
-          "meaning": "（電話が）鳴りっぱなしで",
-          "example": "Our phones have been ringing off the hook since the ad came out.",
-          "exampleJa": "広告が出てから、うちの電話は鳴りっぱなしだ。"
-        }
-      ],
-      "note": "let A off the hook（Aを見逃す、Aの責任を免除する）の形も多い。"
-    },
-    {
-      "id": "drama:lowlife",
-      "headword": "lowlife",
-      "kind": "word",
-      "ipa": "/ˈloʊlaɪf/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "ろくでなし、クズ",
-          "example": "That lowlife stole money from his own grandmother's purse.",
-          "exampleJa": "あのろくでなしは自分のおばあさんの財布からお金を盗んだんだ。"
-        }
-      ],
-      "note": "強い侮辱の語。"
-    },
-    {
-      "id": "drama:rub-salt-in-the-wound",
-      "headword": "rub salt in the wound",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "動詞句",
-          "meaning": "傷口に塩を塗る、追い打ちをかける",
-          "example": "I already feel terrible, so please don't rub salt in the wound.",
-          "exampleJa": "もう十分落ち込んでるんだから、傷口に塩を塗るようなことはやめて。"
-        }
-      ],
-      "note": "rub salt into the wound(s) とも言う。"
-    },
-    {
-      "id": "drama:lug",
-      "headword": "lug",
-      "kind": "word",
-      "ipa": "/lʌɡ/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を（重そうに）引きずって運ぶ",
-          "example": "I had to lug this suitcase up five flights of stairs.",
-          "exampleJa": "このスーツケースを5階分も階段で引きずり上げなきゃならなかったんだ。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（体が大きくて）のろまなやつ",
-          "example": "Get out of the way, you big lug!",
-          "exampleJa": "どいてよ、このでくの坊！"
-        }
-      ],
-      "note": "you big lug は親しみをこめて言うこともある。"
-    },
-    {
-      "id": "drama:the-best-of-both-worlds",
-      "headword": "the best of both worlds",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "名詞句",
-          "meaning": "両方のいいとこ取り",
-          "example": "Working from home two days a week gives me the best of both worlds.",
-          "exampleJa": "週2日の在宅勤務で、両方のいいとこ取りができてるんだ。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "drama:hoopla",
-      "headword": "hoopla",
-      "kind": "word",
-      "ipa": "/ˈhuːplɑː/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "大騒ぎ、空騒ぎ",
-          "example": "I don't understand all the hoopla over that new phone.",
-          "exampleJa": "あの新しいスマホをめぐる大騒ぎがさっぱり分からないよ。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "drama:perk-up",
-      "headword": "perk up",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "動詞句",
-          "meaning": "〜を元気づける",
-          "example": "A hot cup of coffee will perk you up.",
-          "exampleJa": "熱いコーヒーを一杯飲めば元気が出るよ。"
-        },
-        {
-          "pos": "動詞句",
-          "meaning": "（話を聞いて）急に興味を示す",
-          "example": "The kids perked up when I mentioned ice cream.",
-          "exampleJa": "アイスの話をしたとたん、子どもたちが目を輝かせた。"
-        }
-      ],
-      "note": "「元気になる」の意味は eiken-1 の perk に掲載。perk A up の語順もある。"
-    },
-    {
       "id": "drama:rinky-dink",
       "headword": "rinky-dink",
       "kind": "word",
@@ -1592,6 +1469,111 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "drama:throw-up",
+      "headword": "throw up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "吐く、もどす",
+          "example": "I think I'm going to throw up. Pull the car over, please.",
+          "exampleJa": "吐きそう。車を止めて、お願い。"
+        }
+      ],
+      "note": "puke より穏やかな言い方。throw up one's hands は「お手上げだと諦める」。"
+    },
+    {
+      "id": "drama:off-color",
+      "headword": "off-color",
+      "kind": "word",
+      "ipa": "/ˌɔːf ˈkʌlər/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（冗談などが）下品な、きわどい",
+          "example": "Grandpa told an off-color joke at dinner, and Mom looked horrified.",
+          "exampleJa": "おじいちゃんが夕食の席できわどい冗談を言って、ママはぎょっとしていた。"
+        }
+      ],
+      "note": "英では「体調がすぐれない」の意味でも使う。"
+    },
+    {
+      "id": "drama:give-a-the-creeps",
+      "headword": "give A the creeps",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "Aをぞっとさせる、気味悪がらせる",
+          "example": "That old doll in the attic really gives me the creeps.",
+          "exampleJa": "屋根裏のあの古い人形、本当に気味が悪い。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:chaser",
+      "headword": "chaser",
+      "kind": "word",
+      "ipa": "/ˈtʃeɪsər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "チェイサー（強い酒の後に飲む水など）",
+          "example": "He downed the shot and grabbed a glass of water as a chaser.",
+          "exampleJa": "彼はショットを一気に飲み干し、チェイサーに水を1杯つかんだ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:what-goes-around-comes-around",
+      "headword": "what goes around comes around",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "因果応報だ、したことは自分に返ってくる",
+          "example": "He cheated everyone, and now he's been cheated. What goes around comes around.",
+          "exampleJa": "あいつはみんなをだましてきて、今度は自分がだまされた。因果応報だよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:sorted",
+      "headword": "sorted",
+      "kind": "word",
+      "ipa": "/ˈsɔːrtɪd/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（問題などが）片付いた、手配済みの",
+          "example": "Don't worry about the tickets for tonight. It's all sorted.",
+          "exampleJa": "今夜のチケットのことは心配しないで。全部手配済みだから。"
+        }
+      ],
+      "note": "主に英のくだけた表現。get A sorted「Aを片付ける」。"
+    },
+    {
+      "id": "drama:can-t-complain",
+      "headword": "can't complain",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "まあまあだよ、悪くないよ",
+          "example": "How's business these days? — Can't complain. We're busier than last year.",
+          "exampleJa": "最近、商売はどう？――まあまあだね。去年より忙しいよ。"
+        }
+      ],
+      "note": "How are you? などへの返事として使う。"
     }
   ]
 }

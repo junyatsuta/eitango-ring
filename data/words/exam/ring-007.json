@@ -4,48 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "exam:reservoir",
-      "headword": "reservoir",
-      "kind": "word",
-      "ipa": "/ˈrezərvwɑːr/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "貯水池、貯水湖",
-          "example": "The town gets most of its drinking water from a reservoir in the hills.",
-          "exampleJa": "その町は飲み水の大半を丘の上の貯水池から得ている。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（知識・人材などの）蓄え、宝庫",
-          "example": "Older people are a rich reservoir of knowledge about local history.",
-          "exampleJa": "お年寄りは地域の歴史に関する豊かな知識の宝庫だ。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "exam:antique",
-      "headword": "antique",
-      "kind": "word",
-      "ipa": "/ænˈtiːk/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "骨董の、年代物の",
-          "example": "My grandmother keeps her letters in an antique wooden box.",
-          "exampleJa": "祖母は手紙を年代物の木箱にしまっている。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "骨董品",
-          "example": "The shop sells antiques that are more than a hundred years old.",
-          "exampleJa": "その店では100年以上前の骨董品を売っている。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "exam:archaeology",
       "headword": "archaeology",
       "kind": "word",
@@ -1721,6 +1679,36 @@
           "meaning": "〜を記念して、〜をしのんで",
           "example": "The family planted a tree in memory of their grandfather.",
           "exampleJa": "家族は祖父をしのんで木を1本植えた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:allege",
+      "headword": "allege",
+      "kind": "word",
+      "ipa": "/əˈledʒ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜だと（証拠なしに）主張する",
+          "example": "The report alleges that the company ignored several safety warnings.",
+          "exampleJa": "その報告書は、その会社がいくつかの安全上の警告を無視したと主張している。"
+        }
+      ],
+      "note": "allege that ... の形が多い。形容詞 alleged（申し立てられた、疑惑の）もよく使う。"
+    },
+    {
+      "id": "exam:commonplace",
+      "headword": "commonplace",
+      "kind": "word",
+      "ipa": "/ˈkɑːmənpleɪs/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ありふれた、よくある",
+          "example": "Smartphones, once a luxury, have become commonplace among teenagers.",
+          "exampleJa": "かつてはぜいたく品だったスマートフォンも、今では十代の間でありふれたものになった。"
         }
       ],
       "note": null

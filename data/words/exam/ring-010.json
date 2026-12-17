@@ -4,36 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "exam:biodiversity",
-      "headword": "biodiversity",
-      "kind": "word",
-      "ipa": "/ˌbaɪoʊdaɪˈvɜːrsəti/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "生物の多様性",
-          "example": "Cutting down rain forests is a serious threat to the biodiversity of the region.",
-          "exampleJa": "熱帯雨林の伐採は、その地域の生物多様性にとって深刻な脅威だ。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "exam:cordial",
-      "headword": "cordial",
-      "kind": "word",
-      "ipa": "/ˈkɔːrdʒl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "心のこもった、友好的な",
-          "example": "The two leaders had a cordial meeting and promised to cooperate more closely.",
-          "exampleJa": "両首脳は友好的な会談を行い、より緊密に協力することを約束した。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "exam:crave",
       "headword": "crave",
       "kind": "word",
@@ -1691,6 +1661,42 @@
           "meaning": "〜を軽く見る、軽視する",
           "example": "He made light of his injury, but it was actually quite serious.",
           "exampleJa": "彼はけがを軽く扱っていたが、実はかなり深刻だった。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:smash",
+      "headword": "smash",
+      "kind": "word",
+      "ipa": "/smæʃ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を粉々に割る、打ち砕く",
+          "example": "The ball flew over the fence and smashed the kitchen window.",
+          "exampleJa": "ボールはフェンスを越えて飛び、台所の窓を粉々に割った。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "激しくぶつかる、衝突する",
+          "example": "The car skidded on the ice and smashed into a wall.",
+          "exampleJa": "車は氷の上でスリップし、壁に激突した。"
+        }
+      ],
+      "note": "smash into A（Aに激突する）。名詞で a smash hit（大ヒット）とも言う。"
+    },
+    {
+      "id": "exam:potent",
+      "headword": "potent",
+      "kind": "word",
+      "ipa": "/ˈpoʊtnt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "強力な、効き目の強い",
+          "example": "This medicine is quite potent, so you should take only one tablet a day.",
+          "exampleJa": "この薬はかなり強力なので、1日1錠だけ飲むようにしてください。"
         }
       ],
       "note": null

@@ -4,27 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "toeic600:seasonal",
-      "headword": "seasonal",
-      "kind": "word",
-      "ipa": "/ˈsiːzənl/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "季節の、季節限定の",
-          "example": "The café offers a seasonal menu that changes every three months.",
-          "exampleJa": "そのカフェは3か月ごとに変わる季節のメニューを出している。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "（仕事が）特定の時期だけの",
-          "example": "The resort hires seasonal workers every summer to handle the crowds.",
-          "exampleJa": "そのリゾートは毎年夏、混雑に対応するため季節雇用の従業員を雇う。"
-        }
-      ],
-      "note": "seasonal staff（季節雇用のスタッフ）、seasonal sale（季節のセール）"
-    },
-    {
       "id": "toeic600:coupon",
       "headword": "coupon",
       "kind": "word",
@@ -1622,6 +1601,21 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "toeic600:aircraft",
+      "headword": "aircraft",
+      "kind": "word",
+      "ipa": "/ˈerkræft/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "航空機",
+          "example": "All passengers must remain seated until the aircraft comes to a complete stop.",
+          "exampleJa": "航空機が完全に停止するまで、乗客の皆様は座ったままお待ちください。"
+        }
+      ],
+      "note": "単数形と複数形が同じ形。"
     }
   ]
 }

@@ -4,27 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "exam-adv:delegation",
-      "headword": "delegation",
-      "kind": "word",
-      "ipa": "/ˌdelɪˈɡeɪʃn/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "代表団、派遣団",
-          "example": "A trade delegation from the neighboring country arrived to discuss new agreements.",
-          "exampleJa": "新たな協定を話し合うため、隣国の貿易代表団が到着した。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（権限・仕事の）委任",
-          "example": "Effective delegation allows managers to focus on long-term planning instead of daily details.",
-          "exampleJa": "上手に仕事を任せることで、管理職は日々の細かな事柄ではなく長期計画に集中できる。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "exam-adv:classified",
       "headword": "classified",
       "kind": "word",
@@ -575,21 +554,6 @@
         }
       ],
       "note": "名詞（打倒）は /ˈoʊvərθroʊ/ と第1音節に強勢。活用は overthrow - overthrew - overthrown。"
-    },
-    {
-      "id": "exam-adv:lend-a-hand",
-      "headword": "lend a hand",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "動詞句",
-          "meaning": "手を貸す、手伝う",
-          "example": "Could you lend a hand moving these chairs into the next room?",
-          "exampleJa": "これらのいすを隣の部屋に運ぶのに手を貸してくれる？"
-        }
-      ],
-      "note": "lend A a hand（Aに手を貸す）の形でも使う。help より口語的な言い方。"
     },
     {
       "id": "exam-adv:discomfort",
@@ -1688,6 +1652,42 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "exam-adv:charisma",
+      "headword": "charisma",
+      "kind": "word",
+      "ipa": "/kəˈrɪzmə/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "カリスマ性、人を引きつける魅力",
+          "example": "The young leader's charisma attracted thousands of supporters to every speech he gave.",
+          "exampleJa": "その若い指導者のカリスマ性は、演説のたびに何千人もの支持者を引きつけた。"
+        }
+      ],
+      "note": "形容詞は charismatic（カリスマ性のある）。"
+    },
+    {
+      "id": "exam-adv:validate",
+      "headword": "validate",
+      "kind": "word",
+      "ipa": "/ˈvælɪdeɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜の正しさを立証する、〜を検証する",
+          "example": "Further experiments are needed to validate the results of the first study.",
+          "exampleJa": "最初の研究の結果を立証するには、さらなる実験が必要だ。"
+        },
+        {
+          "pos": "動詞",
+          "meaning": "（感情・考えなど）を認める、肯定する",
+          "example": "Good counselors validate their clients' feelings before offering any advice.",
+          "exampleJa": "優れたカウンセラーは、助言をする前に相談者の気持ちを受け止める。"
+        }
+      ],
+      "note": "形容詞は valid（妥当な、有効な）、名詞は validity（妥当性）。"
     }
   ]
 }

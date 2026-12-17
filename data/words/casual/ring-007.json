@@ -4,522 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "casual:needy",
-      "headword": "needy",
-      "kind": "word",
-      "ipa": "/ˈniːdi/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "かまってほしがる、依存的な",
-          "example": "My dog gets so needy when I'm working from home all day.",
-          "exampleJa": "一日中在宅で仕事していると、うちの犬はすごくかまってちゃんになる。"
-        },
-        {
-          "pos": "形容詞",
-          "meaning": "貧しい、生活に困っている",
-          "example": "Our club collects old clothes for needy families every winter.",
-          "exampleJa": "私たちのクラブは毎年冬に、生活に困っている家庭のために古着を集めている。"
-        }
-      ],
-      "note": "the needy で「貧しい人々」"
-    },
-    {
-      "id": "casual:i-m-good",
-      "headword": "I'm good",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "（申し出を断って）大丈夫、結構です",
-          "example": "\"Want another slice of pizza?\" \"I'm good, thanks. I'm totally full.\"",
-          "exampleJa": "「ピザもう一切れどう？」「大丈夫、ありがとう。もうお腹いっぱい。」"
-        },
-        {
-          "pos": "慣用句",
-          "meaning": "元気だよ、順調だよ",
-          "example": "\"Hey, how's it going?\" \"I'm good, just busy with school stuff.\"",
-          "exampleJa": "「やあ、調子どう？」「元気だよ、学校のことで忙しいだけ。」"
-        }
-      ],
-      "note": "断るときは No, thanks. とほぼ同じ働き"
-    },
-    {
-      "id": "casual:shoo",
-      "headword": "shoo",
-      "kind": "word",
-      "ipa": "/ʃuː/",
-      "senses": [
-        {
-          "pos": "間投詞",
-          "meaning": "しっ、あっちへ行け（動物などを追い払う）",
-          "example": "Shoo! Get away from my sandwich, you silly bird!",
-          "exampleJa": "しっしっ！私のサンドイッチから離れて、このおばかな鳥！"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "〜を追い払う",
-          "example": "She shooed the cat off the kitchen table again.",
-          "exampleJa": "彼女はまた猫を台所のテーブルから追い払った。"
-        }
-      ],
-      "note": "動詞は shoo A away / shoo A off の形が多い"
-    },
-    {
-      "id": "casual:holy-cow",
-      "headword": "holy cow",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "間投詞",
-          "meaning": "うわっ、なんてこった（驚き）",
-          "example": "Holy cow, did you see how fast that guy was running?",
-          "exampleJa": "うわっ、あの人めちゃくちゃ速く走ってたの見た？"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "casual:dough",
-      "headword": "dough",
-      "kind": "word",
-      "ipa": "/doʊ/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "お金（俗語）",
-          "example": "I'd love to go on the trip, but I don't have the dough.",
-          "exampleJa": "旅行には行きたいけど、お金がないんだ。"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（パンなどの）生地",
-          "example": "We made pizza dough from scratch last night, and it was so fun.",
-          "exampleJa": "昨夜はピザ生地を一から作って、すごく楽しかった。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "casual:hightail",
-      "headword": "hightail",
-      "kind": "word",
-      "ipa": "/ˈhaɪteɪl/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "急いで逃げる、すっ飛んで行く",
-          "example": "When it started raining, we hightailed it back to the car.",
-          "exampleJa": "雨が降り出したので、私たちは車まで急いで逃げ帰った。"
-        }
-      ],
-      "note": "hightail it (to / out of A) の形で使う"
-    },
-    {
-      "id": "casual:live-and-let-live",
-      "headword": "live and let live",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "人は人、自分は自分（干渉しない）",
-          "example": "I don't really get his style, but hey, live and let live.",
-          "exampleJa": "彼のスタイルはよくわからないけど、まあ人は人だよね。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "casual:snooty",
-      "headword": "snooty",
-      "kind": "word",
-      "ipa": "/ˈsnuːti/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "お高くとまった、横柄な",
-          "example": "The staff at that fancy café were kind of snooty to us.",
-          "exampleJa": "あのおしゃれなカフェの店員たちは、私たちにちょっとお高くとまった態度だった。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "casual:chuffed",
-      "headword": "chuffed",
-      "kind": "word",
-      "ipa": "/tʃʌft/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "すごくうれしい、大喜びの",
-          "example": "I was so chuffed when my friends threw me a surprise party.",
-          "exampleJa": "友達がサプライズパーティーを開いてくれて、すごくうれしかった。"
-        }
-      ],
-      "note": "主にイギリス英語。chuffed to bits で「大喜びで」"
-    },
-    {
-      "id": "casual:holy-moly",
-      "headword": "holy moly",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "間投詞",
-          "meaning": "うわー、すごい（驚き）",
-          "example": "Holy moly, this burger is bigger than my head!",
-          "exampleJa": "うわー、このハンバーガー、私の頭より大きい！"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "casual:spendy",
-      "headword": "spendy",
-      "kind": "word",
-      "ipa": "/ˈspendi/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "値段が高い、お金がかかる",
-          "example": "That new ramen place is really good, but it's a bit spendy.",
-          "exampleJa": "あの新しいラーメン屋はすごくおいしいけど、ちょっと高いんだよね。"
-        }
-      ],
-      "note": "expensive のくだけた言い方"
-    },
-    {
-      "id": "casual:glued-to-one-s-phone",
-      "headword": "glued to one's phone",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "形容詞句",
-          "meaning": "スマホに釘付けで",
-          "example": "My brother is glued to his phone at every family dinner.",
-          "exampleJa": "弟は家族で夕食を食べるときいつもスマホに釘付けだ。"
-        }
-      ],
-      "note": "be glued to A で「Aに釘付けになる」。glued to the TV なども"
-    },
-    {
-      "id": "casual:miffed",
-      "headword": "miffed",
-      "kind": "word",
-      "ipa": "/mɪft/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "ちょっとむっとした、むかついた",
-          "example": "She was a little miffed that nobody remembered her birthday.",
-          "exampleJa": "誰も誕生日を覚えていなかったので、彼女はちょっとむっとしていた。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "casual:smoko",
-      "headword": "smoko",
-      "kind": "word",
-      "ipa": "/ˈsmoʊkoʊ/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（仕事中の）ちょっとした休憩",
-          "example": "Let's finish this wall and then take a quick smoko.",
-          "exampleJa": "この壁を仕上げたら、ちょっと休憩しよう。"
-        }
-      ],
-      "note": "主にオーストラリア英語。もとは「たばこ休憩」だが、短い休憩全般に使う"
-    },
-    {
-      "id": "casual:you-do-you",
-      "headword": "you do you",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "好きにしなよ、あなたらしくいればいい",
-          "example": "Pineapple on pizza isn't my thing, but you do you.",
-          "exampleJa": "ピザにパイナップルは私の好みじゃないけど、好きにしなよ。"
-        }
-      ],
-      "note": "相手の選択を尊重する言い方。言い方によっては皮肉っぽく聞こえる"
-    },
-    {
-      "id": "casual:cheers",
-      "headword": "cheers",
-      "kind": "word",
-      "ipa": "/tʃɪrz/",
-      "senses": [
-        {
-          "pos": "間投詞",
-          "meaning": "乾杯",
-          "example": "Cheers, everyone, and happy birthday to the best roommate ever!",
-          "exampleJa": "みんな乾杯！そして最高のルームメイト、誕生日おめでとう！"
-        },
-        {
-          "pos": "間投詞",
-          "meaning": "ありがとう",
-          "example": "Cheers for the ride, mate. See you tomorrow!",
-          "exampleJa": "送ってくれてありがとう。また明日ね！"
-        },
-        {
-          "pos": "間投詞",
-          "meaning": "じゃあね",
-          "example": "Cheers, I'm heading home now, so text me later, okay?",
-          "exampleJa": "じゃあね、もう帰るから、あとでメッセージしてね。"
-        }
-      ],
-      "note": "「ありがとう」「じゃあね」の意味は主にイギリス・オーストラリア英語"
-    },
-    {
-      "id": "casual:outdoorsy",
-      "headword": "outdoorsy",
-      "kind": "word",
-      "ipa": "/aʊtˈdɔːrzi/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "アウトドア好きの",
-          "example": "I'm not very outdoorsy, so camping for a week sounds scary.",
-          "exampleJa": "私はあまりアウトドア派じゃないから、1週間キャンプなんて怖いよ。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "casual:sleep-tight",
-      "headword": "sleep tight",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "ぐっすり眠ってね（おやすみのあいさつ）",
-          "example": "Good night, sweetie. Sleep tight, and see you in the morning.",
-          "exampleJa": "おやすみ。ぐっすり眠ってね、また朝にね。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "casual:biccy",
-      "headword": "biccy",
-      "kind": "word",
-      "ipa": "/ˈbɪki/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "ビスケット",
-          "example": "Fancy a cup of tea and a biccy before we go?",
-          "exampleJa": "出かける前に、紅茶とビスケットでもどう？"
-        }
-      ],
-      "note": "biscuit のくだけた言い方。主にイギリス・オーストラリア英語。bikkie, biccie ともつづる"
-    },
-    {
-      "id": "casual:sweet-dreams",
-      "headword": "sweet dreams",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "いい夢を（おやすみのあいさつ）",
-          "example": "Thanks for the chat tonight. Sweet dreams, and talk to you tomorrow!",
-          "exampleJa": "今夜は話せてよかった。いい夢を、また明日話そうね！"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "casual:hogwash",
-      "headword": "hogwash",
-      "kind": "word",
-      "ipa": "/ˈhɑːɡwɑːʃ/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "たわごと、ばかげた話",
-          "example": "He says cats can predict earthquakes, but I think that's total hogwash.",
-          "exampleJa": "彼は猫が地震を予知できると言うけど、私はまったくのたわごとだと思う。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "casual:adios",
-      "headword": "adios",
-      "kind": "word",
-      "ipa": "/ˌɑːdiˈoʊs/",
-      "senses": [
-        {
-          "pos": "間投詞",
-          "meaning": "じゃあね、さよなら",
-          "example": "Okay, I'm out of here. Adios, guys, see you next week!",
-          "exampleJa": "よし、もう行くね。じゃあね、みんな、また来週！"
-        }
-      ],
-      "note": "スペイン語の adiós から"
-    },
-    {
-      "id": "casual:top-dog",
-      "headword": "top dog",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "名詞句",
-          "meaning": "一番偉い人、トップ、勝者",
-          "example": "After winning five games in a row, our team is top dog now.",
-          "exampleJa": "5連勝して、今やうちのチームがトップだ。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "casual:notif",
-      "headword": "notif",
-      "kind": "word",
-      "ipa": "/ˈnoʊtɪf/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（スマホなどの）通知",
-          "example": "I turned off my notifs so I can actually focus on studying.",
-          "exampleJa": "ちゃんと勉強に集中できるように、通知をオフにした。"
-        }
-      ],
-      "note": "notification の短縮形。複数形 notifs でよく使う"
-    },
-    {
-      "id": "casual:for-goodness-sake",
-      "headword": "for goodness' sake",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "頼むから、まったくもう（いら立ち・強い頼み）",
-          "example": "For goodness' sake, just text me back when you get home!",
-          "exampleJa": "頼むから、家に着いたらちゃんと返信してよ！"
-        }
-      ],
-      "note": "for heaven's sake も同じ意味"
-    },
-    {
-      "id": "casual:dish",
-      "headword": "dish",
-      "kind": "word",
-      "ipa": "/dɪʃ/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "うわさ話をする、（秘密を）話す",
-          "example": "Come on, dish! What happened on your date last night?",
-          "exampleJa": "ねえ、教えてよ！昨日のデートで何があったの？"
-        }
-      ],
-      "note": "dish on A（Aについてうわさ話をする）、dish the dirt（ゴシップを話す）の形も多い。名詞の「皿、料理」も基本の意味"
-    },
-    {
-      "id": "casual:toodles",
-      "headword": "toodles",
-      "kind": "word",
-      "ipa": "/ˈtuːdlz/",
-      "senses": [
-        {
-          "pos": "間投詞",
-          "meaning": "バイバイ（おどけた言い方）",
-          "example": "I'm going to bed now. Toodles, see you in the morning!",
-          "exampleJa": "もう寝るね。バイバイ、また朝にね！"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "casual:haters-gonna-hate",
-      "headword": "haters gonna hate",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "文句を言う人は何をしても言う（気にしない）",
-          "example": "Some people didn't like my new haircut, but haters gonna hate.",
-          "exampleJa": "新しい髪型を気に入らない人もいたけど、文句を言う人は何をしても言うからね。"
-        }
-      ],
-      "note": "gonna = going to。批判を気にしないという開き直りの表現"
-    },
-    {
-      "id": "casual:ta-ta",
-      "headword": "ta-ta",
-      "kind": "word",
-      "ipa": "/tɑːˈtɑː/",
-      "senses": [
-        {
-          "pos": "間投詞",
-          "meaning": "バイバイ",
-          "example": "Ta-ta for now, I'll call you after work tonight!",
-          "exampleJa": "じゃあまたね、今夜仕事が終わったら電話するよ！"
-        }
-      ],
-      "note": "主にイギリス英語。ta-ta for now は TTFN と略すこともある"
-    },
-    {
-      "id": "casual:frat",
-      "headword": "frat",
-      "kind": "word",
-      "ipa": "/fræt/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（大学の）男子学生社交クラブ",
-          "example": "My cousin joined a frat, and now he's at parties every weekend.",
-          "exampleJa": "いとこは男子学生クラブに入って、今では毎週末パーティーに行っている。"
-        }
-      ],
-      "note": "fraternity の短縮形。主にアメリカ英語。frat party など"
-    },
-    {
-      "id": "casual:over-my-dead-body",
-      "headword": "over my dead body",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "絶対にだめ、死んでもいやだ",
-          "example": "You want to borrow my new car for a road trip? Over my dead body!",
-          "exampleJa": "ドライブ旅行に私の新車を借りたいって？絶対にだめ！"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "casual:ambo",
-      "headword": "ambo",
-      "kind": "word",
-      "ipa": "/ˈæmboʊ/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "救急車",
-          "example": "He fell off his bike and hurt his head, so we called an ambo.",
-          "exampleJa": "彼が自転車から落ちて頭をけがしたので、救急車を呼んだ。"
-        }
-      ],
-      "note": "ambulance の短縮形。主にオーストラリア英語。救急隊員を指すこともある"
-    },
-    {
       "id": "casual:shoot-one-s-shot",
       "headword": "shoot one's shot",
       "kind": "phrase",
@@ -965,21 +449,6 @@
         }
       ],
       "note": "主にイギリス英語"
-    },
-    {
-      "id": "casual:works-for-me",
-      "headword": "works for me",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "それでいいよ、賛成",
-          "example": "Meeting at the station at seven? Yeah, works for me.",
-          "exampleJa": "7時に駅で待ち合わせ？うん、それでいいよ。"
-        }
-      ],
-      "note": "That works for me. の省略形"
     },
     {
       "id": "casual:phony",
@@ -1586,6 +1055,519 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "casual:doohickey",
+      "headword": "doohickey",
+      "kind": "word",
+      "ipa": "/ˈduːhɪki/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "あれ、何とかいうもの（名前の分からない小物）",
+          "example": "What's this little doohickey on the side of the printer for?",
+          "exampleJa": "プリンターの横にあるこの小さいやつ、何に使うの？"
+        }
+      ],
+      "note": "名前を知らない・思い出せない道具や部品を指すくだけた語。"
+    },
+    {
+      "id": "casual:crib",
+      "headword": "crib",
+      "kind": "word",
+      "ipa": "/krɪb/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "家、自宅（スラング）",
+          "example": "Come over to my crib after school and we can play games.",
+          "exampleJa": "放課後うちに来なよ、ゲームしよう。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ベビーベッド（米）",
+          "example": "The baby finally fell asleep in her crib.",
+          "exampleJa": "赤ちゃんがやっとベビーベッドで眠った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:cat-got-your-tongue",
+      "headword": "cat got your tongue",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "黙っちゃってどうしたの？",
+          "example": "You're so quiet tonight. What's wrong, cat got your tongue?",
+          "exampleJa": "今夜はやけに静かだね。どうしたの、口がきけなくなった？"
+        }
+      ],
+      "note": "(Has the) cat got your tongue? の形で、黙っている相手をからかい気味に言う。"
+    },
+    {
+      "id": "casual:catty",
+      "headword": "catty",
+      "kind": "word",
+      "ipa": "/ˈkæti/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "意地悪な、陰口っぽい",
+          "example": "She made a catty comment about my new haircut in front of everyone.",
+          "exampleJa": "彼女はみんなの前で私の新しい髪型について意地悪なことを言った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:bratty",
+      "headword": "bratty",
+      "kind": "word",
+      "ipa": "/ˈbræti/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（子どもが）わがままな、生意気な",
+          "example": "My little cousin gets really bratty when he doesn't get his way.",
+          "exampleJa": "小さいいとこは思い通りにならないとすごくわがままになる。"
+        }
+      ],
+      "note": "brat（わがままな子ども）の形容詞形。"
+    },
+    {
+      "id": "casual:oh-dear",
+      "headword": "oh dear",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "あらまあ、おやおや",
+          "example": "Oh dear, I think I left my umbrella on the train.",
+          "exampleJa": "あらまあ、電車に傘を忘れてきたみたい。"
+        }
+      ],
+      "note": "困ったときや驚いたときに使う、やや控えめな言い方。"
+    },
+    {
+      "id": "casual:skint",
+      "headword": "skint",
+      "kind": "word",
+      "ipa": "/skɪnt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "金欠の、一文無しの（英）",
+          "example": "I can't come out this weekend, I'm totally skint until payday.",
+          "exampleJa": "今週末は出かけられないよ、給料日まで完全に金欠なんだ。"
+        }
+      ],
+      "note": "主にイギリス英語。"
+    },
+    {
+      "id": "casual:flaky",
+      "headword": "flaky",
+      "kind": "word",
+      "ipa": "/ˈfleɪki/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "（約束を）すっぽかしがちな、当てにならない",
+          "example": "Don't count on him for the trip, he's really flaky about plans.",
+          "exampleJa": "旅行のことで彼を当てにしないで、予定をすぐドタキャンするから。"
+        },
+        {
+          "pos": "形容詞",
+          "meaning": "（生地などが）薄くはがれる、サクサクの",
+          "example": "This pie has a light, flaky crust that melts in your mouth.",
+          "exampleJa": "このパイは軽くてサクサクの生地で、口の中でとろける。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:fat-chance",
+      "headword": "fat chance",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "まさか、そんなわけない",
+          "example": "Me, wake up at five on a Sunday? Fat chance!",
+          "exampleJa": "私が日曜の朝5時に起きる？まさか！"
+        }
+      ],
+      "note": "「見込みはほとんどない」という皮肉な言い方。"
+    },
+    {
+      "id": "casual:shindig",
+      "headword": "shindig",
+      "kind": "word",
+      "ipa": "/ˈʃɪndɪɡ/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "にぎやかなパーティー、集まり",
+          "example": "We're having a little shindig at our place on Saturday, you should come.",
+          "exampleJa": "土曜にうちでちょっとしたパーティーをやるから、来なよ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:real-talk",
+      "headword": "real talk",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "マジな話、本音を言うと",
+          "example": "Real talk, I think you should apologize to her first.",
+          "exampleJa": "マジな話、君のほうから先に彼女に謝るべきだと思う。"
+        }
+      ],
+      "note": "冗談抜きで本音を言うときの前置き。"
+    },
+    {
+      "id": "casual:mooch",
+      "headword": "mooch",
+      "kind": "word",
+      "ipa": "/muːtʃ/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（人に）たかる、ただでもらう",
+          "example": "He's always mooching snacks off his roommates instead of buying his own.",
+          "exampleJa": "彼は自分で買わずに、いつもルームメイトにお菓子をたかっている。"
+        }
+      ],
+      "note": "mooch off A（Aにたかる）の形でよく使う。"
+    },
+    {
+      "id": "casual:pops",
+      "headword": "pops",
+      "kind": "word",
+      "ipa": "/pɑːps/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "父さん、親父",
+          "example": "I'm going fishing with my pops this weekend.",
+          "exampleJa": "今週末は親父と釣りに行くんだ。"
+        }
+      ],
+      "note": "年配の男性への親しげな呼びかけにも使う。"
+    },
+    {
+      "id": "casual:been-there-done-that",
+      "headword": "been there done that",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "もう経験済みだよ（もういい）",
+          "example": "Camping in the rain? Been there, done that, never again.",
+          "exampleJa": "雨の中でキャンプ？もう経験済み、二度とごめんだよ。"
+        }
+      ],
+      "note": "書くときは Been there, done that. とコンマを入れることが多い。"
+    },
+    {
+      "id": "casual:otp",
+      "headword": "otp",
+      "kind": "word",
+      "ipa": "/ˌoʊ tiː ˈpiː/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "推しカップル",
+          "example": "Those two characters are my OTP, I really want them to end up together.",
+          "exampleJa": "あの2人のキャラは私の推しカップルで、絶対に結ばれてほしい。"
+        }
+      ],
+      "note": "one true pairing の略。ファンが一番応援する組み合わせ。OTP と大文字でも書く。IT用語では one-time password（ワンタイムパスワード）の略。"
+    },
+    {
+      "id": "casual:repost",
+      "headword": "repost",
+      "kind": "word",
+      "ipa": "/ˌriːˈpoʊst/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜を再投稿する、シェアする",
+          "example": "I reposted her video because it was too funny not to share.",
+          "exampleJa": "おもしろすぎてシェアせずにいられなかったので、彼女の動画を再投稿した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "再投稿（された投稿）",
+          "example": "This is a repost, but I still laugh every time I see it.",
+          "exampleJa": "これは再投稿だけど、見るたびにやっぱり笑っちゃう。"
+        }
+      ],
+      "note": "名詞は /ˈriːpoʊst/ と前に強勢を置くことが多い。"
+    },
+    {
+      "id": "casual:oh-brother",
+      "headword": "oh brother",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "やれやれ、勘弁してよ",
+          "example": "Oh brother, he's telling that same boring story again.",
+          "exampleJa": "やれやれ、彼またあの退屈な話をしてるよ。"
+        }
+      ],
+      "note": "あきれたときに使う。兄弟とは関係ない。"
+    },
+    {
+      "id": "casual:naff",
+      "headword": "naff",
+      "kind": "word",
+      "ipa": "/næf/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "ダサい、しょぼい（英）",
+          "example": "I thought the decorations at the party were a bit naff.",
+          "exampleJa": "パーティーの飾りつけはちょっとダサいと思った。"
+        }
+      ],
+      "note": "主にイギリス英語。"
+    },
+    {
+      "id": "casual:live-rent-free-in-a-s-head",
+      "headword": "live rent-free in A's head",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（考え・出来事が）Aの頭から離れない",
+          "example": "That awkward thing I said last week is living rent-free in my head.",
+          "exampleJa": "先週言っちゃった気まずいひと言が、ずっと頭から離れない。"
+        }
+      ],
+      "note": "「家賃も払わずに頭の中に住みついている」というたとえ。どうでもいいことが気になり続けるニュアンス。"
+    },
+    {
+      "id": "casual:schmooze",
+      "headword": "schmooze",
+      "kind": "word",
+      "ipa": "/ʃmuːz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（下心をもって）愛想よくおしゃべりする、取り入る",
+          "example": "He spent the whole party schmoozing with the boss.",
+          "exampleJa": "彼はパーティーの間ずっと上司にごまをすっていた。"
+        }
+      ],
+      "note": "schmooze with A の形でよく使う。"
+    },
+    {
+      "id": "casual:rellies",
+      "headword": "rellies",
+      "kind": "word",
+      "ipa": "/ˈreliz/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "親戚（豪・英）",
+          "example": "We're spending Christmas with the rellies again this year.",
+          "exampleJa": "今年もクリスマスは親戚と過ごすんだ。"
+        }
+      ],
+      "note": "relatives の短縮。主にオーストラリア英語。rellos とも言う。"
+    },
+    {
+      "id": "casual:hold-your-horses",
+      "headword": "hold your horses",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "ちょっと待って、落ち着いて",
+          "example": "Hold your horses, we can't leave until everyone's here.",
+          "exampleJa": "ちょっと待って、全員そろうまで出発できないよ。"
+        }
+      ],
+      "note": "あせっている相手を止めるときに使う。"
+    },
+    {
+      "id": "casual:swanky",
+      "headword": "swanky",
+      "kind": "word",
+      "ipa": "/ˈswæŋki/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "高級な、しゃれた",
+          "example": "They took us to a swanky restaurant with a view of the city.",
+          "exampleJa": "彼らは街が見渡せる高級レストランに連れて行ってくれた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:money-s-tight",
+      "headword": "money's tight",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "お金に余裕がない",
+          "example": "Money's tight this month, so I'm cooking at home a lot.",
+          "exampleJa": "今月はお金に余裕がないから、家でたくさん自炊してる。"
+        }
+      ],
+      "note": "Money is tight. の短縮形。tight（余裕のない）を使った決まり文句。"
+    },
+    {
+      "id": "casual:sarnie",
+      "headword": "sarnie",
+      "kind": "word",
+      "ipa": "/ˈsɑːrni/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サンドイッチ（英）",
+          "example": "I grabbed a cheese sarnie and a coffee for lunch.",
+          "exampleJa": "お昼にチーズサンドとコーヒーをさっと買った。"
+        }
+      ],
+      "note": "主にイギリス英語。"
+    },
+    {
+      "id": "casual:nosy",
+      "headword": "nosy",
+      "kind": "word",
+      "ipa": "/ˈnoʊzi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "詮索好きな、首を突っ込みたがる",
+          "example": "Sorry to be nosy, but who were you texting all night?",
+          "exampleJa": "詮索して悪いけど、一晩中誰とメッセージしてたの？"
+        }
+      ],
+      "note": "nosey ともつづる。"
+    },
+    {
+      "id": "casual:sure-thing",
+      "headword": "sure thing",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "いいよ、もちろん",
+          "example": "Can you grab me a drink? Sure thing, what do you want?",
+          "exampleJa": "飲み物を取ってくれる？いいよ、何がいい？"
+        }
+      ],
+      "note": "米口語では Thanks. に対して「どういたしまして」の意でも使う。"
+    },
+    {
+      "id": "casual:footy",
+      "headword": "footy",
+      "kind": "word",
+      "ipa": "/ˈfʊti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "サッカー（英）、フットボール（豪）",
+          "example": "Are you watching the footy at the pub tonight?",
+          "exampleJa": "今夜パブでサッカー見る？"
+        }
+      ],
+      "note": "イギリスではサッカー、オーストラリアではオーストラリアンフットボールやラグビーを指すことが多い。"
+    },
+    {
+      "id": "casual:homey",
+      "headword": "homey",
+      "kind": "word",
+      "ipa": "/ˈhoʊmi/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "家庭的でくつろげる、居心地のよい",
+          "example": "This café feels so homey with all the plants and soft chairs.",
+          "exampleJa": "このカフェは植物やふかふかの椅子があってすごくくつろげる。"
+        }
+      ],
+      "note": "「仲間、ダチ」の意のスラングは homie とつづるのが一般的。"
+    },
+    {
+      "id": "casual:no-offense",
+      "headword": "no offense",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "悪気はないんだけど",
+          "example": "No offense, but your cooking needs a little more salt.",
+          "exampleJa": "悪気はないんだけど、君の料理、もう少し塩が要るかも。"
+        }
+      ],
+      "note": "返事は None taken.（気にしてないよ）が定番。英では no offence とつづる。"
+    },
+    {
+      "id": "casual:gab",
+      "headword": "gab",
+      "kind": "word",
+      "ipa": "/ɡæb/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "ぺちゃくちゃしゃべる",
+          "example": "We gabbed on the phone for two hours last night.",
+          "exampleJa": "昨夜は電話で2時間もぺちゃくちゃしゃべった。"
+        }
+      ],
+      "note": "have the gift of (the) gab（口が達者だ）という言い方もある。"
+    },
+    {
+      "id": "casual:on-a-budget",
+      "headword": "on a budget",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "予算を抑えて、節約して",
+          "example": "Here are some easy ways to travel on a budget this summer.",
+          "exampleJa": "この夏、お金をかけずに旅行する簡単な方法を紹介します。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "casual:gn",
+      "headword": "gn",
+      "kind": "word",
+      "ipa": "/ˌdʒiː ˈen/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "おやすみ",
+          "example": "gn everyone, I have an early class tomorrow!",
+          "exampleJa": "みんなおやすみ、明日は朝早くから授業なんだ！"
+        }
+      ],
+      "note": "good night の略。チャットやSNSで書く略語で、口では good night と言うのが普通。"
     }
   ]
 }

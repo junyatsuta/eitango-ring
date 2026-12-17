@@ -4,36 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "exam-adv:precipitate",
-      "headword": "precipitate",
-      "kind": "word",
-      "ipa": "/prɪˈsɪpɪteɪt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を引き起こす、早める",
-          "example": "The sudden rise in oil prices precipitated a serious economic crisis.",
-          "exampleJa": "石油価格の急騰が深刻な経済危機を引き起こした。"
-        }
-      ],
-      "note": "形容詞「性急な」の意味もあり、その場合の発音は /prɪˈsɪpɪtət/。名詞 precipitation は「降水（量）」。"
-    },
-    {
-      "id": "exam-adv:nascent",
-      "headword": "nascent",
-      "kind": "word",
-      "ipa": "/ˈneɪsnt/",
-      "senses": [
-        {
-          "pos": "形容詞",
-          "meaning": "生まれたばかりの、初期の",
-          "example": "The nascent industry needed government support to compete with foreign companies.",
-          "exampleJa": "その新興産業は、外国企業と競争するために政府の支援を必要としていた。"
-        }
-      ],
-      "note": null
-    },
-    {
       "id": "exam-adv:reprimand",
       "headword": "reprimand",
       "kind": "word",
@@ -1592,6 +1562,36 @@
         }
       ],
       "note": "not ... in so many words（はっきりとは言わないが）のように否定文で使うことが多い。"
+    },
+    {
+      "id": "exam-adv:discredit",
+      "headword": "discredit",
+      "kind": "word",
+      "ipa": "/dɪsˈkredɪt/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜の信用を失わせる、〜を疑わしくする",
+          "example": "New evidence discredited the theory that the disease was spread through water.",
+          "exampleJa": "新たな証拠によって、その病気が水を介して広がるという説は信用を失った。"
+        }
+      ],
+      "note": "名詞として「不信、不名誉」の意味もある。"
+    },
+    {
+      "id": "exam-adv:appease",
+      "headword": "appease",
+      "kind": "word",
+      "ipa": "/əˈpiːz/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "〜をなだめる、（譲歩して）〜を鎮める",
+          "example": "The government tried to appease the angry farmers by promising new subsidies.",
+          "exampleJa": "政府は新たな補助金を約束して、怒る農家をなだめようとした。"
+        }
+      ],
+      "note": "政治的な譲歩について使うことが多い。名詞 appeasement（宥和政策）。"
     }
   ]
 }

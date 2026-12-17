@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "exam-adv:brink",
-      "headword": "brink",
-      "kind": "word",
-      "ipa": "/brɪŋk/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（破滅などの）瀬戸際、寸前",
-          "example": "The company was on the brink of collapse when a new investor stepped in.",
-          "exampleJa": "新しい投資家が現れたとき、その会社は倒産寸前だった。"
-        }
-      ],
-      "note": "on the brink of 〜（〜の瀬戸際で）の形でよく使う"
-    },
-    {
       "id": "exam-adv:relentless",
       "headword": "relentless",
       "kind": "word",
@@ -1727,6 +1712,27 @@
           "meaning": "〜を装って、〜を口実に",
           "example": "The scammers collected money under the guise of a charity for sick children.",
           "exampleJa": "詐欺師たちは病気の子どものための慈善団体を装って金を集めた。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam-adv:delegation",
+      "headword": "delegation",
+      "kind": "word",
+      "ipa": "/ˌdelɪˈɡeɪʃn/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "代表団、派遣団",
+          "example": "A trade delegation from the neighboring country arrived to discuss new agreements.",
+          "exampleJa": "新たな協定を話し合うため、隣国の貿易代表団が到着した。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（権限・仕事の）委任",
+          "example": "Effective delegation allows managers to focus on long-term planning instead of daily details.",
+          "exampleJa": "上手に仕事を任せることで、管理職は日々の細かな事柄ではなく長期計画に集中できる。"
         }
       ],
       "note": null

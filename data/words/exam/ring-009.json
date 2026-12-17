@@ -4,42 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "exam:allocate",
-      "headword": "allocate",
-      "kind": "word",
-      "ipa": "/ˈæləkeɪt/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を割り当てる、配分する",
-          "example": "The city allocated more money to public schools this year.",
-          "exampleJa": "市は今年、公立学校により多くの予算を割り当てた。"
-        }
-      ],
-      "note": "allocate A to B（AをBに割り当てる）の形でよく使う。"
-    },
-    {
-      "id": "exam:diffuse",
-      "headword": "diffuse",
-      "kind": "word",
-      "ipa": "/dɪˈfjuːz/",
-      "senses": [
-        {
-          "pos": "動詞",
-          "meaning": "〜を広める、普及させる",
-          "example": "The internet has helped diffuse new ideas across the world very quickly.",
-          "exampleJa": "インターネットは新しい考えを世界中にとても速く広めるのに役立ってきた。"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "（光・においなどが）拡散する",
-          "example": "The smell of coffee slowly diffused through the whole house.",
-          "exampleJa": "コーヒーの香りがゆっくりと家じゅうに広がった。"
-        }
-      ],
-      "note": "形容詞（拡散した、まとまりのない）は /dɪˈfjuːs/ と発音する。"
-    },
-    {
       "id": "exam:intake",
       "headword": "intake",
       "kind": "word",
@@ -1745,6 +1709,36 @@
           "meaning": "〜の責任を取る、〜の報いを受ける",
           "example": "Someday he will have to answer for his dishonest actions.",
           "exampleJa": "いつか彼は自分の不正な行いの責任を取らなければならないだろう。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:biodiversity",
+      "headword": "biodiversity",
+      "kind": "word",
+      "ipa": "/ˌbaɪoʊdaɪˈvɜːrsəti/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "生物の多様性",
+          "example": "Cutting down rain forests is a serious threat to the biodiversity of the region.",
+          "exampleJa": "熱帯雨林の伐採は、その地域の生物多様性にとって深刻な脅威だ。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "exam:cordial",
+      "headword": "cordial",
+      "kind": "word",
+      "ipa": "/ˈkɔːrdʒl/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "心のこもった、友好的な",
+          "example": "The two leaders had a cordial meeting and promised to cooperate more closely.",
+          "exampleJa": "両首脳は友好的な会談を行い、より緊密に協力することを約束した。"
         }
       ],
       "note": null

@@ -4,123 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "drama:touchy-subject",
-      "headword": "touchy subject",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "名詞句",
-          "meaning": "触れられたくない話題、デリケートな話題",
-          "example": "Money is kind of a touchy subject with my dad, so don't bring it up.",
-          "exampleJa": "お金のことは父さんにはちょっと触れちゃいけない話題だから、持ち出さないで。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "drama:side-eye",
-      "headword": "side-eye",
-      "kind": "word",
-      "ipa": "/ˈsaɪd aɪ/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "（疑い・非難の）横目、じろっと見る目つき",
-          "example": "Why are you giving me the side-eye? I didn't do anything!",
-          "exampleJa": "なんで横目でにらんでるの？ 私は何もしてないよ！"
-        },
-        {
-          "pos": "動詞",
-          "meaning": "〜を横目でじろっと見る",
-          "example": "She side-eyed me when I took the last slice of pizza.",
-          "exampleJa": "最後のピザを取ったら、彼女に横目でじろっと見られた。"
-        }
-      ],
-      "note": "give A the side-eye の形でよく使う。"
-    },
-    {
-      "id": "drama:gallows-humor",
-      "headword": "gallows humor",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "名詞句",
-          "meaning": "（深刻な状況での）ブラックユーモア",
-          "example": "Nurses often use gallows humor just to get through a really bad night.",
-          "exampleJa": "看護師は、本当にひどい夜を乗り切るためにブラックユーモアをよく使う。"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "drama:ammo",
-      "headword": "ammo",
-      "kind": "word",
-      "ipa": "/ˈæmoʊ/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "弾薬",
-          "example": "We're almost out of ammo, so we need to fall back now!",
-          "exampleJa": "弾がほとんど残ってない、今すぐ後退するぞ！"
-        },
-        {
-          "pos": "名詞",
-          "meaning": "（口論・攻撃の）ネタ、材料",
-          "example": "Don't tell her about the party. You'll just give her more ammo.",
-          "exampleJa": "パーティーのことは彼女に言うなよ。攻撃のネタを増やすだけだ。"
-        }
-      ],
-      "note": "ammunition のくだけた短縮形。"
-    },
-    {
-      "id": "drama:every-cloud-has-a-silver-lining",
-      "headword": "every cloud has a silver lining",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "どんな悪いことにも良い面がある",
-          "example": "You lost the job, but every cloud has a silver lining, right?",
-          "exampleJa": "仕事はなくしたけど、悪いことばかりじゃないって言うだろ？"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "drama:high-flyer",
-      "headword": "high-flyer",
-      "kind": "word",
-      "ipa": "/ˌhaɪ ˈflaɪər/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "やり手、出世頭",
-          "example": "Her brother's a real high-flyer at some big law firm downtown.",
-          "exampleJa": "彼女のお兄さんは、街の大きな法律事務所で大活躍しているやり手なんだ。"
-        }
-      ],
-      "note": "high-flier ともつづる。"
-    },
-    {
-      "id": "drama:prank-call",
-      "headword": "prank call",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "名詞句",
-          "meaning": "いたずら電話",
-          "example": "Some kids keep making prank calls to the store every night.",
-          "exampleJa": "子どもたちが毎晩その店にいたずら電話をかけ続けている。"
-        }
-      ],
-      "note": "make a prank call の形でよく使う。"
-    },
-    {
       "id": "drama:comb-over",
       "headword": "comb-over",
       "kind": "word",
@@ -1568,6 +1451,117 @@
         }
       ],
       "note": "名詞の rock bottom（どん底）はふつうハイフンなし。hit rock bottom（どん底に落ちる）。"
+    },
+    {
+      "id": "drama:hit-rock-bottom",
+      "headword": "hit rock bottom",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "どん底に落ちる",
+          "example": "After I lost my job and my apartment, I really hit rock bottom.",
+          "exampleJa": "仕事も部屋も失って、本当にどん底に落ちたんだ。"
+        }
+      ],
+      "note": "価格や数値が「最低になる」の意味でも使う。"
+    },
+    {
+      "id": "drama:knock-knock",
+      "headword": "knock-knock",
+      "kind": "word",
+      "ipa": "/ˈnɑːk nɑːk/",
+      "senses": [
+        {
+          "pos": "間投詞",
+          "meaning": "トントン（ダジャレ問答の出だし）",
+          "example": "Knock-knock. Who's there? Come on, just play along with my joke!",
+          "exampleJa": "トントン。どちらさま？ほら、ちゃんと私のジョークに付き合ってよ！"
+        }
+      ],
+      "note": "Knock-knock. — Who's there? — … と続く言葉遊びを knock-knock joke という。ドアをノックするときに口で言うこともある。"
+    },
+    {
+      "id": "drama:end-of-story",
+      "headword": "end of story",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "話はそれで終わり、以上",
+          "example": "You're not going to that party tonight, end of story.",
+          "exampleJa": "今夜のパーティーには行かせません、以上。"
+        }
+      ],
+      "note": "これ以上議論しないという強い言い切り。period. とも言う。"
+    },
+    {
+      "id": "drama:safecracker",
+      "headword": "safecracker",
+      "kind": "word",
+      "ipa": "/ˈseɪfkrækər/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "金庫破り（人）",
+          "example": "The gang hired an old safecracker to open the bank's vault.",
+          "exampleJa": "一味は銀行の金庫室を開けるために、年配の金庫破りを雇った。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:lovers-quarrel",
+      "headword": "lovers' quarrel",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "痴話げんか",
+          "example": "Don't worry about them; it's just a lovers' quarrel. They'll make up soon.",
+          "exampleJa": "あの二人なら心配ないよ。ただの痴話げんかだから、すぐ仲直りするって。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "drama:sideswipe",
+      "headword": "sideswipe",
+      "kind": "word",
+      "ipa": "/ˈsaɪdswaɪp/",
+      "senses": [
+        {
+          "pos": "動詞",
+          "meaning": "（車が）〜の側面をこする、〜に横からぶつかる",
+          "example": "Some guy sideswiped my car in the parking lot and just drove off.",
+          "exampleJa": "駐車場でどこかの男が私の車の横をこすって、そのまま走り去ったんだ。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "ついでの当てこすり、皮肉",
+          "example": "She took a sideswipe at her ex during her wedding speech.",
+          "exampleJa": "彼女は結婚式のスピーチで、元恋人にちくりと皮肉を言った。"
+        }
+      ],
+      "note": "名詞は take a sideswipe at A「Aに当てこすりを言う」の形が多い。"
+    },
+    {
+      "id": "drama:summer-camp",
+      "headword": "summer camp",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "名詞句",
+          "meaning": "サマーキャンプ（子ども向けの夏の合宿）",
+          "example": "I met my best friend at summer camp when we were ten.",
+          "exampleJa": "親友とは10歳のときにサマーキャンプで出会ったんだ。"
+        }
+      ],
+      "note": "アメリカでは夏休みに数日〜数週間泊まり込みで参加するものが多い。"
     }
   ]
 }

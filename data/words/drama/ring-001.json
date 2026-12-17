@@ -124,27 +124,6 @@
       "note": "a rookie mistake（初心者がやりがちなミス）の形でもよく使う。"
     },
     {
-      "id": "drama:you-made-it",
-      "headword": "you made it",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "よく来たね、来られたんだね",
-          "example": "You made it! Come in, everyone's been waiting for you.",
-          "exampleJa": "来られたんだね！入って、みんな待ってたよ。"
-        },
-        {
-          "pos": "慣用句",
-          "meaning": "やったね、成功したね",
-          "example": "You passed the exam? You made it! I knew you could do it.",
-          "exampleJa": "試験に受かったの？やったね！君ならできると思ってたよ。"
-        }
-      ],
-      "note": "make it（hs2：間に合う・成功する）を使った決まり文句。"
-    },
-    {
       "id": "drama:diva",
       "headword": "diva",
       "kind": "word",
@@ -994,21 +973,6 @@
       "note": "have to の口語発音をつづった形。字幕やチャットで見かけるが、正式な文では使わない。"
     },
     {
-      "id": "drama:it-s-a-deal",
-      "headword": "it's a deal",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "慣用句",
-          "meaning": "それで決まり、いいよ",
-          "example": "You cook tonight and I'll wash the dishes. It's a deal.",
-          "exampleJa": "今夜は君が料理して、僕が皿を洗う。それで決まりね。"
-        }
-      ],
-      "note": "Deal! だけでも同じ意味。"
-    },
-    {
       "id": "drama:shoot",
       "headword": "shoot",
       "kind": "word",
@@ -1616,6 +1580,36 @@
         }
       ],
       "note": null
+    },
+    {
+      "id": "drama:i-m-here-for-you",
+      "headword": "I'm here for you",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "私がついてるよ、力になるよ",
+          "example": "Whatever happens with your dad, I'm here for you, okay?",
+          "exampleJa": "お父さんのことがどうなっても、私がついてるからね。"
+        }
+      ],
+      "note": "落ち込んでいる相手を励まし、支えるときの言葉。"
+    },
+    {
+      "id": "drama:cpr",
+      "headword": "CPR",
+      "kind": "word",
+      "ipa": "/ˌsiː piː ˈɑːr/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "心肺蘇生（法）",
+          "example": "He's not breathing! Does anyone here know how to do CPR?",
+          "exampleJa": "彼、息をしてない！誰か心肺蘇生ができる人はいませんか？"
+        }
+      ],
+      "note": "cardiopulmonary resuscitation の略。do CPR / perform CPR の形で使う。"
     }
   ]
 }

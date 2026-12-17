@@ -1109,6 +1109,471 @@
         }
       ],
       "note": "疲れた様子の人を気づかうとき。友人・同僚に。"
+    },
+    {
+      "id": "daily:how-s-it-going",
+      "headword": "how's it going",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "元気？、調子どう？",
+          "example": "A: Hey, long time no see! How's it going these days? B: Pretty good, thanks. How about you?",
+          "exampleJa": "A: やあ、久しぶり！最近調子どう？ B: まあまあ元気だよ。そっちは？"
+        }
+      ],
+      "note": "友人・同僚など親しい相手へのあいさつ。返事は Good. / Not bad. などと軽く答え、How about you? と聞き返すことが多い。"
+    },
+    {
+      "id": "daily:seriously",
+      "headword": "seriously",
+      "kind": "word",
+      "ipa": "/ˈsɪriəsli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "本当に？（驚き・あきれ）",
+          "example": "A: I finished the whole pizza by myself. B: Seriously? In ten minutes?",
+          "exampleJa": "A: ピザを1人で丸ごと食べちゃった。 B: 本当に？10分で？"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "真剣に、本気で",
+          "example": "A: Are you really moving? B: Yes, I'm thinking seriously about it.",
+          "exampleJa": "A: 本当に引っ越すの？ B: うん、本気で考えてるよ。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "ひどく、深刻に",
+          "example": "A: Was anyone hurt? B: Nobody was seriously hurt, thank goodness.",
+          "exampleJa": "A: けが人はいた？ B: 大けがをした人はいなかったよ、よかった。"
+        }
+      ],
+      "note": "友人や同僚との会話で。驚き・あきれを表す Seriously? は親しい間柄向きで、目上の人には使わない。"
+    },
+    {
+      "id": "daily:take-care",
+      "headword": "take care",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "じゃあね、元気でね（別れのあいさつ）",
+          "example": "A: It was great seeing you. B: You too. Take care, and text me when you get home!",
+          "exampleJa": "A: 会えてうれしかったよ。 B: こちらこそ。元気でね、家に着いたらメッセージちょうだい！"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "気をつける",
+          "example": "A: It's icy out there. B: I know. I'll take care not to slip.",
+          "exampleJa": "A: 外は凍ってるよ。 B: わかってる。滑らないように気をつけるよ。"
+        }
+      ],
+      "note": "別れ際のあいさつとして友人・同僚・知人に広く使える。take care of（〜の世話をする）とは別の決まり文句。"
+    },
+    {
+      "id": "daily:honestly",
+      "headword": "honestly",
+      "kind": "word",
+      "ipa": "/ˈɑːnɪstli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "正直言って、本当に",
+          "example": "A: What did you think of the movie? B: Honestly, I liked the first one better.",
+          "exampleJa": "A: 映画どうだった？ B: 正直言うと、1作目のほうが好きだな。"
+        },
+        {
+          "pos": "間投詞",
+          "meaning": "（あきれて）まったくもう",
+          "example": "A: I forgot my keys again. B: Honestly! That's the third time this week.",
+          "exampleJa": "A: また鍵を忘れちゃった。 B: まったくもう！今週3回目だよ。"
+        },
+        {
+          "pos": "副詞",
+          "meaning": "正直に",
+          "example": "A: Do you like my cooking? B: Honestly? Yes, it's delicious.",
+          "exampleJa": "A: 私の料理どう？ B: 正直に言うと、おいしいよ。"
+        }
+      ],
+      "note": "友人や同僚との会話で。意見を率直に言うときの前置きや、あきれたときの Honestly! に使う。"
+    },
+    {
+      "id": "daily:sounds-good",
+      "headword": "sounds good",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "いいね、了解",
+          "example": "A: Let's meet at the café at noon. B: Sounds good, see you there!",
+          "exampleJa": "A: 正午にカフェで会おう。 B: いいね、じゃあそこで！"
+        }
+      ],
+      "note": "友人・同僚からの提案に気軽に同意するとき。That sounds good. の主語が省略された形。"
+    },
+    {
+      "id": "daily:count-me-in",
+      "headword": "count me in",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "私も参加する、仲間に入れて",
+          "example": "A: We're going camping next weekend. B: Sounds fun! Count me in.",
+          "exampleJa": "A: 来週末キャンプに行くんだ。 B: 楽しそう！私も入れて。"
+        }
+      ],
+      "note": "友人同士・職場の誘いに「参加する」と答えるとき。反対は Count me out.（私は抜けるよ）。"
+    },
+    {
+      "id": "daily:what-a-shame",
+      "headword": "what a shame",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "それは残念",
+          "example": "A: I can't come to the party. B: Oh, what a shame! Maybe next time.",
+          "exampleJa": "A: パーティーに行けなくなったんだ。 B: ああ、それは残念！また今度ね。"
+        }
+      ],
+      "note": "友人や同僚の残念な知らせに同情を示すとき。shame（残念なこと）を使った決まり文句。"
+    },
+    {
+      "id": "daily:tell-me-about-it",
+      "headword": "tell me about it",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "本当にそうだよね",
+          "example": "A: This homework is taking forever. B: Tell me about it. I'm only halfway done.",
+          "exampleJa": "A: この宿題、いつまでたっても終わらない。 B: ほんとそうだよね。まだ半分しか終わってないよ。"
+        }
+      ],
+      "note": "友人同士で、相手の愚痴や感想に強く共感するとき。文字どおり「それについて話して」の意味でも使うので、文脈で判断する。"
+    },
+    {
+      "id": "daily:sleep-in",
+      "headword": "sleep in",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（わざと）朝遅くまで寝る",
+          "example": "A: Any plans tomorrow? B: Not really. I'm going to sleep in until ten.",
+          "exampleJa": "A: 明日は何か予定ある？ B: 特にないよ。10時まで寝るつもり。"
+        }
+      ],
+      "note": "友人や家族との会話で、休日の予定などを話すとき。うっかり寝過ごすのは oversleep。"
+    },
+    {
+      "id": "daily:basically",
+      "headword": "basically",
+      "kind": "word",
+      "ipa": "/ˈbeɪsɪkli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "要するに、ほぼ",
+          "example": "A: What's the plan? B: Basically, we need to leave now or we'll miss the train.",
+          "exampleJa": "A: どうするの？ B: 要するに、今出ないと電車に乗り遅れるってこと。"
+        }
+      ],
+      "note": "友人・同僚との会話で、話を短くまとめるとき。口癖のように使いすぎると雑に聞こえる。"
+    },
+    {
+      "id": "daily:i-guess",
+      "headword": "I guess",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "まあ〜かな、たぶん",
+          "example": "A: What are you doing tonight? B: I guess I'll just stay home and watch a movie.",
+          "exampleJa": "A: 今夜は何するの？ B: まあ、家で映画でも見ようかな。"
+        }
+      ],
+      "note": "友人・同僚との会話で、断定を避けて答えるとき。I guess so.（まあ、そうだね）の形も多い。"
+    },
+    {
+      "id": "daily:count-me-out",
+      "headword": "count me out",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "私は抜けるよ、私はやめておく",
+          "example": "A: Want to hike at five a.m.? B: Count me out. I need my sleep.",
+          "exampleJa": "A: 朝5時からハイキングしない？ B: 私はパス。睡眠が必要なの。"
+        }
+      ],
+      "note": "友人や同僚の誘いを断るとき。反対は Count me in.（私も入れて）。きっぱり断るので、相手によっては失礼になりうる。"
+    },
+    {
+      "id": "daily:i-mean",
+      "headword": "I mean",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "いや、つまり（言い直し）",
+          "example": "A: Is it cheap? B: Yes. I mean, no, it's not cheap, but it's worth it.",
+          "exampleJa": "A: それ安いの？ B: うん。いや、安くはないけど、その価値はあるよ。"
+        },
+        {
+          "pos": "慣用句",
+          "meaning": "だって、まあ（補足・前置き）",
+          "example": "A: Why are you going to the party? B: I mean, who doesn't love free food?",
+          "exampleJa": "A: なんでパーティーに行くの？ B: だって、ただの食べ物が嫌いな人なんている？"
+        }
+      ],
+      "note": "友人・同僚との会話で、言い直しや補足をするとき。前置きの I mean, ... は話しながら考えをまとめる合図にもなる。"
+    },
+    {
+      "id": "daily:fair-enough",
+      "headword": "fair enough",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "なるほど、それならしかたない",
+          "example": "A: I'm busy this week. B: Fair enough. Let's meet next week instead.",
+          "exampleJa": "A: 今週は忙しいんだ。 B: なるほど。じゃあ来週にしよう。"
+        }
+      ],
+      "note": "友人・同僚の言い分に納得したときの相づち。「それなら無理もない」と一歩引いて受け入れる響きがある。"
+    },
+    {
+      "id": "daily:catch-up",
+      "headword": "catch up",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（久しぶりに会って）近況を話す",
+          "example": "A: Let's grab lunch soon and catch up. B: Great idea. It's been ages!",
+          "exampleJa": "A: 近いうちにランチして近況を話そうよ。 B: いいね。すごく久しぶりだもんね！"
+        },
+        {
+          "pos": "動詞句",
+          "meaning": "（catch up on で）〜の遅れを取り戻す",
+          "example": "A: Are you free this weekend? B: Not really. I need to catch up on my homework.",
+          "exampleJa": "A: 今週末は空いてる？ B: あまり。たまった宿題を片付けないと。"
+        }
+      ],
+      "note": "友人や同僚と久しぶりに会うときの誘い文句。「〜に追いつく」は catch up with（hs1）。"
+    },
+    {
+      "id": "daily:you-know-what",
+      "headword": "you know what",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "あのさ、実はね（話を切り出す）",
+          "example": "A: You know what? Let's skip the gym. B: Really? Then let's get ice cream instead.",
+          "exampleJa": "A: あのさ、ジムはやめようよ。 B: ほんと？じゃあアイスを食べに行こう。"
+        }
+      ],
+      "note": "友人・同僚に、思いついたことや話を切り出すとき。You know what? と疑問文の形で使うことが多い。"
+    },
+    {
+      "id": "daily:it-s-on-me",
+      "headword": "it's on me",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "ここは私がおごるよ",
+          "example": "A: Let me pay for my part. B: Put your wallet away. It's on me tonight.",
+          "exampleJa": "A: 自分の分は払うよ。 B: 財布はしまって。今夜は私のおごりだよ。"
+        }
+      ],
+      "note": "友人同士や同僚との食事・会計の場面で。Lunch is on me. / This one's on me. のようにも言う。"
+    },
+    {
+      "id": "daily:no-way",
+      "headword": "no way",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "まさか、うそでしょ",
+          "example": "A: I got tickets for the concert! B: No way! That's amazing!",
+          "exampleJa": "A: コンサートのチケット取れたよ！ B: うそでしょ！すごい！"
+        },
+        {
+          "pos": "慣用句",
+          "meaning": "絶対いやだ、ありえない",
+          "example": "A: Can I borrow your new jacket? B: No way. You'll get it dirty.",
+          "exampleJa": "A: 新しいジャケット借りていい？ B: 絶対だめ。汚すでしょ。"
+        }
+      ],
+      "note": "友人・同僚との会話で、驚きや強い拒否を表す。目上の人への断りには強すぎて失礼になりうる。"
+    },
+    {
+      "id": "daily:my-treat",
+      "headword": "my treat",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "私のおごり",
+          "example": "A: Let's get some ice cream. B: Sure! A: My treat, since you helped me move.",
+          "exampleJa": "A: アイスを食べに行こう。 B: いいね！ A: 引っ越しを手伝ってくれたから、私のおごりね。"
+        }
+      ],
+      "note": "友人同士や職場の仲間に食事・飲み物をおごるとき。It's my treat. とも言う。"
+    },
+    {
+      "id": "daily:come-over",
+      "headword": "come over",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "（家に）遊びに来る、立ち寄る",
+          "example": "A: My parents are out tonight. B: Really? Want me to come over and watch a movie?",
+          "exampleJa": "A: 今夜は親が出かけてるんだ。 B: そうなの？うちに来て映画でも見ようか？"
+        }
+      ],
+      "note": "友人や家族を自宅に誘うとき。come over to A's place の形も使う。"
+    },
+    {
+      "id": "daily:keep-in-touch",
+      "headword": "keep in touch",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "連絡を取り合う",
+          "example": "A: It was great seeing you again. B: You too. Let's keep in touch, okay?",
+          "exampleJa": "A: また会えてうれしかった。 B: こちらこそ。これからも連絡取り合おうね。"
+        }
+      ],
+      "note": "別れ際や、久しぶりに会った友人・知人との会話で。keep in touch with A で「Aと連絡を取り合う」。stay in touch とも言う。"
+    },
+    {
+      "id": "daily:got-it",
+      "headword": "got it",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "了解、わかった",
+          "example": "A: Meet at the station at six, okay? B: Got it. See you then.",
+          "exampleJa": "A: 6時に駅で集合ね。 B: 了解。じゃあその時に。"
+        },
+        {
+          "pos": "慣用句",
+          "meaning": "（念を押して）わかった？",
+          "example": "A: Don't touch the cake until the party starts. Got it? B: Yes, I promise.",
+          "exampleJa": "A: パーティーが始まるまでケーキに触らないでね。わかった？ B: うん、約束する。"
+        }
+      ],
+      "note": "友人・同僚の説明や指示を理解したとき。I got it. / Gotcha. も同じように使う。"
+    },
+    {
+      "id": "daily:or-something",
+      "headword": "or something",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "〜か何か",
+          "example": "A: Do you want to grab coffee or something after class? B: Sure, that sounds nice.",
+          "exampleJa": "A: 授業のあとにコーヒーか何か飲みに行かない？ B: いいね、行こう。"
+        }
+      ],
+      "note": "友人・同僚への誘いや提案を、ぼかして気軽に言うとき。文末に付ける。"
+    },
+    {
+      "id": "daily:if-you-say-so",
+      "headword": "if you say so",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "あなたがそう言うなら（半信半疑）",
+          "example": "A: This shirt looks great on me, right? B: Well, if you say so.",
+          "exampleJa": "A: このシャツ、似合ってるでしょ？ B: まあ、君がそう言うなら。"
+        }
+      ],
+      "note": "友人同士の会話で。納得していない気持ちを含むことが多いので、目上の人には使わない。"
+    },
+    {
+      "id": "daily:no-problem",
+      "headword": "no problem",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "どういたしまして",
+          "example": "A: Thanks for lending me your notes. B: No problem. Good luck on the test!",
+          "exampleJa": "A: ノートを貸してくれてありがとう。 B: どういたしまして。テスト頑張って！"
+        },
+        {
+          "pos": "慣用句",
+          "meaning": "いいよ、問題ないよ（承諾）",
+          "example": "A: Can you pick me up at seven? B: No problem. See you then.",
+          "exampleJa": "A: 7時に迎えに来てくれる？ B: いいよ。じゃあその時に。"
+        }
+      ],
+      "note": "友人・同僚・店員との会話で、お礼や依頼への気軽な返事として使う。"
+    },
+    {
+      "id": "daily:long-time-no-see",
+      "headword": "long time no see",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "久しぶり",
+          "example": "A: Hey, long time no see! B: Hi! It's been ages. How have you been?",
+          "exampleJa": "A: やあ、久しぶり！ B: やあ！ほんと久しぶり。元気にしてた？"
+        }
+      ],
+      "note": "友人・知人に久しぶりに会ったときのあいさつ。くだけた決まり文句なので、目上の人にはふつう使わない。"
+    },
+    {
+      "id": "daily:see-you-around",
+      "headword": "see you around",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "またね（そのうち会おう）",
+          "example": "A: It was nice meeting you at the party. B: You too. See you around!",
+          "exampleJa": "A: パーティーで会えてよかった。 B: こちらこそ。またね！"
+        }
+      ],
+      "note": "友人・知人との別れ際に。次に会う予定が決まっていないときのあいさつ。"
     }
   ]
 }

@@ -4,21 +4,6 @@
   "title": null,
   "words": [
     {
-      "id": "toeic600:aircraft",
-      "headword": "aircraft",
-      "kind": "word",
-      "ipa": "/ˈerkræft/",
-      "senses": [
-        {
-          "pos": "名詞",
-          "meaning": "航空機",
-          "example": "All passengers must remain seated until the aircraft comes to a complete stop.",
-          "exampleJa": "航空機が完全に停止するまで、乗客の皆様は座ったままお待ちください。"
-        }
-      ],
-      "note": "単数形と複数形が同じ形。"
-    },
-    {
       "id": "toeic600:speedometer",
       "headword": "speedometer",
       "kind": "word",
@@ -739,27 +724,6 @@
       "note": "wine cellar で「ワイン貯蔵庫」。"
     },
     {
-      "id": "toeic600:drop-off",
-      "headword": "drop off",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "動詞句",
-          "meaning": "（人）を車から降ろす、送り届ける",
-          "example": "I can drop you off at the station on my way to work.",
-          "exampleJa": "出勤の途中で駅まで送っていけますよ。"
-        },
-        {
-          "pos": "動詞句",
-          "meaning": "〜を置いていく、届ける",
-          "example": "Please drop off your key at the front desk when you check out.",
-          "exampleJa": "チェックアウトの際は、鍵をフロントに預けてください。"
-        }
-      ],
-      "note": "drop A off / drop off A の両方の語順をとる。反対は pick up（〜を迎えに行く、受け取る）。"
-    },
-    {
       "id": "toeic600:necktie",
       "headword": "necktie",
       "kind": "word",
@@ -1004,21 +968,6 @@
         }
       ],
       "note": null
-    },
-    {
-      "id": "toeic600:just-in-case",
-      "headword": "just in case",
-      "kind": "phrase",
-      "ipa": null,
-      "senses": [
-        {
-          "pos": "副詞句",
-          "meaning": "念のため",
-          "example": "Bring an umbrella just in case. The forecast says it might rain.",
-          "exampleJa": "念のため傘を持っていきなさい。予報では雨が降るかもしれないそうだ。"
-        }
-      ],
-      "note": "in case（hs2、接続詞）に just を付け、文末に単独で置く副詞的な用法。just in case ＋節（〜するといけないから）の形もある。"
     },
     {
       "id": "toeic600:check",
@@ -1585,19 +1534,70 @@
       "note": "hand sanitizer（手指消毒液）の形でよく使う。"
     },
     {
-      "id": "toeic600:stop-by",
-      "headword": "stop by",
-      "kind": "phrase",
-      "ipa": null,
+      "id": "toeic600:condo",
+      "headword": "condo",
+      "kind": "word",
+      "ipa": "/ˈkɑːndoʊ/",
       "senses": [
         {
-          "pos": "動詞句",
-          "meaning": "（〜に）立ち寄る",
-          "example": "Please stop by the front desk to pick up your welcome package.",
-          "exampleJa": "ウェルカムパックを受け取りに、フロントにお立ち寄りください。"
+          "pos": "名詞",
+          "meaning": "分譲マンション（の一戸）",
+          "example": "They bought a two-bedroom condo near the train station last year.",
+          "exampleJa": "彼らは昨年、駅の近くに寝室が2つある分譲マンションを買った。"
         }
       ],
-      "note": "stop by A の形で場所を続けられる。"
+      "note": "condominium の短縮形"
+    },
+    {
+      "id": "toeic600:unfurnished",
+      "headword": "unfurnished",
+      "kind": "word",
+      "ipa": "/ʌnˈfɜːrnɪʃt/",
+      "senses": [
+        {
+          "pos": "形容詞",
+          "meaning": "家具の付いていない",
+          "example": "The apartment is unfurnished, so you will need to bring your own bed.",
+          "exampleJa": "そのアパートは家具なしなので、ベッドは自分で用意する必要がある。"
+        }
+      ],
+      "note": "反対は furnished（家具付きの）"
+    },
+    {
+      "id": "toeic600:originally",
+      "headword": "originally",
+      "kind": "word",
+      "ipa": "/əˈrɪdʒənəli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "もともとは、当初は",
+          "example": "The meeting was originally scheduled for Monday but was moved to Wednesday.",
+          "exampleJa": "会議は当初月曜日の予定だったが、水曜日に変更された。"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "toeic600:mailbox",
+      "headword": "mailbox",
+      "kind": "word",
+      "ipa": "/ˈmeɪlbɑːks/",
+      "senses": [
+        {
+          "pos": "名詞",
+          "meaning": "郵便受け、郵便ポスト",
+          "example": "Please check the mailbox before you leave the office each evening.",
+          "exampleJa": "毎晩退社する前に郵便受けを確認してください。"
+        },
+        {
+          "pos": "名詞",
+          "meaning": "（電子メールの）受信箱",
+          "example": "My mailbox is full, so I need to delete some old emails.",
+          "exampleJa": "受信箱がいっぱいなので、古いメールをいくつか削除しないといけない。"
+        }
+      ],
+      "note": null
     }
   ]
 }
