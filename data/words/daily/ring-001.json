@@ -1,0 +1,1513 @@
+{
+  "levelId": "daily",
+  "ring": 1,
+  "title": null,
+  "words": [
+    {
+      "id": "daily:i-can-t-make-it",
+      "headword": "I can't make it",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "行けない、都合がつかない",
+          "example": "A: Are you coming tonight? B: Sorry, I can't make it.",
+          "exampleJa": "A: 今夜来られる？ B: ごめん、行けないんだ。"
+        }
+      ],
+      "note": "誘いや約束を断るとき。友人同士・職場どちらでも使える。"
+    },
+    {
+      "id": "daily:i-don-t-think-so",
+      "headword": "I don't think so",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "そうは思わない、違うと思う",
+          "example": "A: Is he free today? B: I don't think so.",
+          "exampleJa": "A: 彼は今日ひま？ B: そうは思わないな。"
+        }
+      ],
+      "note": "相手の質問をやんわり否定するとき。友人・同僚に。"
+    },
+    {
+      "id": "daily:i-hope-so",
+      "headword": "I hope so",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "そうだといいな",
+          "example": "A: Will it stop raining soon? B: I hope so.",
+          "exampleJa": "A: 雨はもうすぐやむかな？ B: だといいね。"
+        }
+      ],
+      "note": "期待を込めて肯定するとき。誰に対しても使える。"
+    },
+    {
+      "id": "daily:i-see",
+      "headword": "I see",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "なるほど、分かりました",
+          "example": "A: The shop is closed today. B: I see. Thanks.",
+          "exampleJa": "A: 今日は店が休みなんだ。 B: なるほど。ありがとう。"
+        }
+      ],
+      "note": "説明を聞いて理解したときの相づち。職場や友人との会話で。"
+    },
+    {
+      "id": "daily:i-suppose",
+      "headword": "I suppose",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "まあそうだろうね、そう思うよ",
+          "example": "A: Can you help me? B: I suppose I can.",
+          "exampleJa": "A: 手伝ってくれる？ B: まあ、いいよ。"
+        }
+      ],
+      "note": "あまり気乗りしない同意や、ためらいながらの返事に。友人同士で。"
+    },
+    {
+      "id": "daily:i-ll-be-there",
+      "headword": "I'll be there",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "行きます、参加します",
+          "example": "A: The party starts at seven. B: Great, I'll be there.",
+          "exampleJa": "A: パーティーは7時からだよ。 B: いいね、行くよ。"
+        }
+      ],
+      "note": "約束や誘いに応じるとき。友人同士・職場で。"
+    },
+    {
+      "id": "daily:i-ll-get-back-to-you",
+      "headword": "I'll get back to you",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "あとで連絡します",
+          "example": "A: Can you join us? B: I'll get back to you tomorrow.",
+          "exampleJa": "A: 参加できる？ B: 明日あらためて連絡するよ。"
+        }
+      ],
+      "note": "その場で答えられないとき。職場や取引先との会話で。"
+    },
+    {
+      "id": "daily:i-ll-let-you-know",
+      "headword": "I'll let you know",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "分かったら知らせます",
+          "example": "A: Are you free Friday? B: I'll let you know soon.",
+          "exampleJa": "A: 金曜はあいてる？ B: すぐ知らせるね。"
+        }
+      ],
+      "note": "結果が分かったら知らせると伝えるとき。友人・同僚に。"
+    },
+    {
+      "id": "daily:i-ll-see-what-i-can-do",
+      "headword": "I'll see what I can do",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "できるだけやってみます",
+          "example": "A: Can you finish it today? B: I'll see what I can do.",
+          "exampleJa": "A: 今日中に終わらせられる？ B: できるだけやってみます。"
+        }
+      ],
+      "note": "確約はできないが努力するとき。職場や店員が客に対して。"
+    },
+    {
+      "id": "daily:i-ll-think-about-it",
+      "headword": "I'll think about it",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "考えておきます",
+          "example": "A: Want to join our club? B: I'll think about it.",
+          "exampleJa": "A: うちのクラブに入らない？ B: 考えておくよ。"
+        }
+      ],
+      "note": "その場で決めたくないとき。店員の勧誘や友人の誘いに対して。"
+    },
+    {
+      "id": "daily:i-m-afraid-not",
+      "headword": "I'm afraid not",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "残念ながら違います、できません",
+          "example": "A: Is the manager here? B: I'm afraid not.",
+          "exampleJa": "A: 店長はいらっしゃいますか？ B: あいにくおりません。"
+        }
+      ],
+      "note": "丁寧に断るとき。店員・職場・初対面の人との会話で。"
+    },
+    {
+      "id": "daily:i-m-all-set",
+      "headword": "I'm all set",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "もう大丈夫です、準備できています",
+          "example": "A: Need anything else? B: No thanks, I'm all set.",
+          "exampleJa": "A: 他に何かご入り用ですか？ B: いえ、もう大丈夫です。"
+        }
+      ],
+      "note": "店員に追加の案内を断るときや、準備ができたとき。"
+    },
+    {
+      "id": "daily:i-m-exhausted",
+      "headword": "I'm exhausted",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "もうくたくただ",
+          "example": "A: You look tired. B: Yeah, I'm exhausted.",
+          "exampleJa": "A: 疲れて見えるよ。 B: うん、くたくたなんだ。"
+        }
+      ],
+      "note": "疲れ果てたことを伝える。友人・家族・同僚に。"
+    },
+    {
+      "id": "daily:i-m-just-looking",
+      "headword": "I'm just looking",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "見ているだけです",
+          "example": "A: Can I help you? B: I'm just looking, thanks.",
+          "exampleJa": "A: 何かお探しですか？ B: 見ているだけです、ありがとう。"
+        }
+      ],
+      "note": "店員に声をかけられたときに断る定番表現。"
+    },
+    {
+      "id": "daily:i-m-not-sure",
+      "headword": "I'm not sure",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "よく分からない、自信がない",
+          "example": "A: Is this the right bus? B: I'm not sure.",
+          "exampleJa": "A: これで合ってるバスかな？ B: よく分からないな。"
+        }
+      ],
+      "note": "自信がないとき。友人・職場・店員など誰にでも。"
+    },
+    {
+      "id": "daily:i-m-on-my-way",
+      "headword": "I'm on my way",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "今向かっているところです",
+          "example": "A: Where are you? B: I'm on my way.",
+          "exampleJa": "A: どこにいるの？ B: 今向かってるよ。"
+        }
+      ],
+      "note": "移動中であることを伝える。友人・家族・同僚に。"
+    },
+    {
+      "id": "daily:i-m-running-late",
+      "headword": "I'm running late",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "遅れそうです",
+          "example": "A: Hi, I'm running late. B: No problem, take your time.",
+          "exampleJa": "A: もしもし、遅れそうなんだ。 B: 大丈夫、ゆっくりでいいよ。"
+        }
+      ],
+      "note": "遅刻しそうなとき。友人・職場に連絡するとき。"
+    },
+    {
+      "id": "daily:i-m-stuck",
+      "headword": "I'm stuck",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "行き詰まっている、身動きが取れない",
+          "example": "A: Need help? B: Yes, I'm stuck on this problem.",
+          "exampleJa": "A: 手伝おうか？ B: うん、この問題で詰まってるんだ。"
+        }
+      ],
+      "note": "作業や道で行き詰まったとき。友人・同僚に助けを求めて。"
+    },
+    {
+      "id": "daily:i-m-swamped",
+      "headword": "I'm swamped",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "忙殺されている、手が回らない",
+          "example": "A: Lunch today? B: Sorry, I'm swamped this week.",
+          "exampleJa": "A: 今日ランチどう？ B: ごめん、今週は忙しすぎて。"
+        }
+      ],
+      "note": "仕事や用事に追われているとき。職場や友人に。"
+    },
+    {
+      "id": "daily:absolutely",
+      "headword": "absolutely",
+      "kind": "word",
+      "ipa": "/ˌæbsəˈluːtli/",
+      "senses": [
+        {
+          "pos": "副詞",
+          "meaning": "もちろん、その通り",
+          "example": "A: Is it worth seeing? B: Absolutely!",
+          "exampleJa": "A: 見る価値ある？ B: もちろん！"
+        }
+      ],
+      "note": "強い同意。友人・職場で。「もちろん」より強調。"
+    },
+    {
+      "id": "daily:are-you-kidding-me",
+      "headword": "are you kidding me",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "冗談でしょ、うそでしょ",
+          "example": "A: The test is tomorrow. B: Are you kidding me?",
+          "exampleJa": "A: テストは明日だよ。 B: うそでしょ？"
+        }
+      ],
+      "note": "驚きや信じられない気持ち。友人同士で。冗談か本気かは口調で決まる。"
+    },
+    {
+      "id": "daily:as-far-as-i-know",
+      "headword": "as far as I know",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "私の知る限りでは",
+          "example": "A: Is the store open? B: As far as I know, yes.",
+          "exampleJa": "A: 店は開いてる？ B: 私の知る限りは開いてるよ。"
+        }
+      ],
+      "note": "確実ではない情報を述べるとき。友人・職場で。"
+    },
+    {
+      "id": "daily:as-far-as-i-m-concerned",
+      "headword": "as far as I'm concerned",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "私に関する限りは、私としては",
+          "example": "A: Should we change it? B: As far as I'm concerned, it's fine.",
+          "exampleJa": "A: 変えるべき？ B: 私としてはこのままでいいよ。"
+        }
+      ],
+      "note": "自分の立場の意見を述べる。職場や友人との議論で。"
+    },
+    {
+      "id": "daily:be-careful",
+      "headword": "be careful",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "気をつけて",
+          "example": "A: Be careful, the floor is wet. B: Thanks.",
+          "exampleJa": "A: 気をつけて、床がぬれてるよ。 B: ありがとう。"
+        }
+      ],
+      "note": "注意を促す。家族・友人・同僚に。"
+    },
+    {
+      "id": "daily:be-right-back",
+      "headword": "be right back",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "すぐ戻ります",
+          "example": "A: Where are you going? B: Be right back.",
+          "exampleJa": "A: どこ行くの？ B: すぐ戻るよ。"
+        }
+      ],
+      "note": "少し席を外すとき。友人・同僚に。"
+    },
+    {
+      "id": "daily:come-in",
+      "headword": "come in",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "入って、どうぞ",
+          "example": "A: Knock, knock. B: Come in, the door is open.",
+          "exampleJa": "A: トントン。 B: どうぞ入って、ドアは開いてるよ。"
+        }
+      ],
+      "note": "訪問者を迎え入れるとき。家や職場で。"
+    },
+    {
+      "id": "daily:come-on",
+      "headword": "come on",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "さあ、ねえ、お願い",
+          "example": "A: I can't do it. B: Come on, you can!",
+          "exampleJa": "A: できないよ。 B: ほら、きみならできる！"
+        }
+      ],
+      "note": "励ましや催促に。友人同士で。声の調子で意味が変わる。"
+    },
+    {
+      "id": "daily:do-me-a-favor",
+      "headword": "do me a favor",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "お願いがあります、頼みを聞いて",
+          "example": "A: Can you do me a favor? B: Sure, what is it?",
+          "exampleJa": "A: 頼み事してもいい？ B: いいよ、何？"
+        }
+      ],
+      "note": "頼み事を切り出すとき。友人・同僚に。"
+    },
+    {
+      "id": "daily:excuse-me",
+      "headword": "excuse me",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "すみません（呼びかけ）",
+          "example": "Excuse me, is this seat taken?",
+          "exampleJa": "すみません、この席は空いていますか？"
+        }
+      ],
+      "note": "声をかけるときや、人の前を通るとき。店員・見知らぬ人に。"
+    },
+    {
+      "id": "daily:feel-free",
+      "headword": "feel free",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "ご自由にどうぞ、遠慮なく",
+          "example": "A: Can I use this pen? B: Sure, feel free.",
+          "exampleJa": "A: このペン使っていい？ B: もちろん、どうぞ。"
+        }
+      ],
+      "note": "相手に遠慮しなくてよいと伝えるとき。職場・客に対して。"
+    },
+    {
+      "id": "daily:for-now",
+      "headword": "for now",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "今のところ、とりあえず",
+          "example": "A: Are we done? B: Yes, that's all for now.",
+          "exampleJa": "A: もう終わり？ B: うん、今のところはこれで全部。"
+        }
+      ],
+      "note": "一時的な状況を表す。友人・職場で。"
+    },
+    {
+      "id": "daily:forget-it",
+      "headword": "forget it",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "もういいよ、忘れて",
+          "example": "A: What did you say? B: Oh, forget it.",
+          "exampleJa": "A: 何て言ったの？ B: ああ、もういいよ。"
+        }
+      ],
+      "note": "話を打ち切るとき。やや投げやりな響きもあるため友人同士で。"
+    },
+    {
+      "id": "daily:get-it",
+      "headword": "get it",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "分かる、理解する",
+          "example": "A: Do you get it now? B: Yeah, I get it.",
+          "exampleJa": "A: もう分かった？ B: うん、分かったよ。"
+        }
+      ],
+      "note": "相手の話や冗談が分かったとき。友人・同僚に。"
+    },
+    {
+      "id": "daily:give-it-a-shot",
+      "headword": "give it a shot",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "試しにやってみる",
+          "example": "A: I've never skied. B: Give it a shot!",
+          "exampleJa": "A: スキーはやったことないんだ。 B: 試しにやってみなよ！"
+        }
+      ],
+      "note": "気軽に挑戦を勧めるとき。友人同士で。"
+    },
+    {
+      "id": "daily:give-it-a-try",
+      "headword": "give it a try",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "試してみる",
+          "example": "A: Should I use this app? B: Sure, give it a try.",
+          "exampleJa": "A: このアプリ使うべき？ B: うん、試してみなよ。"
+        }
+      ],
+      "note": "新しいことを試す。友人・家族・職場で。"
+    },
+    {
+      "id": "daily:give-me-a-hand",
+      "headword": "give me a hand",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "手を貸して、手伝って",
+          "example": "A: Could you give me a hand with this box? B: Sure.",
+          "exampleJa": "A: この箱を運ぶのを手伝ってくれる？ B: いいよ。"
+        }
+      ],
+      "note": "手伝いを頼むとき。友人・家族・同僚に。"
+    },
+    {
+      "id": "daily:give-me-a-minute",
+      "headword": "give me a minute",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "ちょっと待って",
+          "example": "A: Are you ready? B: Give me a minute.",
+          "exampleJa": "A: 準備できた？ B: ちょっと待って。"
+        }
+      ],
+      "note": "少し待ってほしいとき。友人・職場で。"
+    },
+    {
+      "id": "daily:good-job",
+      "headword": "good job",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "よくやった、お疲れさま",
+          "example": "A: I finished the report. B: Good job!",
+          "exampleJa": "A: レポート終わらせたよ。 B: よくやった！"
+        }
+      ],
+      "note": "相手の成果をほめるとき。友人・同僚・家族に。"
+    },
+    {
+      "id": "daily:good-luck",
+      "headword": "good luck",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "頑張って、幸運を祈る",
+          "example": "A: My interview is today. B: Good luck!",
+          "exampleJa": "A: 今日面接なんだ。 B: 頑張ってね！"
+        }
+      ],
+      "note": "相手の挑戦を応援するとき。誰にでも。"
+    },
+    {
+      "id": "daily:good-point",
+      "headword": "good point",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "いい指摘だね",
+          "example": "A: We should check the time. B: Good point.",
+          "exampleJa": "A: 時間を確認したほうがいいね。 B: いい指摘だ。"
+        }
+      ],
+      "note": "相手の意見に同意するとき。職場や友人との議論で。"
+    },
+    {
+      "id": "daily:help-yourself",
+      "headword": "help yourself",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "ご自由にどうぞ",
+          "example": "A: Can I have some cake? B: Sure, help yourself.",
+          "exampleJa": "A: ケーキもらっていい？ B: もちろん、どうぞ。"
+        }
+      ],
+      "note": "飲食物などを自由に取るよう勧めるとき。家庭・パーティーで。"
+    },
+    {
+      "id": "daily:how-are-things",
+      "headword": "how are things",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "調子はどう、最近どう",
+          "example": "A: Hi, how are things? B: Pretty good, thanks.",
+          "exampleJa": "A: やあ、調子はどう？ B: なかなかいいよ、ありがとう。"
+        }
+      ],
+      "note": "近況をたずねる挨拶。友人・同僚に。"
+    },
+    {
+      "id": "daily:how-did-it-go",
+      "headword": "how did it go",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "どうだった、うまくいった？",
+          "example": "A: How did it go? B: Pretty well, I think.",
+          "exampleJa": "A: どうだった？ B: かなりうまくいったと思う。"
+        }
+      ],
+      "note": "結果や様子をたずねるとき。面接・試験の後など友人・家族に。"
+    },
+    {
+      "id": "daily:how-was-your-day",
+      "headword": "how was your day",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "今日はどうだった？",
+          "example": "A: How was your day? B: Busy, but good.",
+          "exampleJa": "A: 今日はどうだった？ B: 忙しかったけど、よかったよ。"
+        }
+      ],
+      "note": "一日の終わりに家族・友人・同僚へ。"
+    },
+    {
+      "id": "daily:if-i-were-you",
+      "headword": "if I were you",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "私があなたなら",
+          "example": "If I were you, I'd take the earlier train.",
+          "exampleJa": "私なら、早いほうの電車に乗るよ。"
+        }
+      ],
+      "note": "助言をするとき。友人・同僚に。"
+    },
+    {
+      "id": "daily:if-you-ask-me",
+      "headword": "if you ask me",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "私に言わせれば",
+          "example": "If you ask me, that movie is too long.",
+          "exampleJa": "私に言わせれば、あの映画は長すぎるね。"
+        }
+      ],
+      "note": "自分の意見を述べる前置き。友人同士で。"
+    },
+    {
+      "id": "daily:in-my-opinion",
+      "headword": "in my opinion",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "私の意見では",
+          "example": "A: Which is better? B: In my opinion, the blue one.",
+          "exampleJa": "A: どっちがいい？ B: 私の意見では青いほうだね。"
+        }
+      ],
+      "note": "意見を述べる前置き。職場や議論の場で。"
+    },
+    {
+      "id": "daily:it-depends",
+      "headword": "it depends",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "場合による、状況次第だ",
+          "example": "A: Do you like spicy food? B: It depends.",
+          "exampleJa": "A: 辛い食べ物は好き？ B: ものによるね。"
+        }
+      ],
+      "note": "状況次第で答えが変わるとき。誰にでも。"
+    },
+    {
+      "id": "daily:it-doesn-t-matter",
+      "headword": "it doesn't matter",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "どちらでもいい、関係ない",
+          "example": "A: Red or blue? B: It doesn't matter to me.",
+          "exampleJa": "A: 赤と青どっち？ B: 私はどちらでもいいよ。"
+        }
+      ],
+      "note": "どちらでもよいとき。友人・店員に。"
+    },
+    {
+      "id": "daily:it-turns-out",
+      "headword": "it turns out",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "結局〜だと分かる",
+          "example": "It turns out she lives next door to me.",
+          "exampleJa": "彼女は私の隣に住んでいたことが分かったんだ。"
+        }
+      ],
+      "note": "後で分かった事実を伝えるとき。友人との雑談で。"
+    },
+    {
+      "id": "daily:it-s-a-small-world",
+      "headword": "it's a small world",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "世間は狭いね",
+          "example": "A: You know Tom too? B: Wow, it's a small world!",
+          "exampleJa": "A: きみもトムを知ってるの？ B: わあ、世間は狭いね！"
+        }
+      ],
+      "note": "偶然の再会や共通の知人に驚いたとき。友人・初対面で。"
+    },
+    {
+      "id": "daily:it-s-no-big-deal",
+      "headword": "it's no big deal",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "たいしたことじゃない",
+          "example": "A: Sorry I'm late. B: It's no big deal.",
+          "exampleJa": "A: 遅れてごめん。 B: たいしたことないよ。"
+        }
+      ],
+      "note": "相手の気遣いを軽くするとき。友人・同僚に。"
+    },
+    {
+      "id": "daily:it-s-none-of-your-business",
+      "headword": "it's none of your business",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "あなたには関係ない",
+          "example": "A: How much do you earn? B: It's none of your business.",
+          "exampleJa": "A: いくら稼いでるの？ B: きみには関係ないでしょ。"
+        }
+      ],
+      "note": "立ち入られたくないとき。強い言い方なので親しい相手以外には注意。"
+    },
+    {
+      "id": "daily:it-s-not-my-thing",
+      "headword": "it's not my thing",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "私の好みじゃない、苦手だ",
+          "example": "A: Want to go dancing? B: It's not my thing.",
+          "exampleJa": "A: ダンスに行かない？ B: 私は苦手なんだ。"
+        }
+      ],
+      "note": "好みではないと伝えるとき。友人同士で。"
+    },
+    {
+      "id": "daily:it-s-too-late",
+      "headword": "it's too late",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "もう遅い、手遅れだ",
+          "example": "A: Can I still sign up? B: Sorry, it's too late.",
+          "exampleJa": "A: まだ申し込める？ B: ごめん、もう遅いんだ。"
+        }
+      ],
+      "note": "手遅れだと伝えるとき。友人・家族・職場で。"
+    },
+    {
+      "id": "daily:it-s-up-to-you",
+      "headword": "it's up to you",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "あなた次第だ、任せるよ",
+          "example": "A: Where should we eat? B: It's up to you.",
+          "exampleJa": "A: どこで食べようか？ B: きみに任せるよ。"
+        }
+      ],
+      "note": "決定を相手に任せるとき。友人・同僚に。"
+    },
+    {
+      "id": "daily:it-s-worth-it",
+      "headword": "it's worth it",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "それだけの価値がある",
+          "example": "A: The line is long. B: It's worth it.",
+          "exampleJa": "A: 行列が長いね。 B: 並ぶ価値はあるよ。"
+        }
+      ],
+      "note": "労力や費用に見合うとき。友人との会話で。"
+    },
+    {
+      "id": "daily:it-s-your-call",
+      "headword": "it's your call",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "決めるのはあなただ",
+          "example": "A: Should I take the job? B: It's your call.",
+          "exampleJa": "A: その仕事受けるべき？ B: 決めるのはきみだよ。"
+        }
+      ],
+      "note": "最終判断を相手に委ねるとき。職場・友人に。"
+    },
+    {
+      "id": "daily:just-a-second",
+      "headword": "just a second",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "ちょっと待って",
+          "example": "A: Can I ask something? B: Just a second.",
+          "exampleJa": "A: ちょっと聞いていい？ B: ちょっと待って。"
+        }
+      ],
+      "note": "少し待ってほしいとき。店員・同僚・友人に。"
+    },
+    {
+      "id": "daily:let-me-know",
+      "headword": "let me know",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "知らせて",
+          "example": "A: Let me know if you can come. B: Okay.",
+          "exampleJa": "A: 来られるか知らせてね。 B: 分かった。"
+        }
+      ],
+      "note": "連絡を頼むとき。友人・職場で。"
+    },
+    {
+      "id": "daily:let-s-split-the-bill",
+      "headword": "let's split the bill",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "割り勘にしよう",
+          "example": "A: Let's split the bill. B: Sounds good.",
+          "exampleJa": "A: 割り勘にしよう。 B: いいね。"
+        }
+      ],
+      "note": "会計を割り勘にするとき。友人・同僚と。"
+    },
+    {
+      "id": "daily:looks-good",
+      "headword": "looks good",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "いいね、よさそうだ",
+          "example": "A: Here's the plan. B: Looks good to me.",
+          "exampleJa": "A: これが計画だよ。 B: いいと思う。"
+        }
+      ],
+      "note": "見た目や計画に賛成するとき。友人・職場で。"
+    },
+    {
+      "id": "daily:make-up-your-mind",
+      "headword": "make up your mind",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "決心する、心を決める",
+          "example": "Please make up your mind before the waiter comes.",
+          "exampleJa": "店員が来る前に決めてね。"
+        }
+      ],
+      "note": "決断を促すとき。友人同士で。やや急かす響き。"
+    },
+    {
+      "id": "daily:me-too",
+      "headword": "me too",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "私もです",
+          "example": "A: I'm hungry. B: Me too.",
+          "exampleJa": "A: おなかすいた。 B: 私も。"
+        }
+      ],
+      "note": "相手と同じ気持ちや状況のとき。誰にでも。"
+    },
+    {
+      "id": "daily:nice-to-meet-you",
+      "headword": "nice to meet you",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "はじめまして",
+          "example": "A: I'm Ken. B: Nice to meet you.",
+          "exampleJa": "A: ケンです。 B: はじめまして。"
+        }
+      ],
+      "note": "初対面の挨拶。誰にでも。"
+    },
+    {
+      "id": "daily:not-bad",
+      "headword": "not bad",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "悪くない、なかなかいい",
+          "example": "A: How's the soup? B: Not bad.",
+          "exampleJa": "A: スープはどう？ B: 悪くないよ。"
+        }
+      ],
+      "note": "「まあまあ良い」の控えめな評価。友人・同僚に。"
+    },
+    {
+      "id": "daily:not-really",
+      "headword": "not really",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "そうでもない、あまり",
+          "example": "A: Are you busy? B: Not really.",
+          "exampleJa": "A: 忙しい？ B: そうでもないよ。"
+        }
+      ],
+      "note": "やんわり否定するとき。友人・店員に。"
+    },
+    {
+      "id": "daily:not-that-i-know-of",
+      "headword": "not that I know of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "私の知る限りありません",
+          "example": "A: Any problems? B: Not that I know of.",
+          "exampleJa": "A: 何か問題ある？ B: 私の知る限りはないよ。"
+        }
+      ],
+      "note": "知る限りではないと答えるとき。友人・職場で。"
+    },
+    {
+      "id": "daily:not-yet",
+      "headword": "not yet",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "まだです",
+          "example": "A: Did you eat? B: Not yet.",
+          "exampleJa": "A: 食べた？ B: まだだよ。"
+        }
+      ],
+      "note": "まだ終わっていないとき。誰にでも。"
+    },
+    {
+      "id": "daily:nothing-much",
+      "headword": "nothing much",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "特に何も、いつも通り",
+          "example": "A: What's up? B: Nothing much.",
+          "exampleJa": "A: どうしてる？ B: 特に何も。"
+        }
+      ],
+      "note": "近況をたずねられて特に変わりがないとき。友人同士で。"
+    },
+    {
+      "id": "daily:sorry-about-that",
+      "headword": "sorry about that",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "それはごめん、失礼",
+          "example": "A: Ouch, my foot! B: Oh, sorry about that.",
+          "exampleJa": "A: いてっ、足が！ B: ああ、ごめん。"
+        }
+      ],
+      "note": "ちょっとした失敗を謝るとき。友人・同僚・店員に。"
+    },
+    {
+      "id": "daily:sorry-to-bother-you",
+      "headword": "sorry to bother you",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "お手数をおかけしてすみません",
+          "example": "Sorry to bother you, but could you help me?",
+          "exampleJa": "お手数ですが、手伝っていただけますか？"
+        }
+      ],
+      "note": "人に声をかけるときの丁寧な前置き。店員・見知らぬ人に。"
+    },
+    {
+      "id": "daily:sorry-to-hear-that",
+      "headword": "sorry to hear that",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "それは気の毒に",
+          "example": "A: I lost my wallet. B: Sorry to hear that.",
+          "exampleJa": "A: 財布をなくしたんだ。 B: それは気の毒に。"
+        }
+      ],
+      "note": "悪い知らせへの同情。友人・同僚に。"
+    },
+    {
+      "id": "daily:sort-of",
+      "headword": "sort of",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "副詞句",
+          "meaning": "まあね、ちょっと",
+          "example": "A: Are you nervous? B: Sort of.",
+          "exampleJa": "A: 緊張してる？ B: ちょっとね。"
+        }
+      ],
+      "note": "はっきり言い切れないとき。友人同士で。"
+    },
+    {
+      "id": "daily:sounds-great",
+      "headword": "sounds great",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "いいね、すばらしい",
+          "example": "A: Let's have dinner. B: Sounds great!",
+          "exampleJa": "A: 夕食を食べよう。 B: いいね！"
+        }
+      ],
+      "note": "提案に喜んで賛成するとき。友人・職場で。"
+    },
+    {
+      "id": "daily:sounds-like",
+      "headword": "sounds like",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "動詞句",
+          "meaning": "〜のようだ、〜みたいだね",
+          "example": "A: I got the job. B: Sounds like good news!",
+          "exampleJa": "A: 仕事が決まったよ。 B: いい知らせみたいだね！"
+        }
+      ],
+      "note": "聞いた内容から推測するとき。友人同士で。"
+    },
+    {
+      "id": "daily:take-your-time",
+      "headword": "take your time",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "ゆっくりでいいよ",
+          "example": "A: I need a minute. B: Take your time.",
+          "exampleJa": "A: 少し時間がほしい。 B: ゆっくりでいいよ。"
+        }
+      ],
+      "note": "急がなくてよいと伝えるとき。店員・同僚・友人に。"
+    },
+    {
+      "id": "daily:talk-to-you-later",
+      "headword": "talk to you later",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "またあとで話そう",
+          "example": "A: I have to go. B: Okay, talk to you later.",
+          "exampleJa": "A: もう行かなきゃ。 B: 分かった、またあとで。"
+        }
+      ],
+      "note": "会話や通話を終えるときの別れ際。友人・同僚に。"
+    },
+    {
+      "id": "daily:thanks-a-lot",
+      "headword": "thanks a lot",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "どうもありがとう",
+          "example": "A: Here's your coffee. B: Thanks a lot.",
+          "exampleJa": "A: コーヒーをどうぞ。 B: どうもありがとう。"
+        }
+      ],
+      "note": "感謝を強調するとき。友人・店員に。"
+    },
+    {
+      "id": "daily:thanks-anyway",
+      "headword": "thanks anyway",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "とにかくありがとう",
+          "example": "A: Sorry, we're out of it. B: Thanks anyway.",
+          "exampleJa": "A: すみません、品切れです。 B: そうですか、とにかくありがとう。"
+        }
+      ],
+      "note": "断られたり役に立てなかった相手へ。店員・友人に。"
+    },
+    {
+      "id": "daily:that-makes-sense",
+      "headword": "that makes sense",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "なるほど、筋が通っている",
+          "example": "A: It's cheaper online. B: That makes sense.",
+          "exampleJa": "A: ネットのほうが安いんだ。 B: なるほどね。"
+        }
+      ],
+      "note": "相手の説明に納得したとき。友人・職場で。"
+    },
+    {
+      "id": "daily:that-works",
+      "headword": "that works",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "それで大丈夫です",
+          "example": "A: How about 3 p.m.? B: That works for me.",
+          "exampleJa": "A: 午後3時はどう？ B: それで大丈夫だよ。"
+        }
+      ],
+      "note": "提案された時間や方法で問題ないとき。職場・友人に。"
+    },
+    {
+      "id": "daily:that-ll-do",
+      "headword": "that'll do",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "それで十分です",
+          "example": "A: Is this enough? B: Yes, that'll do.",
+          "exampleJa": "A: これで足りる？ B: うん、それで十分。"
+        }
+      ],
+      "note": "これで十分と伝えるとき。店員・友人に。"
+    },
+    {
+      "id": "daily:that-s-a-relief",
+      "headword": "that's a relief",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "ほっとした、安心した",
+          "example": "A: The test was canceled. B: That's a relief!",
+          "exampleJa": "A: テストは中止になったよ。 B: ほっとしたよ！"
+        }
+      ],
+      "note": "ほっとしたとき。友人・家族に。"
+    },
+    {
+      "id": "daily:that-s-a-shame",
+      "headword": "that's a shame",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "それは残念だ",
+          "example": "A: The trip is canceled. B: That's a shame.",
+          "exampleJa": "A: 旅行は中止だって。 B: それは残念だね。"
+        }
+      ],
+      "note": "残念な出来事への反応。友人・同僚に。"
+    },
+    {
+      "id": "daily:that-s-great",
+      "headword": "that's great",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "それはすごい、よかった",
+          "example": "A: I passed the exam! B: That's great!",
+          "exampleJa": "A: 試験に受かったよ！ B: それはすごい！"
+        }
+      ],
+      "note": "良い知らせへの反応。友人・職場で。"
+    },
+    {
+      "id": "daily:that-s-right",
+      "headword": "that's right",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "その通りです",
+          "example": "A: You're from Osaka, right? B: That's right.",
+          "exampleJa": "A: 大阪出身だよね？ B: そうだよ。"
+        }
+      ],
+      "note": "相手の言うことが正しいと認めるとき。誰にでも。"
+    },
+    {
+      "id": "daily:that-s-too-bad",
+      "headword": "that's too bad",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "それは残念だね",
+          "example": "A: I missed the bus. B: That's too bad.",
+          "exampleJa": "A: バスに乗り遅れたんだ。 B: それは残念だったね。"
+        }
+      ],
+      "note": "気の毒な話への軽い同情。友人・同僚に。"
+    },
+    {
+      "id": "daily:that-s-true",
+      "headword": "that's true",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "確かにそうだね",
+          "example": "A: It's a bit expensive. B: That's true.",
+          "exampleJa": "A: ちょっと高いね。 B: 確かにね。"
+        }
+      ],
+      "note": "相手の指摘に同意するとき。友人・職場で。"
+    },
+    {
+      "id": "daily:what-a-relief",
+      "headword": "what a relief",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "ああよかった、ほっとした",
+          "example": "What a relief! I thought I lost my keys.",
+          "exampleJa": "ああよかった！鍵をなくしたと思ったよ。"
+        }
+      ],
+      "note": "心配が消えたとき。友人・家族に。"
+    },
+    {
+      "id": "daily:what-do-you-mean",
+      "headword": "what do you mean",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "どういう意味？",
+          "example": "A: It's not that simple. B: What do you mean?",
+          "exampleJa": "A: そう簡単じゃないんだ。 B: どういう意味？"
+        }
+      ],
+      "note": "発言の意味を聞き返すとき。友人・同僚に。"
+    },
+    {
+      "id": "daily:what-do-you-think",
+      "headword": "what do you think",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "どう思う？",
+          "example": "A: What do you think of this shirt? B: It looks nice.",
+          "exampleJa": "A: このシャツどう思う？ B: すてきだよ。"
+        }
+      ],
+      "note": "相手の意見を求めるとき。友人・職場で。"
+    },
+    {
+      "id": "daily:what-happened",
+      "headword": "what happened",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "何があったの？",
+          "example": "A: Why are you late? B: Oh, what happened?",
+          "exampleJa": "A: なぜ遅れたの？ B: ああ、何があったの？"
+        }
+      ],
+      "note": "何があったかをたずねるとき。友人・家族に。"
+    },
+    {
+      "id": "daily:what-s-wrong",
+      "headword": "what's wrong",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "どうしたの、何かあった？",
+          "example": "A: What's wrong? B: I lost my phone.",
+          "exampleJa": "A: どうしたの？ B: 携帯をなくしたんだ。"
+        }
+      ],
+      "note": "相手の様子がおかしいとき。友人・家族・同僚に。"
+    },
+    {
+      "id": "daily:who-knows",
+      "headword": "who knows",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "誰にも分からない",
+          "example": "A: Will it rain tomorrow? B: Who knows?",
+          "exampleJa": "A: 明日は雨かな？ B: さあね。"
+        }
+      ],
+      "note": "分からない、誰にも分からないとき。友人同士で。"
+    },
+    {
+      "id": "daily:why-don-t-we",
+      "headword": "why don't we",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "〜しませんか",
+          "example": "Why don't we take a short break?",
+          "exampleJa": "ちょっと休憩しませんか？"
+        }
+      ],
+      "note": "軽い提案をするとき。友人・同僚に。"
+    },
+    {
+      "id": "daily:why-not",
+      "headword": "why not",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "いいね、そうしよう",
+          "example": "A: Want some tea? B: Why not?",
+          "exampleJa": "A: お茶飲む？ B: いいね、もらおう。"
+        },
+        {
+          "pos": "慣用句",
+          "meaning": "どうしてだめなの",
+          "example": "A: You can't go there. B: Why not?",
+          "exampleJa": "A: そこには行けないよ。 B: どうして？"
+        }
+      ],
+      "note": "誘いや提案に乗るとき（友人同士）。反問で「どうしてだめなの」とも使うが、強く聞こえることがある。"
+    },
+    {
+      "id": "daily:you-too",
+      "headword": "you too",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "あなたもね",
+          "example": "A: Have a nice weekend. B: You too!",
+          "exampleJa": "A: 良い週末を。 B: あなたもね！"
+        }
+      ],
+      "note": "相手の挨拶に同じ言葉を返すとき。誰にでも。"
+    },
+    {
+      "id": "daily:you-re-welcome",
+      "headword": "you're welcome",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "どういたしまして",
+          "example": "A: Thanks for your help. B: You're welcome.",
+          "exampleJa": "A: 手伝ってくれてありがとう。 B: どういたしまして。"
+        }
+      ],
+      "note": "お礼への返事。店員・友人・同僚に。"
+    },
+    {
+      "id": "daily:i-m-almost-there",
+      "headword": "I'm almost there",
+      "kind": "phrase",
+      "ipa": null,
+      "senses": [
+        {
+          "pos": "慣用句",
+          "meaning": "もうすぐ着きます、もう少しだ",
+          "example": "A: Where are you now? B: I'm almost there.",
+          "exampleJa": "A: 今どこ？ B: もうすぐ着くよ。"
+        }
+      ],
+      "note": "目的地や完成が近いとき。友人・同僚に。"
+    }
+  ]
+}
