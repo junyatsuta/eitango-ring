@@ -1,12 +1,15 @@
 // 端末ごとのローカル状態（シャッフル設定・周の途中位置・シャッフル後の順番）。SPEC 4。
+import type { Direction } from '../types';
 import type { LapMode, LapState } from './lap';
 
 const SHUFFLE_KEY = 'eitango-ring:shuffle';
 const REVERSE_KEY = 'eitango-ring:reverse';
 const LAP_PREFIX = 'eitango-ring:lap:';
 
-function lapKey(levelId: string, ring: number, mode: LapMode): string {
-  return `${LAP_PREFIX}${levelId}:${ring}:${mode}`;
+// 周の途中位置は方向ごとに別々。英→日は従来どおりのキー（保存済みの途中位置を引き継ぐ）
+function lapKey(levelId: string, ring: number, mode: LapMode, direction: Direction): string {
+  const base = `${LAP_PREFIX}${levelId}:${ring}:${mode}`;
+  return direction === 'ja-en' ? `${base}:ja-en` : base;
 }
 
 function safeGet(key: string): string | null {
@@ -34,7 +37,7 @@ export function setShuffle(on: boolean): void {
   safeSet(SHUFFLE_KEY, on ? '1' : '0');
 }
 
-/** 日→英モード（意味を見て英単語を思い出す）。学習画面と抜き打ちチェックの両方に効く */
+/** 日→英モード（意味を見て英単語を思い出す）。画面では ProgressContext の direction として使う */
 export function getReverse(): boolean {
   return safeGet(REVERSE_KEY) === '1';
 }
@@ -47,8 +50,13 @@ function isStringArray(v: unknown): v is string[] {
   return Array.isArray(v) && v.every((x) => typeof x === 'string');
 }
 
-export function loadLap(levelId: string, ring: number, mode: LapMode): LapState | null {
-  const raw = safeGet(lapKey(levelId, ring, mode));
+export function loadLap(
+  levelId: string,
+  ring: number,
+  mode: LapMode,
+  direction: Direction = 'en-ja',
+): LapState | null {
+  const raw = safeGet(lapKey(levelId, ring, mode, direction));
   if (!raw) return null;
   try {
     const v = JSON.parse(raw) as Partial<LapState>;
@@ -71,10 +79,21 @@ export function loadLap(levelId: string, ring: number, mode: LapMode): LapState 
   }
 }
 
-export function saveLap(levelId: string, ring: number, mode: LapMode, lap: LapState): void {
-  safeSet(lapKey(levelId, ring, mode), JSON.stringify(lap));
+export function saveLap(
+  levelId: string,
+  ring: number,
+  mode: LapMode,
+  lap: LapState,
+  direction: Direction = 'en-ja',
+): void {
+  safeSet(lapKey(levelId, ring, mode, direction), JSON.stringify(lap));
 }
 
-export function clearLap(levelId: string, ring: number, mode: LapMode): void {
-  safeSet(lapKey(levelId, ring, mode), null);
+export function clearLap(
+  levelId: string,
+  ring: number,
+  mode: LapMode,
+  direction: Direction = 'en-ja',
+): void {
+  safeSet(lapKey(levelId, ring, mode, direction), null);
 }

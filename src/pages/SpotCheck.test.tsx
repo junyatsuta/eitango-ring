@@ -165,7 +165,8 @@ describe('抜き打ちチェック', () => {
     );
     installData([ring]);
     const time = makeClock();
-    const removed: RemovedEntry[] = ring.words.map((w, i) => ({
+    // 方向を持たない古い形式で保存しておく（英→日として読まれることも確かめる）
+    const removed: Omit<RemovedEntry, 'direction'>[] = ring.words.map((w, i) => ({
       wordId: w.id,
       levelId: 'hs1',
       ring: 1,
@@ -208,12 +209,21 @@ describe('抜き打ちチェック', () => {
 });
 
 describe('抜き打ちチェック: 日→英モード', () => {
-  it('表側は意味だけで、「答え」で英単語が出る', async () => {
+  it('日→英で外した単語は日→英のチェックに出て、表側は意味だけ。英→日のチェックには出ない', async () => {
     const time = makeClock('2026-01-01T09:00:00.000Z');
+    setReverse(true);
     await removeApple(time.clock);
     time.advanceDays(7);
+
+    // 英→日に切り替えると、チェック待ちは無い
+    setReverse(false);
+    let top = await openTop(time.clock);
+    expect(top.banner).toBeNull();
+    top.unmount();
+
     setReverse(true);
-    const top = await openTop(time.clock);
+    top = await openTop(time.clock);
+    expect(top.banner).toHaveTextContent('抜き打ちチェック 1語');
     await top.user.click(top.banner!);
     await screen.findByTestId('primary');
     expect(location()).toBe('/check');

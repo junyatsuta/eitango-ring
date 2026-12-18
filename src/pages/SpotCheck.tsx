@@ -7,7 +7,6 @@ import StudyFrame from '../components/StudyFrame';
 import WordCard from '../components/WordCard';
 import { useProgress } from '../lib/progress/ProgressContext';
 import { MAX_CHECK_BATCH, dueEntries } from '../lib/progress/schedule';
-import { getReverse } from '../lib/session';
 import { canSpeak, speak, stopSpeaking } from '../lib/speech';
 import { loadIndex, loadWordMap, ringLabel, useLoaded } from '../lib/words';
 
@@ -46,7 +45,7 @@ export default function SpotCheck() {
   const word = entry ? wordMap.get(entry.wordId) : undefined;
   const level = entry ? index.levels.find((l) => l.id === entry.levelId) : undefined;
   const ringInfo = entry ? level?.rings.find((r) => r.ring === entry.ring) : undefined;
-  const [reverse] = useState(getReverse);
+  const reverse = progress.direction === 'ja-en';
   const speakable = canSpeak();
   // 日→英モードでは、答えを開くまで発音できない（英単語が分かってしまうため）
   const canSpeakNow = speakable && (!reverse || state.phase === 'answer');
@@ -121,7 +120,7 @@ export default function SpotCheck() {
 
   return (
     <StudyFrame
-      title="抜き打ちチェック"
+      title={reverse ? '抜き打ちチェック（日→英）' : '抜き打ちチェック'}
       back={{ to: '/', label: 'トップ' }}
       position={{ current: Math.min(state.index + 1, items.length), total: items.length }}
       info={

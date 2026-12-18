@@ -16,7 +16,10 @@ export default function Flagged() {
   );
 
   return (
-    <Page title="あやしい単語一覧" back={{ to: '/', label: 'トップ' }}>
+    <Page
+      title={progress.direction === 'ja-en' ? 'あやしい単語一覧（日→英）' : 'あやしい単語一覧'}
+      back={{ to: '/', label: 'トップ' }}
+    >
       <EntryList
         entries={entries}
         index={index}

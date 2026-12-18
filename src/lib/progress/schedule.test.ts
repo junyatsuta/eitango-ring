@@ -33,6 +33,7 @@ describe('抜き打ちチェックのスケジュール', () => {
   it('期限が来た単語だけを、期限の古い順に返す', () => {
     const entry = (wordId: string, next: Date | null): RemovedEntry => ({
       wordId,
+      direction: 'en-ja',
       levelId: 'hs1',
       ring: 1,
       removedAt: t0.toISOString(),

@@ -10,6 +10,8 @@ const schema = a.schema({
       wordId: a.string().required(),
       levelId: a.string().required(),
       ring: a.integer().required(),
+      // 学習の方向（en-ja | ja-en）。日→英モード追加前の行は null（英→日として扱う）
+      direction: a.string(),
       removedAt: a.string().required(),
       checkStage: a.integer().required(),
       nextCheckAt: a.string(),
@@ -20,6 +22,7 @@ const schema = a.schema({
       wordId: a.string().required(),
       levelId: a.string().required(),
       ring: a.integer().required(),
+      direction: a.string(),
       flaggedAt: a.string().required(),
     })
     .authorization((allow) => [allow.owner()]),

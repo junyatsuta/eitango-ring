@@ -66,23 +66,25 @@ UI は `ProgressStore` だけに依存する。
 interface ProgressStore {
   // 外した単語
   listRemoved(): Promise<RemovedEntry[]>;           // 全件（1ユーザー分なので数千件規模）
-  remove(ref: WordRef): Promise<void>;              // checkStage=0, nextCheckAt=外した日時+7日。あやしい印も外す
-  restore(wordId: string): Promise<void>;           // 元のリングに戻す（レコード削除）
-  recordCheck(wordId: string, remembered: boolean): Promise<void>;
+  remove(ref: WordRef, direction: Direction): Promise<void>;   // checkStage=0, nextCheckAt=外した日時+7日。同じ方向のあやしい印も外す
+  restore(wordId: string, direction: Direction): Promise<void>; // 元のリングに戻す（レコード削除）
+  recordCheck(wordId: string, direction: Direction, remembered: boolean): Promise<void>;
   //   remembered=true : checkStage を進め nextCheckAt を更新（0→+30日, 1→+90日, 2→ mastered=true, nextCheckAt=null）
   //   remembered=false: restore と同じ
   // あやしい印
   listFlagged(): Promise<FlaggedEntry[]>;
-  setFlag(ref: WordRef, flagged: boolean): Promise<void>;
+  setFlag(ref: WordRef, direction: Direction, flagged: boolean): Promise<void>;
   subscribe?(cb: () => void): () => void;           // 他端末の変更反映（任意）
 }
 type WordRef = { wordId: string; levelId: string; ring: number };
+type Direction = 'en-ja' | 'ja-en';   // 英→日 / 日→英。記録は方向ごとに別々
 type RemovedEntry = WordRef & {
+  direction: Direction;
   removedAt: string;
   checkStage: 0 | 1 | 2 | 3;      // 合格済みのチェック回数
   nextCheckAt: string | null;     // null = 完全に覚えた
 };
-type FlaggedEntry = WordRef & { flaggedAt: string };
+type FlaggedEntry = WordRef & { direction: Direction; flaggedAt: string };
 ```
 
 - チェック間隔（7日 / 30日 / 90日）と1回の最大出題数（20語）は `src/lib/progress/schedule.ts` に定数としてまとめ、テストする。
@@ -90,6 +92,7 @@ type FlaggedEntry = WordRef & { flaggedAt: string };
 
 - 環境変数 `VITE_PROGRESS_STORE=local | amplify` で切り替える。`local` なら AWS なしで全機能を試せる。
 - 外す・戻すは **楽観的更新**（先に画面へ反映し、失敗したら戻してエラー表示）。
+- 記録は方向（英→日 / 日→英）ごとに別々。`list*()` は両方向を返し、`ProgressContext` がいま選んでいる方向（`direction`、端末ごとに保存）の分だけを画面に渡す。方向を持たない古い記録は英→日として読む。
 - 起動時に `listRemoved()` を1回取得してメモリに持ち、「残り数」は「リングの総語数 − 外した数」で計算する。
 
 ### 画面まわりの実装メモ（Phase 2）
@@ -113,9 +116,10 @@ type FlaggedEntry = WordRef & { flaggedAt: string };
 - ユーザー作成は AWS コンソール（Cognito のユーザープール →「ユーザーを作成」）で行う。手順は README / `/deploy-guide` に書く（AWS CLI は使わない方針）。
 
 ### データ（amplify/data/resource.ts）
-- モデル `RemovedWord`: `wordId`, `levelId`, `ring`, `removedAt`, `checkStage`, `nextCheckAt`。認可は `allow.owner()`。
-- モデル `FlaggedWord`: `wordId`, `levelId`, `ring`, `flaggedAt`。認可は `allow.owner()`。
-- 同じユーザーが同じ `wordId` を二重に持たないようにする（戻す→外すの繰り返しで重複しない設計に）。
+- モデル `RemovedWord`: `wordId`, `levelId`, `ring`, `direction`, `removedAt`, `checkStage`, `nextCheckAt`。認可は `allow.owner()`。
+- モデル `FlaggedWord`: `wordId`, `levelId`, `ring`, `direction`, `flaggedAt`。認可は `allow.owner()`。
+- `direction` は `en-ja` | `ja-en`。日→英モード追加前の行は null で、英→日として扱う（データの移行は不要）。
+- 同じユーザーが同じ `wordId`・同じ方向を二重に持たないようにする（戻す→外すの繰り返しで重複しない設計に）。
 - 将来の学習ログ（IDEAS.md）用のモデルは、承認されるまで作らない。
 
 ### ビルドと切り替え

@@ -9,7 +9,7 @@ import WordCard from '../components/WordCard';
 import { remaining } from '../lib/counts';
 import { isFinished, seekIndex, startLap, type LapMode, type LapState } from '../lib/lap';
 import { useProgress } from '../lib/progress/ProgressContext';
-import { clearLap, getReverse, getShuffle, loadLap, saveLap } from '../lib/session';
+import { clearLap, getShuffle, loadLap, saveLap } from '../lib/session';
 import { canSpeak, speak, stopSpeaking } from '../lib/speech';
 import { loadIndex, loadRing, ringLabel, useLoaded } from '../lib/words';
 import type { LevelIndex, RingIndex, WordRef } from '../types';
@@ -32,13 +32,14 @@ export default function Study() {
   const [params] = useSearchParams();
   const mode: LapMode = params.get('mode') === 'flagged' ? 'flagged' : 'all';
   const index = useLoaded(loadIndex());
+  const { direction } = useProgress();
   const level = index.levels.find((l) => l.id === levelId);
   const ringInfo = level?.rings.find((r) => String(r.ring) === ring);
   if (!level) return <Navigate to="/" replace />;
   if (!ringInfo) return <Navigate to={`/levels/${level.id}`} replace />;
   return (
     <StudySession
-      key={`${level.id}:${ringInfo.ring}:${mode}`}
+      key={`${level.id}:${ringInfo.ring}:${mode}:${direction}`}
       level={level}
       ringInfo={ringInfo}
       mode={mode}
@@ -66,8 +67,9 @@ function StudySession({
   const { removedIds, flaggedIds } = progress;
   const navigate = useNavigate();
   const backTo = `/levels/${levelId}`;
-  // 日→英モード（リング選択画面のスイッチ）。この画面を開いた時点の設定を使う
-  const [reverse] = useState(getReverse);
+  // 日→英モード（リング選択画面のスイッチ）。外した単語・あやしい印・途中位置は方向ごとに別々
+  const { direction } = progress;
+  const reverse = direction === 'ja-en';
 
   const wordsById = useMemo(() => new Map(data.words.map((w) => [w.id, w])), [data]);
   const isAvailable = (id: string) => wordsById.has(id) && !removedIds.has(id);
@@ -83,7 +85,7 @@ function StudySession({
   const isResumable = (id: string) => isAvailable(id) && (mode !== 'flagged' || flaggedIds.has(id));
 
   const [session, setSession] = useState<Session>(() => {
-    const saved = loadLap(levelId, ringNo, mode);
+    const saved = loadLap(levelId, ringNo, mode, direction);
     const fresh = freshLap();
     if (saved) {
       // 途中まで進んでいて、まだ出せる単語が残っていれば「続きから / 最初から」を選ぶ
@@ -103,9 +105,9 @@ function StudySession({
 
   // 途中位置と順番を端末に保存する。一周し終えたら消す
   useEffect(() => {
-    if (isFinished(lap)) clearLap(levelId, ringNo, mode);
-    else saveLap(levelId, ringNo, mode, lap);
-  }, [lap, levelId, ringNo, mode]);
+    if (isFinished(lap)) clearLap(levelId, ringNo, mode, direction);
+    else saveLap(levelId, ringNo, mode, lap, direction);
+  }, [lap, levelId, ringNo, mode, direction]);
 
   useEffect(() => {
     if (!undo) return;
@@ -262,6 +264,7 @@ function StudySession({
       title={
         <>
           {level.name} / {ringLabel(ringInfo)}
+          {reverse && <span className={styles.mode}>日→英</span>}
           {mode === 'flagged' && <span className={styles.mode}>あやしいだけ</span>}
         </>
       }

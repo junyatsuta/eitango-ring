@@ -1,10 +1,11 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
+import DirectionSwitch from '../components/DirectionSwitch';
 import Meter from '../components/Meter';
 import Page from '../components/Page';
 import { countRefs, remaining, ringKey } from '../lib/counts';
 import { useProgress } from '../lib/progress/ProgressContext';
-import { getReverse, getShuffle, loadLap, setReverse, setShuffle } from '../lib/session';
+import { getShuffle, loadLap, setShuffle } from '../lib/session';
 import { loadIndex, ringLabel, useLoaded } from '../lib/words';
 import styles from './lists.module.css';
 
@@ -14,16 +15,16 @@ export default function RingList() {
   const index = useLoaded(loadIndex());
   const progress = useProgress();
   const [shuffle, setShuffleState] = useState(getShuffle);
-  const [reverse, setReverseState] = useState(getReverse);
-  // 途中まで進んでいるリング（端末ごとの保存）。画面を開いた時点の状態を見る
-  const [inProgress] = useState(() => {
+  const { direction } = progress;
+  // 途中まで進んでいるリング（端末ごとの保存。方向ごとに別々）
+  const inProgress = useMemo(() => {
     const level = index.levels.find((l) => l.id === levelId);
     return new Set(
       (level?.rings ?? [])
-        .filter((r) => (loadLap(levelId, r.ring, 'all')?.index ?? 0) > 0)
+        .filter((r) => (loadLap(levelId, r.ring, 'all', direction)?.index ?? 0) > 0)
         .map((r) => r.ring),
     );
-  });
+  }, [index, levelId, direction]);
 
   const level = index.levels.find((l) => l.id === levelId);
   if (!level) return <Navigate to="/" replace />;
@@ -35,11 +36,6 @@ export default function RingList() {
   const toggleShuffle = () => {
     setShuffle(!shuffle);
     setShuffleState(!shuffle);
-  };
-
-  const toggleReverse = () => {
-    setReverse(!reverse);
-    setReverseState(!reverse);
   };
 
   return (
@@ -64,23 +60,7 @@ export default function RingList() {
           <span className={styles.switchText}>{shuffle ? 'ON' : 'OFF'}</span>
         </button>
       </div>
-      <div className={styles.switchRow}>
-        <span id="reverse-label">
-          日→英モード
-          <span className={styles.switchHint}>意味を見て英単語を思い出します</span>
-        </span>
-        <button
-          type="button"
-          role="switch"
-          aria-checked={reverse}
-          aria-labelledby="reverse-label"
-          className={styles.switch}
-          onClick={toggleReverse}
-        >
-          <span className={styles.knob} />
-          <span className={styles.switchText}>{reverse ? 'ON' : 'OFF'}</span>
-        </button>
-      </div>
+      <DirectionSwitch />
       {level.rings.length === 0 ? (
         <p className={styles.empty}>このレベルの単語データは準備中です。</p>
       ) : (

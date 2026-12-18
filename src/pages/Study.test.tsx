@@ -524,3 +524,44 @@ describe('学習画面: 日→英モード', () => {
     expect(savedProgress().removed).toHaveLength(1);
   });
 });
+
+describe('外した単語・あやしい印は方向ごとに別々', () => {
+  it('英→日で外した単語は、日→英では残っている。あやしい印も別々', async () => {
+    const first = await openRing();
+    await first.user.click(primary());
+    await first.user.click(screen.getByRole('button', { name: '外す' }));
+    expect(headword()).not.toBe('apple');
+    await first.user.click(screen.getByRole('button', { name: /あやしい/ }));
+    first.unmount();
+
+    setReverse(true);
+    const { user } = await openRing();
+    // 日→英では apple がまだ残っていて、印も付いていない
+    expect(screen.getByText('appleの意味')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /あやしい/ })).toHaveAttribute(
+      'aria-pressed',
+      'false',
+    );
+    await user.click(primary());
+    expect(within(screen.getByTestId('answer')).getByTestId('headword')).toHaveTextContent('apple');
+
+    const saved = savedProgress();
+    expect(saved.removed.map((e: { direction: string }) => e.direction)).toEqual(['en-ja']);
+    expect(saved.flagged.map((e: { direction: string }) => e.direction)).toEqual(['en-ja']);
+  });
+
+  it('トップとリング選択のスイッチで切り替えると、外れた単語の数が切り替わる', async () => {
+    const first = await openRing();
+    await first.user.click(primary());
+    await first.user.click(screen.getByRole('button', { name: '外す' }));
+    first.unmount();
+
+    const { user } = renderApp('/');
+    const link = await screen.findByRole('link', { name: /外れた単語一覧/ });
+    expect(link).toHaveTextContent('1語');
+    await user.click(screen.getByRole('switch', { name: /日→英モード/ }));
+    expect(screen.getByRole('link', { name: /外れた単語一覧/ })).toHaveTextContent('0語');
+    await user.click(screen.getByRole('switch', { name: /日→英モード/ }));
+    expect(screen.getByRole('link', { name: /外れた単語一覧/ })).toHaveTextContent('1語');
+  });
+});

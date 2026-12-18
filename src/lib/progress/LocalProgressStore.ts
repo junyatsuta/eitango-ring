@@ -1,5 +1,5 @@
 // localStorage に保存する ProgressStore（開発用・AWS なしで全機能を試せる）
-import type { WordRef } from '../../types';
+import type { Direction, WordRef } from '../../types';
 import {
   EMPTY_PROGRESS,
   applyRecordCheck,
@@ -8,7 +8,13 @@ import {
   applySetFlag,
   type ProgressData,
 } from './logic';
-import type { Clock, FlaggedEntry, ProgressStore, RemovedEntry } from './ProgressStore';
+import {
+  normalizeDirection,
+  type Clock,
+  type FlaggedEntry,
+  type ProgressStore,
+  type RemovedEntry,
+} from './ProgressStore';
 
 export const LOCAL_PROGRESS_KEY = 'eitango-ring:progress:v1';
 
@@ -26,9 +32,14 @@ export class LocalProgressStore implements ProgressStore {
       const raw = this.storage.getItem(LOCAL_PROGRESS_KEY);
       if (!raw) return EMPTY_PROGRESS;
       const parsed = JSON.parse(raw) as Partial<ProgressData>;
+      // 方向を持たない古い記録は英→日として読む
       return {
-        removed: Array.isArray(parsed.removed) ? parsed.removed : [],
-        flagged: Array.isArray(parsed.flagged) ? parsed.flagged : [],
+        removed: Array.isArray(parsed.removed)
+          ? parsed.removed.map((e) => ({ ...e, direction: normalizeDirection(e.direction) }))
+          : [],
+        flagged: Array.isArray(parsed.flagged)
+          ? parsed.flagged.map((e) => ({ ...e, direction: normalizeDirection(e.direction) }))
+          : [],
       };
     } catch {
       return EMPTY_PROGRESS;
@@ -43,24 +54,24 @@ export class LocalProgressStore implements ProgressStore {
     return this.read().removed;
   }
 
-  async remove(ref: WordRef): Promise<void> {
-    this.update((d) => applyRemove(d, ref, this.clock()));
+  async remove(ref: WordRef, direction: Direction): Promise<void> {
+    this.update((d) => applyRemove(d, ref, direction, this.clock()));
   }
 
-  async restore(wordId: string): Promise<void> {
-    this.update((d) => applyRestore(d, wordId));
+  async restore(wordId: string, direction: Direction): Promise<void> {
+    this.update((d) => applyRestore(d, wordId, direction));
   }
 
-  async recordCheck(wordId: string, remembered: boolean): Promise<void> {
-    this.update((d) => applyRecordCheck(d, wordId, remembered, this.clock()));
+  async recordCheck(wordId: string, direction: Direction, remembered: boolean): Promise<void> {
+    this.update((d) => applyRecordCheck(d, wordId, direction, remembered, this.clock()));
   }
 
   async listFlagged(): Promise<FlaggedEntry[]> {
     return this.read().flagged;
   }
 
-  async setFlag(ref: WordRef, flagged: boolean): Promise<void> {
-    this.update((d) => applySetFlag(d, ref, flagged, this.clock()));
+  async setFlag(ref: WordRef, direction: Direction, flagged: boolean): Promise<void> {
+    this.update((d) => applySetFlag(d, ref, direction, flagged, this.clock()));
   }
 
   /** 別のタブでの変更を受け取る */

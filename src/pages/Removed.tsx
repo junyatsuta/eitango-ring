@@ -18,7 +18,10 @@ export default function Removed() {
   );
 
   return (
-    <Page title="外れた単語一覧" back={{ to: '/', label: 'トップ' }}>
+    <Page
+      title={progress.direction === 'ja-en' ? '外れた単語一覧（日→英）' : '外れた単語一覧'}
+      back={{ to: '/', label: 'トップ' }}
+    >
       <EntryList
         entries={entries}
         index={index}

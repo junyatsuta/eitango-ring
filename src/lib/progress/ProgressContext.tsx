@@ -9,19 +9,27 @@ import {
   useState,
   type ReactNode,
 } from 'react';
-import type { WordRef } from '../../types';
+import type { Direction, WordRef } from '../../types';
+import { getReverse, setReverse } from '../session';
 import {
   EMPTY_PROGRESS,
   applyRecordCheck,
   applyRemove,
   applyRestore,
   applySetFlag,
+  forDirection,
   type ProgressData,
 } from './logic';
 import type { Clock, FlaggedEntry, ProgressStore, RemovedEntry } from './ProgressStore';
 
 export type ProgressContextValue = {
   status: 'loading' | 'ready' | 'error';
+  /**
+   * いま選んでいる学習の方向（英→日 / 日→英）。端末ごとに保存する。
+   * removed・flagged と各操作は、この方向の記録だけを扱う（方向ごとに別々に外す・印を付ける）。
+   */
+  direction: Direction;
+  setDirection: (direction: Direction) => void;
   removed: RemovedEntry[];
   flagged: FlaggedEntry[];
   removedIds: ReadonlySet<string>;
@@ -54,6 +62,9 @@ export function ProgressProvider({
   const [status, setStatus] = useState<ProgressContextValue['status']>('loading');
   const [data, setData] = useState<ProgressData>(EMPTY_PROGRESS);
   const [saveError, setSaveError] = useState<string | null>(null);
+  const [direction, setDirectionState] = useState<Direction>(() =>
+    getReverse() ? 'ja-en' : 'en-ja',
+  );
 
   // 保存は1件ずつ順番に行う（外す→すぐ取り消す、のような連続操作が逆順で届かないようにする）
   const queue = useRef<Promise<void>>(Promise.resolve());
@@ -102,43 +113,48 @@ export function ProgressProvider({
     [load],
   );
 
-  const value = useMemo<ProgressContextValue>(
-    () => ({
+  const value = useMemo<ProgressContextValue>(() => {
+    const view = forDirection(data, direction);
+    return {
       status,
-      removed: data.removed,
-      flagged: data.flagged,
-      removedIds: new Set(data.removed.map((e) => e.wordId)),
-      flaggedIds: new Set(data.flagged.map((e) => e.wordId)),
+      direction,
+      setDirection: (next) => {
+        setReverse(next === 'ja-en');
+        setDirectionState(next);
+      },
+      removed: view.removed,
+      flagged: view.flagged,
+      removedIds: new Set(view.removed.map((e) => e.wordId)),
+      flaggedIds: new Set(view.flagged.map((e) => e.wordId)),
       saveError,
       clearSaveError: () => setSaveError(null),
       remove: (ref) =>
         run(
-          (d) => applyRemove(d, ref, clock()),
-          () => store.remove(ref),
+          (d) => applyRemove(d, ref, direction, clock()),
+          () => store.remove(ref, direction),
         ),
       restore: (wordId) =>
         run(
-          (d) => applyRestore(d, wordId),
-          () => store.restore(wordId),
+          (d) => applyRestore(d, wordId, direction),
+          () => store.restore(wordId, direction),
         ),
       recordCheck: (wordId, remembered) =>
         run(
-          (d) => applyRecordCheck(d, wordId, remembered, clock()),
-          () => store.recordCheck(wordId, remembered),
+          (d) => applyRecordCheck(d, wordId, direction, remembered, clock()),
+          () => store.recordCheck(wordId, direction, remembered),
         ),
       setFlag: (ref, flagged) =>
         run(
-          (d) => applySetFlag(d, ref, flagged, clock()),
-          () => store.setFlag(ref, flagged),
+          (d) => applySetFlag(d, ref, direction, flagged, clock()),
+          () => store.setFlag(ref, direction, flagged),
         ),
       reload: () => {
         setStatus('loading');
         void load();
       },
       now: clock,
-    }),
-    [status, data, saveError, run, store, clock, load],
-  );
+    };
+  }, [status, direction, data, saveError, run, store, clock, load]);
 
   return <ProgressContext.Provider value={value}>{children}</ProgressContext.Provider>;
 }

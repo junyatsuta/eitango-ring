@@ -46,3 +46,9 @@ export type DataIndex = {
 
 /** 単語の所在（学習状態の記録に使う） */
 export type WordRef = { wordId: string; levelId: string; ring: number };
+
+/**
+ * 学習の方向。en-ja = 英→日（英単語を見て意味を思い出す）、ja-en = 日→英。
+ * 外した単語・あやしい印は方向ごとに別々に記録する。
+ */
+export type Direction = 'en-ja' | 'ja-en';

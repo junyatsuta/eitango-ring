@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import DirectionSwitch from '../components/DirectionSwitch';
 import Meter from '../components/Meter';
 import Page from '../components/Page';
 import buttons from '../components/buttons.module.css';
@@ -28,6 +29,8 @@ export default function LevelList() {
         )
       }
     >
+      {/* 外した単語・あやしい印は方向ごとに別々。下の数はいま選んでいる方向の分 */}
+      <DirectionSwitch />
       {due > 0 && (
         <Link to="/check" className={styles.checkBanner}>
           <span>
