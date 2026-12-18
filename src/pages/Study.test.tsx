@@ -1,7 +1,7 @@
 import { act, screen, waitFor, within } from '@testing-library/react';
 import { vi } from 'vitest';
 import { LOCAL_PROGRESS_KEY } from '../lib/progress/LocalProgressStore';
-import { loadLap, saveLap, setShuffle } from '../lib/session';
+import { loadLap, saveLap, setReverse, setShuffle } from '../lib/session';
 import { installData, makeRing, renderApp } from '../test/helpers';
 import { UNDO_MS } from './Study';
 
@@ -467,5 +467,46 @@ describe('学習画面: キーボード操作', () => {
     await user.keyboard('{Escape}');
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
     expect(location()).toBe(RING1);
+  });
+});
+
+describe('学習画面: 日→英モード', () => {
+  it('表側は意味だけ。「答え」で英単語・発音記号・例文が出る', async () => {
+    setReverse(true);
+    const { user } = await openRing();
+    expect(screen.queryByTestId('headword')).not.toBeInTheDocument();
+    expect(screen.getByText('appleの意味')).toBeInTheDocument();
+    expect(screen.queryByText('This is the apple example.')).not.toBeInTheDocument();
+    expect(primary()).toHaveTextContent('答え');
+
+    await user.click(primary());
+    const answer = screen.getByTestId('answer');
+    expect(within(answer).getByTestId('headword')).toHaveTextContent('apple');
+    expect(within(answer).getByText('/apple/')).toBeInTheDocument();
+    expect(within(answer).getByText('This is the apple example.')).toBeInTheDocument();
+    // 意味は表側にあるので、答えの中では繰り返さない
+    expect(within(answer).queryByText('appleの意味')).not.toBeInTheDocument();
+    expect(primary()).toHaveTextContent('次へ');
+  });
+
+  it('答えを開く前は発音ボタンを出さない（英単語が分かってしまうため）', async () => {
+    vi.stubGlobal('speechSynthesis', { speak: vi.fn(), cancel: vi.fn(), getVoices: () => [] });
+    vi.stubGlobal('SpeechSynthesisUtterance', function () {});
+    setReverse(true);
+    const { user } = await openRing();
+    expect(screen.queryByRole('button', { name: '発音' })).not.toBeInTheDocument();
+    await user.click(primary());
+    expect(screen.getByRole('button', { name: '発音' })).toBeInTheDocument();
+    vi.unstubAllGlobals();
+  });
+
+  it('外す・次へ・「答え」と「次へ」が同じボタンであることは英→日と同じ', async () => {
+    setReverse(true);
+    const { user } = await openRing();
+    const button = primary();
+    await user.click(button);
+    await user.click(screen.getByRole('button', { name: '外す' }));
+    expect(primary()).toBe(button);
+    expect(savedProgress().removed).toHaveLength(1);
   });
 });

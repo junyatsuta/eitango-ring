@@ -11,6 +11,8 @@ type Props = {
   onToggleFlag?: () => void;
   /** 発音（非対応ブラウザでは undefined にしてボタンを隠す） */
   onSpeak?: () => void;
+  /** 日→英モード: 表側に意味を出し、答えで英単語を見せる */
+  reverse?: boolean;
   /** 答えの右上に置く操作（外す / 忘れてた）。「答え/次へ」から離すためここに置く */
   answerAction?: ReactNode;
 };
@@ -21,6 +23,7 @@ export default function WordCard({
   flagged,
   onToggleFlag,
   onSpeak,
+  reverse = false,
   answerAction,
 }: Props) {
   const long = word.headword.length > 16;
@@ -33,16 +36,34 @@ export default function WordCard({
       data-compact={compact || undefined}
     >
       <div className={styles.front}>
-        <p className={long ? `${styles.headword} ${styles.long}` : styles.headword} lang="en">
-          {flagged && (
-            <span className={styles.flagMark} role="img" aria-label="あやしい印">
-              ★
+        {reverse ? (
+          <ul className={styles.meanings} aria-label="意味">
+            {flagged && (
+              <li className={styles.flagLine}>
+                <span className={styles.flagMark} role="img" aria-label="あやしい印">
+                  ★
+                </span>
+              </li>
+            )}
+            {word.senses.map((sense, i) => (
+              <li key={i} className={styles.meaningItem}>
+                <span className={styles.pos}>{sense.pos}</span>
+                {sense.meaning}
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p className={long ? `${styles.headword} ${styles.long}` : styles.headword} lang="en">
+            {flagged && (
+              <span className={styles.flagMark} role="img" aria-label="あやしい印">
+                ★
+              </span>
+            )}
+            <span data-testid="headword" aria-live="polite">
+              {word.headword}
             </span>
-          )}
-          <span data-testid="headword" aria-live="polite">
-            {word.headword}
-          </span>
-        </p>
+          </p>
+        )}
         <div className={styles.tools}>
           {onToggleFlag && (
             <button
@@ -81,7 +102,17 @@ export default function WordCard({
             )}
             {answerAction}
           </div>
-          <AnswerView word={word} compact={compact} hideIpa={compact} />
+          {reverse && (
+            <p
+              className={long ? `${styles.revHeadword} ${styles.long}` : styles.revHeadword}
+              lang="en"
+            >
+              <span data-testid="headword" aria-live="polite">
+                {word.headword}
+              </span>
+            </p>
+          )}
+          <AnswerView word={word} compact={compact} hideIpa={compact} reverse={reverse} />
         </div>
       )}
     </article>

@@ -4,7 +4,7 @@ import Meter from '../components/Meter';
 import Page from '../components/Page';
 import { countRefs, remaining, ringKey } from '../lib/counts';
 import { useProgress } from '../lib/progress/ProgressContext';
-import { getShuffle, loadLap, setShuffle } from '../lib/session';
+import { getReverse, getShuffle, loadLap, setReverse, setShuffle } from '../lib/session';
 import { loadIndex, ringLabel, useLoaded } from '../lib/words';
 import styles from './lists.module.css';
 
@@ -14,6 +14,7 @@ export default function RingList() {
   const index = useLoaded(loadIndex());
   const progress = useProgress();
   const [shuffle, setShuffleState] = useState(getShuffle);
+  const [reverse, setReverseState] = useState(getReverse);
   // 途中まで進んでいるリング（端末ごとの保存）。画面を開いた時点の状態を見る
   const [inProgress] = useState(() => {
     const level = index.levels.find((l) => l.id === levelId);
@@ -36,6 +37,11 @@ export default function RingList() {
     setShuffleState(!shuffle);
   };
 
+  const toggleReverse = () => {
+    setReverse(!reverse);
+    setReverseState(!reverse);
+  };
+
   return (
     <Page title={level.name} back={{ to: '/', label: 'レベル選択' }}>
       <div className={styles.levelSummary}>
@@ -56,6 +62,23 @@ export default function RingList() {
         >
           <span className={styles.knob} />
           <span className={styles.switchText}>{shuffle ? 'ON' : 'OFF'}</span>
+        </button>
+      </div>
+      <div className={styles.switchRow}>
+        <span id="reverse-label">
+          日→英モード
+          <span className={styles.switchHint}>意味を見て英単語を思い出します</span>
+        </span>
+        <button
+          type="button"
+          role="switch"
+          aria-checked={reverse}
+          aria-labelledby="reverse-label"
+          className={styles.switch}
+          onClick={toggleReverse}
+        >
+          <span className={styles.knob} />
+          <span className={styles.switchText}>{reverse ? 'ON' : 'OFF'}</span>
         </button>
       </div>
       {level.rings.length === 0 ? (

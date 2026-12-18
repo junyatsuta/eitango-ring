@@ -2,6 +2,7 @@
 import type { LapMode, LapState } from './lap';
 
 const SHUFFLE_KEY = 'eitango-ring:shuffle';
+const REVERSE_KEY = 'eitango-ring:reverse';
 const LAP_PREFIX = 'eitango-ring:lap:';
 
 function lapKey(levelId: string, ring: number, mode: LapMode): string {
@@ -31,6 +32,15 @@ export function getShuffle(): boolean {
 
 export function setShuffle(on: boolean): void {
   safeSet(SHUFFLE_KEY, on ? '1' : '0');
+}
+
+/** 日→英モード（意味を見て英単語を思い出す）。学習画面と抜き打ちチェックの両方に効く */
+export function getReverse(): boolean {
+  return safeGet(REVERSE_KEY) === '1';
+}
+
+export function setReverse(on: boolean): void {
+  safeSet(REVERSE_KEY, on ? '1' : '0');
 }
 
 function isStringArray(v: unknown): v is string[] {

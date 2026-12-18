@@ -6,11 +6,14 @@ export default function AnswerView({
   word,
   compact = false,
   hideIpa = false,
+  reverse = false,
 }: {
   word: Word;
   compact?: boolean;
   /** 発音記号をカード側（「答え」の行）に出すときは true */
   hideIpa?: boolean;
+  /** 日→英モード: 意味は表側で見せているので、品詞・例文・和訳だけを出す */
+  reverse?: boolean;
 }) {
   return (
     <div className={compact ? `${styles.answer} ${styles.compact}` : styles.answer}>
@@ -22,10 +25,12 @@ export default function AnswerView({
       <ol className={styles.senses}>
         {word.senses.map((sense, i) => (
           <li key={i} className={styles.sense}>
-            <p className={styles.meaning}>
-              <span className={styles.pos}>{sense.pos}</span>
-              {sense.meaning}
-            </p>
+            {!reverse && (
+              <p className={styles.meaning}>
+                <span className={styles.pos}>{sense.pos}</span>
+                {sense.meaning}
+              </p>
+            )}
             <p className={styles.example} lang="en">
               {sense.example}
             </p>

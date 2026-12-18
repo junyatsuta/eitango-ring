@@ -9,7 +9,7 @@ import WordCard from '../components/WordCard';
 import { remaining } from '../lib/counts';
 import { isFinished, seekIndex, startLap, type LapMode, type LapState } from '../lib/lap';
 import { useProgress } from '../lib/progress/ProgressContext';
-import { clearLap, getShuffle, loadLap, saveLap } from '../lib/session';
+import { clearLap, getReverse, getShuffle, loadLap, saveLap } from '../lib/session';
 import { canSpeak, speak, stopSpeaking } from '../lib/speech';
 import { loadIndex, loadRing, ringLabel, useLoaded } from '../lib/words';
 import type { LevelIndex, RingIndex, WordRef } from '../types';
@@ -66,6 +66,8 @@ function StudySession({
   const { removedIds, flaggedIds } = progress;
   const navigate = useNavigate();
   const backTo = `/levels/${levelId}`;
+  // 日→英モード（リング選択画面のスイッチ）。この画面を開いた時点の設定を使う
+  const [reverse] = useState(getReverse);
 
   const wordsById = useMemo(() => new Map(data.words.map((w) => [w.id, w])), [data]);
   const isAvailable = (id: string) => wordsById.has(id) && !removedIds.has(id);
@@ -190,8 +192,10 @@ function StudySession({
     });
   };
 
+  // 日→英モードでは、答えを見る前に読み上げると英単語が分かってしまうので、答えを開いてから使える
+  const canSpeakNow = speakable && (!reverse || phase === 'answer');
   const speakWord = () => {
-    if (word) speak(word.headword);
+    if (word && canSpeakNow) speak(word.headword);
   };
 
   let body;
@@ -213,7 +217,8 @@ function StudySession({
         showAnswer={phase === 'answer'}
         flagged={flagged}
         onToggleFlag={toggleFlag}
-        onSpeak={speakable ? speakWord : undefined}
+        onSpeak={canSpeakNow ? speakWord : undefined}
+        reverse={reverse}
         answerAction={
           <button type="button" className={buttons.away} onClick={removeCurrent}>
             外す

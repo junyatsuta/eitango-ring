@@ -7,6 +7,7 @@ import StudyFrame from '../components/StudyFrame';
 import WordCard from '../components/WordCard';
 import { useProgress } from '../lib/progress/ProgressContext';
 import { MAX_CHECK_BATCH, dueEntries } from '../lib/progress/schedule';
+import { getReverse } from '../lib/session';
 import { canSpeak, speak, stopSpeaking } from '../lib/speech';
 import { loadIndex, loadWordMap, ringLabel, useLoaded } from '../lib/words';
 
@@ -45,7 +46,8 @@ export default function SpotCheck() {
   const word = entry ? wordMap.get(entry.wordId) : undefined;
   const level = entry ? index.levels.find((l) => l.id === entry.levelId) : undefined;
   const ringInfo = entry ? level?.rings.find((r) => r.ring === entry.ring) : undefined;
-  const speakable = canSpeak();
+  const [reverse] = useState(getReverse);
+  const speakable = canSpeak() && (!reverse || state.phase === 'answer');
   const answerShownAt = useRef(0);
   const wordId = word?.id;
 
@@ -73,7 +75,7 @@ export default function SpotCheck() {
   };
 
   const speakWord = () => {
-    if (word) speak(word.headword);
+    if (word && speakable) speak(word.headword);
   };
 
   let body;
@@ -83,6 +85,7 @@ export default function SpotCheck() {
         word={word}
         showAnswer={state.phase === 'answer'}
         onSpeak={speakable ? speakWord : undefined}
+        reverse={reverse}
         answerAction={
           <button type="button" className={buttons.away} onClick={() => answer(false)}>
             忘れてた（戻す）

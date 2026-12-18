@@ -1,6 +1,6 @@
 import { screen, waitFor, within } from '@testing-library/react';
 import { LOCAL_PROGRESS_KEY } from '../lib/progress/LocalProgressStore';
-import { getShuffle, saveLap } from '../lib/session';
+import { getReverse, getShuffle, saveLap } from '../lib/session';
 import { installData, makeClock, renderApp } from '../test/helpers';
 
 const location = () => screen.getByTestId('location').textContent;
@@ -128,6 +128,23 @@ describe('リング選択画面', () => {
     unmount();
     renderApp('/levels/hs1');
     expect(await screen.findByRole('switch', { name: /シャッフル/ })).toHaveAttribute(
+      'aria-checked',
+      'true',
+    );
+  });
+
+  it('日→英モードの ON/OFF を切り替えると端末に保存される', async () => {
+    const { user, unmount } = renderApp('/levels/hs1');
+    const toggle = await screen.findByRole('switch', { name: /日→英モード/ });
+    expect(toggle).toHaveAttribute('aria-checked', 'false');
+    await user.click(toggle);
+    expect(toggle).toHaveAttribute('aria-checked', 'true');
+    expect(getReverse()).toBe(true);
+    // シャッフルとは別の設定
+    expect(getShuffle()).toBe(false);
+    unmount();
+    renderApp('/levels/hs1');
+    expect(await screen.findByRole('switch', { name: /日→英モード/ })).toHaveAttribute(
       'aria-checked',
       'true',
     );
