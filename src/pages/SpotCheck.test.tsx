@@ -2,6 +2,7 @@ import { screen, waitFor, within } from '@testing-library/react';
 import { vi } from 'vitest';
 import { LOCAL_PROGRESS_KEY } from '../lib/progress/LocalProgressStore';
 import type { RemovedEntry } from '../lib/progress/ProgressStore';
+import { setReverse } from '../lib/session';
 import { installData, makeClock, makeRing, renderApp } from '../test/helpers';
 
 const primary = () => screen.getByTestId('primary');
@@ -203,5 +204,23 @@ describe('抜き打ちチェック', () => {
     renderApp('/removed', { clock: time.clock });
     const item = (await screen.findByText('apple')).closest('li')!;
     expect(within(item).getByText(/次回チェック 2026\/1\/8/)).toBeInTheDocument();
+  });
+});
+
+describe('抜き打ちチェック: 日→英モード', () => {
+  it('表側は意味だけで、「答え」で英単語が出る', async () => {
+    const time = makeClock('2026-01-01T09:00:00.000Z');
+    await removeApple(time.clock);
+    time.advanceDays(7);
+    setReverse(true);
+    const top = await openTop(time.clock);
+    await top.user.click(top.banner!);
+    await screen.findByTestId('primary');
+    expect(location()).toBe('/check');
+    expect(screen.queryByTestId('headword')).not.toBeInTheDocument();
+    expect(screen.getByText('appleの意味')).toBeInTheDocument();
+    await top.user.click(primary());
+    expect(within(screen.getByTestId('answer')).getByTestId('headword')).toHaveTextContent('apple');
+    expect(primary()).toHaveTextContent('覚えてた');
   });
 });

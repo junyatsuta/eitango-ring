@@ -47,7 +47,9 @@ export default function SpotCheck() {
   const level = entry ? index.levels.find((l) => l.id === entry.levelId) : undefined;
   const ringInfo = entry ? level?.rings.find((r) => r.ring === entry.ring) : undefined;
   const [reverse] = useState(getReverse);
-  const speakable = canSpeak() && (!reverse || state.phase === 'answer');
+  const speakable = canSpeak();
+  // 日→英モードでは、答えを開くまで発音できない（英単語が分かってしまうため）
+  const canSpeakNow = speakable && (!reverse || state.phase === 'answer');
   const answerShownAt = useRef(0);
   const wordId = word?.id;
 
@@ -75,7 +77,7 @@ export default function SpotCheck() {
   };
 
   const speakWord = () => {
-    if (word && speakable) speak(word.headword);
+    if (word && canSpeakNow) speak(word.headword);
   };
 
   let body;
@@ -85,6 +87,7 @@ export default function SpotCheck() {
         word={word}
         showAnswer={state.phase === 'answer'}
         onSpeak={speakable ? speakWord : undefined}
+        speakDisabled={!canSpeakNow}
         reverse={reverse}
         answerAction={
           <button type="button" className={buttons.away} onClick={() => answer(false)}>

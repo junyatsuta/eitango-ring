@@ -217,7 +217,8 @@ function StudySession({
         showAnswer={phase === 'answer'}
         flagged={flagged}
         onToggleFlag={toggleFlag}
-        onSpeak={canSpeakNow ? speakWord : undefined}
+        onSpeak={speakable ? speakWord : undefined}
+        speakDisabled={!canSpeakNow}
         reverse={reverse}
         answerAction={
           <button type="button" className={buttons.away} onClick={removeCurrent}>

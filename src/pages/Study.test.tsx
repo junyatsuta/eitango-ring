@@ -489,15 +489,29 @@ describe('学習画面: 日→英モード', () => {
     expect(primary()).toHaveTextContent('次へ');
   });
 
-  it('答えを開く前は発音ボタンを出さない（英単語が分かってしまうため）', async () => {
-    vi.stubGlobal('speechSynthesis', { speak: vi.fn(), cancel: vi.fn(), getVoices: () => [] });
+  it('答えを開く前は発音ボタンを押せない（英単語が分かってしまうため）。ボタンの位置は変えない', async () => {
+    const synth = {
+      speak: vi.fn(),
+      cancel: vi.fn(),
+      getVoices: () => [],
+      speaking: false,
+      pending: false,
+    };
+    vi.stubGlobal('speechSynthesis', synth);
     vi.stubGlobal('SpeechSynthesisUtterance', function () {});
-    setReverse(true);
-    const { user } = await openRing();
-    expect(screen.queryByRole('button', { name: '発音' })).not.toBeInTheDocument();
-    await user.click(primary());
-    expect(screen.getByRole('button', { name: '発音' })).toBeInTheDocument();
-    vi.unstubAllGlobals();
+    try {
+      setReverse(true);
+      const { user } = await openRing();
+      const speakButton = screen.getByRole('button', { name: '発音' });
+      expect(speakButton).toBeDisabled();
+      await user.keyboard('p');
+      expect(synth.speak).not.toHaveBeenCalled();
+      await user.click(primary());
+      expect(screen.getByRole('button', { name: '発音' })).toBe(speakButton);
+      expect(speakButton).toBeEnabled();
+    } finally {
+      vi.unstubAllGlobals();
+    }
   });
 
   it('外す・次へ・「答え」と「次へ」が同じボタンであることは英→日と同じ', async () => {

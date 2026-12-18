@@ -226,3 +226,8 @@
     font-size: clamp(24px, 6.5vw, 30px);
   }
 }
+
+.tool:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
